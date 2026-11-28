@@ -229,6 +229,37 @@ void ModFilterWidget::setLoaderChecked(ModPlatform::ModLoaderType loader, bool c
     box->setChecked(checked);
 }
 
+void ModFilterWidget::setCategoryChecked(const QString& id, bool checked)
+{
+    // setChecked triggers the checkbox's own toggled lambda, so the filter updates
+    // and filterChanged() is emitted, exactly as when it is clicked by hand.
+    if (auto* box = m_categoryBoxes.value(id, nullptr))
+        box->setChecked(checked);
+}
+
+void ModFilterWidget::setOpenSourceChecked(bool checked)
+{
+    ui->openSource->setChecked(checked);
+}
+
+void ModFilterWidget::setVersionsChecked(const QStringList& versions)
+{
+    // isHidden, not isVisible: the popup may simply be closed while the
+    // extended picker is still the configured one
+    if (!ui->versions->isHidden()) {
+        // extended version picker (multi-select); checkedItemsChanged re-runs the filter
+        ui->versions->setCheckedItems(versions);
+    } else {
+        // single version combo: empty means "All Versions"; currentTextChanged re-runs the filter
+        if (versions.isEmpty()) {
+            ui->version->setCurrentIndex(0);
+        } else {
+            const int index = ui->version->findText(versions.constFirst());
+            ui->version->setCurrentIndex(index < 0 ? 0 : index);
+        }
+    }
+}
+
 ModFilterWidget::~ModFilterWidget()
 {
     delete ui;
@@ -412,9 +443,9 @@ void ModFilterWidget::setCategories(const QList<ModPlatform::Category>& categori
         checkbox->setFont(font);
 
         layout->addWidget(checkbox);
-        m_categoryBoxes.insert(category.id, checkbox);
 
         const QString id = category.id;
+        m_categoryBoxes.insert(id, checkbox);
         connect(checkbox, &QCheckBox::toggled, this, [this, id](bool checked) {
             if (checked)
                 m_filter->categoryIds.append(id);
@@ -451,49 +482,6 @@ void ModFilterWidget::onReleaseFilterChanged()
     m_filter->releases = releases;
     if (m_filter_changed)
         emit filterChanged();
-}
-
-QList<QPair<QString, QString>> ModFilterWidget::checkedCategories() const
-{
-    QList<QPair<QString, QString>> result;
-    for (const auto& category : m_categories) {
-        if (!m_filter->categoryIds.contains(category.id))
-            continue;
-        auto name = category.name;
-        name.replace("-", " ");
-        result.append({ name, category.id });
-    }
-    return result;
-}
-
-void ModFilterWidget::clearVersion(const QString& version)
-{
-    // extended pages use the multi-select box, the others the single combo whose first entry
-    // is "All Versions"; the chip only appears for a checked version, so unchecking removes it
-    if (!ui->versions->isHidden()) {
-        const int index = ui->versions->findText(version);
-        if (index < 0 || ui->versions->itemCheckState(index) != Qt::Checked)
-            return;
-        ui->versions->setItemCheckState(index, Qt::Unchecked);
-    } else {
-        if (ui->version->currentIndex() <= 0)
-            return;
-        ui->version->setCurrentIndex(0);
-    }
-}
-
-void ModFilterWidget::clearCategory(const QString& id)
-{
-    if (auto* box = m_categoryBoxes.value(id, nullptr)) {
-        // setChecked(false) triggers the same chain as unchecking the box by hand
-        box->setChecked(false);
-        return;
-    }
-    // the checkbox is gone (the categories were reloaded); still drop the stale filter value
-    if (m_filter->categoryIds.removeOne(id)) {
-        m_filter_changed = true;
-        emit filterChanged();
-    }
 }
 
 void ModFilterWidget::onShowMoreClicked()

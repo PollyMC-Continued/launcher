@@ -33,3 +33,6 @@ class ModpackItemDelegate : public QStyledItemDelegate {
 
 /** Removes HTML tags and entities, so raw HTML from descriptions can be shown as plain text. */
 QString stripHtml(QString text);
+
+/** Compact download count for the metadata line: full locale number below a million, "1.2M" above. */
+QString formatCount(qint64 count);

@@ -24,17 +24,24 @@
 #include <QStyleOptionButton>
 
 /**
- * A flat, rounded pill-shaped button (radius 8 by default, like the sidebar pills). Checkable
- * pills act as filter chips: the checked state is painted with the highlight colour, dark
- * text on bright accents and white on dark ones - the same rule as PageViewDelegate.
- * Non-checkable pills act as small action chips (ghost outline).
- * The height and radius are instance metrics, so the filter bar can shrink its chips
- * (26px tall, 13px radius - visibly smaller than the action buttons).
+ * A flat, rounded pill-shaped button (radius 8, like the sidebar pills). Checkable pills act
+ * as filter chips: the checked state is painted with the highlight colour, dark text on bright
+ * accents and white on dark ones - the same rule as PageViewDelegate. Non-checkable pills act
+ * as small action chips (ghost outline). With setChipStyle(true) the pill shrinks to the
+ * compact filter-chip size (about 26px tall, radius 13), visibly smaller than the regular
+ * buttons.
  */
 class PillButton : public QPushButton {
    public:
     explicit PillButton(QWidget* parent = nullptr) : QPushButton(parent) { setAttribute(Qt::WA_Hover); }
     explicit PillButton(const QString& text, QWidget* parent = nullptr) : QPushButton(text, parent) { setAttribute(Qt::WA_Hover); }
+
+    /** Compact look for the filter chip rows: smaller, rounder, tighter padding. */
+    void setChipStyle(bool chip)
+    {
+        m_chip = chip;
+        updateGeometry();
+    }
 
     QSize sizeHint() const override
     {
@@ -42,7 +49,9 @@ class PillButton : public QPushButton {
         plain.replace(QStringLiteral("&&"), QStringLiteral("\x01"));
         plain.remove(QLatin1Char('&'));
         plain.replace(QLatin1Char('\x01'), QLatin1Char('&'));
-        return QSize(QFontMetrics(font()).horizontalAdvance(plain) + 2 * HorizontalPadding, m_height);
+        const int fontHeight = QFontMetrics(font()).height();
+        const int height = m_chip ? qMax(ChipHeight, fontHeight + 12) : Height;
+        return QSize(QFontMetrics(font()).horizontalAdvance(plain) + 2 * (m_chip ? ChipPadding : HorizontalPadding), height);
     }
     QSize minimumSizeHint() const override { return sizeHint(); }
 
@@ -105,13 +114,14 @@ class PillButton : public QPushButton {
 
         painter.setPen(border.alpha() > 0 ? QPen(border, 1) : QPen(Qt::NoPen));
         painter.setBrush(fill);
-        painter.drawRoundedRect(body, m_radius, m_radius);
+        const qreal radius = m_chip ? ChipRadius : Radius;
+        painter.drawRoundedRect(body, radius, radius);
 
         if (m_keyboardFocus) {
             QColor ring = (isCheckable() && checked) ? textColor : pal.color(QPalette::Active, QPalette::Highlight);
             painter.setPen(QPen(ring, 1.5));
             painter.setBrush(Qt::NoBrush);
-            painter.drawRoundedRect(body.adjusted(2, 2, -2, -2), m_radius - 2, m_radius - 2);
+            painter.drawRoundedRect(body.adjusted(2, 2, -2, -2), radius - 2, radius - 2);
         }
 
         QStyleOptionButton opt;
@@ -122,14 +132,14 @@ class PillButton : public QPushButton {
         painter.drawText(rect(), Qt::AlignCenter | Qt::TextSingleLine | mnemonic, text());
     }
 
-   protected:
-    static constexpr int Height = 30;           // the default pill height
-    static constexpr int HorizontalPadding = 16;
-    static constexpr qreal Radius = 8;  // matches the sidebar pills
-
-    int m_height = Height;    // the chip variants override this
-    qreal m_radius = Radius;  // and this
-
    private:
+    static constexpr int Height = 30;
+    static constexpr int HorizontalPadding = 16;
+    static constexpr int ChipHeight = 26;    // compact filter chip height
+    static constexpr int ChipPadding = 12;   // compact filter chip horizontal padding
+    static constexpr qreal Radius = 8;       // matches the sidebar pills
+    static constexpr qreal ChipRadius = 13;  // half of ChipHeight: a fully rounded chip
+
+    bool m_chip = false;
     bool m_keyboardFocus = false;
 };

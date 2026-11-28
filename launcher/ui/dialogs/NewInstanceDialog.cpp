@@ -55,6 +55,7 @@
 #include <QDropEvent>
 #include <QFileDialog>
 #include <QFileInfo>
+#include <QFontMetrics>
 #include <QGraphicsOpacityEffect>
 #include <QHBoxLayout>
 #include <QHideEvent>
@@ -62,6 +63,8 @@
 #include <QLayout>
 #include <QMenu>
 #include <QMimeData>
+#include <QPainter>
+#include <QPainterPath>
 #include <QScreen>
 #include <QShowEvent>
 #include <QToolButton>
@@ -98,6 +101,82 @@ bool isModpackDrop(const QList<QUrl>& urls)
 }
 }  // namespace
 
+GroupChipButton::GroupChipButton(QWidget* parent) : QToolButton(parent), m_folderIcon(QIcon::fromTheme("viewfolder"))
+{
+    // icon, text and chevron are painted by paintEvent; the button itself stays text-only
+    setToolButtonStyle(Qt::ToolButtonTextOnly);
+    setPopupMode(QToolButton::InstantPopup);
+    setSizePolicy(QSizePolicy::Preferred, QSizePolicy::Fixed);
+    setCursor(Qt::PointingHandCursor);
+    setAttribute(Qt::WA_Hover);
+}
+
+QSize GroupChipButton::sizeHint() const
+{
+    const QFontMetrics fm(font());
+    const int textWidth = qMin(fm.horizontalAdvance(text()), 200);
+    return QSize(10 + 16 /*icon*/ + 6 + textWidth + 8 + 12 /*chevron*/ + 10, 28);
+}
+
+void GroupChipButton::paintEvent(QPaintEvent*)
+{
+    QPainter painter(this);
+    painter.setRenderHint(QPainter::Antialiasing);
+
+    const QPalette& pal = palette();
+    const bool hovered = underMouse();
+    const bool pressed = isDown();
+
+    // the pill, from palette colours only, round like the filter chips
+    QColor textColor = pal.color(QPalette::Active, QPalette::WindowText);
+    QColor border = textColor;
+    border.setAlpha(hovered || pressed ? 110 : 60);
+    QColor fill = textColor;
+    fill.setAlpha(pressed ? 40 : hovered ? 26 : 13);
+
+    const QRectF body = QRectF(rect()).adjusted(1, 1, -1, -1);
+    const qreal radius = body.height() / 2.0;
+    painter.setPen(QPen(border, 1));
+    painter.setBrush(fill);
+    painter.drawRoundedRect(body, radius, radius);
+
+    int x = int(body.left()) + 10;
+    constexpr int IconSize = 16;
+    const int iconY = int(body.top()) + (int(body.height()) - IconSize) / 2;
+    if (!m_folderIcon.isNull())
+        m_folderIcon.paint(&painter, QRect(x, iconY, IconSize, IconSize));
+    x += IconSize + 6;
+
+    // the group name, elided so the chevron always fits
+    const QFontMetrics fm(font());
+    constexpr int ChevronWidth = 12;
+    const int textRoom = int(body.right()) - 10 - ChevronWidth - 8 - x;
+    painter.setPen(textColor);
+    painter.setFont(font());
+    painter.drawText(QRect(x, int(body.top()), textRoom, int(body.height())), Qt::AlignVCenter | Qt::AlignLeft | Qt::TextSingleLine,
+                     fm.elidedText(text(), Qt::ElideRight, textRoom));
+    x += qMin(fm.horizontalAdvance(text()), textRoom) + 8;
+
+    // the chevron
+    const int cy = int(body.center().y());
+    QColor chevronColor = textColor;
+    chevronColor.setAlpha(hovered || pressed ? 220 : 150);
+    painter.setPen(QPen(chevronColor, 1.5, Qt::SolidLine, Qt::RoundCap, Qt::RoundJoin));
+    painter.setBrush(Qt::NoBrush);
+    QPainterPath chevron;
+    chevron.moveTo(x + 1, cy - 2.5);
+    chevron.lineTo(x + 5, cy + 2.5);
+    chevron.lineTo(x + 9, cy - 2.5);
+    painter.drawPath(chevron);
+
+    if (hasFocus()) {
+        QColor ring = pal.color(QPalette::Active, QPalette::Highlight);
+        painter.setPen(QPen(ring, 1.5));
+        painter.setBrush(Qt::NoBrush);
+        painter.drawRoundedRect(body.adjusted(2, 2, -2, -2), qMax(radius - 2, qreal(1)), qMax(radius - 2, qreal(1)));
+    }
+}
+
 NewInstanceDialog::NewInstanceDialog(const QString& initialGroup,
                                      const QString& url,
                                      const QMap<QString, QString>& extra_info,
@@ -111,27 +190,31 @@ NewInstanceDialog::NewInstanceDialog(const QString& initialGroup,
 
     InstIconKey = "default";
     ui->iconButton->setIcon(APPLICATION->icons()->getIcon(InstIconKey));
-    // a rounded 44px tile: the normal palette border, radius 8 like the other buttons
-    ui->iconButton->setFixedSize(44, 44);
-    ui->iconButton->setStyleSheet(QStringLiteral(
-        "QToolButton {"
-        " background-color: palette(base);"
-        " border: 1px solid palette(mid);"
-        " border-radius: 8px;"
-        " padding: 3px;"
-        "}"
-        "QToolButton:hover { background-color: palette(mid); }"));
 
-    // the name field: the normal palette border, the accent only on focus and only 1px
-    ui->instNameTextBox->setStyleSheet(QStringLiteral(
-        "QLineEdit {"
-        " background-color: palette(base);"
-        " border: 1px solid palette(mid);"
-        " border-radius: 8px;"
-        " padding: 4px 10px;"
-        " selection-background-color: palette(highlight);"
-        "}"
-        "QLineEdit:focus { border: 1px solid palette(highlight); }"));
+    // the header row: a 44px icon tile, the name field with a normal palette border (the
+    // accent shows up only while it is focused, 1px), and the group folder pill
+    const QPalette pal = palette();
+    const auto rgba = [](const QColor& color) {
+        return QStringLiteral("rgba(%1, %2, %3, %4)").arg(color.red()).arg(color.green()).arg(color.blue()).arg(color.alpha());
+    };
+    ui->iconButton->setFixedSize(44, 44);
+    ui->iconButton->setIconSize(QSize(32, 32));
+    QColor tileBorder = pal.color(QPalette::Text);
+    tileBorder.setAlpha(70);
+    QColor tileHover = pal.color(QPalette::Text);
+    tileHover.setAlpha(26);
+    QColor tileBackground = pal.color(QPalette::Text);
+    tileBackground.setAlpha(13);
+    ui->iconButton->setStyleSheet(QStringLiteral("QToolButton { background-color: %1; border: 1px solid %2; border-radius: 8px; padding: 3px; }"
+                                                 "QToolButton:hover { background-color: %3; }"
+                                                 "QToolButton:pressed { background-color: %3; }")
+                                      .arg(rgba(tileBackground), rgba(tileBorder), rgba(tileHover)));
+
+    QColor fieldBorder = pal.color(QPalette::Text);
+    fieldBorder.setAlpha(90);
+    ui->instNameTextBox->setStyleSheet(QStringLiteral("QLineEdit { border: 1px solid %1; border-radius: 8px; padding: 5px 10px; }"
+                                                     "QLineEdit:focus { border: 1px solid %2; }")
+                                          .arg(rgba(fieldBorder), rgba(pal.color(QPalette::Highlight))));
 
     // the group chip: a menu of existing groups plus "New group…", like the old combo box
     m_groupChip = ui->groupButton;
@@ -164,10 +247,10 @@ NewInstanceDialog::NewInstanceDialog(const QString& initialGroup,
     QString initialPage = APPLICATION->settings()->get("NewInstanceLastPage").toString();
     if (!url.isEmpty())
         initialPage = "import";
-    m_container = new PageContainer(this, initialPage, this);
+    // panel sidebar: one rounded panel with the search box inside, no large page title
+    // (the sidebar already shows it)
+    m_container = new PageContainer(this, initialPage, this, true);
     m_container->useSidebarStyle(false);
-    // no big page title, and a sidebar panel that hugs its items instead of stretching
-    m_container->useCompactMode(true);
     m_container->setSizePolicy(QSizePolicy::Policy::Preferred, QSizePolicy::Policy::Expanding);
     m_container->layout()->setContentsMargins(0, 0, 0, 0);
     ui->verticalLayout->insertWidget(1, m_container);

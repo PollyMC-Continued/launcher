@@ -79,13 +79,9 @@ class ResultDelegate : public QStyledItemDelegate {
 
 ModpackSearchBox::ModpackSearchBox(QWidget* parent) : QWidget(parent)
 {
-    // the box lives inside the sidebar panel: PageContainer paints it with the panel colour
-    // (rounded on the top corners), which needs the styled-background attribute to show up
-    setAttribute(Qt::WA_StyledBackground, true);
-
-    // same padding the built-in settings search box had, so the sidebar looks unchanged
+    // no outer padding: the box lives inside the sidebar panel, which has its own padding
     auto* layout = new QVBoxLayout(this);
-    layout->setContentsMargins(10, 10, 10, 6);
+    layout->setContentsMargins(0, 0, 0, 0);
     layout->setSpacing(0);
 
     m_box = new QLineEdit(this);

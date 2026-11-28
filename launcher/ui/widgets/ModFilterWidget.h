@@ -40,7 +40,6 @@
 #include <QList>
 #include <QListWidgetItem>
 #include <QTabWidget>
-#include <utility>
 
 #include "Version.h"
 
@@ -51,8 +50,6 @@
 #include "modplatform/ModIndex.h"
 
 class MinecraftInstance;
-
-class QCheckBox;
 
 namespace Ui {
 class ModFilterWidget;
@@ -104,16 +101,20 @@ class ModFilterWidget : public QTabWidget {
     /** Read-only view of the current filter (unlike getFilter, does not reset the changed flag). */
     const Filter& currentFilter() const { return *m_filter; }
 
+    /** The known categories (id and display name), used by the filter chips for labels. */
+    const QList<ModPlatform::Category>& categories() const { return m_categories; }
+
     /** Quick-filter hook used by the chip rows on the modpack pages: checks/unchecks the matching loader control. */
     void setLoaderChecked(ModPlatform::ModLoaderType loader, bool checked);
 
-    /** The active categories as (display name, id) pairs, for the filter chips. */
-    QList<QPair<QString, QString>> checkedCategories() const;
+    /** Same as setLoaderChecked, for a category checkbox. No-op for unknown ids. */
+    void setCategoryChecked(const QString& id, bool checked);
 
-    /** Chip hook: remove one active Minecraft version (unchecks it in the version control). */
-    void clearVersion(const QString& version);
-    /** Chip hook: remove one active category. */
-    void clearCategory(const QString& id);
+    /** Same as setLoaderChecked, for the "open source" checkbox. */
+    void setOpenSourceChecked(bool checked);
+
+    /** Select exactly these Minecraft versions in the version filter (an empty list means "all"). */
+    void setVersionsChecked(const QStringList& versions);
 
    signals:
     void filterChanged();
@@ -126,6 +127,8 @@ class ModFilterWidget : public QTabWidget {
 
     void loadVersionList();
     void prepareBasicFilter();
+
+    QHash<QString, QCheckBox*> m_categoryBoxes;
 
    private slots:
     void onVersionFilterChanged(int);
@@ -149,5 +152,4 @@ class ModFilterWidget : public QTabWidget {
     VersionProxyModel* m_versions_proxy = nullptr;
 
     QList<ModPlatform::Category> m_categories;
-    QHash<QString, QCheckBox*> m_categoryBoxes;  // id -> checkbox, so chips can uncheck one
 };

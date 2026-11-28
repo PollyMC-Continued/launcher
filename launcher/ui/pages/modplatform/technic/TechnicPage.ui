@@ -51,27 +51,88 @@
        <item>
         <widget class="QStackedWidget" name="detailsStack">
          <property name="currentIndex">
-          <number>1</number>
+          <number>0</number>
          </property>
-         <widget class="QWidget" name="detailsPage">
-          <layout class="QVBoxLayout" name="detailsPageLayout">
-           <property name="leftMargin">
-            <number>0</number>
-           </property>
-           <property name="topMargin">
-            <number>0</number>
-           </property>
-           <property name="rightMargin">
-            <number>0</number>
-           </property>
-           <property name="bottomMargin">
-            <number>0</number>
+         <widget class="QWidget" name="selectPlaceholderPage">
+          <layout class="QVBoxLayout" name="placeholderLayout">
+           <item>
+            <spacer name="placeholderTopSpacer">
+             <property name="orientation">
+              <enum>Qt::Vertical</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>20</width>
+               <height>40</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+           <item alignment="Qt::AlignHCenter">
+            <widget class="QLabel" name="selectHintLabel">
+             <property name="text">
+              <string>Select a modpack</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <spacer name="placeholderBottomSpacer">
+             <property name="orientation">
+              <enum>Qt::Vertical</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>20</width>
+               <height>40</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="detailsContentPage">
+          <layout class="QVBoxLayout" name="detailsContentLayout">
+           <property name="spacing">
+            <number>8</number>
            </property>
            <item>
-            <widget class="ModpackDetailsHeader" name="packHeader"/>
+            <layout class="QHBoxLayout" name="packHeaderLayout">
+             <property name="spacing">
+              <number>10</number>
+             </property>
+             <item>
+              <widget class="ModpackTile" name="packTile"/>
+             </item>
+             <item>
+              <layout class="QVBoxLayout" name="packTitleLayout">
+               <property name="spacing">
+                <number>2</number>
+               </property>
+               <item>
+                <widget class="ElidedLabel" name="packNameLabel">
+                 <property name="font">
+                  <font>
+                   <bold>true</bold>
+                  </font>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QLabel" name="packAuthorLabel">
+                 <property name="text">
+                  <string/>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+            </layout>
            </item>
            <item>
             <layout class="QHBoxLayout" name="versionRowLayout">
+             <property name="spacing">
+              <number>8</number>
+             </property>
              <item>
               <widget class="QLabel" name="versionLabel">
                <property name="text">
@@ -103,38 +164,6 @@
            </item>
           </layout>
          </widget>
-         <widget class="QWidget" name="emptyPage">
-          <layout class="QVBoxLayout" name="emptyPageLayout">
-           <property name="leftMargin">
-            <number>0</number>
-           </property>
-           <property name="topMargin">
-            <number>0</number>
-           </property>
-           <property name="rightMargin">
-            <number>0</number>
-           </property>
-           <property name="bottomMargin">
-            <number>0</number>
-           </property>
-           <item>
-            <widget class="QLabel" name="selectPackLabel">
-             <property name="sizePolicy">
-              <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
-               <horstretch>0</horstretch>
-               <verstretch>0</verstretch>
-              </sizepolicy>
-             </property>
-             <property name="alignment">
-              <set>Qt::AlignCenter</set>
-             </property>
-             <property name="text">
-              <string>Select a modpack</string>
-             </property>
-            </widget>
-           </item>
-          </layout>
-         </widget>
         </widget>
        </item>
       </layout>
@@ -155,10 +184,9 @@
    <header>ui/widgets/ElidedLabel.h</header>
   </customwidget>
   <customwidget>
-   <class>ModpackDetailsHeader</class>
+   <class>ModpackTile</class>
    <extends>QWidget</extends>
-   <header>ui/widgets/ModpackDetailsHeader.h</header>
-   <container>0</container>
+   <header>ui/widgets/ModpackTile.h</header>
   </customwidget>
  </customwidgets>
  <tabstops>

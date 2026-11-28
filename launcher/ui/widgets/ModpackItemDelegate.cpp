@@ -17,9 +17,11 @@
 
 #include <QFontMetrics>
 #include <QHash>
+#include <QLocale>
 #include <QPainter>
 #include <QRegularExpression>
 
+#include "ui/widgets/ModpackTile.h"
 #include "ui/widgets/ProjectItem.h"
 
 QString stripHtml(QString text)
@@ -38,6 +40,19 @@ QString stripHtml(QString text)
 }
 
 ModpackItemDelegate::ModpackItemDelegate(QObject* parent) : QStyledItemDelegate(parent) {}
+
+QString formatCount(qint64 count)
+{
+    const QLocale locale;
+    if (count < 0)
+        return {};
+    if (count < 1000000)
+        return locale.toString(count);
+    QString compact = QString::number(count / 1000000.0, 'f', 1);
+    if (compact.endsWith(QLatin1String(".0")))
+        compact.chop(2);
+    return QObject::tr("%1M", "short for millions of downloads").arg(compact);
+}
 
 QSize ModpackItemDelegate::sizeHint(const QStyleOptionViewItem& option, [[maybe_unused]] const QModelIndex& index) const
 {
@@ -78,10 +93,8 @@ void ModpackItemDelegate::paint(QPainter* painter, const QStyleOptionViewItem& o
     if (!opt.icon.isNull()) {
         opt.icon.paint(painter, iconRect, Qt::AlignCenter, QIcon::Normal, QIcon::Off);
     } else {
-        // a deterministic palette colour: themes stay consistent, packs get varied tiles
-        static const QPalette::ColorRole tileRoles[] = { QPalette::Highlight, QPalette::Link, QPalette::LinkVisited, QPalette::Mid };
-        QColor tile = pal.color(tileRoles[qHash(title) % (sizeof(tileRoles) / sizeof(tileRoles[0]))]);
-        tile.setAlpha(70);
+        // a deterministic palette colour, the same one the details pane tile uses
+        QColor tile = ModpackTile::fallbackColor(title, pal);
         painter->setPen(Qt::NoPen);
         painter->setBrush(tile);
         painter->drawRoundedRect(iconRect, 8, 8);

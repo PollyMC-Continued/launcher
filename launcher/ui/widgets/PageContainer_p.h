@@ -26,6 +26,7 @@
 #include <QStyledItemDelegate>
 
 class BasePage;
+// One icon size for all sidebar items.
 const int pageIconSize = 20;
 // Custom model role: the sidebar heading a page belongs to (BasePage::sectionName()).
 const int pageSectionRole = Qt::UserRole + 20;
@@ -111,7 +112,7 @@ class PageViewDelegate : public QStyledItemDelegate {
     }
 
    private:
-    static constexpr int EntryHeight = 38;   // one page entry, including the gap between pills
+    static constexpr int EntryHeight = 36;  // one page entry, including the gap between pills - the same for every row
     static constexpr int SideMargin = 8;     // space between the sidebar edge and the pill
     static constexpr int PillPadding = 10;   // space between the pill edge and its icon / text
     static constexpr int IconGap = 10;       // space between icon and text
@@ -189,11 +190,14 @@ class PageView : public QListView {
         setMouseTracking(true);  // hover highlight of the sidebar pills
     }
 
-    /** When true the view reports its full content height, so the sidebar panel hugs its
-     *  items instead of stretching below the last one. */
-    void setHugContent(bool hug)
+    /**
+     * Hug the items vertically: the size hint grows and shrinks with the page list, so a
+     * surrounding panel does not stretch below the last item. Off by default (settings
+     * dialogs keep the old behaviour, where the list simply fills the available height).
+     */
+    void setHugContents(bool hug)
     {
-        m_hugContent = hug;
+        m_hugContents = hug;
         updateGeometry();
     }
 
@@ -202,18 +206,12 @@ class PageView : public QListView {
         int width = sizeHintForColumn(0) + frameWidth() * 2 + 5 + 24 /* sidebar panel margins */;
         if (verticalScrollBar()->isVisible())
             width += verticalScrollBar()->width();
+
         int height = 100;
-        if (m_hugContent && model() && itemDelegate()) {
-            // the height of every visible row: a fixed, consistent row height (plus the
-            // stylesheet's 6px padding above the first and below the last item)
-            QStyleOptionViewItem option;
-            option.initFrom(this);
-            option.font = font();
-            option.decorationSize = iconSize();
-            int content = 12;
+        if (m_hugContents && model()) {
+            height = 8;  // list padding (6px top / 2px bottom of the item area)
             for (int row = 0; row < model()->rowCount(); ++row)
-                content += itemDelegate()->sizeHint(option, model()->index(row, 0)).height();
-            height = qMax(content, 100);
+                height += sizeHintForIndex(model()->index(row, 0)).height();
         }
         return QSize(width, height);
     }
@@ -226,5 +224,5 @@ class PageView : public QListView {
     }
 
    private:
-    bool m_hugContent = false;
+    bool m_hugContents = false;
 };

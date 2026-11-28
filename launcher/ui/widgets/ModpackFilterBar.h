@@ -15,21 +15,21 @@
 
 #pragma once
 
-#include <functional>
 #include <QWidget>
 
 #include "modplatform/ModIndex.h"
 
-class FlowLayout;
 class ModFilterWidget;
 class PillButton;
 
 /**
- * Quick filter chips for the modpack browse pages: a small pill for every ACTIVE filter
- * (Minecraft versions, loaders, categories) plus a "+ Filters" pill that opens the full
- * ModFilterWidget (versions, categories, open source, ...) in a popup. Clicking a chip
- * removes that filter again, and everything is written through to the ModFilterWidget,
- * which emits filterChanged exactly as before, so pages keep their existing search flow.
+ * Filter chip row for the modpack browse pages. It shows a compact chip for every
+ * ACTIVE filter (Minecraft version, loader, category, open source) - nothing else,
+ * so the loaders are not permanently listed - plus a "+ Filters" chip that opens the
+ * full ModFilterWidget (versions, categories, loaders, open source, ...) in a popup.
+ * Clicking an active chip removes that filter again. All chip changes are written
+ * through to the ModFilterWidget, which emits filterChanged exactly as before, so
+ * pages keep their existing search flow.
  */
 class ModpackFilterBar : public QWidget {
     Q_OBJECT
@@ -42,11 +42,10 @@ class ModpackFilterBar : public QWidget {
 
    private:
     void rebuildChips();
-    void addChip(const QString& label, const std::function<void()>& clear);
     void showMoreFilters();
 
     ModFilterWidget* m_filterWidget = nullptr;
     PillButton* m_moreButton = nullptr;
+    QList<PillButton*> m_chips;
     QWidget* m_popup = nullptr;
-    FlowLayout* m_layout = nullptr;
 };

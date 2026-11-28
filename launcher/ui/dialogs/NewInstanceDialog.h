@@ -36,7 +36,9 @@
 #pragma once
 
 #include <QDialog>
+#include <QIcon>
 #include <QModelIndex>
+#include <QToolButton>
 
 #include "InstanceTask.h"
 #include "ui/pages/BasePageProvider.h"
@@ -58,7 +60,25 @@ class QHideEvent;
 class QLabel;
 class QMenu;
 class QShowEvent;
-class QToolButton;
+
+/**
+ * The group control of the header row: a pill-shaped button with a folder icon, the group
+ * name and a small chevron, opening the group menu. InstantPopup (set in the .ui) keeps
+ * the menu behaviour of the plain QToolButton it replaces; only the painting is custom
+ * (palette colours, radius half the height, like the filter chips).
+ */
+class GroupChipButton : public QToolButton {
+   public:
+    explicit GroupChipButton(QWidget* parent = nullptr);
+
+    QSize sizeHint() const override;
+
+   protected:
+    void paintEvent(QPaintEvent* event) override;
+
+   private:
+    QIcon m_folderIcon;
+};
 
 class NewInstanceDialog : public QDialog, public BasePageProvider {
     Q_OBJECT
@@ -125,7 +145,7 @@ class NewInstanceDialog : public QDialog, public BasePageProvider {
     QLabel* m_hintLabel = nullptr;
 
     QMenu* m_groupMenu = nullptr;
-    QToolButton* m_groupChip = nullptr;
+    GroupChipButton* m_groupChip = nullptr;
     QString m_currentGroup;
     QStringList m_groups;
 

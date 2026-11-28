@@ -38,13 +38,14 @@
 #include "FtbPage.h"
 #include "ui_FtbPage.h"
 
+#include <QGraphicsOpacityEffect>
 #include <QKeyEvent>
+#include <QSortFilterProxyModel>
 
 #include "modplatform/ftb/FTBPackInstallTask.h"
 #include "ui/dialogs/NewInstanceDialog.h"
 
 #include "Markdown.h"
-#include "ui/widgets/ModpackDetailsHeader.h"
 #include "ui/widgets/ModpackItemDelegate.h"
 #include "ui/widgets/ProjectItem.h"
 
@@ -72,6 +73,38 @@ FtbPage::FtbPage(NewInstanceDialog* dialog, QWidget* parent) : QWidget(parent), 
     m_ui->versionSelectionBox->view()->setVerticalScrollMode(QAbstractItemView::ScrollPerPixel);
     m_ui->versionSelectionBox->view()->parentWidget()->setMaximumHeight(300);
 
+    // details header: the pack name in bold 16px, the byline ("by author · FTB") muted
+    QFont nameFont = m_ui->packNameLabel->font();
+    if (nameFont.pointSizeF() > 2.)
+        nameFont.setPointSizeF(nameFont.pointSizeF() + 3.);
+    nameFont.setBold(true);
+    m_ui->packNameLabel->setFont(nameFont);
+    const auto muteLabel = [](QLabel* label) {
+        auto* muted = new QGraphicsOpacityEffect(label);
+        muted->setOpacity(0.65);
+        label->setGraphicsEffect(muted);
+    };
+    muteLabel(m_ui->packAuthorLabel);
+    muteLabel(m_ui->selectHintLabel);
+
+    // the pack tile follows the selected row, also while its logo is still downloading;
+    // FtbListModel reports source rows, so map them through the filter
+    connect(m_listModel, &QAbstractItemModel::dataChanged, this,
+            [this](const QModelIndex& topLeft, const QModelIndex& bottomRight, const QVector<int>& roles) {
+                if (!roles.contains(Qt::DecorationRole))
+                    return;
+                const QModelIndex current = m_ui->packView->currentIndex();
+                if (!current.isValid())
+                    return;
+                const QModelIndex topMapped = m_filterModel->mapFromSource(topLeft);
+                const QModelIndex bottomMapped = m_filterModel->mapFromSource(bottomRight);
+                if (!topMapped.isValid() || !bottomMapped.isValid())
+                    return;
+                if (current.row() < topMapped.row() || current.row() > bottomMapped.row())
+                    return;
+                m_ui->packTile->setPack(m_selected.name, current.data(Qt::DecorationRole).value<QIcon>());
+            });
+
     for (int i = 0; i < m_filterModel->getAvailableSortings().size(); i++) {
         m_ui->sortByBox->addItem(m_filterModel->getAvailableSortings().keys().at(i));
     }
@@ -83,11 +116,6 @@ FtbPage::FtbPage(NewInstanceDialog* dialog, QWidget* parent) : QWidget(parent), 
     connect(m_ui->versionSelectionBox, &QComboBox::currentTextChanged, this, &FtbPage::onVersionSelectionChanged);
 
     m_ui->packDescription->setMetaEntry("FTBPacks");
-
-    // the empty details state: a centred muted placeholder, not a blank description area
-    ModpackDetailsHeader::stylePlaceholder(m_ui->selectPackLabel);
-    m_ui->detailsStack->setCurrentWidget(m_ui->emptyPage);
-
     m_ui->packView->setLoading(true);
 }
 
@@ -185,29 +213,21 @@ void FtbPage::onSelectionChanged(QModelIndex first, QModelIndex /*second*/)
         if (isOpened) {
             m_dialog->setSuggestedPack();
         }
-        m_ui->packHeader->clearPack();
-        m_ui->detailsStack->setCurrentWidget(m_ui->emptyPage);
+        m_ui->packNameLabel->setText(QString());
+        m_ui->detailsStack->setCurrentWidget(m_ui->selectPlaceholderPage);
         return;
     }
 
+    m_ui->detailsStack->setCurrentWidget(m_ui->detailsContentPage);
     m_selected = m_filterModel->data(first, Qt::UserRole).value<FTB::Modpack>();
-    const auto name = m_selected.name;
+    m_ui->packNameLabel->setText(m_selected.name);
 
-    QStringList authorNames;
-    for (const auto& author : m_selected.authors)
-        authorNames << author.name;
-    m_ui->detailsStack->setCurrentWidget(m_ui->detailsPage);
-    m_ui->packHeader->setPack(name, authorNames.join(QStringLiteral(", ")), tr("FTB"));
-    for (auto art : m_selected.art) {
-        if (art.type == "square") {
-            m_listModel->getLogo(m_selected.safeName, art.url, [this, name](const QString& logo) {
-                // late logo callback: only apply it while the same pack is still shown
-                if (m_ui->packHeader->name() == name)
-                    m_ui->packHeader->setIcon(QIcon(logo));
-            });
-            break;
-        }
-    }
+    // the byline under the name: "by <author> · FTB", the platform alone without an author
+    m_ui->packAuthorLabel->setText(m_selected.authors.isEmpty()
+                                       ? tr("FTB")
+                                       : tr("by %1 · FTB").arg(m_selected.authors.constFirst().name.toHtmlEscaped()));
+    // the tile shows the logo once it arrives; until then the coloured initial
+    m_ui->packTile->setPack(m_selected.name, first.data(Qt::DecorationRole).value<QIcon>());
 
     QString output = markdownToHTML(m_selected.description.toUtf8());
     m_ui->packDescription->setHtml(output);

@@ -35,7 +35,6 @@
  */
 
 #include "AtlPage.h"
-#include "ui/widgets/ModpackDetailsHeader.h"
 #include "ui/widgets/ModpackItemDelegate.h"
 #include "ui/widgets/ProjectItem.h"
 #include "ui_AtlPage.h"
@@ -47,8 +46,10 @@
 #include "modplatform/atlauncher/ATLPackInstallTask.h"
 #include "ui/dialogs/NewInstanceDialog.h"
 
+#include <QGraphicsOpacityEffect>
 #include <QKeyEvent>
 #include <QMessageBox>
+#include <QSortFilterProxyModel>
 
 AtlPage::AtlPage(NewInstanceDialog* dialog, QWidget* parent) : QWidget(parent), ui(new Ui::AtlPage), dialog(dialog)
 {
@@ -71,6 +72,38 @@ AtlPage::AtlPage(NewInstanceDialog* dialog, QWidget* parent) : QWidget(parent), 
     ui->versionSelectionBox->view()->setVerticalScrollMode(QAbstractItemView::ScrollPerPixel);
     ui->versionSelectionBox->view()->parentWidget()->setMaximumHeight(300);
 
+    // details header: the pack name in bold 16px, the muted byline and the placeholder muted
+    QFont nameFont = ui->packNameLabel->font();
+    if (nameFont.pointSizeF() > 2.)
+        nameFont.setPointSizeF(nameFont.pointSizeF() + 3.);
+    nameFont.setBold(true);
+    ui->packNameLabel->setFont(nameFont);
+    const auto muteLabel = [](QLabel* label) {
+        auto* muted = new QGraphicsOpacityEffect(label);
+        muted->setOpacity(0.65);
+        label->setGraphicsEffect(muted);
+    };
+    muteLabel(ui->packAuthorLabel);
+    muteLabel(ui->selectHintLabel);
+
+    // the pack tile follows the selected row, also while its logo is still downloading;
+    // AtlListModel reports source rows, so map them through the filter
+    connect(listModel, &QAbstractItemModel::dataChanged, this,
+            [this](const QModelIndex& topLeft, const QModelIndex& bottomRight, const QVector<int>& roles) {
+                if (!roles.contains(Qt::DecorationRole))
+                    return;
+                const QModelIndex current = ui->packView->currentIndex();
+                if (!current.isValid())
+                    return;
+                const QModelIndex topMapped = filterModel->mapFromSource(topLeft);
+                const QModelIndex bottomMapped = filterModel->mapFromSource(bottomRight);
+                if (!topMapped.isValid() || !bottomMapped.isValid())
+                    return;
+                if (current.row() < topMapped.row() || current.row() > bottomMapped.row())
+                    return;
+                ui->packTile->setPack(selected.name, current.data(Qt::DecorationRole).value<QIcon>());
+            });
+
     for (int i = 0; i < filterModel->getAvailableSortings().size(); i++) {
         ui->sortByBox->addItem(filterModel->getAvailableSortings().keys().at(i));
     }
@@ -83,10 +116,6 @@ AtlPage::AtlPage(NewInstanceDialog* dialog, QWidget* parent) : QWidget(parent), 
 
     ui->packView->installEventFilter(this);
     ui->packView->setLoading(true);
-
-    // the empty details state: a centred muted placeholder, not a blank description area
-    ModpackDetailsHeader::stylePlaceholder(ui->selectPackLabel);
-    ui->detailsStack->setCurrentWidget(ui->emptyPage);
 }
 
 AtlPage::~AtlPage()
@@ -167,23 +196,21 @@ void AtlPage::onSelectionChanged(QModelIndex first, [[maybe_unused]] QModelIndex
         if (isOpened) {
             dialog->setSuggestedPack();
         }
-        ui->packHeader->clearPack();
-        ui->detailsStack->setCurrentWidget(ui->emptyPage);
+        ui->packNameLabel->setText(QString());
+        ui->detailsStack->setCurrentWidget(ui->selectPlaceholderPage);
         return;
     }
 
+    ui->detailsStack->setCurrentWidget(ui->detailsContentPage);
     QVariant raw = filterModel->data(first, Qt::UserRole);
     Q_ASSERT(raw.canConvert<ATLauncher::IndexedPack>());
     selected = raw.value<ATLauncher::IndexedPack>();
 
-    ui->detailsStack->setCurrentWidget(ui->detailsPage);
-    ui->packHeader->setPack(selected.name, QString(), tr("ATLauncher"));
-    const auto logoUrl = QString(BuildConfig.ATL_DOWNLOAD_SERVER_URL + "launcher/images/%1").arg(selected.safeName);
-    listModel->getLogo(selected.safeName, logoUrl, [this, name = selected.name](const QString& logo) {
-        // late logo callback: only apply it while the same pack is still shown
-        if (ui->packHeader->name() == name)
-            ui->packHeader->setIcon(QIcon(logo));
-    });
+    ui->packNameLabel->setText(selected.name);
+    // ATLauncher's pack list carries no author, so the byline shows the platform
+    ui->packAuthorLabel->setText(tr("ATLauncher"));
+    // the tile shows the logo once it arrives; until then the coloured initial
+    ui->packTile->setPack(selected.name, first.data(Qt::DecorationRole).value<QIcon>());
     ui->packDescription->setHtml(StringUtils::htmlListPatch(stripHtml(selected.description)));
 
     for (const auto& version : selected.versions) {

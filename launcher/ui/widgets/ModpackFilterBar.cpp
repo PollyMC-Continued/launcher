@@ -15,55 +15,56 @@
 
 #include "ModpackFilterBar.h"
 
-#include <QFont>
 #include <QVBoxLayout>
+
+#include <functional>
 
 #include "ui/widgets/FlowLayout.h"
 #include "ui/widgets/ModFilterWidget.h"
 #include "ui/widgets/PillButton.h"
 
 namespace {
-// The small filter chip: 26px tall with 12px text and a 13px radius - a real pill, but
-// visibly smaller than the dialog's action buttons.
-class FilterChip : public PillButton {
-   public:
-    explicit FilterChip(const QString& text, QWidget* parent = nullptr) : PillButton(text, parent)
-    {
-        m_height = 26;
-        m_radius = 13;
-        QFont chipFont = font();
-        chipFont.setPixelSize(12);
-        setFont(chipFont);
-        setCursor(Qt::PointingHandCursor);
-    }
-};
-
-QString loaderName(ModPlatform::ModLoaderType loader)
+// readable loader names for the chips ("fabric" -> "Fabric"), the same wording as
+// the loader checkboxes in the full filter widget
+QString loaderDisplayName(ModPlatform::ModLoaderType loader)
 {
     switch (loader) {
         case ModPlatform::ModLoaderType::NeoForge:
-            return QObject::tr("NeoForge");
+            return ModpackFilterBar::tr("NeoForge");
         case ModPlatform::ModLoaderType::Forge:
-            return QObject::tr("Forge");
-        case ModPlatform::ModLoaderType::Fabric:
-            return QObject::tr("Fabric");
-        case ModPlatform::ModLoaderType::Quilt:
-            return QObject::tr("Quilt");
+            return ModpackFilterBar::tr("Forge");
+        case ModPlatform::ModLoaderType::Cauldron:
+            return ModpackFilterBar::tr("Cauldron");
         case ModPlatform::ModLoaderType::LiteLoader:
-            return QObject::tr("LiteLoader");
+            return ModpackFilterBar::tr("LiteLoader");
+        case ModPlatform::ModLoaderType::Fabric:
+            return ModpackFilterBar::tr("Fabric");
+        case ModPlatform::ModLoaderType::Quilt:
+            return ModpackFilterBar::tr("Quilt");
+        case ModPlatform::ModLoaderType::DataPack:
+            return ModpackFilterBar::tr("Data Pack");
         case ModPlatform::ModLoaderType::Babric:
-            return QObject::tr("Babric");
+            return ModpackFilterBar::tr("Babric");
         case ModPlatform::ModLoaderType::BTA:
-            return QObject::tr("BTA");
+            return ModpackFilterBar::tr("BTA Babric");
         case ModPlatform::ModLoaderType::LegacyFabric:
-            return QObject::tr("Legacy Fabric");
+            return ModpackFilterBar::tr("Legacy Fabric");
         case ModPlatform::ModLoaderType::Ornithe:
-            return QObject::tr("Ornithe");
+            return ModpackFilterBar::tr("Ornithe");
         case ModPlatform::ModLoaderType::Rift:
-            return QObject::tr("Rift");
-        default:
-            return {};
+            return ModpackFilterBar::tr("Rift");
     }
+    return {};
+}
+
+// "technology" -> "Technology", the same wording as the category checkboxes
+QString categoryDisplayName(const ModPlatform::Category& category)
+{
+    QString name = category.name;
+    name.replace("-", " ");
+    if (!name.isEmpty())
+        name[0] = name[0].toUpper();
+    return name;
 }
 }  // namespace
 
@@ -71,15 +72,15 @@ ModpackFilterBar::ModpackFilterBar(ModFilterWidget* filterWidget, QWidget* paren
 {
     setSizePolicy(QSizePolicy::Preferred, QSizePolicy::Fixed);
 
-    m_layout = new FlowLayout(this, 0, 6, 4);
-
-    m_moreButton = new FilterChip(tr("+ Filters"), this);
-    m_moreButton->setToolTip(tr("Choose filters (versions, loaders, categories…)"));
-    m_layout->addWidget(m_moreButton);
+    m_moreButton = new PillButton(tr("+ Filters"), this);
+    m_moreButton->setChipStyle(true);
     connect(m_moreButton, &PillButton::clicked, this, &ModpackFilterBar::showMoreFilters);
 
-    // the full filter widget lives in a popup below "+ Filters" - it keeps every existing
-    // filter (versions, categories, open source, side, extended loaders)
+    auto* layout = new FlowLayout(this, 0, 6, 4);
+    layout->addWidget(m_moreButton);
+
+    // the full filter widget lives in a popup below "+ Filters" - it holds every
+    // filter (versions, categories, open source, side, all loaders)
     m_popup = new QWidget(this, Qt::Popup);
     auto* popupLayout = new QVBoxLayout(m_popup);
     popupLayout->setContentsMargins(8, 8, 8, 8);
@@ -88,58 +89,73 @@ ModpackFilterBar::ModpackFilterBar(ModFilterWidget* filterWidget, QWidget* paren
     popupLayout->addWidget(m_filterWidget);
     m_popup->setMinimumWidth(420);
 
-    // the chips always mirror the active filters - only the popup sets them in bulk
+    // chips mirror the filter; the popup (and the chips) can change it
     connect(m_filterWidget, &ModFilterWidget::filterChanged, this, &ModpackFilterBar::rebuildChips);
     rebuildChips();
 }
 
 void ModpackFilterBar::rebuildChips()
 {
-    // drop the old chips, but keep the "+ Filters" pill (it is re-added last below)
-    QList<QWidget*> old;
-    while (m_layout->count()) {
-        QLayoutItem* item = m_layout->takeAt(0);
-        if (item->widget())
-            old.append(item->widget());
-        delete item;
+    // the chip that was clicked is deleted while its own signal is still being
+    // delivered, so detach + hide first and deleteLater
+    for (PillButton* chip : m_chips) {
+        chip->hide();
+        chip->setParent(nullptr);
+        chip->deleteLater();
     }
-    for (auto* widget : old) {
-        if (widget != m_moreButton)
-            widget->deleteLater();
-    }
+    m_chips.clear();
 
     const auto& filter = m_filterWidget->currentFilter();
+    const auto addChip = [this](const QString& label, const std::function<void()>& remove) {
+        auto* chip = new PillButton(this);
+        chip->setChipStyle(true);
+        chip->setCheckable(true);
+        chip->setChecked(true);  // active filters render in the accent colour
+        chip->setText(label);
+        chip->setToolTip(tr("Remove this filter"));
+        m_chips.append(chip);
+        connect(chip, &PillButton::toggled, this, [remove](bool checked) {
+            if (!checked)
+                remove();
+        });
+    };
 
     // Minecraft versions
-    for (const auto& version : filter.versions) {
-        const QString label = version.toString();
-        addChip(label, [this, label] { m_filterWidget->clearVersion(label); });
-    }
+    QStringList versions;
+    for (const auto& version : filter.versions)
+        versions << version.toString();
+    for (const QString& version : versions)
+        addChip(version, [this, version, versions] {
+            QStringList keep = versions;
+            keep.removeAll(version);
+            m_filterWidget->setVersionsChecked(keep);
+        });
 
     // mod loaders
-    for (auto loader : ModPlatform::modLoaderTypesToList(filter.loaders)) {
-        const QString label = loaderName(loader);
-        if (label.isEmpty())
-            continue;
-        addChip(label, [this, loader] { m_filterWidget->setLoaderChecked(loader, false); });
-    }
+    const auto loaders = ModPlatform::modLoaderTypesToList(filter.loaders);
+    for (const auto loader : loaders)
+        addChip(loaderDisplayName(loader), [this, loader] { m_filterWidget->setLoaderChecked(loader, false); });
 
     // categories
-    for (const auto& category : m_filterWidget->checkedCategories()) {
-        addChip(category.first, [this, id = category.second] { m_filterWidget->clearCategory(id); });
+    for (const auto& id : filter.categoryIds) {
+        for (const auto& category : m_filterWidget->categories()) {
+            if (category.id == id) {
+                addChip(categoryDisplayName(category), [this, id] { m_filterWidget->setCategoryChecked(id, false); });
+                break;
+            }
+        }
     }
 
-    m_layout->addWidget(m_moreButton);
-}
+    // open source
+    if (filter.openSource)
+        addChip(tr("Open source"), [this] { m_filterWidget->setOpenSourceChecked(false); });
 
-void ModpackFilterBar::addChip(const QString& label, const std::function<void()>& clear)
-{
-    auto* chip = new FilterChip(label, this);
-    chip->setToolTip(tr("Remove this filter"));
-    // clear() writes the change through to the filter widget, which emits filterChanged,
-    // which rebuilds the chips - no manual refresh needed here
-    connect(chip, &PillButton::clicked, this, clear);
-    m_layout->addWidget(chip);
+    // the active chips come first, "+ Filters" always last
+    auto* layout = static_cast<FlowLayout*>(this->layout());
+    layout->removeWidget(m_moreButton);
+    for (PillButton* chip : m_chips)
+        layout->addWidget(chip);
+    layout->addWidget(m_moreButton);
 }
 
 void ModpackFilterBar::showMoreFilters()

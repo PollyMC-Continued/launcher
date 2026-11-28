@@ -58,22 +58,22 @@ class QGridLayout;
 class PageContainer : public QWidget, public BasePageContainer {
     Q_OBJECT
    public:
+    /**
+     * @param panelSidebar "new instance" look: the sidebar becomes one rounded panel with
+     *        the search box inside it at the top, the page list hugging its contents, and the
+     *        page title header hidden (the sidebar already names the page). Off by default,
+     *        so settings dialogs keep their current look.
+     */
     explicit PageContainer(BasePageProvider* pageProvider,
                            QString defaultId = QString(),
-                           QWidget* parent = nullptr);
+                           QWidget* parent = nullptr,
+                           bool panelSidebar = false);
     ~PageContainer() override = default;
 
     void addButtons(QWidget* buttons);
     void addButtons(QLayout* buttons);
 
     void useSidebarStyle(bool sidebar);
-
-    /**
-     * Dialog mode for the New Instance dialog: the sidebar panel hugs its items and stays
-     * top-aligned (it does not stretch below the last item), and the big page title is
-     * hidden - the sidebar pills already name the page.
-     */
-    void useCompactMode(bool compact);
 
     /**
      * Replace the built-in "Search settings…" box with a custom widget in the same spot (the
@@ -110,6 +110,10 @@ class PageContainer : public QWidget, public BasePageContainer {
 
     void hidePageList()
     {
+        if (m_sidePanel) {
+            m_sidePanel->hide();
+            return;
+        }
         m_pageList->hide();
         if (m_searchHolder)
             m_searchHolder->hide();
@@ -117,8 +121,6 @@ class PageContainer : public QWidget, public BasePageContainer {
             m_searchBox->hide();
         if (m_searchResults)
             m_searchResults->hide();
-        if (m_customSearchPanel)
-            m_customSearchPanel->hide();
         if (m_customSearchWidget)
             m_customSearchWidget->hide();
     }
@@ -126,6 +128,8 @@ class PageContainer : public QWidget, public BasePageContainer {
    private:
     void createUI();
     void applySidebarStyle();
+    /** Applies the box stylesheet to the installed search field, built-in or custom. */
+    void styleSearchField(const QString& style);
     void retranslate();
 
    public slots:
@@ -160,6 +164,8 @@ class PageContainer : public QWidget, public BasePageContainer {
     QListView* m_pageList;
     QLabel* m_header;
     QGridLayout* m_layout;
+    QWidget* m_sidePanel = nullptr;  // wraps search box + page list in one rounded panel
+    bool m_panelMode = false;
 
     // ---- settings search ----
     struct SearchEntry {
@@ -174,7 +180,6 @@ class PageContainer : public QWidget, public BasePageContainer {
     };
     QWidget* m_searchHolder = nullptr;  // gives the search box its padding
     QLineEdit* m_searchBox = nullptr;
-    QWidget* m_customSearchPanel = nullptr;  // panel margins around the custom search box
     QWidget* m_customSearchWidget = nullptr;  // replaces the search box when installed (see setSearchWidget)
     QListView* m_searchResults = nullptr;
     QStandardItemModel* m_searchResultsModel = nullptr;
@@ -183,5 +188,4 @@ class PageContainer : public QWidget, public BasePageContainer {
     QList<int> m_activeResults;
     bool m_searchIndexBuilt = false;
     bool m_inSearch = false;
-    bool m_compactMode = false;
 };

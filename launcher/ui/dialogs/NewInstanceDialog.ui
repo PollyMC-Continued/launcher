@@ -39,8 +39,8 @@
        </property>
        <property name="iconSize">
         <size>
-         <width>36</width>
-         <height>36</height>
+         <width>32</width>
+         <height>32</height>
         </size>
        </property>
       </widget>
@@ -59,7 +59,7 @@
       </widget>
      </item>
      <item>
-      <widget class="GroupPillButton" name="groupButton">
+      <widget class="GroupChipButton" name="groupButton">
        <property name="toolTip">
         <string>Add the new instance to a group</string>
        </property>
@@ -77,9 +77,10 @@
  </widget>
  <customwidgets>
   <customwidget>
-   <class>GroupPillButton</class>
+   <class>GroupChipButton</class>
    <extends>QToolButton</extends>
-   <header>ui/widgets/GroupPillButton.h</header>
+   <header>ui/dialogs/NewInstanceDialog.h</header>
+   <container>0</container>
   </customwidget>
  </customwidgets>
  <tabstops>

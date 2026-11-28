@@ -4,6 +4,7 @@
 #include "modplatform/ModIndex.h"
 #include "modplatform/ResourceAPI.h"
 #include "modplatform/flame/FlameAPI.h"
+#include "ui/widgets/ModpackItemDelegate.h"
 #include "ui/widgets/ProjectItem.h"
 
 #include "net/ApiDownload.h"
@@ -70,10 +71,26 @@ QVariant ListModel::data(const QModelIndex& index, int role) const
         case UserDataTypes::INSTALLED:
             return false;
         case UserDataTypes::METADATA: {
-            // the search results carry the authors, but not downloads / versions
-            if (!pack->authors.isEmpty())
-                return tr("by %1").arg(pack->authors.constFirst().name);
-            return {};
+            // third row line: downloads, loaders and the newest Minecraft version, each
+            // shown only when the search result provides it
+            QStringList parts;
+            if (pack->downloads > 0) {
+                if (pack->downloads >= 1000000)
+                    parts << tr("%1 downloads").arg(formatCount(pack->downloads));
+                else
+                    parts << tr("%n downloads", "", int(pack->downloads));
+            }
+            if (pack->loaders) {
+                for (const auto loader : ModPlatform::modLoaderTypesToList(pack->loaders)) {
+                    QString name = ModPlatform::getModLoaderAsString(loader);
+                    if (!name.isEmpty())
+                        name[0] = name[0].toUpper();
+                    parts << name;
+                }
+            }
+            if (!pack->gameVersions.isEmpty())
+                parts << tr("MC %1").arg(pack->gameVersions.constFirst());
+            return parts.join(QStringLiteral(" · "));
         }
         default:
             break;
