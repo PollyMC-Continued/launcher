@@ -1,15 +1,15 @@
 Package: pollymc-continued
-Version: 10.1.2
+Version: 10.1.3
 Architecture: amd64
 Maintainer: PollyMC-Continued Contributors <corecommit>
 Installed-Size: 79412
 Depends: libarchive13t64 (>= 3.2.1), libc6 (>= 2.38), libcmark0.30.2 (>= 0.30.2), libgcc-s1 (>= 4.0), libqrencode4 (>= 3.2.0), libqt6core6t64 (>= 6.4.0), libqt6dbus6t64 (>= 6.4.0), libqt6gui6t64 (>= 6.4.0), libqt6network6t64 (>= 6.4.0), libqt6networkauth6 (>= 6.2.1), libqt6opengl6t64 (>= 6.1.2), libqt6svg6 (>= 6.2.0), libqt6websockets6 (>= 6.2.1), libqt6widgets6t64 (>= 6.3.0), libqt6xml6t64 (>= 6.1.2), libstdc++6 (>= 13.1), libtomlplusplus3t64 (>= 3.2.0), qt6-websockets-abi (= 6.4.2), zlib1g (>= 1:1.1.4)
 Recommends: gamemode, mangohud
-Filename: pool/main/p/pollymc-continued/PollyMC-Continued-10.1.2-Linux-x86_64.deb
-Size: 15383108
-MD5sum: e309ca38f12d917cabbe70b80ea2ccfa
-SHA1: dcb67e9085ff5373e8c02a3eadb60e11eeae0d38
-SHA256: 9d028cae1d20da56a9c7ebd7338b55efb9a5206f2a293b4569e435bc4270d8ca
+Filename: pool/main/p/pollymc-continued/PollyMC-Continued-10.1.3-Linux-x86_64.deb
+Size: 15384982
+MD5sum: 9e34782e416e38c7efe6373ebcb37b37
+SHA1: 1ba7dfa713269e038926635eb838c0a43dfb4573
+SHA256: b89caa9fbdec567e0bc0c6080f4b6e0306d98558ee68a2c67f62b4631bc3d88c
 Section: games
 Priority: optional
 Homepage: https://github.com/PollyMC-Continued/launcher
