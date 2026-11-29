@@ -584,6 +584,16 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location line="+69"/>
+        <source>Skins</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website (for example ely.by), not in the launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <source>You must add a Microsoft account that owns Minecraft before you can add an offline account.&lt;br&gt;&lt;br&gt;If you have lost your account you can contact Microsoft for support.</source>
         <translation type="vanished">Anda harus menambahkan akaun Microsoft yang memiliki Minecraft sebelum Anda dapat menambahkan akaun luar talian. &lt;br&gt;&lt;br&gt;Silakan menghubungi pusat bantuan Microsoft jika Anda kehilangan akaun Anda.</translation>
     </message>
@@ -2711,7 +2721,7 @@ Instances skipped: %5</source>
 <context>
     <name>ConcurrentTask</name>
     <message>
-        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+251"/>
+        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+262"/>
         <source>Waiting for a task to start...</source>
         <translation>Menunggu tugasan bermula...</translation>
     </message>
@@ -2723,12 +2733,17 @@ Instances skipped: %5</source>
 %1</translation>
     </message>
     <message>
-        <location line="-14"/>
+        <location line="-24"/>
         <source>Task failed</source>
         <translation>Tugasan gagal</translation>
     </message>
     <message>
-        <location line="+119"/>
+        <location line="+19"/>
+        <source>%1 (x%2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+110"/>
         <source>Executing %1 task(s) (%2 out of %3 are done)</source>
         <translation>Menjalankan %1 tugasan (%2 dari %3 selesai)</translation>
     </message>
@@ -2738,12 +2753,12 @@ Instances skipped: %5</source>
         <translation>Beberapa subtugasan gagal</translation>
     </message>
     <message>
-        <location line="-45"/>
+        <location line="-55"/>
         <source>Failed to abort all running tasks.</source>
         <translation>Gagal menghentikan semua tugas yang sedang dijalankan.</translation>
     </message>
     <message>
-        <location line="+161"/>
+        <location line="+171"/>
         <source>Task finished.</source>
         <translation>Tugasan selesai.</translation>
     </message>
@@ -10765,7 +10780,7 @@ Sila kemas kini %1!</translation>
 <context>
     <name>Net::NetRequest</name>
     <message>
-        <location filename="../launcher/net/NetRequest.cpp" line="+159"/>
+        <location filename="../launcher/net/NetRequest.cpp" line="+162"/>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
         <translation>0 B/s</translation>
@@ -10777,23 +10792,28 @@ Sila kemas kini %1!</translation>
         </translation>
     </message>
     <message>
-        <location line="-86"/>
+        <location line="-89"/>
         <source>Requesting %1</source>
         <translation>Sedang meminta %1</translation>
     </message>
     <message>
-        <location line="+83"/>
+        <location line="+86"/>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
         <translation>%1 /saat (%2)</translation>
     </message>
     <message numerus="yes">
-        <location line="+119"/>
+        <location line="+125"/>
         <source>Download was rate limited. Server asked to retry after %1 (%n second(s)).</source>
         <comment>seconds</comment>
         <translation type="unfinished">
             <numerusform></numerusform>
         </translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>Could not look up %1 (DNS lookup failed)</source>
+        <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
         <source>Request Rate Limited for %n second(s): Retry After %1</source>
@@ -10803,7 +10823,7 @@ Sila kemas kini %1!</translation>
         </translation>
     </message>
     <message numerus="yes">
-        <location line="+5"/>
+        <location line="-37"/>
         <source>Rate Limited: Waiting %n second(s)</source>
         <comment>seconds</comment>
         <translation type="unfinished">
@@ -10817,7 +10837,7 @@ Sila kemas kini %1!</translation>
         </translation>
     </message>
     <message>
-        <location line="-130"/>
+        <location line="-136"/>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
         <translation>%1 daripada %2</translation>
@@ -15718,7 +15738,7 @@ Are you sure?</source>
         <translation>Namakan &amp;Semula Kekulit</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+386"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+399"/>
         <source>Invalid url</source>
         <translation>Pautan tidak sah</translation>
     </message>
@@ -15732,7 +15752,7 @@ Are you sure?</source>
         <translation type="vanished">Batal</translation>
     </message>
     <message>
-        <location line="-471"/>
+        <location line="-484"/>
         <source>Select Skin Texture</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15763,19 +15783,19 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+19"/>
         <location line="+7"/>
         <source>Skin Save</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-157"/>
-        <location line="+150"/>
+        <location line="-166"/>
+        <location line="+159"/>
         <source>Failed to create skins directory!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-423"/>
+        <location line="-432"/>
         <source>Open skins folder</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15849,7 +15869,12 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+89"/>
+        <location line="+79"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+19"/>
         <source>Failed to copy skin file!</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15874,7 +15899,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+114"/>
+        <location line="+118"/>
         <source>URL is not a valid skin</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15960,20 +15985,21 @@ Are you sure?</source>
         <translation>Padam Kekulit</translation>
     </message>
     <message>
-        <location line="-318"/>
+        <location line="-331"/>
         <source>No Cape</source>
         <translation>Tiada Mantel</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="-247"/>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+235"/>
-        <location line="+42"/>
+        <location line="+6"/>
+        <location line="+45"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation>Muat Naik Kekulit</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+26"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+30"/>
         <source>Failed to delete current skin!</source>
         <translation>Gagal untuk memadam kekulit semasa ini!</translation>
     </message>
@@ -16011,7 +16037,7 @@ Are you sure?</source>
     </message>
     <message>
         <location line="+6"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-315"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-328"/>
         <source>No cape</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16106,7 +16132,7 @@ Are you sure?</source>
         <translation>Klasik</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+267"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+280"/>
         <source>Context menu</source>
         <translation>Menu konteks</translation>
     </message>
@@ -16131,13 +16157,13 @@ Are you sure?</source>
         <translation type="vanished">Tetap Semula Kekulit</translation>
     </message>
     <message>
-        <location line="-574"/>
-        <location line="+491"/>
+        <location line="-587"/>
+        <location line="+504"/>
         <source>Reset skin</source>
         <translation>Tetap Semula Kekulit</translation>
     </message>
     <message>
-        <location line="-33"/>
+        <location line="-37"/>
         <source>Change skin</source>
         <translation>Ubah kekulit</translation>
     </message>

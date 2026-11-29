@@ -536,6 +536,16 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation>另外一个離線帳號已經號做 &apos;%1&apos; 矣。</translation>
     </message>
     <message>
+        <location line="+69"/>
+        <source>Skins</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website (for example ely.by), not in the launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/global/AccountListPage.h" line="+58"/>
         <source>Accounts</source>
         <translation>帳號</translation>
@@ -2593,7 +2603,7 @@ Instances skipped: %5</source>
 <context>
     <name>ConcurrentTask</name>
     <message>
-        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+94"/>
+        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+95"/>
         <source>Failed to abort all running tasks.</source>
         <translation>中止所有執行中的工作失敗。</translation>
     </message>
@@ -2603,7 +2613,12 @@ Instances skipped: %5</source>
         <translation>工作失敗</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+19"/>
+        <source>%1 (x%2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
         <source>Multiple subtasks failed</source>
         <translation>濟个子工作失敗</translation>
     </message>
@@ -10551,7 +10566,7 @@ Please update %1!</source>
         <translation>咧請求 %1</translation>
     </message>
     <message>
-        <location line="+77"/>
+        <location line="+80"/>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
         <translation>%1 / %2</translation>
@@ -10574,7 +10589,7 @@ Please update %1!</source>
         <translation>0 B/s</translation>
     </message>
     <message numerus="yes">
-        <location line="+116"/>
+        <location line="+122"/>
         <source>Download was rate limited. Server asked to retry after %1 (%n second(s)).</source>
         <comment>seconds</comment>
         <translation>
@@ -10588,6 +10603,11 @@ Please update %1!</source>
         <translation>
             <numerusform>去予速率限制：等 %n 秒</numerusform>
         </translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>Could not look up %1 (DNS lookup failed)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -15268,7 +15288,8 @@ Are you sure?</source>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="+14"/>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+562"/>
-        <location line="+42"/>
+        <location line="+6"/>
+        <location line="+45"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation>外觀上傳</translation>
@@ -15290,7 +15311,7 @@ Are you sure?</source>
     </message>
     <message>
         <location line="+10"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-223"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-232"/>
         <source>Cape</source>
         <translation>披風</translation>
     </message>
@@ -15417,12 +15438,12 @@ Are you sure?</source>
     </message>
     <message>
         <location line="+1"/>
-        <location line="+491"/>
+        <location line="+504"/>
         <source>Reset skin</source>
         <translation>重設外觀</translation>
     </message>
     <message>
-        <location line="-488"/>
+        <location line="-501"/>
         <source>Close</source>
         <translation>關掉</translation>
     </message>
@@ -15475,12 +15496,12 @@ Are you sure?</source>
     </message>
     <message>
         <location line="-6"/>
-        <location line="+150"/>
+        <location line="+159"/>
         <source>Failed to create skins directory!</source>
         <translation>建立外觀目錄失敗！</translation>
     </message>
     <message>
-        <location line="-144"/>
+        <location line="-153"/>
         <source>Failed to save cape file!</source>
         <translation>儲存披風檔案失敗！</translation>
     </message>
@@ -15543,7 +15564,12 @@ Are you sure?</source>
         <translation>外觀檔案無佇咧！</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+7"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+12"/>
         <location line="+7"/>
         <source>Skin Save</source>
         <translation>外觀儲存</translation>
@@ -15579,7 +15605,7 @@ Are you sure?</source>
         <translation>上傳外觀失敗！</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+30"/>
         <source>Skin Delete</source>
         <translation>外觀刣掉</translation>
     </message>

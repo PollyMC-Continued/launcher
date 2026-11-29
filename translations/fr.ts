@@ -595,6 +595,16 @@ L&apos;UUID du compte reste le même, votre progression en solo et votre skin s�
         <translation>Un autre compte hors ligne s&apos;appelle déjà « %1 ».</translation>
     </message>
     <message>
+        <location line="+69"/>
+        <source>Skins</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website (for example ely.by), not in the launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <source>You must add a Microsoft account that owns Minecraft before you can add an offline account.&lt;br&gt;&lt;br&gt;If you have lost your account you can contact Microsoft for support.</source>
         <translation type="vanished">Vous devez ajouter un compte Microsoft qui possède Minecraft avant de pouvoir ajouter un compte hors ligne.&lt;br&gt;&lt;br&gt;Si vous avez perdu votre compte, vous pouvez contacter Microsoft pour obtenir de l&apos;aide.</translation>
     </message>
@@ -2827,7 +2837,7 @@ Instances ignorées : %5</translation>
 <context>
     <name>ConcurrentTask</name>
     <message>
-        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+251"/>
+        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+262"/>
         <source>Waiting for a task to start...</source>
         <translation>En attente du démarrage d&apos;une tâche...</translation>
     </message>
@@ -2839,12 +2849,17 @@ Instances ignorées : %5</translation>
 %1</translation>
     </message>
     <message>
-        <location line="-14"/>
+        <location line="-24"/>
         <source>Task failed</source>
         <translation>Tâche échouée</translation>
     </message>
     <message>
-        <location line="+119"/>
+        <location line="+19"/>
+        <source>%1 (x%2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+110"/>
         <source>Executing %1 task(s) (%2 out of %3 are done)</source>
         <translation>Exécution de %1 tâche(s) (%2 sur %3 ont été faites)</translation>
     </message>
@@ -2854,12 +2869,12 @@ Instances ignorées : %5</translation>
         <translation>Plusieurs sous-tâche ont échoué</translation>
     </message>
     <message>
-        <location line="-45"/>
+        <location line="-55"/>
         <source>Failed to abort all running tasks.</source>
         <translation>Échec de l&apos;abandon de toutes les tâches en cours d&apos;exécution.</translation>
     </message>
     <message>
-        <location line="+161"/>
+        <location line="+171"/>
         <source>Task finished.</source>
         <translation>Tâche terminée.</translation>
     </message>
@@ -11095,7 +11110,7 @@ Veuillez mettre à jour %1&#xa0;!</translation>
 <context>
     <name>Net::NetRequest</name>
     <message>
-        <location filename="../launcher/net/NetRequest.cpp" line="+159"/>
+        <location filename="../launcher/net/NetRequest.cpp" line="+162"/>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
         <translation>0 B/s</translation>
@@ -11108,24 +11123,29 @@ Veuillez mettre à jour %1&#xa0;!</translation>
         </translation>
     </message>
     <message>
-        <location line="-86"/>
+        <location line="-89"/>
         <source>Requesting %1</source>
         <translation>Requête pour %1</translation>
     </message>
     <message>
-        <location line="+83"/>
+        <location line="+86"/>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
         <translation>%1 /s (%2)</translation>
     </message>
     <message numerus="yes">
-        <location line="+119"/>
+        <location line="+125"/>
         <source>Download was rate limited. Server asked to retry after %1 (%n second(s)).</source>
         <comment>seconds</comment>
         <translation>
             <numerusform>Le téléchargement a été limité. Le serveur a demandé de réessayer après %1 (%n seconde).</numerusform>
             <numerusform>Le téléchargement a été limité. Le serveur a demandé de réessayer après %1 (%n secondes).</numerusform>
         </translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>Could not look up %1 (DNS lookup failed)</source>
+        <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
         <source>Request Rate Limited for %n second(s): Retry After %1</source>
@@ -11136,7 +11156,7 @@ Veuillez mettre à jour %1&#xa0;!</translation>
         </translation>
     </message>
     <message numerus="yes">
-        <location line="+5"/>
+        <location line="-37"/>
         <source>Rate Limited: Waiting %n second(s)</source>
         <comment>seconds</comment>
         <translation>
@@ -11152,7 +11172,7 @@ Veuillez mettre à jour %1&#xa0;!</translation>
         </translation>
     </message>
     <message>
-        <location line="-130"/>
+        <location line="-136"/>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
         <translation>%1 / %2</translation>
@@ -16680,7 +16700,7 @@ Are you sure?</source>
         <translation>Parcourez et utilisez les skins publiés en ligne</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+316"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+329"/>
         <source>You are about to delete &quot;%1&quot;.
 Are you sure?</source>
         <translation>Vous êtes sur le point de supprimer « %1 ».
@@ -16692,7 +16712,7 @@ Are you sure?</source>
         <translation>Modèle</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-369"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-382"/>
         <source>Download capes</source>
         <translation>Télécharger des capes</translation>
     </message>
@@ -16702,7 +16722,7 @@ Are you sure?</source>
         <translation>Supprime le skin sélectionné</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+503"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+516"/>
         <source>user id is empty</source>
         <translation>id utilisateur vide</translation>
     </message>
@@ -16727,12 +16747,12 @@ Are you sure?</source>
         <translation>URL non valide</translation>
     </message>
     <message>
-        <location line="-101"/>
+        <location line="-105"/>
         <source>Failed to upload skin!</source>
         <translation>Le chargement du skin a échoué&#x202f;!</translation>
     </message>
     <message>
-        <location line="-371"/>
+        <location line="-380"/>
         <location line="+8"/>
         <source>Skin Import</source>
         <translation>Import de skin</translation>
@@ -16748,19 +16768,19 @@ Are you sure?</source>
         <translation>L&apos;image téléchargée n&apos;est pas un skin valide.</translation>
     </message>
     <message>
-        <location line="+316"/>
+        <location line="+325"/>
         <location line="+7"/>
         <source>Skin Save</source>
         <translation>Sauvegarder la skin</translation>
     </message>
     <message>
-        <location line="-157"/>
-        <location line="+150"/>
+        <location line="-166"/>
+        <location line="+159"/>
         <source>Failed to create skins directory!</source>
         <translation>Échec de la création du répertoire des skins !</translation>
     </message>
     <message>
-        <location line="-423"/>
+        <location line="-432"/>
         <source>Open skins folder</source>
         <translation>Ouvrir le dossier des skins</translation>
     </message>
@@ -16834,7 +16854,12 @@ Are you sure?</source>
         <translation>Impossible de télécharger la cape : %1</translation>
     </message>
     <message>
-        <location line="+89"/>
+        <location line="+79"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+19"/>
         <source>Failed to copy skin file!</source>
         <translation>Échec de la copie du fichier skin !</translation>
     </message>
@@ -16854,7 +16879,7 @@ Are you sure?</source>
         <translation>Impossible d&apos;actualiser la connexion du compte.</translation>
     </message>
     <message>
-        <location line="+130"/>
+        <location line="+134"/>
         <source>Skin images must be 64x64 or 64x32 pixel PNG files.</source>
         <translation>Le skin doit être une image PNG de 64x64 ou 64x32 pixels.</translation>
     </message>
@@ -16897,25 +16922,26 @@ Are you sure?</source>
         <translation>Échec du téléchargement du skin</translation>
     </message>
     <message>
-        <location line="-491"/>
+        <location line="-504"/>
         <source>No Cape</source>
         <translation>Pas de cape</translation>
     </message>
     <message>
-        <location line="+543"/>
+        <location line="+556"/>
         <source>Username not found</source>
         <translation>Nom d&apos;utilisateur introuvable</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="-247"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-308"/>
-        <location line="+42"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-321"/>
+        <location line="+6"/>
+        <location line="+45"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation>Charger un skin</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+26"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+30"/>
         <source>Failed to delete current skin!</source>
         <translation>Le skin actuel n’a pas pu être supprimé&#x202f;!</translation>
     </message>
@@ -16931,12 +16957,12 @@ Are you sure?</source>
         <translation type="vanished">Importer le skin (URL)</translation>
     </message>
     <message>
-        <location line="-648"/>
+        <location line="-661"/>
         <source>Select Skin Texture</source>
         <translation>Sélectionner une texture de skin</translation>
     </message>
     <message>
-        <location line="+479"/>
+        <location line="+492"/>
         <source>Confirm Deletion</source>
         <translation>Confirmer la suppression</translation>
     </message>
@@ -16994,8 +17020,8 @@ Are you sure?</source>
         <translation type="vanished">Réinitialiser le skin</translation>
     </message>
     <message>
-        <location line="-574"/>
-        <location line="+491"/>
+        <location line="-587"/>
+        <location line="+504"/>
         <source>Reset skin</source>
         <translation>Réinitialiser le skin</translation>
     </message>
@@ -17005,12 +17031,12 @@ Are you sure?</source>
         <translation>Aperçu des élytres</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-79"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-92"/>
         <source>Skin file does not exist!</source>
         <translation>Le fichier du skin n&apos;existe pas&#x202f;!</translation>
     </message>
     <message>
-        <location line="+46"/>
+        <location line="+55"/>
         <source>Change skin</source>
         <translation>Changer de skin</translation>
     </message>
@@ -17020,12 +17046,12 @@ Are you sure?</source>
         <translation>Renommer le skin sélectionné</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-379"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-388"/>
         <source>Selected file is not a valid skin</source>
         <translation>Le fichier sélectionné n&apos;est pas un skin valide</translation>
     </message>
     <message>
-        <location line="+563"/>
+        <location line="+576"/>
         <source>Download user skin</source>
         <translation>Télécharger le skin utilisateur</translation>
     </message>

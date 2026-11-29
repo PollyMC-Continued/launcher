@@ -555,12 +555,22 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation>&apos;%1&apos; という名前の別のオフラインアカウントが既に存在します。</translation>
     </message>
     <message>
+        <location line="+69"/>
+        <source>Skins</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website (for example ely.by), not in the launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+13"/>
         <source>&amp;Add Microsoft</source>
         <translation>&amp;Microsoft 帳戸を追加</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="-56"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="-126"/>
         <source>Do you really want to delete this account?</source>
         <translation>汝削除是垢本当?</translation>
     </message>
@@ -2661,7 +2671,7 @@ Instances skipped: %5</source>
 <context>
     <name>ConcurrentTask</name>
     <message>
-        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+94"/>
+        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+95"/>
         <source>Failed to abort all running tasks.</source>
         <translation>実行中のすべてのタスクを中止できませんでした。</translation>
     </message>
@@ -2671,7 +2681,12 @@ Instances skipped: %5</source>
         <translation>タスクが失敗しました</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+19"/>
+        <source>%1 (x%2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
         <source>Multiple subtasks failed</source>
         <translation>複数のサブタスクが失敗しました</translation>
     </message>
@@ -10678,7 +10693,7 @@ Please update %1!</source>
         <translation>%1 をリクエスト中</translation>
     </message>
     <message>
-        <location line="+77"/>
+        <location line="+80"/>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
         <translation>%1 / %2</translation>
@@ -10701,7 +10716,7 @@ Please update %1!</source>
         <translation>0 B/秒</translation>
     </message>
     <message numerus="yes">
-        <location line="+116"/>
+        <location line="+122"/>
         <source>Download was rate limited. Server asked to retry after %1 (%n second(s)).</source>
         <comment>seconds</comment>
         <translation>
@@ -10715,6 +10730,11 @@ Please update %1!</source>
         <translation>
             <numerusform>レート制限: %n 秒待機中</numerusform>
         </translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>Could not look up %1 (DNS lookup failed)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -15515,14 +15535,14 @@ Are you sure?</source>
         <translation>マントをダウンロード</translation>
     </message>
     <message>
-        <location line="+238"/>
+        <location line="+247"/>
         <location line="+7"/>
         <source>Skin Save</source>
         <translation>スキンを保存</translation>
     </message>
     <message>
-        <location line="-157"/>
-        <location line="+150"/>
+        <location line="-166"/>
+        <location line="+159"/>
         <source>Failed to create skins directory!</source>
         <translation>skinsディレクトリの作成に失敗しました！</translation>
     </message>
@@ -15552,13 +15572,13 @@ Are you sure?</source>
         <translation>スキンを変更</translation>
     </message>
     <message>
-        <location line="-458"/>
-        <location line="+491"/>
+        <location line="-467"/>
+        <location line="+504"/>
         <source>Reset skin</source>
         <translation>スキンをリセット</translation>
     </message>
     <message>
-        <location line="-492"/>
+        <location line="-505"/>
         <source>Open skins folder</source>
         <translation>スキンフォルダーを開く</translation>
     </message>
@@ -15632,7 +15652,12 @@ Are you sure?</source>
         <translation>マントをダウンロードできません: %1</translation>
     </message>
     <message>
-        <location line="+164"/>
+        <location line="+79"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+98"/>
         <source>Context menu</source>
         <translation>コンテキストメニュー</translation>
     </message>
@@ -15763,7 +15788,7 @@ Are you sure?</source>
     </message>
     <message>
         <location line="+10"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-475"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-488"/>
         <source>Cape</source>
         <translation>マント</translation>
     </message>
@@ -15879,7 +15904,7 @@ Are you sure?</source>
         <translation>F2</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+232"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+241"/>
         <source>Failed to upload skin!</source>
         <translation>スキンをアップロードできませんでした!</translation>
     </message>
@@ -15888,30 +15913,31 @@ Are you sure?</source>
         <translation type="vanished">文件集を開く</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+30"/>
         <source>Skin Delete</source>
         <translation>外見相の削除</translation>
     </message>
     <message>
-        <location line="-318"/>
+        <location line="-331"/>
         <source>No Cape</source>
         <translation>マントなし</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="-253"/>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+235"/>
-        <location line="+42"/>
+        <location line="+6"/>
+        <location line="+45"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation>スキンのアップロード</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+26"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+30"/>
         <source>Failed to delete current skin!</source>
         <translation>現在の外見相を削除できませんでした!</translation>
     </message>
     <message>
-        <location line="-422"/>
+        <location line="-435"/>
         <source>Select Skin Texture</source>
         <translation>スキンを選択</translation>
     </message>
