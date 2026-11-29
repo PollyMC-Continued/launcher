@@ -670,6 +670,16 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location line="+69"/>
+        <source>Skins</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website (for example ely.by), not in the launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <source>You must add a Microsoft account that owns Minecraft before you can add an offline account.&lt;br&gt;&lt;br&gt;If you have lost your account you can contact Microsoft for support.</source>
         <translation type="vanished">Kinahanglan ka modugang og Microsoft nga kaakohan nga nag-iya og Minecraft ayha ka makadugang og bugtong nga kaakohan.&lt;br&gt;&lt;br&gt;Pagduol alang sa paggabay sa Microsoft kon nawala ang imong kaakohan.</translation>
     </message>
@@ -2740,7 +2750,7 @@ Instances skipped: %5</source>
 <context>
     <name>ConcurrentTask</name>
     <message>
-        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+94"/>
+        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+95"/>
         <source>Failed to abort all running tasks.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2750,7 +2760,12 @@ Instances skipped: %5</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+19"/>
+        <source>%1 (x%2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
         <source>Multiple subtasks failed</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11565,7 +11580,7 @@ Please update %1!</source>
 <context>
     <name>Net::NetRequest</name>
     <message>
-        <location filename="../launcher/net/NetRequest.cpp" line="+159"/>
+        <location filename="../launcher/net/NetRequest.cpp" line="+162"/>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
         <translation>0 H/g</translation>
@@ -11577,12 +11592,12 @@ Please update %1!</source>
         <translation>%1 /g (%2)</translation>
     </message>
     <message>
-        <location line="-83"/>
+        <location line="-86"/>
         <source>Requesting %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+77"/>
+        <location line="+80"/>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
         <translation>%1 / %2</translation>
@@ -11593,7 +11608,7 @@ Please update %1!</source>
         <translation>diinila</translation>
     </message>
     <message numerus="yes">
-        <location line="+121"/>
+        <location line="+127"/>
         <source>Download was rate limited. Server asked to retry after %1 (%n second(s)).</source>
         <comment>seconds</comment>
         <translation type="unfinished">
@@ -11609,6 +11624,11 @@ Please update %1!</source>
             <numerusform></numerusform>
             <numerusform></numerusform>
         </translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>Could not look up %1 (DNS lookup failed)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -16600,7 +16620,7 @@ Are you sure?</source>
         <translation>Panas-on ang piniling panit</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+401"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+414"/>
         <source>Unable to download the skin: &apos;%1&apos;.</source>
         <translation>Dili makarganug ang panit: &apos;%1&apos;.</translation>
     </message>
@@ -16620,23 +16640,23 @@ Are you sure?</source>
         <translation>Dili matinuod nga url</translation>
     </message>
     <message>
-        <location line="-101"/>
+        <location line="-105"/>
         <source>Failed to upload skin!</source>
         <translation>Napakyas sa pagsakarga sa</translation>
     </message>
     <message>
-        <location line="-470"/>
+        <location line="-479"/>
         <source>Open skins folder</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+1"/>
-        <location line="+491"/>
+        <location line="+504"/>
         <source>Reset skin</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-488"/>
+        <location line="-501"/>
         <source>Close</source>
         <translation type="unfinished">Tak-opi</translation>
     </message>
@@ -16664,12 +16684,12 @@ Are you sure?</source>
     </message>
     <message>
         <location line="-6"/>
-        <location line="+150"/>
+        <location line="+159"/>
         <source>Failed to create skins directory!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-144"/>
+        <location line="-153"/>
         <source>Failed to save cape file!</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16727,7 +16747,12 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+82"/>
+        <location line="+79"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+12"/>
         <location line="+7"/>
         <source>Skin Save</source>
         <translation type="unfinished"></translation>
@@ -16753,7 +16778,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+41"/>
+        <location line="+45"/>
         <source>Failed to delete current skin!</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16822,12 +16847,12 @@ Are you sure?</source>
         <translation>napakyas sa pagkarganug og panit</translation>
     </message>
     <message>
-        <location line="-491"/>
+        <location line="-504"/>
         <source>No Cape</source>
         <translation>Walay Lawis</translation>
     </message>
     <message>
-        <location line="+501"/>
+        <location line="+514"/>
         <location line="+14"/>
         <source>failed to parse get user UUID response</source>
         <translation type="unfinished"></translation>
@@ -16849,14 +16874,15 @@ Are you sure?</source>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="-247"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-308"/>
-        <location line="+42"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-321"/>
+        <location line="+6"/>
+        <location line="+45"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation>Pagsakarga sa Panit</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+252"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+256"/>
         <source>Unable to find the skin for &apos;%1&apos;
  because: %2.</source>
         <translation>Dili makit-an ang panit alang sa &apos;%1&apos; tungod kay: %2.</translation>
@@ -16866,12 +16892,12 @@ Are you sure?</source>
         <translation type="vanished">Pag-angkat og URL</translation>
     </message>
     <message>
-        <location line="-648"/>
+        <location line="-661"/>
         <source>Select Skin Texture</source>
         <translation>Pagpili og Gunas sa Panit</translation>
     </message>
     <message>
-        <location line="+479"/>
+        <location line="+492"/>
         <source>Confirm Deletion</source>
         <translation>Pamatud-i ang Pagpanas</translation>
     </message>
@@ -16914,12 +16940,12 @@ Are you sure?</source>
         <translation>Pasiuna sa Elytra</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-162"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-175"/>
         <source>Skin file does not exist!</source>
         <translation>Wala maanaang limbas sa panit!</translation>
     </message>
     <message>
-        <location line="+46"/>
+        <location line="+55"/>
         <source>Change skin</source>
         <translation>Ilisan ang panit</translation>
     </message>
@@ -16929,7 +16955,7 @@ Are you sure?</source>
         <translation>Ilisdan ang ngalan sa piniling panit</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-379"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-388"/>
         <source>Selected file is not a valid skin</source>
         <translation>Dili matinuod nga panit ang piniling limbas</translation>
     </message>

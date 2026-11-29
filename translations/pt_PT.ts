@@ -593,6 +593,16 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location line="+69"/>
+        <source>Skins</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website (for example ely.by), not in the launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <source>You must add a Microsoft account that owns Minecraft before you can add an offline account.&lt;br&gt;&lt;br&gt;If you have lost your account you can contact Microsoft for support.</source>
         <translation type="vanished">Tens de adicionar uma conta Microsoft antes de puderes adicionar uma conta offline. Se tu perdeste a tua conta, tu podes contactar a Microsoft para suporte.</translation>
     </message>
@@ -2777,7 +2787,7 @@ Instances skipped: %5</source>
 <context>
     <name>ConcurrentTask</name>
     <message>
-        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+251"/>
+        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+262"/>
         <source>Waiting for a task to start...</source>
         <translation>Aguardando o início de uma tarefa...</translation>
     </message>
@@ -2789,12 +2799,17 @@ Instances skipped: %5</source>
 %1</translation>
     </message>
     <message>
-        <location line="-14"/>
+        <location line="-24"/>
         <source>Task failed</source>
         <translation>A tarefa falhou</translation>
     </message>
     <message>
-        <location line="+119"/>
+        <location line="+19"/>
+        <source>%1 (x%2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+110"/>
         <source>Executing %1 task(s) (%2 out of %3 are done)</source>
         <translation>Executando %1 tarefa(s) (%2 de %3 estão concluídas)</translation>
     </message>
@@ -2804,12 +2819,12 @@ Instances skipped: %5</source>
         <translation>Falha em várias subtarefas</translation>
     </message>
     <message>
-        <location line="-45"/>
+        <location line="-55"/>
         <source>Failed to abort all running tasks.</source>
         <translation>Não foi possível interromper todas as tarefas em execução.</translation>
     </message>
     <message>
-        <location line="+161"/>
+        <location line="+171"/>
         <source>Task finished.</source>
         <translation>Tarefa finalizada.</translation>
     </message>
@@ -10993,7 +11008,7 @@ Por favor atualiza %1!</translation>
 <context>
     <name>Net::NetRequest</name>
     <message>
-        <location filename="../launcher/net/NetRequest.cpp" line="+159"/>
+        <location filename="../launcher/net/NetRequest.cpp" line="+162"/>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
         <translation>0 B/s</translation>
@@ -11006,24 +11021,29 @@ Por favor atualiza %1!</translation>
         </translation>
     </message>
     <message>
-        <location line="-86"/>
+        <location line="-89"/>
         <source>Requesting %1</source>
         <translation>A pedir %1</translation>
     </message>
     <message>
-        <location line="+83"/>
+        <location line="+86"/>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
         <translation>%1 /s (%2)</translation>
     </message>
     <message numerus="yes">
-        <location line="+119"/>
+        <location line="+125"/>
         <source>Download was rate limited. Server asked to retry after %1 (%n second(s)).</source>
         <comment>seconds</comment>
         <translation type="unfinished">
             <numerusform></numerusform>
             <numerusform></numerusform>
         </translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>Could not look up %1 (DNS lookup failed)</source>
+        <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
         <source>Request Rate Limited for %n second(s): Retry After %1</source>
@@ -11034,7 +11054,7 @@ Por favor atualiza %1!</translation>
         </translation>
     </message>
     <message numerus="yes">
-        <location line="+5"/>
+        <location line="-37"/>
         <source>Rate Limited: Waiting %n second(s)</source>
         <comment>seconds</comment>
         <translation>
@@ -11050,7 +11070,7 @@ Por favor atualiza %1!</translation>
         </translation>
     </message>
     <message>
-        <location line="-130"/>
+        <location line="-136"/>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
         <translation>%1 / %2</translation>
@@ -16545,7 +16565,7 @@ Tens a certeza?</translation>
         <translation>Procurar e usar skins publicadas online</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+316"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+329"/>
         <source>You are about to delete &quot;%1&quot;.
 Are you sure?</source>
         <translation>Estás prestes a apagar “%1”.
@@ -16557,7 +16577,7 @@ Tens a certeza?</translation>
         <translation>Modelo</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-369"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-382"/>
         <source>Download capes</source>
         <translation>Transferir capas</translation>
     </message>
@@ -16567,7 +16587,7 @@ Tens a certeza?</translation>
         <translation>Deletar skin selecionada</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+503"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+516"/>
         <source>user id is empty</source>
         <translation>id de utilizador está vazio</translation>
     </message>
@@ -16592,12 +16612,12 @@ Tens a certeza?</translation>
         <translation>url inválido</translation>
     </message>
     <message>
-        <location line="-101"/>
+        <location line="-105"/>
         <source>Failed to upload skin!</source>
         <translation>Não foi possível enviar a skin!</translation>
     </message>
     <message>
-        <location line="-371"/>
+        <location line="-380"/>
         <location line="+8"/>
         <source>Skin Import</source>
         <translation>Importar Skin</translation>
@@ -16613,19 +16633,19 @@ Tens a certeza?</translation>
         <translation>A imagem descarregada não é uma skin válida.</translation>
     </message>
     <message>
-        <location line="+316"/>
+        <location line="+325"/>
         <location line="+7"/>
         <source>Skin Save</source>
         <translation>Guardar Skin</translation>
     </message>
     <message>
-        <location line="-157"/>
-        <location line="+150"/>
+        <location line="-166"/>
+        <location line="+159"/>
         <source>Failed to create skins directory!</source>
         <translation>Falha ao criar o diretório de skins!</translation>
     </message>
     <message>
-        <location line="-423"/>
+        <location line="-432"/>
         <source>Open skins folder</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16699,7 +16719,12 @@ Tens a certeza?</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+89"/>
+        <location line="+79"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+19"/>
         <source>Failed to copy skin file!</source>
         <translation>Falha ao copiar o ficheiro da skin!</translation>
     </message>
@@ -16719,7 +16744,7 @@ Tens a certeza?</translation>
         <translation>Não foi possível atualizar o início de sessão da conta.</translation>
     </message>
     <message>
-        <location line="+130"/>
+        <location line="+134"/>
         <source>Skin images must be 64x64 or 64x32 pixel PNG files.</source>
         <translation>Imagens de skin devem ser arquivos PNG com 64x64 ou 64x32 pixels de tamanho.</translation>
     </message>
@@ -16762,25 +16787,26 @@ Tens a certeza?</translation>
         <translation>não foi possível transferir a skin</translation>
     </message>
     <message>
-        <location line="-491"/>
+        <location line="-504"/>
         <source>No Cape</source>
         <translation>Sem Capa</translation>
     </message>
     <message>
-        <location line="+543"/>
+        <location line="+556"/>
         <source>Username not found</source>
         <translation>Nome de utilizador não encontrado</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="-247"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-308"/>
-        <location line="+42"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-321"/>
+        <location line="+6"/>
+        <location line="+45"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation>Trocar skin</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+26"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+30"/>
         <source>Failed to delete current skin!</source>
         <translation>Não foi possível eliminar a skin atual!</translation>
     </message>
@@ -16796,12 +16822,12 @@ porque: %2.</translation>
         <translation type="vanished">Importar URL</translation>
     </message>
     <message>
-        <location line="-648"/>
+        <location line="-661"/>
         <source>Select Skin Texture</source>
         <translation>Selecionar Textura da Skin</translation>
     </message>
     <message>
-        <location line="+479"/>
+        <location line="+492"/>
         <source>Confirm Deletion</source>
         <translation>Confirmar Apagar</translation>
     </message>
@@ -16859,8 +16885,8 @@ porque: %2.</translation>
         <translation type="vanished">Resetar Skin</translation>
     </message>
     <message>
-        <location line="-574"/>
-        <location line="+491"/>
+        <location line="-587"/>
+        <location line="+504"/>
         <source>Reset skin</source>
         <translation>Reiniciar skin</translation>
     </message>
@@ -16870,12 +16896,12 @@ porque: %2.</translation>
         <translation>Visualizar Élitro</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-79"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-92"/>
         <source>Skin file does not exist!</source>
         <translation>O arquivo da skin não existe!</translation>
     </message>
     <message>
-        <location line="+46"/>
+        <location line="+55"/>
         <source>Change skin</source>
         <translation>Mudar skin</translation>
     </message>
@@ -16885,12 +16911,12 @@ porque: %2.</translation>
         <translation>Renomear skin selecionada</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-379"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-388"/>
         <source>Selected file is not a valid skin</source>
         <translation>Arquivo selecionado não é uma skin válida</translation>
     </message>
     <message>
-        <location line="+563"/>
+        <location line="+576"/>
         <source>Download user skin</source>
         <translation>Transferir skin do utilizador</translation>
     </message>

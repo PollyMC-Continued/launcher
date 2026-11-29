@@ -593,6 +593,16 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location line="+69"/>
+        <source>Skins</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website (for example ely.by), not in the launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <source>You must add a Microsoft account that owns Minecraft before you can add an offline account.&lt;br&gt;&lt;br&gt;If you have lost your account you can contact Microsoft for support.</source>
         <translation type="vanished">ເຈົ້າຕ້ອງເພີ່ມບັນຊີ Microsoft ທີ່ເປັນເຈົ້າຂອງ Minecraft ກ່ອນທີ່ຈະເພີ່ມບັນຊີອອບລາຍໄດ້.&lt;br&gt;&lt;br&gt;ຖ້າເຈົ້າເສຍບັນຊີໄປ, ເຈົ້າສາມາດຕິດຕໍ່ Microsoft ເພື່ອຂໍຄວາມຊ່ວຍເຫຼືອ.</translation>
     </message>
@@ -2777,7 +2787,7 @@ Instances skipped: %5</source>
 <context>
     <name>ConcurrentTask</name>
     <message>
-        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+251"/>
+        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+262"/>
         <source>Waiting for a task to start...</source>
         <translation>ກຳລັງລໍຖ້າໃຫ້ວຽກເລີ່ມຕົ້ນ...</translation>
     </message>
@@ -2789,12 +2799,17 @@ Instances skipped: %5</source>
 %1</translation>
     </message>
     <message>
-        <location line="-14"/>
+        <location line="-24"/>
         <source>Task failed</source>
         <translation>ວຽກຫຼົ້ມເຫຼວ</translation>
     </message>
     <message>
-        <location line="+119"/>
+        <location line="+19"/>
+        <source>%1 (x%2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+110"/>
         <source>Executing %1 task(s) (%2 out of %3 are done)</source>
         <translation>ກຳລັງປະຕິບັດ %1 ວຽກ (ສຳເລັດ %2 ຈາກ %3)</translation>
     </message>
@@ -2804,12 +2819,12 @@ Instances skipped: %5</source>
         <translation>ວຽກຍ່ອຍຫຼາຍວຽກຫຼົ້ມເຫຼວ</translation>
     </message>
     <message>
-        <location line="-45"/>
+        <location line="-55"/>
         <source>Failed to abort all running tasks.</source>
         <translation>ບໍ່ສາມາດຍົກເລີກວຽກທັງໝົດທີ່ກຳລັງເຮັດວຽກຢູ່ໄດ້.</translation>
     </message>
     <message>
-        <location line="+161"/>
+        <location line="+171"/>
         <source>Task finished.</source>
         <translation>ວຽກສຳເລັດແລ້ວ.</translation>
     </message>
@@ -10931,7 +10946,7 @@ Please update %1!</source>
 <context>
     <name>Net::NetRequest</name>
     <message>
-        <location filename="../launcher/net/NetRequest.cpp" line="+159"/>
+        <location filename="../launcher/net/NetRequest.cpp" line="+162"/>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
         <translation>0 B/s</translation>
@@ -10944,24 +10959,29 @@ Please update %1!</source>
         </translation>
     </message>
     <message>
-        <location line="-86"/>
+        <location line="-89"/>
         <source>Requesting %1</source>
         <translation>ກຳລັງຮ້ອງຂໍ %1</translation>
     </message>
     <message>
-        <location line="+83"/>
+        <location line="+86"/>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
         <translation>%1 /s (%2)</translation>
     </message>
     <message numerus="yes">
-        <location line="+119"/>
+        <location line="+125"/>
         <source>Download was rate limited. Server asked to retry after %1 (%n second(s)).</source>
         <comment>seconds</comment>
         <translation type="unfinished">
             <numerusform></numerusform>
             <numerusform></numerusform>
         </translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>Could not look up %1 (DNS lookup failed)</source>
+        <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
         <source>Request Rate Limited for %n second(s): Retry After %1</source>
@@ -10972,7 +10992,7 @@ Please update %1!</source>
         </translation>
     </message>
     <message numerus="yes">
-        <location line="+5"/>
+        <location line="-37"/>
         <source>Rate Limited: Waiting %n second(s)</source>
         <comment>seconds</comment>
         <translation>
@@ -10988,7 +11008,7 @@ Please update %1!</source>
         </translation>
     </message>
     <message>
-        <location line="-130"/>
+        <location line="-136"/>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
         <translation>%1 / %2</translation>
@@ -16433,7 +16453,7 @@ Are you sure?</source>
         <translation>ຊອກຫາແລະໃຊ້ສະກິນທີ່ເຜີຍແຜ່ອອນລາຍ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+316"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+329"/>
         <source>You are about to delete &quot;%1&quot;.
 Are you sure?</source>
         <translation>ທ່ານກຳລັງຈະລຶບ &quot;%1&quot;.
@@ -16445,7 +16465,7 @@ Are you sure?</source>
         <translation>ໂມເດວ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-369"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-382"/>
         <source>Download capes</source>
         <translation>ດາວໂຫຼດຜ້າຄຸມ</translation>
     </message>
@@ -16455,7 +16475,7 @@ Are you sure?</source>
         <translation>ລຶບສະກິນທີ່ເລືອກ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+503"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+516"/>
         <source>user id is empty</source>
         <translation>id ຜູ້ໃຊ້ວ່າງເປົ່າ</translation>
     </message>
@@ -16480,12 +16500,12 @@ Are you sure?</source>
         <translation>URL ບໍ່ຖືກຕ້ອງ</translation>
     </message>
     <message>
-        <location line="-101"/>
+        <location line="-105"/>
         <source>Failed to upload skin!</source>
         <translation>ອັບໂຫຼດສະກິນລົ້ມເຫຼວ!</translation>
     </message>
     <message>
-        <location line="-371"/>
+        <location line="-380"/>
         <location line="+8"/>
         <source>Skin Import</source>
         <translation>ນຳເຂົ້າສະກິນ</translation>
@@ -16501,19 +16521,19 @@ Are you sure?</source>
         <translation>ຮູບທີ່ດາວໂຫລດມາບໍ່ແມ່ນສະກິນທີ່ຖືກຕ້ອງ.</translation>
     </message>
     <message>
-        <location line="+316"/>
+        <location line="+325"/>
         <location line="+7"/>
         <source>Skin Save</source>
         <translation>ບັນທຶກ Skin</translation>
     </message>
     <message>
-        <location line="-157"/>
-        <location line="+150"/>
+        <location line="-166"/>
+        <location line="+159"/>
         <source>Failed to create skins directory!</source>
         <translation>ການສ້າງໂຟນເດີ skins ລົ້ມເຫຼວ!</translation>
     </message>
     <message>
-        <location line="-423"/>
+        <location line="-432"/>
         <source>Open skins folder</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16587,7 +16607,12 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+89"/>
+        <location line="+79"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+19"/>
         <source>Failed to copy skin file!</source>
         <translation>ການສຳເນົາໄຟລ໌ skin ລົ້ມເຫຼວ!</translation>
     </message>
@@ -16607,7 +16632,7 @@ Are you sure?</source>
         <translation>ບໍ່ສາມາດໂຫຼດການເຂົ້າສູ່ລະບົບບັນຊີໃໝ່ໄດ້.</translation>
     </message>
     <message>
-        <location line="+130"/>
+        <location line="+134"/>
         <source>Skin images must be 64x64 or 64x32 pixel PNG files.</source>
         <translation>ຮູບພາບສະກິນຕ້ອງເປັນໄຟລ໌ PNG ຂະໜາດ 64x64 ຫຼື 64x32 ພິກເຊລ.</translation>
     </message>
@@ -16650,25 +16675,26 @@ Are you sure?</source>
         <translation>ດາວໂຫຼດສະກິນລົ້ມເຫຼວ</translation>
     </message>
     <message>
-        <location line="-491"/>
+        <location line="-504"/>
         <source>No Cape</source>
         <translation>ບໍ່ມີຜ້າຄຸມ</translation>
     </message>
     <message>
-        <location line="+543"/>
+        <location line="+556"/>
         <source>Username not found</source>
         <translation>ບໍ່ພົບຊື່ຜູ້ໃຊ້</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="-247"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-308"/>
-        <location line="+42"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-321"/>
+        <location line="+6"/>
+        <location line="+45"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation>ອັບໂຫຼດສະກິນ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+26"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+30"/>
         <source>Failed to delete current skin!</source>
         <translation>ລຶບສະກິນປັດຈຸບັນລົ້ມເຫຼວ!</translation>
     </message>
@@ -16684,12 +16710,12 @@ Are you sure?</source>
         <translation type="vanished">ນຳເຂົ້າ URL</translation>
     </message>
     <message>
-        <location line="-648"/>
+        <location line="-661"/>
         <source>Select Skin Texture</source>
         <translation>ເລືອກພື້ນຜິວສະກິນ</translation>
     </message>
     <message>
-        <location line="+479"/>
+        <location line="+492"/>
         <source>Confirm Deletion</source>
         <translation>ຢືນຢັນການລຶບ</translation>
     </message>
@@ -16747,8 +16773,8 @@ Are you sure?</source>
         <translation type="vanished">ຣີເຊັດສະກິນ</translation>
     </message>
     <message>
-        <location line="-574"/>
-        <location line="+491"/>
+        <location line="-587"/>
+        <location line="+504"/>
         <source>Reset skin</source>
         <translation>ຣີເຊັດສະກິນ</translation>
     </message>
@@ -16758,12 +16784,12 @@ Are you sure?</source>
         <translation>ເບິ່ງຕົວຢ່າງປິກ Elytra</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-79"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-92"/>
         <source>Skin file does not exist!</source>
         <translation>ບໍ່ມີໄຟລ໌ສະກິນຢູ່!</translation>
     </message>
     <message>
-        <location line="+46"/>
+        <location line="+55"/>
         <source>Change skin</source>
         <translation>ປ່ຽນສະກິນ</translation>
     </message>
@@ -16773,12 +16799,12 @@ Are you sure?</source>
         <translation>ປ່ຽນຊື່ສະກິນທີ່ເລືອກ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-379"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-388"/>
         <source>Selected file is not a valid skin</source>
         <translation>ໄຟລ໌ທີ່ເລືອກບໍ່ແມ່ນສະກິນທີ່ຖືກຕ້ອງ</translation>
     </message>
     <message>
-        <location line="+563"/>
+        <location line="+576"/>
         <source>Download user skin</source>
         <translation>ດາວໂຫຼດສະກິນຜູ້ໃຊ້</translation>
     </message>

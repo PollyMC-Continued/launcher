@@ -572,6 +572,16 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location line="+69"/>
+        <source>Skins</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website (for example ely.by), not in the launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+5"/>
         <source>&amp;Manage Skins</source>
         <translation>&amp;Administrer skinn</translation>
@@ -582,7 +592,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation>&amp;Legg til Microsoft-konto</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="-137"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="-207"/>
         <source>No Microsoft Authentication client ID was set.</source>
         <translation>Ingen klient-ID for Microsoft-autentisering vart gitt.</translation>
     </message>
@@ -2605,7 +2615,7 @@ Instances skipped: %5</source>
 <context>
     <name>ConcurrentTask</name>
     <message>
-        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+94"/>
+        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+95"/>
         <source>Failed to abort all running tasks.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2615,7 +2625,12 @@ Instances skipped: %5</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+19"/>
+        <source>%1 (x%2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
         <source>Multiple subtasks failed</source>
         <translation type="unfinished"></translation>
     </message>
@@ -10487,7 +10502,7 @@ Please update %1!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+77"/>
+        <location line="+80"/>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
         <translation type="unfinished"></translation>
@@ -10510,7 +10525,7 @@ Please update %1!</source>
         <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
-        <location line="+116"/>
+        <location line="+122"/>
         <source>Download was rate limited. Server asked to retry after %1 (%n second(s)).</source>
         <comment>seconds</comment>
         <translation type="unfinished">
@@ -10526,6 +10541,11 @@ Please update %1!</source>
             <numerusform></numerusform>
             <numerusform></numerusform>
         </translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>Could not look up %1 (DNS lookup failed)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -15248,14 +15268,14 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+238"/>
+        <location line="+247"/>
         <location line="+7"/>
         <source>Skin Save</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-157"/>
-        <location line="+150"/>
+        <location line="-166"/>
+        <location line="+159"/>
         <source>Failed to create skins directory!</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15285,13 +15305,13 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-458"/>
-        <location line="+491"/>
+        <location line="-467"/>
+        <location line="+504"/>
         <source>Reset skin</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-492"/>
+        <location line="-505"/>
         <source>Open skins folder</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15365,7 +15385,12 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+204"/>
+        <location line="+79"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+138"/>
         <source>Delete error</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15489,7 +15514,7 @@ Are you sure?</source>
     </message>
     <message>
         <location line="+10"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-475"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-488"/>
         <source>Cape</source>
         <translation>Kappe</translation>
     </message>
@@ -15605,7 +15630,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+232"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+241"/>
         <source>Failed to upload skin!</source>
         <translation>Klarte ikkje lasta opp en!</translation>
     </message>
@@ -15614,30 +15639,31 @@ Are you sure?</source>
         <translation type="vanished">Opna mappa</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+30"/>
         <source>Skin Delete</source>
         <translation>Slett skal</translation>
     </message>
     <message>
-        <location line="-318"/>
+        <location line="-331"/>
         <source>No Cape</source>
         <translation>Inga kappe</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="-253"/>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+235"/>
-        <location line="+42"/>
+        <location line="+6"/>
+        <location line="+45"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation>Last opp skal</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+26"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+30"/>
         <source>Failed to delete current skin!</source>
         <translation>Klarte ikkje sletta skalet!</translation>
     </message>
     <message>
-        <location line="-422"/>
+        <location line="-435"/>
         <source>Select Skin Texture</source>
         <translation>Vel skal</translation>
     </message>
@@ -15647,12 +15673,12 @@ Are you sure?</source>
         <translation>&amp;Slett skal</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+431"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+444"/>
         <source>Context menu</source>
         <translation>Kontekstmeny</translation>
     </message>
     <message>
-        <location line="-92"/>
+        <location line="-105"/>
         <source>Skin file does not exist!</source>
         <translation>Skalfila finst ikkje!</translation>
     </message>

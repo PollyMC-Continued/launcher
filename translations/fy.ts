@@ -536,6 +536,16 @@ De UUID fan it akkaunt bliuwt itselde, dus wat jo yn singleplayer berikt hawwe e
         <translation>In oar offline akkaunt hjit al &apos;%1&apos;.</translation>
     </message>
     <message>
+        <location line="+69"/>
+        <source>Skins</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website (for example ely.by), not in the launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/global/AccountListPage.h" line="+58"/>
         <source>Accounts</source>
         <translation>Akkaunts</translation>
@@ -2595,7 +2605,7 @@ Ynstânsjes oersloegen: %5</translation>
 <context>
     <name>ConcurrentTask</name>
     <message>
-        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+94"/>
+        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+95"/>
         <source>Failed to abort all running tasks.</source>
         <translation>It ofbrekken fan alle rinnende taken mislearre.</translation>
     </message>
@@ -2605,7 +2615,12 @@ Ynstânsjes oersloegen: %5</translation>
         <translation>Taak mislearre</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+19"/>
+        <source>%1 (x%2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
         <source>Multiple subtasks failed</source>
         <translation>Meardere subtaken mislearre</translation>
     </message>
@@ -10568,7 +10583,7 @@ Fernij %1!</translation>
         <translation>%1 oan it opfreegjen</translation>
     </message>
     <message>
-        <location line="+77"/>
+        <location line="+80"/>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
         <translation>%1 / %2</translation>
@@ -10591,7 +10606,7 @@ Fernij %1!</translation>
         <translation>0 B/s</translation>
     </message>
     <message numerus="yes">
-        <location line="+116"/>
+        <location line="+122"/>
         <source>Download was rate limited. Server asked to retry after %1 (%n second(s)).</source>
         <comment>seconds</comment>
         <translation>
@@ -10607,6 +10622,11 @@ Fernij %1!</translation>
             <numerusform>Beheind: oan it wachtsjen %n sekonde(n)</numerusform>
             <numerusform>Beheind: oan it wachtsjen %n sekonde(n)</numerusform>
         </translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>Could not look up %1 (DNS lookup failed)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -15296,7 +15316,8 @@ Binne jo wis?</translation>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="+14"/>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+562"/>
-        <location line="+42"/>
+        <location line="+6"/>
+        <location line="+45"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation>Skin-upload</translation>
@@ -15318,7 +15339,7 @@ Binne jo wis?</translation>
     </message>
     <message>
         <location line="+10"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-223"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-232"/>
         <source>Cape</source>
         <translation>Kaap</translation>
     </message>
@@ -15485,14 +15506,14 @@ Binne jo wis?</translation>
         <translation>Skinbestân bestiet net!</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+19"/>
         <location line="+7"/>
         <source>Skin Save</source>
         <translation>Skin bewarje</translation>
     </message>
     <message>
-        <location line="-157"/>
-        <location line="+150"/>
+        <location line="-166"/>
+        <location line="+159"/>
         <source>Failed to create skins directory!</source>
         <translation>Koe de skins-map net oanmeitsje!</translation>
     </message>
@@ -15527,13 +15548,13 @@ Binne jo wis?</translation>
         <translation>It uploaden fan de skin is mislearre!</translation>
     </message>
     <message>
-        <location line="-469"/>
-        <location line="+491"/>
+        <location line="-478"/>
+        <location line="+504"/>
         <source>Reset skin</source>
         <translation>Skin weromsette</translation>
     </message>
     <message>
-        <location line="-492"/>
+        <location line="-505"/>
         <source>Open skins folder</source>
         <translation>Skins-map iepenje</translation>
     </message>
@@ -15607,7 +15628,12 @@ Binne jo wis?</translation>
         <translation>Kin de kaap net downloade: %1</translation>
     </message>
     <message>
-        <location line="+155"/>
+        <location line="+79"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+89"/>
         <source>Skin Delete</source>
         <translation>Skin fuortsmiten</translation>
     </message>

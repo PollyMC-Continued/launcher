@@ -587,6 +587,16 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location line="+69"/>
+        <source>Skins</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website (for example ely.by), not in the launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <source>You must add a Microsoft account that owns Minecraft before you can add an offline account.&lt;br&gt;&lt;br&gt;If you have lost your account you can contact Microsoft for support.</source>
         <translation type="vanished">Du må legge til en Microsoft-konto som har Minecraft før du kan legge til en frakoblet-konto.&lt;br&gt;&lt;br&gt;Hvis du ikke har tilgang til kontoen din, kan du kontakte Microsoft for hjelp.</translation>
     </message>
@@ -2715,7 +2725,7 @@ Instances skipped: %5</source>
 <context>
     <name>ConcurrentTask</name>
     <message>
-        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+251"/>
+        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+262"/>
         <source>Waiting for a task to start...</source>
         <translation>Venter på at en oppgave starter …</translation>
     </message>
@@ -2727,12 +2737,17 @@ Instances skipped: %5</source>
 %1</translation>
     </message>
     <message>
-        <location line="-14"/>
+        <location line="-24"/>
         <source>Task failed</source>
         <translation>Oppgave mislyktes</translation>
     </message>
     <message>
-        <location line="+119"/>
+        <location line="+19"/>
+        <source>%1 (x%2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+110"/>
         <source>Executing %1 task(s) (%2 out of %3 are done)</source>
         <translation>Utfører %1 oppgaver (%2 av %3 er fullført)</translation>
     </message>
@@ -2742,12 +2757,12 @@ Instances skipped: %5</source>
         <translation>Flere underoppgaver mislyktes</translation>
     </message>
     <message>
-        <location line="-45"/>
+        <location line="-55"/>
         <source>Failed to abort all running tasks.</source>
         <translation>Klarte ikke avbryte alle kjørende oppgaver.</translation>
     </message>
     <message>
-        <location line="+161"/>
+        <location line="+171"/>
         <source>Task finished.</source>
         <translation>Oppgave fullført.</translation>
     </message>
@@ -10755,7 +10770,7 @@ Oppdater %1!</translation>
         <translation>Ber om %1</translation>
     </message>
     <message>
-        <location line="+77"/>
+        <location line="+80"/>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
         <translation type="unfinished"></translation>
@@ -10778,7 +10793,7 @@ Oppdater %1!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
-        <location line="+116"/>
+        <location line="+122"/>
         <source>Download was rate limited. Server asked to retry after %1 (%n second(s)).</source>
         <comment>seconds</comment>
         <translation type="unfinished">
@@ -10794,6 +10809,11 @@ Oppdater %1!</translation>
             <numerusform></numerusform>
             <numerusform></numerusform>
         </translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>Could not look up %1 (DNS lookup failed)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -15580,14 +15600,14 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+245"/>
+        <location line="+254"/>
         <location line="+7"/>
         <source>Skin Save</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-157"/>
-        <location line="+150"/>
+        <location line="-166"/>
+        <location line="+159"/>
         <source>Failed to create skins directory!</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15617,13 +15637,13 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-458"/>
-        <location line="+491"/>
+        <location line="-467"/>
+        <location line="+504"/>
         <source>Reset skin</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-492"/>
+        <location line="-505"/>
         <source>Open skins folder</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15697,7 +15717,12 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+204"/>
+        <location line="+79"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+138"/>
         <source>Delete error</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15761,12 +15786,12 @@ Er du sikker?</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-537"/>
+        <location line="-550"/>
         <source>Download capes</source>
         <translation>Last ned kapper</translation>
     </message>
     <message>
-        <location line="+386"/>
+        <location line="+399"/>
         <source>Invalid url</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15781,12 +15806,12 @@ Er du sikker?</translation>
         <translation>Kunne ikke laste ned skinnet: «%1».</translation>
     </message>
     <message>
-        <location line="-116"/>
+        <location line="-120"/>
         <source>Failed to upload skin!</source>
         <translation>Kunne ikke laste opp skin!</translation>
     </message>
     <message>
-        <location line="+115"/>
+        <location line="+119"/>
         <source>Skin images must be 64x64 or 64x32 pixel PNG files.</source>
         <translation>Skallbilder må være av størrelse 64 × 64 eller 64 × 32-piksel PNG-filer.</translation>
     </message>
@@ -15811,7 +15836,7 @@ Er du sikker?</translation>
     </message>
     <message>
         <location line="+10"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-338"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-351"/>
         <source>Cape</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15931,7 +15956,7 @@ Er du sikker?</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+258"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+271"/>
         <source>Skin Delete</source>
         <translation>Fjern Skin</translation>
     </message>
@@ -15952,19 +15977,20 @@ Er du sikker?</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="-253"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-256"/>
-        <location line="+42"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-269"/>
+        <location line="+6"/>
+        <location line="+45"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation>Skin-opplasting</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+26"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+30"/>
         <source>Failed to delete current skin!</source>
         <translation>Sletting av nåværende skin feilet!</translation>
     </message>
     <message>
-        <location line="-422"/>
+        <location line="-435"/>
         <source>Select Skin Texture</source>
         <translation>Velg skin-utseende</translation>
     </message>
@@ -15974,7 +16000,7 @@ Er du sikker?</translation>
         <translation>&amp;Slett skall</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+431"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+444"/>
         <source>Context menu</source>
         <translation>Kontekstmeny</translation>
     </message>
@@ -15984,12 +16010,12 @@ Er du sikker?</translation>
         <translation>Last ned skin</translation>
     </message>
     <message>
-        <location line="-162"/>
+        <location line="-175"/>
         <source>Skin file does not exist!</source>
         <translation>Skallfil finnes ikke!</translation>
     </message>
     <message>
-        <location line="+230"/>
+        <location line="+243"/>
         <source>Download user skin</source>
         <translation>Last ned brukerskinnet</translation>
     </message>

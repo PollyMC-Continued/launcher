@@ -579,6 +579,16 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location line="+69"/>
+        <source>Skins</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website (for example ely.by), not in the launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <source>You must add a Microsoft account that owns Minecraft before you can add an offline account.&lt;br&gt;&lt;br&gt;If you have lost your account you can contact Microsoft for support.</source>
         <translation type="vanished">Pred pridaním offline účtu si najprv musíte pridať Microsoft účet, ktorý vlastní kópiu Minecraftu.&lt;br&gt;&lt;br&gt;Ak sa do svojho účtu neviete prihlásiť, môžete kontaktovať podporu Microsoftu.</translation>
     </message>
@@ -2708,7 +2718,7 @@ Instances skipped: %5</source>
 <context>
     <name>ConcurrentTask</name>
     <message>
-        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+251"/>
+        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+262"/>
         <source>Waiting for a task to start...</source>
         <translation>Čaká sa na spustenie úlohy...</translation>
     </message>
@@ -2720,12 +2730,17 @@ Instances skipped: %5</source>
 %1</translation>
     </message>
     <message>
-        <location line="-14"/>
+        <location line="-24"/>
         <source>Task failed</source>
         <translation>Úloha zlyhala</translation>
     </message>
     <message>
-        <location line="+119"/>
+        <location line="+19"/>
+        <source>%1 (x%2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+110"/>
         <source>Executing %1 task(s) (%2 out of %3 are done)</source>
         <translation>Vykonávanie %1 úloh(y) (hotovo %2 z %3)</translation>
     </message>
@@ -2735,12 +2750,12 @@ Instances skipped: %5</source>
         <translation>Viacero podúloh zlyhalo</translation>
     </message>
     <message>
-        <location line="-45"/>
+        <location line="-55"/>
         <source>Failed to abort all running tasks.</source>
         <translation>Nepodarilo sa prerušiť všetky prebiehajúce úlohy.</translation>
     </message>
     <message>
-        <location line="+161"/>
+        <location line="+171"/>
         <source>Task finished.</source>
         <translation>Úloha je dokončená.</translation>
     </message>
@@ -10907,7 +10922,7 @@ Prosím aktualizujte %1!</translation>
 <context>
     <name>Net::NetRequest</name>
     <message>
-        <location filename="../launcher/net/NetRequest.cpp" line="+159"/>
+        <location filename="../launcher/net/NetRequest.cpp" line="+162"/>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
         <translation>0 B/s</translation>
@@ -10921,18 +10936,18 @@ Prosím aktualizujte %1!</translation>
         </translation>
     </message>
     <message>
-        <location line="-86"/>
+        <location line="-89"/>
         <source>Requesting %1</source>
         <translation>Žiadanie o %1</translation>
     </message>
     <message>
-        <location line="+83"/>
+        <location line="+86"/>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
         <translation>%1 /s (%2)</translation>
     </message>
     <message numerus="yes">
-        <location line="+119"/>
+        <location line="+125"/>
         <source>Download was rate limited. Server asked to retry after %1 (%n second(s)).</source>
         <comment>seconds</comment>
         <translation type="unfinished">
@@ -10940,6 +10955,11 @@ Prosím aktualizujte %1!</translation>
             <numerusform></numerusform>
             <numerusform></numerusform>
         </translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>Could not look up %1 (DNS lookup failed)</source>
+        <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
         <source>Request Rate Limited for %n second(s): Retry After %1</source>
@@ -10951,7 +10971,7 @@ Prosím aktualizujte %1!</translation>
         </translation>
     </message>
     <message numerus="yes">
-        <location line="+5"/>
+        <location line="-37"/>
         <source>Rate Limited: Waiting %n second(s)</source>
         <comment>seconds</comment>
         <translation type="unfinished">
@@ -10969,7 +10989,7 @@ Prosím aktualizujte %1!</translation>
         </translation>
     </message>
     <message>
-        <location line="-130"/>
+        <location line="-136"/>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
         <translation>%1 / %2</translation>
@@ -16317,7 +16337,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+232"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+241"/>
         <source>Failed to upload skin!</source>
         <translation>Zlyhalo odoslanie skinu!</translation>
     </message>
@@ -16330,30 +16350,31 @@ Are you sure?</source>
         <translation type="vanished">Otvoriť priečinok</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+30"/>
         <source>Skin Delete</source>
         <translation>Odstránenie skinu</translation>
     </message>
     <message>
-        <location line="-318"/>
+        <location line="-331"/>
         <source>No Cape</source>
         <translation>Žiaden plášť</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="-253"/>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+235"/>
-        <location line="+42"/>
+        <location line="+6"/>
+        <location line="+45"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation>Odoslať skin</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+26"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+30"/>
         <source>Failed to delete current skin!</source>
         <translation>Nepodarilo sa odstrániť aktuálny skin!</translation>
     </message>
     <message>
-        <location line="-422"/>
+        <location line="-435"/>
         <source>Select Skin Texture</source>
         <translation>Zvoľte textúru skinu</translation>
     </message>
@@ -16384,14 +16405,14 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+238"/>
+        <location line="+247"/>
         <location line="+7"/>
         <source>Skin Save</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-157"/>
-        <location line="+150"/>
+        <location line="-166"/>
+        <location line="+159"/>
         <source>Failed to create skins directory!</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16421,13 +16442,13 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-458"/>
-        <location line="+491"/>
+        <location line="-467"/>
+        <location line="+504"/>
         <source>Reset skin</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-492"/>
+        <location line="-505"/>
         <source>Open skins folder</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16501,7 +16522,12 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+204"/>
+        <location line="+79"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+138"/>
         <source>Delete error</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16619,7 +16645,7 @@ Are you sure?</source>
         <translation>Kontextové menu</translation>
     </message>
     <message>
-        <location line="-92"/>
+        <location line="-105"/>
         <source>Skin file does not exist!</source>
         <translation>Súbor skinu neexistuje!</translation>
     </message>
