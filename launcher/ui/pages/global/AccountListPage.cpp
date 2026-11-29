@@ -291,6 +291,15 @@ void AccountListPage::on_actionManageSkins_triggered()
     if (selection.size() > 0) {
         QModelIndex selected = selection.first();
         MinecraftAccountPtr account = selected.data(AccountList::PointerRole).value<MinecraftAccountPtr>();
+        if (account->accountType() == AccountType::AuthlibInjector) {
+            // authlib-injector tokens are not valid for Mojang's skin API (it answers 401); the skin lives on the provider's site
+            CustomMessageBox::selectable(this, tr("Skins"),
+                                         tr("Skins for this account are managed on your authentication provider's website (for example ely.by), "
+                                            "not in the launcher."),
+                                         QMessageBox::Information)
+                ->exec();
+            return;
+        }
         SkinManageDialog dialog(this, account);
         dialog.exec();
     }

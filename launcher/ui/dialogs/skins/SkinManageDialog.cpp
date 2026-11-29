@@ -563,6 +563,15 @@ bool SkinManageDialog::applySkin()
         return false;
     }
 
+    // authlib-injector tokens are rejected by Mojang's skin API (401), so never send them there
+    if (m_acct->accountType() == AccountType::AuthlibInjector) {
+        CustomMessageBox::selectable(this, tr("Skin Upload"),
+                                     tr("Skins for this account are managed on your authentication provider's website."),
+                                     QMessageBox::Information)
+            ->exec();
+        return false;
+    }
+
     // For offline accounts, save skin locally instead of uploading to Mojang
     if (m_acct->accountType() == AccountType::Offline) {
         auto uuid = m_acct->profileId();
@@ -634,6 +643,10 @@ void SkinManageDialog::resetSkin()
         // the account's face falls back to the default skin now: let the account views know it changed
         emit m_acct->changed();
         QDialog::accept();
+        return;
+    }
+
+    if (m_acct->accountType() == AccountType::AuthlibInjector) {
         return;
     }
 

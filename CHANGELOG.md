@@ -1,5 +1,14 @@
 # Changelog
 
+## v10.1.3
+
+**Fixes the skin error on Ely.by accounts and makes failed downloads easier to understand.**
+
+**Fixed:**
+
+- **Skin errors with Ely.by and other custom login accounts** — Opening **Manage Skins** on an Ely.by (or other authlib-injector) account and applying a skin failed with "Host requires authentication", because the launcher sent that account's login to Mojang's skin service. The launcher now explains that these skins are managed on the provider's website.
+- **Clearer downloads errors on unstable connections** — Failed downloads now name the server that could not be reached instead of showing an empty "Host  not found", identical errors are listed once with a count, and a download that hits an HTTP/2 error is retried over HTTP/1.1.
+
 ## v10.1.2
 
 **Gets rid of the "Launcher closed unexpectedly" window, helps PCs with old graphics run Minecraft, makes offline skins work on old Minecraft versions, and gives your bug reports five new answers.**

@@ -117,6 +117,9 @@ class NetRequest : public Task {
 
     int m_retryCount = 0;
     QTimer m_retryTimer;
+
+    /// set after an HTTP/2 level failure (GOAWAY, protocol error): later attempts of this request use HTTP/1.1
+    bool m_http1Only = false;
 };
 }  // namespace Net
 

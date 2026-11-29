@@ -36,6 +36,7 @@
 #include "ConcurrentTask.h"
 
 #include <QDebug>
+#include <QHash>
 #include "tasks/Task.h"
 
 ConcurrentTask::ConcurrentTask(QString task_name, int max_concurrent) : Task(), m_total_max_size(max_concurrent)
@@ -128,12 +129,22 @@ void ConcurrentTask::executeNextSubTask()
                 }
                 emitFailed(reason);
             } else {
-                QStringList failReason;
+                // identical reasons (e.g. 20 libraries failing with the same DNS error) are listed once with a count
+                QStringList order;
+                QHash<QString, int> counts;
                 for (auto t : m_failed) {
                     auto reason = t->failReason();
-                    if (!reason.isEmpty()) {
-                        failReason << reason;
+                    if (reason.isEmpty()) {
+                        continue;
                     }
+                    if (!counts.contains(reason)) {
+                        order << reason;
+                    }
+                    counts[reason]++;
+                }
+                QStringList failReason;
+                for (const auto& reason : order) {
+                    failReason << (counts[reason] > 1 ? tr("%1 (x%2)").arg(reason).arg(counts[reason]) : reason);
                 }
                 if (failReason.isEmpty()) {
                     emitFailed(tr("Multiple subtasks failed"));

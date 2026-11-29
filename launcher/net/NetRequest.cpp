@@ -109,6 +109,9 @@ void NetRequest::executeTask()
 #endif
 
     request.setHeader(QNetworkRequest::UserAgentHeader, user_agent.toUtf8());
+    if (m_http1Only) {
+        request.setAttribute(QNetworkRequest::Http2AllowedAttribute, false);
+    }
     for (auto& header_proxy : m_headerProxies) {
         header_proxy->writeHeaders(request);
     }
@@ -189,6 +192,12 @@ void NetRequest::downloadError(QNetworkReply::NetworkError error)
                 m_state = State::Succeeded;
                 return;
             }
+        }
+        // HTTP/2 hiccups ("Received GOAWAY", "HTTP/2 protocol error") are common behind some routers, proxies and
+        // antivirus web shields. The NetJob retries this request, so make the retry use HTTP/1.1.
+        if (!m_http1Only && (error == QNetworkReply::ProtocolFailure || error == QNetworkReply::RemoteHostClosedError)) {
+            qCDebug(logCat) << getUid().toString() << "HTTP/2 failure, next attempt will use HTTP/1.1";
+            m_http1Only = true;
         }
         // error happened during download.
         qCCritical(logCat) << QString("[%1] Download of %2 failed with network error %3").arg(getUid().toString(), m_url.toString()).arg(int(error));
@@ -310,7 +319,14 @@ void NetRequest::downloadFinished()
         qCDebug(logCat) << getUid().toString() << "Request failed in previous step:" << m_url.toString();
         m_sink->abort();
         // prefer the sink's reason (e.g. "Could not open ... for writing: Permission denied") over the generic network error
-        m_failReason = m_sink->failReason().isEmpty() ? m_reply->errorString() : m_sink->failReason();
+        if (!m_sink->failReason().isEmpty()) {
+            m_failReason = m_sink->failReason();
+        } else if (m_reply->error() == QNetworkReply::HostNotFoundError) {
+            // Qt's own text prints an empty host name when the connection was already torn down
+            m_failReason = tr("Could not look up %1 (DNS lookup failed)").arg(m_url.host());
+        } else {
+            m_failReason = m_reply->errorString();
+        }
         qCCritical(logCat) << QString("[%1] Request for %2 failed: %3").arg(getUid().toString(), m_url.toString(), m_failReason);
         emit failed(m_failReason);
         emit finished();
