@@ -17297,7 +17297,7 @@ inheritsFrom está a faltar</translation>
     <message>
         <location filename="../launcher/ui/pages/modplatform/technic/TechnicPage.cpp" line="+239"/>
         <source> by </source>
-        <translation>  por  </translation>
+        <translation> &#xa0;por&#xa0; </translation>
     </message>
     <message>
         <location line="-18"/>
