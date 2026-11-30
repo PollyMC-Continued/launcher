@@ -182,22 +182,22 @@
     <message>
         <location line="-182"/>
         <source>Could not get local metadata index for &apos;%1&apos; v%2</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível obter o índice de metadados local para &apos;%1&apos; v%2</translation>
     </message>
     <message>
         <location line="+194"/>
         <source>Could not get local metadata index for %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível obter o índice de metadados local para %1</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>Could not find a version for the %1 loader</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível encontrar uma versão para o carregador %1</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>No loader version set for modpack.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nenhuma versão de carregador definida para o modpack.</translation>
     </message>
     <message>
         <location line="+132"/>
@@ -327,12 +327,12 @@
     <message>
         <location line="+40"/>
         <source>Developer mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Modo de desenvolvedor</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Developer mode enabled. Reopen Settings to access Developer tools.</source>
-        <translation type="unfinished"></translation>
+        <translation>Modo de desenvolvedor ativado. Reabra as Configurações para acessar as Ferramentas de desenvolvedor.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/AboutDialog.ui" line="-76"/>
@@ -500,12 +500,12 @@
     <message>
         <location line="+8"/>
         <source>Edit &amp;Username</source>
-        <translation type="unfinished"></translation>
+        <translation>Editar &amp;Nome de usuário</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Change the username of an offline account</source>
-        <translation type="unfinished"></translation>
+        <translation>Alterar o nome de usuário de uma conta offline</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -575,32 +575,34 @@ Você pode adicionar uma conta da Microsoft, offline ou Yggdrasil (authlib-injec
         <source>Enter the new username for the offline account &apos;%1&apos;.
 
 The account UUID stays the same, so your singleplayer progress and your selected skin are kept.</source>
-        <translation type="unfinished"></translation>
+        <translation>Digite o novo nome de usuário para a conta offline &apos;%1&apos;.
+
+O UUID da conta permanece o mesmo, portanto seu progresso para um jogador e sua skin selecionada serão mantidos.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Edit Username</source>
-        <translation type="unfinished"></translation>
+        <translation>Editar nome de usuário</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Username already in use</source>
-        <translation type="unfinished"></translation>
+        <translation>Nome de usuário já está em uso</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Another offline account is already called &apos;%1&apos;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Outra conta offline já se chama &apos;%1&apos;.</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>Skins</source>
-        <translation type="unfinished"></translation>
+        <translation>Skins</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Skins for this account are managed on your authentication provider&apos;s website (for example ely.by), not in the launcher.</source>
-        <translation type="unfinished"></translation>
+        <translation>As skins desta conta são gerenciadas no site do seu provedor de autenticação (por exemplo, ely.by), e não no inicializador.</translation>
     </message>
     <message>
         <source>You must add a Microsoft account that owns Minecraft before you can add an offline account.&lt;br&gt;&lt;br&gt;If you have lost your account you can contact Microsoft for support.</source>
@@ -650,7 +652,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
     <message>
         <location line="-23"/>
         <source>Appearance:</source>
-        <translation type="unfinished"></translation>
+        <translation>Aparência:</translation>
     </message>
     <message>
         <location line="+62"/>
@@ -735,22 +737,22 @@ The account UUID stays the same, so your singleplayer progress and your selected
     <message>
         <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="-97"/>
         <source>Windows-native themes follow your Windows appearance setting. To change light/dark, use Settings &gt; Personalization &gt; Colors in Windows.</source>
-        <translation type="unfinished"></translation>
+        <translation>Os temas nativos do Windows seguem a configuração de aparência do Windows. Para alternar entre claro e escuro, use Configurações &gt; Personalização &gt; Cores no Windows.</translation>
     </message>
     <message>
         <location line="+46"/>
         <source>Light</source>
-        <translation type="unfinished"></translation>
+        <translation>Claro</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Dark</source>
-        <translation type="unfinished">Escuro</translation>
+        <translation>Escuro</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>System</source>
-        <translation type="unfinished">Sistema</translation>
+        <translation>Sistema</translation>
     </message>
     <message>
         <location line="+43"/>
@@ -885,70 +887,78 @@ para detalhes.</translation>
     <message>
         <location line="-1841"/>
         <source>Could not create data folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível criar a pasta de dados</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The launcher could not create its data folder at %1.
 
 Check that you have permission to create folders there. The launcher cannot start until this is fixed.</source>
-        <translation type="unfinished"></translation>
+        <translation>O inicializador não conseguiu criar sua pasta de dados em %1.
+
+Verifique se você tem permissão para criar pastas nesse local. O inicializador não pode ser iniciado até que isso seja corrigido.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Could not open data folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível abrir a pasta de dados</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The launcher could not open its data folder at %1.
 
 Check that you have permission to open it. The launcher cannot start until this is fixed.</source>
-        <translation type="unfinished"></translation>
+        <translation>O inicializador não conseguiu abrir sua pasta de dados em %1.
+
+Verifique se você tem permissão para abri-la. O inicializador não pode ser iniciado até que isso seja corrigido.</translation>
     </message>
     <message>
         <location line="+81"/>
         <source>Data folder is not writable</source>
-        <translation type="unfinished"></translation>
+        <translation>A pasta de dados não é gravável</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The launcher could not create a log file: %1.
 
 Check that you have write permission for the data folder at %2. The launcher cannot start until this is fixed.</source>
-        <translation type="unfinished"></translation>
+        <translation>O inicializador não conseguiu criar um arquivo de log: %1.
+
+Verifique se você tem permissão de gravação para a pasta de dados em %2. O inicializador não pode ser iniciado até que isso seja corrigido.</translation>
     </message>
     <message>
         <location line="+531"/>
         <source>Loading icons…</source>
-        <translation type="unfinished"></translation>
+        <translation>Carregando ícones…</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Loading instances…</source>
-        <translation type="unfinished"></translation>
+        <translation>Carregando instâncias…</translation>
     </message>
     <message>
         <location line="+46"/>
         <source>Loading accounts…</source>
-        <translation type="unfinished"></translation>
+        <translation>Carregando contas…</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Almost ready…</source>
-        <translation type="unfinished"></translation>
+        <translation>Quase pronto…</translation>
     </message>
     <message>
         <location line="+62"/>
         <source>A previous update attempt was interrupted, so an update lock file is still present.
 
 Make sure no other launcher update is running. To delete the lock file and continue, select &quot;Ignore&quot; below.</source>
-        <translation type="unfinished"></translation>
+        <translation>Uma tentativa de atualização anterior foi interrompida, portanto um arquivo de bloqueio de atualização ainda está presente.
+
+Certifique-se de que nenhuma outra atualização do inicializador esteja em execução. Para excluir o arquivo de bloqueio e continuar, selecione &quot;Ignorar&quot; abaixo.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Update interrupted</source>
-        <translation type="unfinished"></translation>
+        <translation>Atualização interrompida</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -958,36 +968,45 @@ Updating from version %3 to %4
 Target install path: %5
 Data path: %6
 Updater log: %7</source>
-        <translation type="unfinished"></translation>
+        <translation>Arquivo de bloqueio: %1
+Carimbo de data/hora: %2
+Atualizando da versão %3 para %4
+Caminho de instalação de destino: %5
+Caminho de dados: %6
+Log do atualizador: %7</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>The last update attempt failed.
 
 Make sure the installation works, then select &quot;Ignore&quot; to continue starting the launcher.</source>
-        <translation type="unfinished"></translation>
+        <translation>A última tentativa de atualização falhou.
+
+Certifique-se de que a instalação esteja funcionando e selecione &quot;Ignorar&quot; para continuar iniciando o inicializador.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Update failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Falha na atualização</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Updater log: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Log do atualizador: %1</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>You are now running %1.
 
 See the updater log for details.</source>
-        <translation type="unfinished"></translation>
+        <translation>Agora você está usando a versão %1.
+
+Consulte o log do atualizador para mais detalhes.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Update installed</source>
-        <translation type="unfinished"></translation>
+        <translation>Atualização instalada</translation>
     </message>
     <message>
         <location line="+33"/>
@@ -1005,7 +1024,7 @@ Você pode resolver esse problema remontando /tmp como &apos;exec&apos; ou defin
     <message>
         <location line="+227"/>
         <source>Opening the launcher…</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrindo o inicializador…</translation>
     </message>
     <message>
         <location line="+809"/>
@@ -1585,26 +1604,26 @@ Para excluir este bloqueio e prosseguir, selecione &quot;Ignorar&quot; abaixo.</
     <message>
         <location filename="../launcher/bot/BotManagerDialog.cpp" line="+191"/>
         <source>Bots</source>
-        <translation type="unfinished"></translation>
+        <translation>Bots</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Script</source>
-        <translation type="unfinished"></translation>
+        <translation>Script</translation>
     </message>
     <message>
         <location line="+232"/>
         <location line="+19"/>
         <location line="+16"/>
         <source>Bot Manager</source>
-        <translation type="unfinished"></translation>
+        <translation>Gerenciador de Bots</translation>
     </message>
     <message>
         <location line="-34"/>
         <location line="+19"/>
         <location line="+16"/>
         <source>Could not save bot config to %1: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível salvar a configuração do bot em %1: %2</translation>
     </message>
 </context>
 <context>
@@ -1612,7 +1631,7 @@ Para excluir este bloqueio e prosseguir, selecione &quot;Ignorar&quot; abaixo.</
     <message>
         <location filename="../launcher/bot/BotMapDialog.cpp" line="+128"/>
         <source>Bot Map</source>
-        <translation type="unfinished"></translation>
+        <translation>Mapa de Bots</translation>
     </message>
 </context>
 <context>
@@ -1620,7 +1639,7 @@ Para excluir este bloqueio e prosseguir, selecione &quot;Ignorar&quot; abaixo.</
     <message>
         <location line="-72"/>
         <source>Waiting for bot positions...</source>
-        <translation type="unfinished"></translation>
+        <translation>Aguardando posições dos bots...</translation>
     </message>
 </context>
 <context>
@@ -1628,219 +1647,219 @@ Para excluir este bloqueio e prosseguir, selecione &quot;Ignorar&quot; abaixo.</
     <message>
         <location filename="../launcher/bot/BotScriptEditor.ui" line="+19"/>
         <source>Script name:</source>
-        <translation type="unfinished"></translation>
+        <translation>Nome do script:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>Ativado</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Add step ▾</source>
-        <translation type="unfinished"></translation>
+        <translation>Adicionar etapa ▾</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Remove</source>
-        <translation type="unfinished"></translation>
+        <translation>Remover</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Move up</source>
-        <translation type="unfinished"></translation>
+        <translation>Mover para cima</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Move down</source>
-        <translation type="unfinished"></translation>
+        <translation>Mover para baixo</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Select a step to edit its properties.</source>
-        <translation type="unfinished"></translation>
+        <translation>Selecione uma etapa para editar suas propriedades.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Text:</source>
-        <translation type="unfinished"></translation>
+        <translation>Texto:</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Seconds (1-86400):</source>
-        <translation type="unfinished"></translation>
+        <translation>Segundos (1-86400):</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Pattern:</source>
-        <translation type="unfinished"></translation>
+        <translation>Padrão:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Case sensitive</source>
-        <translation type="unfinished"></translation>
+        <translation>Diferenciar maiúsculas de minúsculas</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+35"/>
         <source>Timeout seconds (0 = forever):</source>
-        <translation type="unfinished"></translation>
+        <translation>Tempo limite em segundos (0 = para sempre):</translation>
     </message>
     <message>
         <location line="-10"/>
         <source>Player:</source>
-        <translation type="unfinished"></translation>
+        <translation>Jogador:</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Times (-1 = forever):</source>
-        <translation type="unfinished"></translation>
+        <translation>Vezes (-1 = para sempre):</translation>
     </message>
     <message>
         <location line="+31"/>
         <location line="+31"/>
         <source>Variable name (letters, digits, _):</source>
-        <translation type="unfinished"></translation>
+        <translation>Nome da variável (letras, dígitos, _):</translation>
     </message>
     <message>
         <location line="-21"/>
         <source>Value (literal text):</source>
-        <translation type="unfinished"></translation>
+        <translation>Valor (texto literal):</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Value (integer, may be negative):</source>
-        <translation type="unfinished"></translation>
+        <translation>Valor (inteiro, pode ser negativo):</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Condition:</source>
-        <translation type="unfinished"></translation>
+        <translation>Condição:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Value:</source>
-        <translation type="unfinished"></translation>
+        <translation>Valor:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Variable:</source>
-        <translation type="unfinished"></translation>
+        <translation>Variável:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Number:</source>
-        <translation type="unfinished"></translation>
+        <translation>Número:</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Condition timeout seconds (0 = decide immediately):</source>
-        <translation type="unfinished"></translation>
+        <translation>Tempo limite da condição em segundos (0 = decidir imediatamente):</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Branches: with this step selected, Add Step appends to the then branch; with an &apos;else:&apos; row selected, Add Step appends to the else branch.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ramificações: com esta etapa selecionada, Adicionar Etapa anexa ao ramo then; com uma linha &apos;else:&apos; selecionada, Adicionar Etapa anexa ao ramo else.</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Save</source>
-        <translation type="unfinished">Salvar</translation>
+        <translation>Salvar</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Revert</source>
-        <translation type="unfinished">Reverter</translation>
+        <translation>Reverter</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Import...</source>
-        <translation type="unfinished"></translation>
+        <translation>Importar...</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Export...</source>
-        <translation type="unfinished"></translation>
+        <translation>Exportar...</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Run now</source>
-        <translation type="unfinished"></translation>
+        <translation>Executar agora</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Stop</source>
-        <translation type="unfinished"></translation>
+        <translation>Parar</translation>
     </message>
     <message>
         <location filename="../launcher/bot/BotScriptEditor.cpp" line="+687"/>
         <source>Save failed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Falha ao salvar: %1</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Saved.</source>
-        <translation type="unfinished"></translation>
+        <translation>Salvo.</translation>
     </message>
     <message>
         <location line="+141"/>
         <location line="+29"/>
         <location line="+11"/>
         <source>Import Bot Script</source>
-        <translation type="unfinished"></translation>
+        <translation>Importar Script de Bot</translation>
     </message>
     <message>
         <location line="-39"/>
         <location line="+53"/>
         <source>Bot scripts (*.json);;All files (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>Scripts de bot (*.json);;Todos os arquivos (*)</translation>
     </message>
     <message>
         <location line="-48"/>
         <source>Import failed: cannot open %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Falha ao importar: não foi possível abrir %1</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Import failed: %1 is not a JSON script</source>
-        <translation type="unfinished"></translation>
+        <translation>Falha ao importar: %1 não é um script JSON</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Import failed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Falha ao importar: %1</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>A script named &apos;%1&apos; already exists. Importing it will overwrite that script when you save. Continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>Já existe um script chamado &apos;%1&apos;. Importá-lo substituirá esse script quando você salvar. Continuar?</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Save the imported script to the script store now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Salvar o script importado no armazenamento de scripts agora?</translation>
     </message>
     <message>
         <location line="+9"/>
         <location line="+3"/>
         <source>Export Bot Script</source>
-        <translation type="unfinished"></translation>
+        <translation>Exportar Script de Bot</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>The script is not valid: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>O script não é válido: %1</translation>
     </message>
     <message>
         <location line="+9"/>
         <location line="+7"/>
         <source>Export failed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Falha ao exportar: %1</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Exported to %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Exportado para %1</translation>
     </message>
 </context>
 <context>
@@ -1855,188 +1874,188 @@ Para excluir este bloqueio e prosseguir, selecione &quot;Ignorar&quot; abaixo.</
         <location line="+8"/>
         <location line="+9"/>
         <source>Report a Bug</source>
-        <translation type="unfinished"></translation>
+        <translation>Relatar um Bug</translation>
     </message>
     <message>
         <location line="-527"/>
         <source>Tell us what went wrong or what you would like to see. Your report goes &lt;b&gt;privately&lt;/b&gt; to the PollyMC team on Discord. Please don&apos;t include passwords or other personal information.</source>
-        <translation type="unfinished"></translation>
+        <translation>Conte-nos o que deu errado ou o que você gostaria de ver. Seu relatório vai &lt;b&gt;privadamente&lt;/b&gt; para a equipe do PollyMC no Discord. Por favor, não inclua senhas ou outras informações pessoais.</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>My Reports (%1 new)</source>
-        <translation type="unfinished"></translation>
+        <translation>Meus Relatórios (%1 novo(s))</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>My Reports</source>
-        <translation type="unfinished"></translation>
+        <translation>Meus Relatórios</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>See what the team answered to the reports you sent from this launcher.</source>
-        <translation type="unfinished"></translation>
+        <translation>Veja o que a equipe respondeu aos relatórios que você enviou por este inicializador.</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>What kind of report is this?</source>
-        <translation type="unfinished"></translation>
+        <translation>Que tipo de relatório é este?</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Bug</source>
-        <translation type="unfinished"></translation>
+        <translation>Bug</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Crash</source>
-        <translation type="unfinished"></translation>
+        <translation>Travamento</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Suggestion</source>
-        <translation type="unfinished"></translation>
+        <translation>Sugestão</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Something else</source>
-        <translation type="unfinished"></translation>
+        <translation>Outra coisa</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Anonymous</source>
-        <translation type="unfinished"></translation>
+        <translation>Anônimo</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Discord username or email</source>
-        <translation type="unfinished"></translation>
+        <translation>Nome de usuário do Discord ou e-mail</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Only fill this in if you want a reply.</source>
-        <translation type="unfinished"></translation>
+        <translation>Preencha isto apenas se quiser uma resposta.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your name (optional)</source>
-        <translation type="unfinished"></translation>
+        <translation>Seu nome (opcional)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Contact (optional)</source>
-        <translation type="unfinished"></translation>
+        <translation>Contato (opcional)</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Screenshots (optional, up to %1). You can also drag images into this window.</source>
-        <translation type="unfinished"></translation>
+        <translation>Capturas de tela (opcional, até %1). Você também pode arrastar imagens para esta janela.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Add image…</source>
-        <translation type="unfinished"></translation>
+        <translation>Adicionar imagem…</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Paste from clipboard</source>
-        <translation type="unfinished"></translation>
+        <translation>Colar da área de transferência</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Remove</source>
-        <translation type="unfinished"></translation>
+        <translation>Remover</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Include the launcher log (recommended, personal paths are hidden)</source>
-        <translation type="unfinished"></translation>
+        <translation>Incluir o log do inicializador (recomendado, caminhos pessoais são ocultados)</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>What else is sent automatically?</source>
-        <translation type="unfinished"></translation>
+        <translation>O que mais é enviado automaticamente?</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Prefer GitHub? &lt;a href=&quot;%1&quot;&gt;Open the issue tracker&lt;/a&gt;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Prefere o GitHub? &lt;a href=&quot;%1&quot;&gt;Abrir o rastreador de problemas&lt;/a&gt;.</translation>
     </message>
     <message>
         <location line="+6"/>
         <location line="+171"/>
         <source>Send Report</source>
-        <translation type="unfinished"></translation>
+        <translation>Enviar Relatório</translation>
     </message>
     <message>
         <location line="-135"/>
         <source>What were you doing when it crashed?</source>
-        <translation type="unfinished"></translation>
+        <translation>O que você estava fazendo quando travou?</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Tell us what you were doing right before the launcher closed or froze, and whether it happens every time.</source>
-        <translation type="unfinished"></translation>
+        <translation>Conte-nos o que você estava fazendo logo antes de o inicializador fechar ou congelar, e se isso acontece sempre.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>What would you like to see?</source>
-        <translation type="unfinished"></translation>
+        <translation>O que você gostaria de ver?</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Describe your idea and what it would make easier for you. Examples from other apps help too.</source>
-        <translation type="unfinished"></translation>
+        <translation>Descreva sua ideia e o que ela facilitaria para você. Exemplos de outros aplicativos também ajudam.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>What&apos;s on your mind?</source>
-        <translation type="unfinished"></translation>
+        <translation>O que está pensando?</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Tell us anything that doesn&apos;t fit the other types: feedback, questions, or something that just feels off.</source>
-        <translation type="unfinished"></translation>
+        <translation>Conte-nos qualquer coisa que não se encaixe nos outros tipos: feedback, dúvidas ou algo que simplesmente pareça estranho.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>What happened?</source>
-        <translation type="unfinished"></translation>
+        <translation>O que aconteceu?</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Describe the bug and, if you can, the steps to make it happen again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Descreva o bug e, se puder, os passos para fazê-lo acontecer novamente.</translation>
     </message>
     <message>
         <location line="+76"/>
         <source>&lt;i&gt;An unsent report you started earlier was restored - it is ready to finish and send whenever you are.&lt;/i&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;i&gt;Um relatório não enviado que você começou antes foi restaurado - ele está pronto para ser concluído e enviado quando você quiser.&lt;/i&gt;</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Sending…</source>
-        <translation type="unfinished"></translation>
+        <translation>Enviando…</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Step 1 of 2: preparing your report…</source>
-        <translation type="unfinished"></translation>
+        <translation>Etapa 1 de 2: preparando seu relatório…</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>This looks like a %1 problem, not a launcher bug. Here is how to fix it:</source>
-        <translation type="unfinished"></translation>
+        <translation>Isto parece ser um problema de %1, não um bug do inicializador. Veja como corrigir:</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>If that does not help, you can report it anyway with the button below - we will take a look.</source>
-        <translation type="unfinished"></translation>
+        <translation>Se isso não ajudar, você pode relatar mesmo assim com o botão abaixo - nós daremos uma olhada.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>We filled in the error for you. Add what you were doing when it happened, then send it. Your report goes &lt;b&gt;privately&lt;/b&gt; to the PollyMC team on Discord.</source>
-        <translation type="unfinished"></translation>
+        <translation>Preenchemos o erro para você. Adicione o que você estava fazendo quando aconteceu e depois envie. Seu relatório vai &lt;b&gt;privadamente&lt;/b&gt; para a equipe do PollyMC no Discord.</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -2045,7 +2064,11 @@ Para excluir este bloqueio e prosseguir, selecione &quot;Ignorar&quot; abaixo.</
 
 What I was doing when this happened:
 </source>
-        <translation type="unfinished"></translation>
+        <translation>Erro: %1
+%2
+
+O que eu estava fazendo quando isso aconteceu:
+</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -2053,99 +2076,108 @@ What I was doing when this happened:
 System: %3
 CPU architecture: %4
 Qt: %5</source>
-        <translation type="unfinished"></translation>
+        <translation>Inicializador: %1 (%2)
+Sistema: %3
+Arquitetura da CPU: %4
+Qt: %5</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Write at least %1 characters to send (%2 / %3)</source>
-        <translation type="unfinished"></translation>
+        <translation>Escreva pelo menos %1 caracteres para enviar (%2 / %3)</translation>
     </message>
     <message>
         <location line="+20"/>
         <location line="+38"/>
         <source>Screenshot %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Captura de tela %1</translation>
     </message>
     <message>
         <location line="-32"/>
         <source>Choose screenshots</source>
-        <translation type="unfinished"></translation>
+        <translation>Escolher capturas de tela</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Images (*.png *.jpg *.jpeg *.webp *.bmp)</source>
-        <translation type="unfinished"></translation>
+        <translation>Imagens (*.png *.jpg *.jpeg *.webp *.bmp)</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Could not open %1 as an image.</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível abrir %1 como uma imagem.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>There is no image on the clipboard.</source>
-        <translation type="unfinished"></translation>
+        <translation>Não há nenhuma imagem na área de transferência.</translation>
     </message>
     <message>
         <location line="+61"/>
         <source>You just sent a report. Please wait a minute before sending another one.</source>
-        <translation type="unfinished"></translation>
+        <translation>Você acabou de enviar um relatório. Aguarde um minuto antes de enviar outro.</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>You already sent this exact report in this session.
 
 Send it again anyway?</source>
-        <translation type="unfinished"></translation>
+        <translation>Você já enviou exatamente este mesmo relatório nesta sessão.
+
+Enviar novamente mesmo assim?</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>This report is too large to send (%1 MB). Remove a screenshot or untick &quot;Include the launcher log&quot; and try again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Este relatório é grande demais para enviar (%1 MB). Remova uma captura de tela ou desmarque &quot;Incluir o log do inicializador&quot; e tente novamente.</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Step 2 of 2: sending your report to the team…</source>
-        <translation type="unfinished"></translation>
+        <translation>Etapa 2 de 2: enviando seu relatório para a equipe…</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Still sending… the server is a little slow. Please keep this window open.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ainda enviando… o servidor está um pouco lento. Mantenha esta janela aberta.</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Too many reports, please try again later.</source>
-        <translation type="unfinished"></translation>
+        <translation>Muitos relatórios enviados, tente novamente mais tarde.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Failed to send the report</source>
-        <translation type="unfinished"></translation>
+        <translation>Falha ao enviar o relatório</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The report could not be sent (HTTP %1): %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível enviar o relatório (HTTP %1): %2</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Thank you! Your report is on its way to the PollyMC team, and we read every one.</source>
-        <translation type="unfinished"></translation>
+        <translation>Obrigado! Seu relatório está a caminho da equipe do PollyMC, e nós lemos todos eles.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>
 
 We&apos;ll use the contact you gave if we need to ask anything. Want faster help, or to follow what happens next? Come say hi on our Discord.</source>
-        <translation type="unfinished"></translation>
+        <translation>
+
+Usaremos o contato que você informou se precisarmos perguntar algo. Quer ajuda mais rápida ou acompanhar o que acontece a seguir? Venha dar um oi no nosso Discord.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>
 
 Since you sent this anonymously we can&apos;t write back. Want help with this problem, or to see what happens next? Come say hi on our Discord.</source>
-        <translation type="unfinished"></translation>
+        <translation>
+
+Como você enviou anonimamente, não podemos responder. Quer ajuda com este problema ou ver o que acontece a seguir? Venha dar um oi no nosso Discord.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -2153,27 +2185,30 @@ Since you sent this anonymously we can&apos;t write back. Want help with this pr
 
 Your report ID: %1
 This launcher will tell you when the team has an update. You can also check any time with &quot;My Reports&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>
+
+ID do seu relatório: %1
+Este inicializador avisará quando a equipe tiver uma atualização. Você também pode verificar a qualquer momento em &quot;Meus Relatórios&quot;.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Report sent</source>
-        <translation type="unfinished"></translation>
+        <translation>Relatório enviado</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Join our Discord</source>
-        <translation type="unfinished"></translation>
+        <translation>Entrar no nosso Discord</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>View My Reports</source>
-        <translation type="unfinished"></translation>
+        <translation>Ver Meus Relatórios</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Close</source>
-        <translation type="unfinished">Fechar</translation>
+        <translation>Fechar</translation>
     </message>
 </context>
 <context>
@@ -2182,53 +2217,53 @@ This launcher will tell you when the team has an update. You can also check any 
         <location filename="../launcher/ui/dialogs/BulkUpdateDialog.cpp" line="+68"/>
         <location line="+262"/>
         <source>Update all instances</source>
-        <translation type="unfinished"></translation>
+        <translation>Atualizar todas as instâncias</translation>
     </message>
     <message>
         <location line="-258"/>
         <source>Check every selected instance for mod updates, then apply all found updates in one go.</source>
-        <translation type="unfinished"></translation>
+        <translation>Verifique se há atualizações de mods em todas as instâncias selecionadas e aplique todas as atualizações encontradas de uma só vez.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Instance</source>
-        <translation type="unfinished"></translation>
+        <translation>Instância</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Mods</source>
-        <translation type="unfinished">Mods</translation>
+        <translation>Mods</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Status</source>
-        <translation type="unfinished">Status</translation>
+        <translation>Status</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Check for updates</source>
-        <translation type="unfinished"></translation>
+        <translation>Verificar atualizações</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Update all</source>
-        <translation type="unfinished"></translation>
+        <translation>Atualizar tudo</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Close</source>
-        <translation type="unfinished">Fechar</translation>
+        <translation>Fechar</translation>
     </message>
     <message>
         <location line="+31"/>
         <location line="+91"/>
         <source>No mods</source>
-        <translation type="unfinished"></translation>
+        <translation>Sem mods</translation>
     </message>
     <message>
         <location line="-91"/>
         <source>Not checked</source>
-        <translation type="unfinished"></translation>
+        <translation>Não verificado</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -2236,23 +2271,26 @@ This launcher will tell you when the team has an update. You can also check any 
 Up to date: %2
 Could not be checked: %3
 Skipped: %4</source>
-        <translation type="unfinished"></translation>
+        <translation>Instâncias com atualizações: %1
+Atualizadas: %2
+Não foi possível verificar: %3
+Ignoradas: %4</translation>
     </message>
     <message>
         <location line="+20"/>
         <location line="+128"/>
         <source>Error</source>
-        <translation type="unfinished">Erro</translation>
+        <translation>Erro</translation>
     </message>
     <message>
         <location line="-128"/>
         <source>Mod updates are unavailable when metadata is disabled!</source>
-        <translation type="unfinished">As atualizações de mod não estão disponíveis quando os metadados estão desativados!</translation>
+        <translation>As atualizações de mods ficam indisponíveis quando os metadados estão desativados!</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Instances are running</source>
-        <translation type="unfinished"></translation>
+        <translation>Instâncias em execução</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2263,78 +2301,84 @@ Updating mods while the game is running may cause mod duplication and game crash
 The old files may not be deleted as they are in use.
 Running instances will be skipped.
 Do you want to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>As seguintes instâncias estão em execução no momento:
+%1
+
+Atualizar mods enquanto o jogo está em execução pode causar duplicação de mods e travamentos do jogo.
+Os arquivos antigos podem não ser excluídos por estarem em uso.
+As instâncias em execução serão ignoradas.
+Deseja continuar?</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>Skipped (running)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ignorada (em execução)</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Checking...</source>
-        <translation type="unfinished"></translation>
+        <translation>Verificando...</translation>
     </message>
     <message>
         <location line="+14"/>
         <location line="+60"/>
         <source>Aborted</source>
-        <translation type="unfinished"></translation>
+        <translation>Cancelado</translation>
     </message>
     <message>
         <location line="-53"/>
         <source>%1 could not be checked</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 não pôde ser verificada</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Up to date</source>
-        <translation type="unfinished"></translation>
+        <translation>Atualizada</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>%1 update(s) available</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 atualização(ões) disponível(is)</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Download updates</source>
-        <translation type="unfinished"></translation>
+        <translation>Baixar atualizações</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Download stopped by user.</source>
-        <translation type="unfinished"></translation>
+        <translation>Download interrompido pelo usuário.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Warnings</source>
-        <translation type="unfinished"></translation>
+        <translation>Avisos</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Abort</source>
-        <translation type="unfinished">Abortar</translation>
+        <translation>Cancelar</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Updated</source>
-        <translation type="unfinished"></translation>
+        <translation>Atualizada</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Update failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Falha na atualização</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Done.</source>
-        <translation type="unfinished"></translation>
+        <translation>Concluído.</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>The downloads did not complete successfully.</source>
-        <translation type="unfinished"></translation>
+        <translation>Os downloads não foram concluídos com êxito.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2343,7 +2387,11 @@ Instances updated: %2
 Instances up to date: %3
 Instances that could not be checked: %4
 Instances skipped: %5</source>
-        <translation type="unfinished"></translation>
+        <translation>%1
+Instâncias atualizadas: %2
+Instâncias já atualizadas: %3
+Instâncias que não puderam ser verificadas: %4
+Instâncias ignoradas: %5</translation>
     </message>
 </context>
 <context>
@@ -2351,184 +2399,185 @@ Instances skipped: %5</source>
     <message>
         <location filename="../launcher/ui/dialogs/skins/CapeBrowserDialog.cpp" line="+118"/>
         <source>Browse capes</source>
-        <translation type="unfinished"></translation>
+        <translation>Explorar capas</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Search by cape name or player name...</source>
-        <translation type="unfinished"></translation>
+        <translation>Pesquisar por nome da capa ou nome do jogador...</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Type a cape name (like Migrator or Pan) or a player name. crafty.gg does not publish a cape catalog, so capes are collected from the profiles of the players it tracks, and a cape search keeps looking through more players until it finds some matches.</source>
-        <translation type="unfinished"></translation>
+        <translation>Digite o nome de uma capa (como Migrator ou Pan) ou o nome de um jogador. O crafty.gg não publica um catálogo de capas, portanto as capas são coletadas dos perfis dos jogadores que ele acompanha, e uma pesquisa por capa continua procurando em mais jogadores até encontrar algumas correspondências.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Search</source>
-        <translation type="unfinished">Pesquisar</translation>
+        <translation>Pesquisar</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Import URL...</source>
-        <translation type="unfinished"></translation>
+        <translation>Importar URL...</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Import a cape from a PNG link. Cape textures are typically 64x32, 512x256 or OptiFine 46x22 style PNG files.</source>
-        <translation type="unfinished"></translation>
+        <translation>Importe uma capa a partir de um link PNG. Texturas de capa são normalmente arquivos PNG no estilo 64x32, 512x256 ou OptiFine 46x22.</translation>
     </message>
     <message>
         <location line="+35"/>
         <location line="+301"/>
         <source>Select a cape</source>
-        <translation type="unfinished"></translation>
+        <translation>Selecione uma capa</translation>
     </message>
     <message>
         <location line="-295"/>
         <source>Preview Elytra</source>
-        <translation type="unfinished">Visualizar Élitro</translation>
+        <translation>Pré-visualizar Élitro</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+346"/>
         <source>Finding capes...</source>
-        <translation type="unfinished"></translation>
+        <translation>Procurando capas...</translation>
     </message>
     <message>
         <location line="-329"/>
         <source>Close</source>
-        <translation type="unfinished">Fechar</translation>
+        <translation>Fechar</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Previous page</source>
-        <translation type="unfinished">Página anterior</translation>
+        <translation>Página anterior</translation>
     </message>
     <message>
         <location line="+2"/>
         <location line="+488"/>
         <source>Page %1</source>
-        <translation type="unfinished">Página %1</translation>
+        <translation>Página %1</translation>
     </message>
     <message>
         <location line="-484"/>
         <source>Next page</source>
-        <translation type="unfinished">Próxima página</translation>
+        <translation>Próxima página</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Use cape</source>
-        <translation type="unfinished"></translation>
+        <translation>Usar capa</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Apply this cape to the selected account</source>
-        <translation type="unfinished"></translation>
+        <translation>Aplicar esta capa à conta selecionada</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Looking for capes</source>
-        <translation type="unfinished"></translation>
+        <translation>Procurando capas</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Cape lookup</source>
-        <translation type="unfinished"></translation>
+        <translation>Busca de capas</translation>
     </message>
     <message>
         <location line="+61"/>
         <location line="+178"/>
         <source>Searching capes for %1...</source>
-        <translation type="unfinished"></translation>
+        <translation>Pesquisando capas para %1...</translation>
     </message>
     <message>
         <location line="-157"/>
         <source>Import cape from URL</source>
-        <translation type="unfinished"></translation>
+        <translation>Importar capa de URL</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>URL of a cape PNG image:</source>
-        <translation type="unfinished"></translation>
+        <translation>URL de uma imagem PNG de capa:</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 is not a valid http(s) URL.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 não é uma URL http(s) válida.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Downloading the cape...</source>
-        <translation type="unfinished"></translation>
+        <translation>Baixando a capa...</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>The URL did not contain a valid cape image.</source>
-        <translation type="unfinished"></translation>
+        <translation>A URL não continha uma imagem de capa válida.</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Cape imported from URL.</source>
-        <translation type="unfinished"></translation>
+        <translation>Capa importada da URL.</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Cape</source>
-        <translation type="unfinished">Capa</translation>
+        <translation>Capa</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1&apos;s cape</source>
-        <translation type="unfinished"></translation>
+        <translation>Capa de %1</translation>
     </message>
     <message>
         <location line="+24"/>
         <location line="+38"/>
         <source>Source: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Fonte: %1</translation>
     </message>
     <message>
         <location line="-37"/>
         <source>Source: %1
 %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Fonte: %1
+%2</translation>
     </message>
     <message>
         <location line="+41"/>
         <source>View %1 on crafty.gg</source>
-        <translation type="unfinished"></translation>
+        <translation>Ver %1 no crafty.gg</translation>
     </message>
     <message>
         <location line="+92"/>
         <source>Looking for capes... (%1 of %2 players)</source>
-        <translation type="unfinished"></translation>
+        <translation>Procurando capas... (%1 de %2 jogadores)</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>No capes found for &quot;%1&quot;. Try another cape name or a player name.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nenhuma capa encontrada para &quot;%1&quot;. Tente outro nome de capa ou nome de jogador.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 capes found for &quot;%2&quot;. Search again to look through more players.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 capas encontradas para &quot;%2&quot;. Pesquise novamente para procurar em mais jogadores.</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>No capes found yet. Try the next page, or search for a player.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nenhuma capa encontrada ainda. Tente a próxima página ou pesquise por um jogador.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>No capes found. Try searching by cape or player name.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nenhuma capa encontrada. Tente pesquisar pelo nome da capa ou do jogador.</translation>
     </message>
     <message>
         <location line="+2"/>
         <location line="+49"/>
         <source>%1 capes found. Search by cape or player name to look for more.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 capas encontradas. Pesquise pelo nome da capa ou do jogador para procurar mais.</translation>
     </message>
 </context>
 <context>
@@ -2628,88 +2677,88 @@ Instances skipped: %5</source>
     <message>
         <location filename="../launcher/ui/dialogs/CommandPalette.cpp" line="+283"/>
         <source>Type a command...</source>
-        <translation type="unfinished"></translation>
+        <translation>Digite um comando...</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Natural language</source>
-        <translation type="unfinished"></translation>
+        <translation>Linguagem natural</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>↑↓ navigate · PgUp/PgDn jump · Enter run · Esc close</source>
-        <translation type="unfinished"></translation>
+        <translation>↑↓ navegar · PgUp/PgDn pular · Enter executar · Esc fechar</translation>
     </message>
     <message>
         <location line="+123"/>
         <source>%1 of %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 de %2</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Type your query...</source>
-        <translation type="unfinished"></translation>
+        <translation>Digite sua consulta...</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Preparing language model...</source>
-        <translation type="unfinished"></translation>
+        <translation>Preparando modelo de linguagem...</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Loading model…</source>
-        <translation type="unfinished"></translation>
+        <translation>Carregando modelo…</translation>
     </message>
     <message>
         <location line="+98"/>
         <source>Model download declined. Natural language search needs a one-time download; type ? again to retry.</source>
-        <translation type="unfinished"></translation>
+        <translation>Download do modelo recusado. A pesquisa em linguagem natural precisa de um download único; digite ? novamente para tentar de novo.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Language model unavailable (%1).</source>
-        <translation type="unfinished"></translation>
+        <translation>Modelo de linguagem indisponível (%1).</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Language model file was corrupted and removed. Type ? again to re-download.</source>
-        <translation type="unfinished"></translation>
+        <translation>O arquivo do modelo de linguagem estava corrompido e foi removido. Digite ? novamente para baixar de novo.</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Checking for model updates…</source>
-        <translation type="unfinished"></translation>
+        <translation>Verificando atualizações do modelo…</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Downloading model (%1 MB remaining)…</source>
-        <translation type="unfinished"></translation>
+        <translation>Baixando modelo (%1 MB restantes)…</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Downloading model…</source>
-        <translation type="unfinished"></translation>
+        <translation>Baixando modelo…</translation>
     </message>
     <message>
         <location line="+13"/>
         <location line="+14"/>
         <source>No matching command found. Try typing without &apos;?&apos; to search by name.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nenhum comando correspondente encontrado. Tente digitar sem &apos;?&apos; para pesquisar por nome.</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>%1 → %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 → %2</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>New instance with %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nova instância com %1</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>%1 → (no matching instance)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 → (nenhuma instância correspondente)</translation>
     </message>
 </context>
 <context>
@@ -2740,23 +2789,24 @@ Instances skipped: %5</source>
     <message>
         <location line="+135"/>
         <source>Metadata download aborted</source>
-        <translation type="unfinished"></translation>
+        <translation>Download de metadados cancelado</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Some component metadata downloads failed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Alguns downloads de metadados de componentes falharam.</translation>
     </message>
     <message>
         <location line="+567"/>
         <source>Reason: %1</source>
-        <translation type="unfinished">Razão: %1</translation>
+        <translation>Motivo: %1</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Component metadata update failed during download:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>A atualização de metadados de componentes falhou durante o download:
+%1</translation>
     </message>
     <message>
         <source>Component metadata update task failed while downloading from remote server:
@@ -2776,7 +2826,7 @@ Instances skipped: %5</source>
     <message>
         <location line="+235"/>
         <source>Dependency check found conflicting requirements.</source>
-        <translation type="unfinished"></translation>
+        <translation>A verificação de dependências encontrou requisitos conflitantes.</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -2806,7 +2856,7 @@ Instances skipped: %5</source>
     <message>
         <location line="+19"/>
         <source>%1 (x%2)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 (x%2)</translation>
     </message>
     <message>
         <location line="+110"/>
@@ -3066,17 +3116,17 @@ Instances skipped: %5</source>
     <message>
         <location line="+196"/>
         <source>Find player capes</source>
-        <translation type="unfinished"></translation>
+        <translation>Encontrar capas de jogadores</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Download player capes</source>
-        <translation type="unfinished"></translation>
+        <translation>Baixar capas de jogadores</translation>
     </message>
     <message>
         <location line="+39"/>
         <source>Download cape</source>
-        <translation type="unfinished"></translation>
+        <translation>Baixar capa</translation>
     </message>
 </context>
 <context>
@@ -3553,37 +3603,37 @@ Tem certeza que quer fazer isso?</translation>
     <message>
         <location filename="../launcher/ui/pages/global/DeveloperPage.cpp" line="+90"/>
         <source>Developer tools are intended for testing and troubleshooting. Actions below change launcher preferences; they do not delete instances or accounts.</source>
-        <translation type="unfinished"></translation>
+        <translation>As ferramentas de desenvolvedor destinam-se a testes e solução de problemas. As ações abaixo alteram as preferências do inicializador; elas não excluem instâncias nem contas.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Show GitHub star reminder now</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar lembrete de estrela no GitHub agora</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Display the reminder immediately, ignoring its normal schedule and dismissed state.</source>
-        <translation type="unfinished"></translation>
+        <translation>Exibe o lembrete imediatamente, ignorando o agendamento normal e o estado dispensado.</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Show bug report update notification now</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar notificação de atualização de relatório de bug agora</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Display a sample &quot;your report has news&quot; notification in the window you are in, to test notifications without waiting for the team.</source>
-        <translation type="unfinished"></translation>
+        <translation>Exibe uma notificação de exemplo &quot;seu relatório tem novidades&quot; na janela em que você está, para testar notificações sem esperar pela equipe.</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Reset first-run prompts</source>
-        <translation type="unfinished"></translation>
+        <translation>Redefinir avisos da primeira execução</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Make the language and Java setup prompts eligible to appear again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Torna os avisos de idioma e configuração do Java elegíveis para aparecer novamente.</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -3597,212 +3647,213 @@ Tem certeza que quer fazer isso?</translation>
         <location line="+12"/>
         <location line="+65"/>
         <source>Developer tools</source>
-        <translation type="unfinished"></translation>
+        <translation>Ferramentas de desenvolvedor</translation>
     </message>
     <message>
         <location line="-163"/>
         <source>First-run preferences will be reset when Settings closes. The language and Java setup prompts may appear after restarting PollyMC-Continued.</source>
-        <translation type="unfinished"></translation>
+        <translation>As preferências da primeira execução serão redefinidas quando as Configurações forem fechadas. Os avisos de idioma e configuração do Java poderão aparecer após reiniciar o PollyMC-Continued.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Reset GitHub star reminder</source>
-        <translation type="unfinished"></translation>
+        <translation>Redefinir lembrete de estrela no GitHub</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Allow the GitHub star reminder to be shown again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Permite que o lembrete de estrela no GitHub seja mostrado novamente.</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Preview splash screen</source>
-        <translation type="unfinished"></translation>
+        <translation>Pré-visualizar tela inicial</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Show a temporary preview; this does not change startup behavior.</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostra uma pré-visualização temporária; isso não altera o comportamento de inicialização.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Open logs folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrir pasta de logs</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Could not open the logs folder:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível abrir a pasta de logs:
+%1</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Copy diagnostic summary</source>
-        <translation type="unfinished"></translation>
+        <translation>Copiar resumo de diagnóstico</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Copies version, platform, and log-file metadata only; log contents and account details are not included.</source>
-        <translation type="unfinished"></translation>
+        <translation>Copia apenas a versão, a plataforma e os metadados dos arquivos de log; o conteúdo dos logs e os detalhes da conta não são incluídos.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Diagnostic summary copied to the clipboard. Review it before sharing because it includes the local logs-folder path.</source>
-        <translation type="unfinished"></translation>
+        <translation>Resumo de diagnóstico copiado para a área de transferência. Revise-o antes de compartilhar, pois ele inclui o caminho local da pasta de logs.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Enable verbose Qt logging until restart</source>
-        <translation type="unfinished"></translation>
+        <translation>Ativar registro detalhado do Qt até reiniciar</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Enables debug and informational Qt messages for this session. This may produce more output and can expose diagnostic details in logs.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ativa mensagens de depuração e informativas do Qt para esta sessão. Isso pode produzir mais saída e expor detalhes de diagnóstico nos logs.</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Run real update check now</source>
-        <translation type="unfinished"></translation>
+        <translation>Executar verificação real de atualização agora</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Runs PollyMC&apos;s normal update check. This contacts the configured update service.</source>
-        <translation type="unfinished"></translation>
+        <translation>Executa a verificação normal de atualização do PollyMC. Isso entra em contato com o serviço de atualização configurado.</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+29"/>
         <location line="+12"/>
         <source>The main window is not available.</source>
-        <translation type="unfinished"></translation>
+        <translation>A janela principal não está disponível.</translation>
     </message>
     <message>
         <location line="-37"/>
         <location line="+11"/>
         <source>The updater is not enabled in this build.</source>
-        <translation type="unfinished"></translation>
+        <translation>O atualizador não está ativado nesta compilação.</translation>
     </message>
     <message>
         <location line="-5"/>
         <source>Show auto update UI</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar interface de atualização automática</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Fetches the most recent release and shows it in the normal update dialog, even if you are already up to date. Installing is disabled in this preview.</source>
-        <translation type="unfinished"></translation>
+        <translation>Busca o lançamento mais recente e o exibe na caixa de diálogo normal de atualização, mesmo que você já esteja na versão mais recente. A instalação fica desativada nesta pré-visualização.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>This platform&apos;s updater does not support the update UI preview.</source>
-        <translation type="unfinished"></translation>
+        <translation>O atualizador desta plataforma não oferece suporte à pré-visualização da interface de atualização.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show What&apos;s New toolbar</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar barra de ferramentas Novidades</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Reveals the bottom What&apos;s New toolbar. Use this if it went missing, for example after running an older launcher that hid it again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Revela a barra de ferramentas inferior Novidades. Use isto se ela tiver desaparecido, por exemplo após executar um inicializador mais antigo que a ocultou novamente.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Open What&apos;s New browser</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrir navegador de Novidades</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Opens the What&apos;s New version browser without using the toolbar or the Help menu.</source>
-        <translation type="unfinished"></translation>
+        <translation>Abre o navegador de versões Novidades sem usar a barra de ferramentas ou o menu Ajuda.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Simulate update-check failure</source>
-        <translation type="unfinished"></translation>
+        <translation>Simular falha na verificação de atualização</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Shows a test-only failure message. It does not contact the updater or change update settings.</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostra uma mensagem de falha apenas para teste. Não entra em contato com o atualizador nem altera as configurações de atualização.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Simulated update failure</source>
-        <translation type="unfinished"></translation>
+        <translation>Falha de atualização simulada</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This is a simulated network failure for UI testing. No update request was sent and no launcher files were changed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Esta é uma falha de rede simulada para teste de interface. Nenhuma solicitação de atualização foi enviada e nenhum arquivo do inicializador foi alterado.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Simulate slow network (5 seconds)</source>
-        <translation type="unfinished"></translation>
+        <translation>Simular rede lenta (5 segundos)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Simulates a delayed response locally; it does not throttle or modify real network traffic.</source>
-        <translation type="unfinished"></translation>
+        <translation>Simula uma resposta atrasada localmente; não limita nem modifica o tráfego de rede real.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Simulating a slow update response…</source>
-        <translation type="unfinished"></translation>
+        <translation>Simulando uma resposta de atualização lenta…</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Cancel</source>
-        <translation type="unfinished">Cancelar</translation>
+        <translation>Cancelar</translation>
     </message>
     <message>
         <location line="+2"/>
         <location line="+17"/>
         <source>Slow-network test</source>
-        <translation type="unfinished"></translation>
+        <translation>Teste de rede lenta</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>The simulated response completed after five seconds. No network request was made.</source>
-        <translation type="unfinished"></translation>
+        <translation>A resposta simulada foi concluída após cinco segundos. Nenhuma solicitação de rede foi feita.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Crash-test launcher (unsafe)</source>
-        <translation type="unfinished"></translation>
+        <translation>Teste de travamento do inicializador (inseguro)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Intentionally terminates the process. Unsaved launcher state may be lost.</source>
-        <translation type="unfinished"></translation>
+        <translation>Encerra o processo intencionalmente. O estado não salvo do inicializador pode ser perdido.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Confirm crash test</source>
-        <translation type="unfinished"></translation>
+        <translation>Confirmar teste de travamento</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This will immediately terminate PollyMC-Continued without a normal shutdown. Unsaved settings or UI state may be lost. Only continue when testing crash handling.</source>
-        <translation type="unfinished"></translation>
+        <translation>Isso encerrará imediatamente o PollyMC-Continued sem um desligamento normal. Configurações ou estado de interface não salvos podem ser perdidos. Continue apenas ao testar o tratamento de travamentos.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Disable Developer Mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Desativar Modo de Desenvolvedor</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Developer Mode is disabled. The Developer page will disappear when Settings is reopened. The POLLYMC_DEV environment override, if set, must also be removed.</source>
-        <translation type="unfinished"></translation>
+        <translation>O Modo de Desenvolvedor está desativado. A página Desenvolvedor desaparecerá quando as Configurações forem reabertas. A variável de ambiente POLLYMC_DEV, se definida, também deve ser removida.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/global/DeveloperPage.h" line="+11"/>
         <source>Developer</source>
-        <translation type="unfinished"></translation>
+        <translation>Desenvolvedor</translation>
     </message>
 </context>
 <context>
@@ -3943,38 +3994,41 @@ Esta instância não pode ser iniciada porque algumas bibliotecas estão faltand
         <source>Software rendering is turned on, but the software renderer is not installed and cannot be downloaded by this version.
 Copy the 64-bit Mesa files opengl32.dll, libgallium_wgl.dll and libglapi.dll into this folder, or turn software rendering off:
   %1</source>
-        <translation type="unfinished"></translation>
+        <translation>A renderização por software está ativada, mas o renderizador por software não está instalado e não pode ser baixado por esta versão.
+Copie os arquivos Mesa de 64 bits opengl32.dll, libgallium_wgl.dll e libglapi.dll para esta pasta ou desative a renderização por software:
+  %1</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>The software renderer is not installed</source>
-        <translation type="unfinished"></translation>
+        <translation>O renderizador por software não está instalado</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Downloading the software renderer (needed once)...</source>
-        <translation type="unfinished"></translation>
+        <translation>Baixando o renderizador por software (necessário apenas uma vez)...</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Software renderer</source>
-        <translation type="unfinished"></translation>
+        <translation>Renderizador por software</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Could not download the software renderer: %1
 Turn software rendering off or try again with a working Internet connection.</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível baixar o renderizador por software: %1
+Desative a renderização por software ou tente novamente com uma conexão de Internet funcional.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Could not install the software renderer: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível instalar o renderizador por software: %1</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Software renderer installed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Renderizador por software instalado.</translation>
     </message>
 </context>
 <context>
@@ -4723,12 +4777,12 @@ Tem certeza?</translation>
     <message>
         <location line="+8"/>
         <source>Could not find pack version %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível encontrar a versão %1 do pacote</translation>
     </message>
     <message>
         <location line="+64"/>
         <source>Invalid manifest: no download information available for file &apos;%1&apos;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Manifesto inválido: nenhuma informação de download disponível para o arquivo &apos;%1&apos;.</translation>
     </message>
     <message>
         <location line="+86"/>
@@ -4824,7 +4878,7 @@ Tem certeza?</translation>
     <message>
         <location line="+73"/>
         <source>CurseForge API returned invalid data.</source>
-        <translation type="unfinished"></translation>
+        <translation>A API do CurseForge retornou dados inválidos.</translation>
     </message>
 </context>
 <context>
@@ -4885,42 +4939,47 @@ Tem certeza?</translation>
     <message>
         <location line="-412"/>
         <source>Could not check the old files</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível verificar os arquivos antigos</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The launcher could not get the file names of the previous pack version from CurseForge, so the old mod files cannot be removed. Updating now would likely leave duplicate mods in the instance, which stops the game from starting.
 
 Do you want to continue anyway?</source>
-        <translation type="unfinished"></translation>
+        <translation>O inicializador não conseguiu obter os nomes dos arquivos da versão anterior do pacote no CurseForge, portanto os arquivos antigos de mods não podem ser removidos. Atualizar agora provavelmente deixaria mods duplicados na instância, o que impede o jogo de iniciar.
+
+Deseja continuar mesmo assim?</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>%1 file(s) of the previous pack version could not be identified on CurseForge anymore, so they could not be removed. If the game reports duplicate mods, delete the older copies by hand.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 arquivo(s) da versão anterior do pacote não puderam mais ser identificados no CurseForge, portanto não puderam ser removidos. Se o jogo relatar mods duplicados, exclua as cópias mais antigas manualmente.</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>These files were part of the pack before, but you replaced them with another version of the same mod, so they are not downloaded again:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Estes arquivos faziam parte do pacote antes, mas você os substituiu por outra versão do mesmo mod, portanto não serão baixados novamente:
+%1</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>These files were extra copies of mods the pack already provides, so they are removed:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Estes arquivos eram cópias extras de mods que o pacote já fornece, portanto foram removidos:
+%1</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>These files were part of the pack before, but are no longer on disk (perhaps they were updated or removed individually), so they will be downloaded again:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Estes arquivos faziam parte do pacote antes, mas não estão mais no disco (talvez tenham sido atualizados ou removidos individualmente), portanto serão baixados novamente:
+%1</translation>
     </message>
     <message>
         <location line="+126"/>
         <source>The overrides has a path that leads to an arbitrary location (%1). This is a security risk and isn&apos;t allowed.</source>
-        <translation type="unfinished"></translation>
+        <translation>A pasta overrides possui um caminho que leva a um local arbitrário (%1). Isso é um risco de segurança e não é permitido.</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -4935,7 +4994,7 @@ Do you want to continue anyway?</source>
     <message>
         <location line="+295"/>
         <source>Pack resource &apos;%1&apos; (for the &apos;%2&apos; folder) is not on disk: it was not downloaded, so it is left out of the instance.</source>
-        <translation type="unfinished"></translation>
+        <translation>O recurso do pacote &apos;%1&apos; (para a pasta &apos;%2&apos;) não está no disco: ele não foi baixado, portanto foi deixado de fora da instância.</translation>
     </message>
     <message>
         <location line="-402"/>
@@ -5312,32 +5371,32 @@ Do you want to continue anyway?</source>
     <message>
         <location filename="../launcher/ui/dialogs/GpuDriverGuideDialog.cpp" line="+51"/>
         <source>Graphics Driver Guide</source>
-        <translation type="unfinished"></translation>
+        <translation>Guia de Drivers de Vídeo</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Your graphics card could not be detected automatically.</source>
-        <translation type="unfinished"></translation>
+        <translation>Sua placa de vídeo não pôde ser detectada automaticamente.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>&lt;b&gt;Detected graphics:&lt;/b&gt; %1</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Placa de vídeo detectada:&lt;/b&gt; %1</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Windows is using its basic built-in display driver, so no real graphics driver is installed.</source>
-        <translation type="unfinished"></translation>
+        <translation>O Windows está usando seu driver de vídeo básico integrado, portanto nenhum driver de vídeo real está instalado.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>%1 drivers</source>
-        <translation type="unfinished"></translation>
+        <translation>Drivers %1</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>&lt;h3&gt;How to update your graphics driver&lt;/h3&gt;&lt;ol&gt;&lt;li&gt;&lt;b&gt;Find your graphics card.&lt;/b&gt; Press &lt;i&gt;Win + R&lt;/i&gt;, type &lt;i&gt;dxdiag&lt;/i&gt; and press Enter, then open the &lt;i&gt;Display&lt;/i&gt; tab. Or open &lt;i&gt;Device Manager&lt;/i&gt; and expand &lt;i&gt;Display adapters&lt;/i&gt;.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Laptop or ready-made PC?&lt;/b&gt; Check the maker&apos;s support page for your exact model first (Dell, HP, Lenovo, ASUS, Acer...). Their drivers are tested for your machine. Otherwise use the buttons above:&lt;ul&gt;&lt;li&gt;&lt;b&gt;Intel:&lt;/b&gt; run the &lt;i&gt;Intel Driver &amp;amp; Support Assistant&lt;/i&gt;, it finds the right driver for you.&lt;/li&gt;&lt;li&gt;&lt;b&gt;AMD:&lt;/b&gt; pick your product on the AMD page, or run the AMD auto-detect tool.&lt;/li&gt;&lt;li&gt;&lt;b&gt;NVIDIA:&lt;/b&gt; pick your product on the NVIDIA page, or use the NVIDIA app.&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;&lt;b&gt;Install it and restart your PC.&lt;/b&gt; Choose a clean or standard install, both are fine.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Check it worked.&lt;/b&gt; In &lt;i&gt;dxdiag&lt;/i&gt; the Display tab should show your real card with a driver version, not &quot;Microsoft Basic Display Adapter&quot;.&lt;/li&gt;&lt;/ol&gt;&lt;h3&gt;Still not working?&lt;/h3&gt;&lt;p&gt;Very old graphics (for example Intel HD Graphics 2000/3000 and older, or cards from before about 2012) cannot run recent Minecraft versions even with the latest driver. In that case:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Play an older Minecraft version (1.16.5 or older work on much older hardware), or&lt;/li&gt;&lt;li&gt;turn on &lt;i&gt;Use software rendering&lt;/i&gt; in the instance&apos;s settings under Performance. It works on almost any PC but is slow, or&lt;/li&gt;&lt;li&gt;upgrade the graphics card.&lt;/li&gt;&lt;/ul&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;h3&gt;Como atualizar seu driver de vídeo&lt;/h3&gt;&lt;ol&gt;&lt;li&gt;&lt;b&gt;Encontre sua placa de vídeo.&lt;/b&gt; Pressione &lt;i&gt;Win + R&lt;/i&gt;, digite &lt;i&gt;dxdiag&lt;/i&gt; e pressione Enter, depois abra a aba &lt;i&gt;Exibir&lt;/i&gt;. Ou abra o &lt;i&gt;Gerenciador de Dispositivos&lt;/i&gt; e expanda &lt;i&gt;Adaptadores de vídeo&lt;/i&gt;.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Notebook ou PC pré-montado?&lt;/b&gt; Verifique primeiro a página de suporte do fabricante para o seu modelo exato (Dell, HP, Lenovo, ASUS, Acer...). Os drivers deles são testados para a sua máquina. Caso contrário, use os botões acima:&lt;ul&gt;&lt;li&gt;&lt;b&gt;Intel:&lt;/b&gt; execute o &lt;i&gt;Intel Driver &amp;amp; Support Assistant&lt;/i&gt;, ele encontra o driver certo para você.&lt;/li&gt;&lt;li&gt;&lt;b&gt;AMD:&lt;/b&gt; escolha seu produto na página da AMD ou execute a ferramenta de detecção automática da AMD.&lt;/li&gt;&lt;li&gt;&lt;b&gt;NVIDIA:&lt;/b&gt; escolha seu produto na página da NVIDIA ou use o aplicativo NVIDIA.&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;&lt;b&gt;Instale e reinicie o PC.&lt;/b&gt; Escolha uma instalação limpa ou padrão, ambas funcionam bem.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Verifique se funcionou.&lt;/b&gt; No &lt;i&gt;dxdiag&lt;/i&gt;, a aba Exibir deve mostrar sua placa real com uma versão de driver, e não &quot;Adaptador de Vídeo Básico da Microsoft&quot;.&lt;/li&gt;&lt;/ol&gt;&lt;h3&gt;Ainda não está funcionando?&lt;/h3&gt;&lt;p&gt;Placas de vídeo muito antigas (por exemplo, Intel HD Graphics 2000/3000 e anteriores, ou placas de antes de cerca de 2012) não conseguem executar versões recentes do Minecraft mesmo com o driver mais recente. Nesse caso:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Jogue uma versão mais antiga do Minecraft (1.16.5 ou anterior funcionam em hardwares muito mais antigos), ou&lt;/li&gt;&lt;li&gt;ative &lt;i&gt;Usar renderização por software&lt;/i&gt; nas configurações da instância em Desempenho. Funciona em quase qualquer PC, mas é lento, ou&lt;/li&gt;&lt;li&gt;atualize a placa de vídeo.&lt;/li&gt;&lt;/ul&gt;</translation>
     </message>
 </context>
 <context>
@@ -5345,12 +5404,12 @@ Do you want to continue anyway?</source>
     <message>
         <location filename="../launcher/ui/pages/instance/PerformancePage.cpp" line="+342"/>
         <source>min %1 %2</source>
-        <translation type="unfinished"></translation>
+        <translation>mín %1 %2</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>max %1 %2</source>
-        <translation type="unfinished"></translation>
+        <translation>máx %1 %2</translation>
     </message>
 </context>
 <context>
@@ -5676,17 +5735,18 @@ Do you want to continue anyway?</source>
         <location filename="../launcher/InstanceCreationTask.cpp" line="+51"/>
         <source>Could not create instance:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível criar a instância:
+%1</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Could not create instance.</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível criar a instância.</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Could not remove old conflicting files.</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível remover arquivos conflitantes antigos.</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -5728,46 +5788,50 @@ Do you want to continue anyway?</source>
     <message>
         <location filename="../launcher/ui/dialogs/InstanceHealthCheckDialog.cpp" line="+97"/>
         <source>No Java selected</source>
-        <translation type="unfinished"></translation>
+        <translation>Nenhum Java selecionado</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This instance has no Java installation selected, so it cannot start.
 Pick one in the instance&apos;s Java settings, or let the launcher download a matching Java automatically.</source>
-        <translation type="unfinished"></translation>
+        <translation>Esta instância não tem nenhuma instalação do Java selecionada, portanto não pode iniciar.
+Escolha uma nas configurações de Java da instância ou deixe o inicializador baixar um Java compatível automaticamente.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Java not found</source>
-        <translation type="unfinished"></translation>
+        <translation>Java não encontrado</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The Java installation for this instance does not exist or cannot be run:
 %1
 It may have been moved, uninstalled, or blocked by antivirus software.</source>
-        <translation type="unfinished"></translation>
+        <translation>A instalação do Java para esta instância não existe ou não pode ser executada:
+%1
+Ela pode ter sido movida, desinstalada ou bloqueada pelo software antivírus.</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>This instance needs Java %1, but the selected Java is version %2.
 Switch Java in the instance&apos;s Java settings, or turn off the compatibility check if you know what you&apos;re doing.</source>
-        <translation type="unfinished"></translation>
+        <translation>Esta instância precisa do Java %1, mas o Java selecionado é a versão %2.
+Troque o Java nas configurações de Java da instância ou desative a verificação de compatibilidade se souber o que está fazendo.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Java version mismatch</source>
-        <translation type="unfinished"></translation>
+        <translation>Incompatibilidade de versão do Java</translation>
     </message>
     <message>
         <location line="+256"/>
         <source>Checking &lt;b&gt;%1&lt;/b&gt;…</source>
-        <translation type="unfinished"></translation>
+        <translation>Verificando &lt;b&gt;%1&lt;/b&gt;…</translation>
     </message>
     <message>
         <location line="+39"/>
         <source>Broken mod files (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Arquivos de mod corrompidos (%1)</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -5775,85 +5839,94 @@ Switch Java in the instance&apos;s Java settings, or turn off the compatibility 
 %1
 
 Delete or re-download them (a fresh download of the same version is usually enough).</source>
-        <translation type="unfinished"></translation>
+        <translation>Estes arquivos na pasta mods estão vazios ou danificados e geralmente fazem o jogo travar ao iniciar:
+%1
+
+Exclua-os ou baixe-os novamente (um novo download da mesma versão geralmente basta).</translation>
     </message>
     <message>
         <location line="-283"/>
         <source>Version information not loaded yet</source>
-        <translation type="unfinished"></translation>
+        <translation>Informações da versão ainda não carregadas</translation>
     </message>
     <message>
         <location line="-67"/>
         <source>Error</source>
-        <translation type="unfinished">Erro</translation>
+        <translation>Erro</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Warning</source>
-        <translation type="unfinished">Aviso</translation>
+        <translation>Aviso</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Info</source>
-        <translation type="unfinished">Informação</translation>
+        <translation>Informação</translation>
     </message>
     <message numerus="yes">
         <location line="+9"/>
         <source>
 … and %n more</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>
+… e mais %n</numerusform>
+            <numerusform>
+… e mais %n</numerusform>
         </translation>
     </message>
     <message>
         <location line="+55"/>
         <source>The launcher could not read this instance&apos;s version list, so the loader check was skipped.
 Open the instance, go to the Version page and let it load once (or press Reload) before launching.</source>
-        <translation type="unfinished"></translation>
+        <translation>O inicializador não conseguiu ler a lista de versões desta instância, portanto a verificação do carregador foi ignorada.
+Abra a instância, vá para a página Versão e deixe-a carregar uma vez (ou pressione Recarregar) antes de iniciar.</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>%1 (loader component)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 (componente do carregador)</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Only %1 MiB are free on the drive this instance is stored on.
 Free up some space, or the game can fail while saving worlds or downloading files.</source>
-        <translation type="unfinished"></translation>
+        <translation>Apenas %1 MiB estão livres na unidade em que esta instância está armazenada.
+Libere algum espaço, ou o jogo pode falhar ao salvar mundos ou baixar arquivos.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Low disk space</source>
-        <translation type="unfinished"></translation>
+        <translation>Pouco espaço em disco</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Too much memory allocated</source>
-        <translation type="unfinished"></translation>
+        <translation>Muita memória alocada</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This instance is set to use up to %1 MiB, but the computer only has %2 MiB.
 Lower the maximum memory in the instance&apos;s settings.</source>
-        <translation type="unfinished"></translation>
+        <translation>Esta instância está configurada para usar até %1 MiB, mas o computador possui apenas %2 MiB.
+Diminua a memória máxima nas configurações da instância.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>A lot of memory allocated</source>
-        <translation type="unfinished"></translation>
+        <translation>Bastante memória alocada</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This instance may use up to %1 MiB of the computer&apos;s %2 MiB.
 That leaves little for the system and can make the game stutter; around half of the total is usually plenty.</source>
-        <translation type="unfinished"></translation>
+        <translation>Esta instância pode usar até %1 MiB dos %2 MiB do computador.
+Isso deixa pouco para o sistema e pode fazer o jogo engasgar; cerca de metade do total geralmente é suficiente.</translation>
     </message>
     <message>
         <location line="+86"/>
         <source>Pack files missing (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Arquivos do pacote ausentes (%1)</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -5861,12 +5934,15 @@ That leaves little for the system and can make the game stutter; around half of 
 %2
 
 Running Update Pack downloads them again. If you removed any of them on purpose, disable them instead of deleting, so the launcher can tell the difference.</source>
-        <translation type="unfinished"></translation>
+        <translation>Estes arquivos pertencem a %1, mas não estão mais na instância:
+%2
+
+Executar Atualizar Pacote os baixa novamente. Se você removeu algum deles de propósito, desative-os em vez de excluir, para que o inicializador consiga diferenciar.</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Mods that are not part of %1 (%2)</source>
-        <translation type="unfinished"></translation>
+        <translation>Mods que não fazem parte de %1 (%2)</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -5874,37 +5950,40 @@ Running Update Pack downloads them again. If you removed any of them on purpose,
 %1
 
 If the game complains about duplicate or incompatible mods, remove or disable the ones you did not add yourself.</source>
-        <translation type="unfinished"></translation>
+        <translation>Estes jars na pasta mods não estão na lista de arquivos do pacote. Eles foram adicionados fora do pacote ou deixados para trás quando o pacote atualizou um mod para um nome de arquivo diferente:
+%1
+
+Se o jogo reclamar de mods duplicados ou incompatíveis, remova ou desative os que você mesmo não adicionou.</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Check instance</source>
-        <translation type="unfinished"></translation>
+        <translation>Verificar instância</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Check Again</source>
-        <translation type="unfinished"></translation>
+        <translation>Verificar novamente</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Open Mods Folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrir pasta de mods</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Copy Report</source>
-        <translation type="unfinished"></translation>
+        <translation>Copiar relatório</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Close</source>
-        <translation type="unfinished">Fechar</translation>
+        <translation>Fechar</translation>
     </message>
     <message>
         <location line="+129"/>
         <source>Mods that may not fit this game version (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Mods que podem não servir para esta versão do jogo (%1)</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -5912,51 +5991,54 @@ If the game complains about duplicate or incompatible mods, remove or disable th
 %1
 
 They may still work, but if the game crashes, update or remove them first.</source>
-        <translation type="unfinished"></translation>
+        <translation>Estes mods não estão marcados como compatíveis com a versão do Minecraft desta instância:
+%1
+
+Eles ainda podem funcionar, mas se o jogo travar, atualize-os ou remova-os primeiro.</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>&lt;b&gt;%1&lt;/b&gt; looks good - Java was found, the mods have no broken files or conflicts, and the loader version checks out. Nothing stood in the way of launching.</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;%1&lt;/b&gt; parece estar tudo certo - o Java foi encontrado, os mods não têm arquivos corrompidos nem conflitos e a versão do carregador confere. Nada impediu a inicialização.</translation>
     </message>
     <message numerus="yes">
         <location line="+8"/>
         <source>&lt;b&gt;%1&lt;/b&gt; has %n problem(s) that can stop the game from starting</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>&lt;b&gt;%1&lt;/b&gt; tem %n problema(s) que pode(m) impedir o jogo de iniciar</numerusform>
+            <numerusform>&lt;b&gt;%1&lt;/b&gt; tem %n problema(s) que pode(m) impedir o jogo de iniciar</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location line="+1"/>
         <source>, and %n warning(s) worth a look</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>, e %n aviso(s) que vale(m) a pena conferir</numerusform>
+            <numerusform>, e %n aviso(s) que vale(m) a pena conferir</numerusform>
         </translation>
     </message>
     <message>
         <location line="+1"/>
         <source>. The details are below each entry.</source>
-        <translation type="unfinished"></translation>
+        <translation>. Os detalhes estão abaixo de cada entrada.</translation>
     </message>
     <message numerus="yes">
         <location line="+2"/>
         <source>&lt;b&gt;%1&lt;/b&gt; should start, but has %n warning(s) worth a look. The details are below each entry.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>&lt;b&gt;%1&lt;/b&gt; deve iniciar, mas tem %n aviso(s) que vale(m) a pena conferir. Os detalhes estão abaixo de cada entrada.</numerusform>
+            <numerusform>&lt;b&gt;%1&lt;/b&gt; deve iniciar, mas tem %n aviso(s) que vale(m) a pena conferir. Os detalhes estão abaixo de cada entrada.</numerusform>
         </translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Instance check for &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Verificação de instância para &quot;%1&quot;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>No problems found.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nenhum problema encontrado.</translation>
     </message>
 </context>
 <context>
@@ -5990,13 +6072,13 @@ They may still work, but if the game crashes, update or remove them first.</sour
     <message>
         <location line="+44"/>
         <source>Could not open the supplied modpack zip file.</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível abrir o arquivo zip do modpack fornecido.</translation>
     </message>
     <message>
         <location line="+4"/>
         <location line="+78"/>
         <source>The modpack archive does not contain a recognized modpack type.</source>
-        <translation type="unfinished"></translation>
+        <translation>O arquivo compactado do modpack não contém um tipo de modpack reconhecido.</translation>
     </message>
     <message>
         <source>Archive does not contain a recognized modpack type.</source>
@@ -6130,22 +6212,22 @@ They may still work, but if the game crashes, update or remove them first.</sour
     <message>
         <location filename="../launcher/InstanceTemplateTask.cpp" line="+271"/>
         <source>The template folder %1 does not exist.</source>
-        <translation type="unfinished"></translation>
+        <translation>A pasta do modelo %1 não existe.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Creating instance %1 from template</source>
-        <translation type="unfinished"></translation>
+        <translation>Criando instância %1 a partir do modelo</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Template folder copy failed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Falha ao copiar a pasta do modelo.</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Template folder copy has been aborted.</source>
-        <translation type="unfinished"></translation>
+        <translation>A cópia da pasta do modelo foi cancelada.</translation>
     </message>
 </context>
 <context>
@@ -6416,7 +6498,7 @@ Tem certeza?</translation>
     <message>
         <location line="+51"/>
         <source>Warn when there is not enough free memory</source>
-        <translation type="unfinished"></translation>
+        <translation>Avisar quando não houver memória livre suficiente</translation>
     </message>
     <message>
         <location filename="../launcher/ui/widgets/JavaSettingsWidget.cpp" line="-49"/>
@@ -6694,12 +6776,12 @@ Você pode mudar a versão do Java nas configurações posteriormente.
     <message>
         <location line="+16"/>
         <source>Language picked automatically from your region (%1). Not right? Choose another one above.</source>
-        <translation type="unfinished"></translation>
+        <translation>Idioma escolhido automaticamente pela sua região (%1). Não está certo? Escolha outro acima.</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Downloading the list of languages… You can continue in English now and switch languages at any time - the list fills in by itself.</source>
-        <translation type="unfinished"></translation>
+        <translation>Baixando a lista de idiomas… Você pode continuar em inglês agora e trocar de idioma a qualquer momento - a lista é preenchida sozinha.</translation>
     </message>
     <message>
         <location line="-22"/>
@@ -6810,7 +6892,7 @@ Você pode mudar a versão do Java nas configurações posteriormente.
     <message>
         <location line="+45"/>
         <source>Graphics hardware warning</source>
-        <translation type="unfinished"></translation>
+        <translation>Aviso de hardware gráfico</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -6819,32 +6901,36 @@ Você pode mudar a versão do Java nas configurações posteriormente.
 Detected: %1
 
 Recent Minecraft versions need a working OpenGL driver. Without one, the game usually crashes right after it starts.</source>
-        <translation type="unfinished"></translation>
+        <translation>Sua placa de vídeo ou driver pode ser antigo demais para o Minecraft.
+
+Detectado: %1
+
+Versões recentes do Minecraft precisam de um driver OpenGL funcional. Sem um, o jogo geralmente trava logo após iniciar.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>You can update your graphics driver, or turn on software rendering, which works on almost any PC but is slow. If the game already runs fine for you, choose Launch Anyway.</source>
-        <translation type="unfinished"></translation>
+        <translation>Você pode atualizar seu driver de vídeo ou ativar a renderização por software, que funciona em quase qualquer PC, mas é lenta. Se o jogo já funciona bem para você, escolha Iniciar mesmo assim.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Use Software Rendering</source>
-        <translation type="unfinished"></translation>
+        <translation>Usar renderização por software</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Driver Guide...</source>
-        <translation type="unfinished"></translation>
+        <translation>Guia de drivers...</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Launch Anyway</source>
-        <translation type="unfinished"></translation>
+        <translation>Iniciar mesmo assim</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Don&apos;t show this again</source>
-        <translation type="unfinished"></translation>
+        <translation>Não mostrar novamente</translation>
     </message>
     <message>
         <location line="+91"/>
@@ -7133,7 +7219,7 @@ Você talvez tenha de consertar os seus mods, pois o jogo ainda está registrand
     <message>
         <location line="-43"/>
         <source>By &amp;time played</source>
-        <translation type="unfinished"></translation>
+        <translation>Por &amp;tempo jogado</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -7143,42 +7229,42 @@ Você talvez tenha de consertar os seus mods, pois o jogo ainda está registrand
     <message>
         <location line="+81"/>
         <source>Update behavior</source>
-        <translation type="unfinished"></translation>
+        <translation>Comportamento de atualização</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Always: install updates automatically. Ask: prompt before installing. Never: do not check.</source>
-        <translation type="unfinished"></translation>
+        <translation>Sempre: instala atualizações automaticamente. Perguntar: solicita confirmação antes de instalar. Nunca: não verifica.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Install automatically (recommended)</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalar automaticamente (recomendado)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Always</source>
-        <translation type="unfinished"></translation>
+        <translation>Sempre</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Ask before installing</source>
-        <translation type="unfinished"></translation>
+        <translation>Perguntar antes de instalar</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Ask</source>
-        <translation type="unfinished"></translation>
+        <translation>Perguntar</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Never check for updates</source>
-        <translation type="unfinished"></translation>
+        <translation>Nunca verificar atualizações</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Never</source>
-        <translation type="unfinished"></translation>
+        <translation>Nunca</translation>
     </message>
     <message>
         <location line="+78"/>
@@ -7198,12 +7284,12 @@ Você talvez tenha de consertar os seus mods, pois o jogo ainda está registrand
     <message>
         <location line="+7"/>
         <source>When enabled, the launcher shares the name of your running instance with Discord Rich Presence. Turning this off hides launcher activity from your Discord status.</source>
-        <translation type="unfinished"></translation>
+        <translation>Quando ativado, o inicializador compartilha o nome da sua instância em execução com o Discord Rich Presence. Desativar isso oculta a atividade do inicializador do seu status do Discord.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show what you&apos;re playing on Discord</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar o que você está jogando no Discord</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -7238,7 +7324,7 @@ Você talvez tenha de consertar os seus mods, pois o jogo ainda está registrand
     <message>
         <location line="+116"/>
         <source>Updates are mandatory: the launcher checks at startup and every 30 minutes.</source>
-        <translation type="unfinished"></translation>
+        <translation>As atualizações são obrigatórias: o inicializador verifica na inicialização e a cada 30 minutos.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+32"/>
@@ -7447,12 +7533,12 @@ Dar acesso ao %1 pelo Flatseal é recomendado.</translation>
     <message>
         <location line="+35"/>
         <source>Could not set the Windows GPU preference for this Java installation; launching anyway.</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível definir a preferência de GPU do Windows para esta instalação do Java; iniciando mesmo assim.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Could not clear the Windows GPU preference for this Java installation; launching anyway.</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível limpar a preferência de GPU do Windows para esta instalação do Java; iniciando mesmo assim.</translation>
     </message>
     <message>
         <location line="+76"/>
@@ -7927,12 +8013,12 @@ Corrija esse problema manualmente.</translation>
     <message>
         <location line="-89"/>
         <source>%1 GiB</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 GiB</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 MiB</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 MiB</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -7942,12 +8028,12 @@ Corrija esse problema manualmente.</translation>
     <message>
         <location line="+17"/>
         <source>Not enough free space to extract %1: about %2 is needed, but only %3 is free on %4.</source>
-        <translation type="unfinished"></translation>
+        <translation>Não há espaço livre suficiente para extrair %1: são necessários cerca de %2, mas há apenas %3 livres em %4.</translation>
     </message>
     <message>
         <location line="+60"/>
         <source>Failed to extract file %1 to %2%3</source>
-        <translation type="unfinished"></translation>
+        <translation>Falha ao extrair o arquivo %1 para %2%3</translation>
     </message>
     <message>
         <source>Failed to extract file %1 to %2</source>
@@ -8153,12 +8239,12 @@ Corrija esse problema manualmente.</translation>
     <message>
         <location line="+14"/>
         <source>What&apos;s New...</source>
-        <translation type="unfinished"></translation>
+        <translation>Novidades...</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Browse what changed in each release of %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Veja o que mudou em cada lançamento de %1.</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -8193,32 +8279,32 @@ Corrija esse problema manualmente.</translation>
     <message>
         <location line="+122"/>
         <source>Save as &amp;Template...</source>
-        <translation type="unfinished"></translation>
+        <translation>Salvar como &amp;Modelo...</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Save the selected instance (loader, mods, configs and settings) as a reusable template.</source>
-        <translation type="unfinished"></translation>
+        <translation>Salva a instância selecionada (carregador, mods, configurações e ajustes) como um modelo reutilizável.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>New from &amp;Template...</source>
-        <translation type="unfinished"></translation>
+        <translation>Nova a partir de &amp;Modelo...</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Create a new instance from a saved template.</source>
-        <translation type="unfinished"></translation>
+        <translation>Cria uma nova instância a partir de um modelo salvo.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Update &amp;All Instances...</source>
-        <translation type="unfinished"></translation>
+        <translation>Atualizar &amp;Todas as Instâncias...</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Check and install mod updates for every instance in one go.</source>
-        <translation type="unfinished"></translation>
+        <translation>Verifica e instala atualizações de mods para todas as instâncias de uma só vez.</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -8253,27 +8339,27 @@ Corrija esse problema manualmente.</translation>
     <message>
         <location line="+11"/>
         <source>&amp;Pin Instance</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Fixar Instância</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Keep the selected instance at the top of its group.</source>
-        <translation type="unfinished"></translation>
+        <translation>Mantém a instância selecionada no topo do seu grupo.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Chec&amp;k Instance</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Verificar Instância</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Copy &amp;Diagnostics</source>
-        <translation type="unfinished"></translation>
+        <translation>Copiar &amp;Diagnóstico</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Copy the launcher version, system, Qt and Java information to the clipboard, ready to paste into a support chat.</source>
-        <translation type="unfinished"></translation>
+        <translation>Copia a versão do inicializador, informações do sistema, Qt e Java para a área de transferência, prontas para colar em um chat de suporte.</translation>
     </message>
     <message>
         <location line="+122"/>
@@ -8361,67 +8447,67 @@ Você tem certeza?</translation>
     <message>
         <location line="+339"/>
         <source>Check instance</source>
-        <translation type="unfinished"></translation>
+        <translation>Verificar instância</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This kind of instance cannot be checked automatically.</source>
-        <translation type="unfinished"></translation>
+        <translation>Este tipo de instância não pode ser verificado automaticamente.</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Report a Bug</source>
-        <translation type="unfinished"></translation>
+        <translation>Relatar um Bug</translation>
     </message>
     <message>
         <location line="+15"/>
         <source> (commit %1)</source>
-        <translation type="unfinished"></translation>
+        <translation> (commit %1)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Launcher: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Inicializador: %1</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Platform: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Plataforma: %1</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>System: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Sistema: %1</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>CPU architecture: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Arquitetura da CPU: %1</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Qt: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Qt: %1</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Java: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Java: %1</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>not set</source>
-        <translation type="unfinished"></translation>
+        <translation>não definido</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Java (instance &quot;%1&quot;): %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Java (instância &quot;%1&quot;): %2</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Diagnostics copied to the clipboard - paste it into a support chat.</source>
-        <translation type="unfinished"></translation>
+        <translation>Diagnóstico copiado para a área de transferência - cole em um chat de suporte.</translation>
     </message>
     <message>
         <location line="+64"/>
@@ -8833,7 +8919,7 @@ Por favor, crie uma nova instância antes de tentar instalar este recurso novame
     <message>
         <location line="+343"/>
         <source>This looks like a %1 problem, not a launcher bug. Here is how to fix it:</source>
-        <translation type="unfinished"></translation>
+        <translation>Isto parece ser um problema de %1, não um bug do inicializador. Veja como corrigir:</translation>
     </message>
     <message>
         <location line="+589"/>
@@ -8849,27 +8935,27 @@ Por favor, crie uma nova instância antes de tentar instalar este recurso novame
         <location line="-1107"/>
         <location line="+150"/>
         <source>Update on your bug report</source>
-        <translation type="unfinished"></translation>
+        <translation>Atualização no seu relatório de bug</translation>
     </message>
     <message>
         <location line="-149"/>
         <source>&quot;%1&quot;: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>&quot;%1&quot;: %2</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Updates on your bug reports</source>
-        <translation type="unfinished"></translation>
+        <translation>Atualizações nos seus relatórios de bug</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 of your reports have news.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 dos seus relatórios têm novidades.</translation>
     </message>
     <message>
         <location line="+147"/>
         <source>&quot;Sample report&quot;: Seen - the team is looking into it</source>
-        <translation type="unfinished"></translation>
+        <translation>&quot;Relatório de exemplo&quot;: Visto - a equipe está analisando</translation>
     </message>
     <message>
         <location line="+945"/>
@@ -8983,7 +9069,7 @@ Por favor, crie uma nova instância antes de tentar instalar este recurso novame
     <message>
         <location line="-391"/>
         <source>What&apos;s New Toolbar</source>
-        <translation type="unfinished"></translation>
+        <translation>Barra de ferramentas Novidades</translation>
     </message>
     <message>
         <location line="+195"/>
@@ -9018,19 +9104,19 @@ Por favor, crie uma nova instância antes de tentar instalar este recurso novame
     <message>
         <location line="+177"/>
         <source>Look for missing Java, broken or conflicting mods, a wrong loader version or too little memory/disk space before launching.</source>
-        <translation type="unfinished"></translation>
+        <translation>Procure por Java ausente, mods corrompidos ou conflitantes, versão errada do carregador ou pouca memória/espaço em disco antes de iniciar.</translation>
     </message>
     <message>
         <location line="+30"/>
         <location filename="../launcher/ui/MainWindow.cpp" line="-860"/>
         <location line="+136"/>
         <source>My Reports</source>
-        <translation type="unfinished"></translation>
+        <translation>Meus Relatórios</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>See what the team answered to the bug reports you sent from this launcher.</source>
-        <translation type="unfinished"></translation>
+        <translation>Veja o que a equipe respondeu aos relatórios de bug que você enviou por este inicializador.</translation>
     </message>
     <message>
         <location line="+44"/>
@@ -9615,7 +9701,7 @@ Certifique-se também de confiar no URL.
     <message>
         <location line="+158"/>
         <source>Sets Windows&apos; GPU preference for this Java installation to High performance. Affects every app using the same javaw.exe.</source>
-        <translation type="unfinished"></translation>
+        <translation>Define a preferência de GPU do Windows para esta instalação do Java como Alto desempenho. Afeta todos os aplicativos que usam o mesmo javaw.exe.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="-582"/>
@@ -9908,17 +9994,17 @@ Será bem provável que você deverá mudar o caminho do arquivo ‐ por favor, 
     <message>
         <location line="+96"/>
         <source>Runs OpenGL on the CPU (Mesa llvmpipe). Use this only if Minecraft crashes at startup because your graphics hardware or driver is too old or missing. It works on almost any PC but is slow. The renderer (about 40 MB) is downloaded once on the first launch.</source>
-        <translation type="unfinished"></translation>
+        <translation>Executa OpenGL na CPU (Mesa llvmpipe). Use isto apenas se o Minecraft travar ao iniciar porque seu hardware gráfico ou driver é muito antigo ou está ausente. Funciona em quase qualquer PC, mas é lento. O renderizador (cerca de 40 MB) é baixado uma única vez na primeira inicialização.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Use software rendering (slow, for PCs without a working graphics driver)</source>
-        <translation type="unfinished"></translation>
+        <translation>Usar renderização por software (lento, para PCs sem um driver de vídeo funcional)</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Graphics driver guide...</source>
-        <translation type="unfinished"></translation>
+        <translation>Guia de drivers de vídeo...</translation>
     </message>
     <message>
         <location line="+38"/>
@@ -9936,76 +10022,85 @@ Será bem provável que você deverá mudar o caminho do arquivo ‐ por favor, 
     <message>
         <location filename="../launcher/minecraft/mod/ModConflictChecker.cpp" line="+338"/>
         <source>unknown version</source>
-        <translation type="unfinished"></translation>
+        <translation>versão desconhecida</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Duplicate mod: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Mod duplicado: %1</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>These files all provide the mod id &quot;%1&quot;, and the game will not start with more than one of them:
 %2
 Keep only one (usually the newest) and delete or disable the others.</source>
-        <translation type="unfinished"></translation>
+        <translation>Todos estes arquivos fornecem o ID de mod &quot;%1&quot;, e o jogo não iniciará com mais de um deles:
+%2
+Mantenha apenas um (geralmente o mais recente) e exclua ou desative os outros.</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>%1 conflicts with %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 conflita com %2</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 (%2) says it is incompatible with %3 (%4), and both are enabled.
 Disable or remove one of them.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 (%2) informa que é incompatível com %3 (%4), e ambos estão ativados.
+Desative ou remova um deles.</translation>
     </message>
     <message>
         <location line="+58"/>
         <source>Disabled dependency: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Dependência desativada: %1</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 needs the mod &quot;%2&quot;, which is installed (%3) but disabled.
 Enable it to avoid a crash on startup.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 precisa do mod &quot;%2&quot;, que está instalado (%3), mas desativado.
+Ative-o para evitar um travamento ao iniciar.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Possibly missing dependency: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Dependência possivelmente ausente: %1</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 needs a mod with the id &quot;%2&quot;, but it was not found in the mods folder or bundled inside any of the installed mods.
 Download it, unless the game already starts fine.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 precisa de um mod com o ID &quot;%2&quot;, mas ele não foi encontrado na pasta mods nem empacotado dentro de nenhum dos mods instalados.
+Baixe-o, a menos que o jogo já inicie normalmente.</translation>
     </message>
     <message>
         <location line="+46"/>
         <source>Outdated bundled dependency version: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Versão da dependência empacotada desatualizada: %1</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 (%2) requires %3 version %4, but the copy bundled inside %5 (%6) is version %7.
 The game will refuse to start with this combination.
 Update the mod that bundles it, or install a separate copy inside that range.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 (%2) requer %3 versão %4, mas a cópia empacotada dentro de %5 (%6) é a versão %7.
+O jogo se recusará a iniciar com essa combinação.
+Atualize o mod que a empacota ou instale uma cópia separada dentro desse intervalo.</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Outdated dependency version: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Versão da dependência desatualizada: %1</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 (%2) requires %3 version %4, but %5 (%6) is installed.
 The game will refuse to start with this combination.
 Update or replace the dependency with a version inside that range.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 (%2) requer %3 versão %4, mas %5 (%6) está instalado.
+O jogo se recusará a iniciar com essa combinação.
+Atualize ou substitua a dependência por uma versão dentro desse intervalo.</translation>
     </message>
 </context>
 <context>
@@ -10509,14 +10604,14 @@ Você tem certeza de que quer fazer isso?</translation>
     <message>
         <location line="+20"/>
         <source>There are no mods to check for updates.</source>
-        <translation type="unfinished"></translation>
+        <translation>Não há mods para verificar atualizações.</translation>
     </message>
     <message numerus="yes">
         <location line="+23"/>
         <source>No updates were found, but %n mod(s) could not be checked.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Nenhuma atualização foi encontrada, mas %n mod(s) não pôde(puderam) ser verificado(s).</numerusform>
+            <numerusform>Nenhuma atualização foi encontrada, mas %n mod(s) não pôde(puderam) ser verificado(s).</numerusform>
         </translation>
     </message>
     <message>
@@ -10529,7 +10624,7 @@ Tem certeza?</translation>
     <message>
         <location line="+126"/>
         <source>No mod loader was installed. Please try again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nenhum carregador de mods foi instalado. Tente novamente.</translation>
     </message>
     <message>
         <location line="-378"/>
@@ -10620,17 +10715,17 @@ Você tem certeza de que quer fazer isso?</translation>
     <message>
         <location filename="../launcher/voice/ModelDownloader.cpp" line="+121"/>
         <source>Download language model?</source>
-        <translation type="unfinished"></translation>
+        <translation>Baixar modelo de linguagem?</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Natural language commands need a one-time download of about 130 MB (the intent classifier, vocabulary, and command labels). It is stored on this device and works offline afterwards. Download now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Os comandos em linguagem natural precisam de um download único de cerca de 130 MB (o classificador de intenções, vocabulário e rótulos de comando). Ele é armazenado neste dispositivo e funciona offline depois. Baixar agora?</translation>
     </message>
     <message>
         <location line="+153"/>
         <source>Language model files</source>
-        <translation type="unfinished"></translation>
+        <translation>Arquivos do modelo de linguagem</translation>
     </message>
 </context>
 <context>
@@ -10749,24 +10844,27 @@ Por favor, atualize o %1!</translation>
         <location line="-29"/>
         <source>These files were part of the pack before, but you replaced them with another version of the same mod, so they are not downloaded again:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Estes arquivos faziam parte do pacote antes, mas você os substituiu por outra versão do mesmo mod, portanto não serão baixados novamente:
+%1</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>These files were extra copies of mods the pack already provides, so they are removed:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Estes arquivos eram cópias extras de mods que o pacote já fornece, portanto foram removidos:
+%1</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>These files were part of the pack before, but are no longer on disk (perhaps they were updated or removed individually), so they will be downloaded again:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Estes arquivos faziam parte do pacote antes, mas não estão mais no disco (talvez tenham sido atualizados ou removidos individualmente), portanto serão baixados novamente:
+%1</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>We couldn&apos;t find a usable index file for the older version. This may cause some of the files to be duplicated. Do you want to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível encontrar um arquivo de índice utilizável para a versão mais antiga. Isso pode fazer com que alguns dos arquivos fiquem duplicados. Deseja continuar?</translation>
     </message>
     <message>
         <location line="+45"/>
@@ -10826,7 +10924,7 @@ Por favor, atualize o %1!</translation>
     <message>
         <location line="+134"/>
         <source>Could not parse versions response: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível analisar a resposta de versões: %1</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -10966,43 +11064,43 @@ Por favor, atualize o %1!</translation>
         <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+162"/>
         <location line="+4"/>
         <source>My Reports</source>
-        <translation type="unfinished"></translation>
+        <translation>Meus Relatórios</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Bug reports and suggestions you sent from this launcher, and what the team answered.</source>
-        <translation type="unfinished"></translation>
+        <translation>Relatórios de bug e sugestões que você enviou por este inicializador, e o que a equipe respondeu.</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>No reports yet</source>
-        <translation type="unfinished"></translation>
+        <translation>Nenhum relatório ainda</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>When you send a bug report or suggestion from this launcher, it shows up here, and you will be told when the team answers.</source>
-        <translation type="unfinished"></translation>
+        <translation>Quando você enviar um relatório de bug ou sugestão por este inicializador, ele aparecerá aqui e você será avisado quando a equipe responder.</translation>
     </message>
     <message>
         <location line="+11"/>
         <location line="+25"/>
         <source>Check for updates</source>
-        <translation type="unfinished"></translation>
+        <translation>Verificar atualizações</translation>
     </message>
     <message>
         <location line="-24"/>
         <source>Close</source>
-        <translation type="unfinished">Fechar</translation>
+        <translation>Fechar</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Last checked: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Última verificação: %1</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Checking…</source>
-        <translation type="unfinished"></translation>
+        <translation>Verificando…</translation>
     </message>
 </context>
 <context>
@@ -11035,15 +11133,15 @@ Por favor, atualize o %1!</translation>
         <location line="+125"/>
         <source>Download was rate limited. Server asked to retry after %1 (%n second(s)).</source>
         <comment>seconds</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>O download atingiu o limite de taxa. O servidor pediu para tentar novamente após %1 (%n segundo(s)).</numerusform>
+            <numerusform>O download atingiu o limite de taxa. O servidor pediu para tentar novamente após %1 (%n segundo(s)).</numerusform>
         </translation>
     </message>
     <message>
         <location line="+42"/>
         <source>Could not look up %1 (DNS lookup failed)</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível consultar %1 (falha na consulta DNS)</translation>
     </message>
     <message numerus="yes">
         <source>Request Rate Limited for %n second(s): Retry After %1</source>
@@ -11086,7 +11184,7 @@ Por favor, atualize o %1!</translation>
     <message>
         <location filename="../launcher/net/NetJob.cpp" line="+168"/>
         <source>Could not abort every task in the network job</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível cancelar todas as tarefas no trabalho de rede</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -11103,7 +11201,7 @@ Por favor, atualize o %1!</translation>
     <message>
         <location filename="../launcher/ui/dialogs/NetworkJobFailedDialog.ui" line="+29"/>
         <source>A network operation failed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Uma operação de rede falhou: %1</translation>
     </message>
     <message>
         <location line="+36"/>
@@ -11126,17 +11224,17 @@ Por favor, atualize o %1!</translation>
     <message>
         <location filename="../launcher/ui/dialogs/NetworkJobFailedDialog.cpp" line="+72"/>
         <source>All %1 requests failed after %2 attempts</source>
-        <translation type="unfinished"></translation>
+        <translation>Todas as %1 solicitações falharam após %2 tentativas</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Only %2 of %1 requests failed (after %3 attempts)</source>
-        <translation type="unfinished"></translation>
+        <translation>Apenas %2 de %1 solicitações falharam (após %3 tentativas)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Only %2 of %1 requests succeeded (after %3 attempts)</source>
-        <translation type="unfinished"></translation>
+        <translation>Apenas %2 de %1 solicitações tiveram êxito (após %3 tentativas)</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -11146,62 +11244,62 @@ Por favor, atualize o %1!</translation>
     <message>
         <location line="+4"/>
         <source>Report Bug</source>
-        <translation type="unfinished"></translation>
+        <translation>Relatar Bug</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Send this error to the PollyMC developers</source>
-        <translation type="unfinished"></translation>
+        <translation>Enviar este erro aos desenvolvedores do PollyMC</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Show details</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar detalhes</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>This looks like antivirus software (or ransomware protection) blocking the launcher&apos;s temporary files. You can retry through a different temporary folder, or open the guide on letting your antivirus leave the launcher alone.</source>
-        <translation type="unfinished"></translation>
+        <translation>Isso parece ser um software antivírus (ou proteção contra ransomware) bloqueando os arquivos temporários do inicializador. Você pode tentar novamente usando outra pasta temporária ou abrir o guia sobre como permitir que seu antivírus não interfira no inicializador.</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Retry with a different temp folder…</source>
-        <translation type="unfinished"></translation>
+        <translation>Tentar novamente com outra pasta temporária…</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Pick a folder the launcher will use to stage downloads, then retry. Choose one that your antivirus does not watch, such as a folder in your home directory.</source>
-        <translation type="unfinished"></translation>
+        <translation>Escolha uma pasta que o inicializador usará para preparar downloads e tente novamente. Escolha uma que seu antivírus não monitore, como uma pasta no seu diretório pessoal.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Open the antivirus exclusion guide</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrir o guia de exclusão do antivírus</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Opens a guide explaining how to add the launcher to your antivirus exclusions.</source>
-        <translation type="unfinished"></translation>
+        <translation>Abre um guia explicando como adicionar o inicializador às exclusões do seu antivírus.</translation>
     </message>
     <message>
         <location line="+75"/>
         <source>This looks like a connection problem on your side, not a launcher bug. Please don&apos;t report it unless it keeps happening on a working connection.</source>
-        <translation type="unfinished"></translation>
+        <translation>Isso parece ser um problema de conexão do seu lado, não um bug do inicializador. Por favor, não o relate, a menos que continue acontecendo em uma conexão funcional.</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Show every URL that failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar todas as URLs que falharam</translation>
     </message>
     <message>
         <location line="+64"/>
         <source>Network error: %1</source>
-        <translation type="unfinished">Erro de rede: %1</translation>
+        <translation>Erro de rede: %1</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Pick a temporary download folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Escolha uma pasta temporária de download</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/NetworkJobFailedDialog.ui" line="+14"/>
@@ -11294,106 +11392,108 @@ Por favor, atualize o %1!</translation>
     <message>
         <location filename="../launcher/ui/dialogs/NewInstanceFromTemplateDialog.cpp" line="+79"/>
         <source>Create instance from template</source>
-        <translation type="unfinished"></translation>
+        <translation>Criar instância a partir de modelo</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Select a template to create a new instance from:</source>
-        <translation type="unfinished"></translation>
+        <translation>Selecione um modelo para criar uma nova instância:</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Name</source>
-        <translation type="unfinished">Nome</translation>
+        <translation>Nome</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Created</source>
-        <translation type="unfinished"></translation>
+        <translation>Criado em</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Minecraft version</source>
-        <translation type="unfinished">Versão do Minecraft</translation>
+        <translation>Versão do Minecraft</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Instance name:</source>
-        <translation type="unfinished"></translation>
+        <translation>Nome da instância:</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Group:</source>
-        <translation type="unfinished"></translation>
+        <translation>Grupo:</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Change the new instance&apos;s icon.</source>
-        <translation type="unfinished"></translation>
+        <translation>Alterar o ícone da nova instância.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Icon:</source>
-        <translation type="unfinished"></translation>
+        <translation>Ícone:</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Create instance</source>
-        <translation type="unfinished"></translation>
+        <translation>Criar instância</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Cancel</source>
-        <translation type="unfinished">Cancelar</translation>
+        <translation>Cancelar</translation>
     </message>
     <message>
         <location line="+4"/>
         <location line="+199"/>
         <source>Delete template</source>
-        <translation type="unfinished"></translation>
+        <translation>Excluir modelo</translation>
     </message>
     <message>
         <location line="-190"/>
         <source>No group</source>
-        <translation type="unfinished">Sem grupo</translation>
+        <translation>Sem grupo</translation>
     </message>
     <message>
         <location line="+78"/>
         <source>No templates found.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nenhum modelo encontrado.</translation>
     </message>
     <message>
         <location line="+54"/>
         <location line="+72"/>
         <source>Error</source>
-        <translation type="unfinished">Erro</translation>
+        <translation>Erro</translation>
     </message>
     <message>
         <location line="-69"/>
         <source>Task aborted</source>
-        <translation type="unfinished">Tarefa abortada</translation>
+        <translation>Tarefa cancelada</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>The task has been aborted by the user.</source>
-        <translation type="unfinished">A tarefa foi abortada pelo usuário.</translation>
+        <translation>A tarefa foi cancelada pelo usuário.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Abort</source>
-        <translation type="unfinished">Abortar</translation>
+        <translation>Cancelar</translation>
     </message>
     <message>
         <location line="+52"/>
         <source>Are you sure you want to delete the template %1?
 This cannot be undone.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tem certeza de que deseja excluir o modelo %1?
+Isso não pode ser desfeito.</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Could not delete the template folder:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível excluir a pasta do modelo:
+%1</translation>
     </message>
 </context>
 <context>
@@ -11795,7 +11895,7 @@ Tem certeza?</translation>
     <message>
         <location filename="../launcher/minecraft/PackProfile.cpp" line="+364"/>
         <source>Component update aborted</source>
-        <translation type="unfinished"></translation>
+        <translation>Atualização de componente cancelada</translation>
     </message>
     <message>
         <location line="+223"/>
@@ -11826,23 +11926,23 @@ Tem certeza?</translation>
         <location filename="../launcher/ui/widgets/PageContainer.cpp" line="+388"/>
         <location line="+44"/>
         <source>Search settings…</source>
-        <translation type="unfinished"></translation>
+        <translation>Pesquisar configurações…</translation>
     </message>
     <message>
         <location line="-43"/>
         <location line="+44"/>
         <source>Search all settings (Ctrl+F). Several words narrow the results down.</source>
-        <translation type="unfinished"></translation>
+        <translation>Pesquisar em todas as configurações (Ctrl+F). Várias palavras restringem os resultados.</translation>
     </message>
     <message>
         <location line="+297"/>
         <source>No settings match &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Nenhuma configuração corresponde a &quot;%1&quot;</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Try fewer or shorter words, or part of the setting&apos;s name.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tente menos palavras ou palavras mais curtas, ou parte do nome da configuração.</translation>
     </message>
 </context>
 <context>
@@ -11891,107 +11991,107 @@ Tem certeza?</translation>
     <message>
         <location filename="../launcher/ui/pages/instance/PerformancePage.cpp" line="+191"/>
         <source>Playtime</source>
-        <translation type="unfinished"></translation>
+        <translation>Tempo de jogo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Total time played:</source>
-        <translation type="unfinished"></translation>
+        <translation>Tempo total jogado:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Last session:</source>
-        <translation type="unfinished"></translation>
+        <translation>Última sessão:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Last launched:</source>
-        <translation type="unfinished"></translation>
+        <translation>Última inicialização:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Launch count:</source>
-        <translation type="unfinished"></translation>
+        <translation>Contagem de inicializações:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Reset playtime</source>
-        <translation type="unfinished"></translation>
+        <translation>Redefinir tempo de jogo</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Hardware</source>
-        <translation type="unfinished"></translation>
+        <translation>Hardware</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>CPU:</source>
-        <translation type="unfinished"></translation>
+        <translation>CPU:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Cores:</source>
-        <translation type="unfinished"></translation>
+        <translation>Núcleos:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>RAM:</source>
-        <translation type="unfinished"></translation>
+        <translation>RAM:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>GPUs:</source>
-        <translation type="unfinished"></translation>
+        <translation>GPUs:</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Game process</source>
-        <translation type="unfinished"></translation>
+        <translation>Processo do jogo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Launch the game to see live statistics.</source>
-        <translation type="unfinished"></translation>
+        <translation>Inicie o jogo para ver estatísticas ao vivo.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>PID:</source>
-        <translation type="unfinished"></translation>
+        <translation>PID:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>CPU usage:</source>
-        <translation type="unfinished"></translation>
+        <translation>Uso de CPU:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Memory usage:</source>
-        <translation type="unfinished"></translation>
+        <translation>Uso de memória:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Uptime:</source>
-        <translation type="unfinished"></translation>
+        <translation>Tempo de atividade:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>CPU usage is measured as a share of a single core and can exceed 100% on multi-core systems.</source>
-        <translation type="unfinished"></translation>
+        <translation>O uso de CPU é medido como uma fração de um único núcleo e pode exceder 100% em sistemas com vários núcleos.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>CPU usage (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Uso de CPU (%)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Memory usage (MB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Uso de memória (MB)</translation>
     </message>
     <message>
         <location line="+37"/>
         <source>Confirm Reset</source>
-        <translation type="unfinished"></translation>
+        <translation>Confirmar Redefinição</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -12000,12 +12100,16 @@ The total time played, the last session and the launch count
 will be reset to zero.
 
 Are you sure you want to do this?</source>
-        <translation type="unfinished"></translation>
+        <translation>Você está prestes a redefinir as estatísticas de tempo de jogo desta instância.
+O tempo total jogado, a última sessão e a contagem de inicializações
+serão zerados.
+
+Tem certeza de que deseja fazer isso?</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>never</source>
-        <translation type="unfinished"></translation>
+        <translation>nunca</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -12014,46 +12118,46 @@ Are you sure you want to do this?</source>
         <location line="+4"/>
         <location line="+53"/>
         <source>unknown</source>
-        <translation type="unfinished">desconhecido</translation>
+        <translation>desconhecido</translation>
     </message>
     <message>
         <location line="-63"/>
         <source>%1 GB total</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 GB no total</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>, %1 GB available</source>
-        <translation type="unfinished"></translation>
+        <translation>, %1 GB disponíveis</translation>
     </message>
     <message>
         <location line="+33"/>
         <location line="+1"/>
         <location line="+1"/>
         <source>not available on this platform</source>
-        <translation type="unfinished"></translation>
+        <translation>não disponível nesta plataforma</translation>
     </message>
     <message>
         <location line="+6"/>
         <location line="+1"/>
         <location line="+1"/>
         <source>not running</source>
-        <translation type="unfinished"></translation>
+        <translation>não está em execução</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>%1%</source>
-        <translation type="unfinished"></translation>
+        <translation>%1%</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 MB</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 MB</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/PerformancePage.h" line="+96"/>
         <source>Performance</source>
-        <translation type="unfinished"></translation>
+        <translation>Desempenho</translation>
     </message>
 </context>
 <context>
@@ -12075,7 +12179,7 @@ Are you sure you want to do this?</source>
     <message>
         <location line="+4"/>
         <source>Detected: %1 cores, %2 GB RAM</source>
-        <translation type="unfinished"></translation>
+        <translation>Detectado: %1 núcleos, %2 GB de RAM</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -12105,7 +12209,7 @@ Are you sure you want to do this?</source>
     <message>
         <location line="+21"/>
         <source>Apply hardware-tuned JVM arguments (Aikar&apos;s flags)</source>
-        <translation type="unfinished"></translation>
+        <translation>Aplicar argumentos JVM ajustados ao hardware (flags de Aikar)</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -12125,7 +12229,17 @@ Minecraft will use this as -Xms (min) and -Xmx (max) JVM arguments.
 
 Aikar&apos;s flags fully replace the global JVM arguments. Instances that use their
 own Java arguments (Java tab of the instance settings) are not affected.</source>
-        <translation type="unfinished"></translation>
+        <translation>As predefinições de desempenho ajustam quanta RAM o Minecraft pode usar.
+
+- Baixo: Melhor para notebooks com 4GB de RAM. Menos memória = menos chunks carregados.
+- Médio: Bom para a maioria dos PCs com 8GB de RAM.
+- Alto: Para PCs gamers com 16GB+ de RAM. Mais memória = mais chunks e mods.
+
+Estes são padrões globais. Você pode substituir por instância nas configurações da instância.
+O Minecraft usará isso como argumentos JVM -Xms (mín) e -Xmx (máx).
+
+As flags de Aikar substituem completamente os argumentos JVM globais. Instâncias que usam seus
+próprios argumentos Java (aba Java das configurações da instância) não são afetadas.</translation>
     </message>
     <message>
         <location line="+74"/>
@@ -12136,7 +12250,13 @@ Best for: Laptops, 4GB RAM PCs
 Recommended for: Vanilla Minecraft, small modpacks
 Warning: Large modpacks may crash with out-of-memory
 JVM arguments: not modified (Aikar&apos;s flags need at least 3 GB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Predefinição Baixa
+-Xms%1m -Xmx%2m
+
+Melhor para: Notebooks, PCs com 4GB de RAM
+Recomendado para: Minecraft Vanilla, modpacks pequenos
+Aviso: Modpacks grandes podem travar por falta de memória
+Argumentos JVM: não modificados (as flags de Aikar precisam de pelo menos 3 GB)</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -12147,7 +12267,13 @@ Best for: Desktop PCs, 8GB RAM
 Recommended for: Medium modpacks, shaders
 Good balance of performance and stability
 JVM arguments: Aikar&apos;s flags with 8M heap regions (if enabled)</source>
-        <translation type="unfinished"></translation>
+        <translation>Predefinição Média
+-Xms%1m -Xmx%2m
+
+Melhor para: PCs de mesa, 8GB de RAM
+Recomendado para: Modpacks médios, shaders
+Bom equilíbrio entre desempenho e estabilidade
+Argumentos JVM: flags de Aikar com regiões de heap de 8M (se ativado)</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -12159,7 +12285,14 @@ Recommended for: Large modpacks, heavy shaders
 Maximum performance for demanding setups
 JVM arguments: Aikar&apos;s flags with 16M heap regions,
 string deduplication and AlwaysPreTouch (if enabled)</source>
-        <translation type="unfinished"></translation>
+        <translation>Predefinição Alta
+-Xms%1m -Xmx%2m
+
+Melhor para: PCs gamers, 16GB+ de RAM
+Recomendado para: Modpacks grandes, shaders pesados
+Desempenho máximo para configurações exigentes
+Argumentos JVM: flags de Aikar com regiões de heap de 16M,
+desduplicação de strings e AlwaysPreTouch (se ativado)</translation>
     </message>
     <message>
         <source>Performance presets adjust how much RAM Minecraft can use.
@@ -12241,115 +12374,118 @@ Máximo desempenho para configurações exigentes</translation>
         <location filename="../launcher/updater/PollyMCExternalUpdater.cpp" line="+160"/>
         <location line="+129"/>
         <source>Update UI preview</source>
-        <translation type="unfinished"></translation>
+        <translation>Pré-visualização da interface de atualização</translation>
     </message>
     <message>
         <location line="-129"/>
         <source>An update check is already running. Try again in a moment.</source>
-        <translation type="unfinished"></translation>
+        <translation>Uma verificação de atualização já está em andamento. Tente novamente em um momento.</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Checking for updates...</source>
-        <translation type="unfinished"></translation>
+        <translation>Verificando atualizações...</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>Failed to start the updater.
 Reason: %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Falha ao iniciar o atualizador.
+Motivo: %1.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>The updater crashed.</source>
-        <translation type="unfinished"></translation>
+        <translation>O atualizador travou.</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>The updater did not finish within 60 seconds.</source>
-        <translation type="unfinished"></translation>
+        <translation>O atualizador não terminou dentro de 60 segundos.</translation>
     </message>
     <message>
         <location line="+43"/>
         <source>Update Check Failed</source>
-        <translation type="unfinished">Falha na verificação de atualizações</translation>
+        <translation>Falha na Verificação de Atualização</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Update check failed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Falha na verificação de atualização: %1</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>The updater did not report any release to show.</source>
-        <translation type="unfinished"></translation>
+        <translation>O atualizador não relatou nenhum lançamento para mostrar.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>No Update Available</source>
-        <translation type="unfinished">Nenhuma atualização disponível</translation>
+        <translation>Nenhuma Atualização Disponível</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You are running the latest version.</source>
-        <translation type="unfinished">Você está executando a versão mais recente.</translation>
+        <translation>Você está usando a versão mais recente.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Update Check Error</source>
-        <translation type="unfinished">Erro ao verificar atualizações</translation>
+        <translation>Erro na Verificação de Atualização</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>There was an error running the update check.</source>
-        <translation type="unfinished">Ocorreu um erro ao executar a procura de atualização.</translation>
+        <translation>Ocorreu um erro ao executar a verificação de atualização.</translation>
     </message>
     <message>
         <location line="+6"/>
         <location line="+31"/>
         <source>Update check failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Falha na verificação de atualização</translation>
     </message>
     <message>
         <location line="-9"/>
         <source>Unknown Update Error</source>
-        <translation type="unfinished">Erro de atualização desconhecido</translation>
+        <translation>Erro de Atualização Desconhecido</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The updater exited with an unknown condition.
 Exit Code: %1</source>
-        <translation type="unfinished">O atualizador saiu com uma condição desconhecida.
+        <translation>O atualizador encerrou com uma condição desconhecida.
 Código de saída: %1</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>StdOut: %1
 StdErr: %2</source>
-        <translation type="unfinished">StdOut: %1
+        <translation>StdOut: %1
 StdErr: %2</translation>
     </message>
     <message>
         <location line="+167"/>
         <source>Update %1 will be installed once the game is closed</source>
-        <translation type="unfinished"></translation>
+        <translation>A atualização %1 será instalada assim que o jogo for fechado</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Update required</source>
-        <translation type="unfinished"></translation>
+        <translation>Atualização obrigatória</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Version %1 is available and must be installed.
 
 The launcher will close, update, and start again.</source>
-        <translation type="unfinished"></translation>
+        <translation>A versão %1 está disponível e deve ser instalada.
+
+O inicializador será fechado, atualizado e iniciado novamente.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Update now</source>
-        <translation type="unfinished"></translation>
+        <translation>Atualizar agora</translation>
     </message>
     <message>
         <source>There are no new updates available.</source>
@@ -12361,87 +12497,87 @@ The launcher will close, update, and start again.</source>
     <message>
         <location filename="../launcher/updater/pollymcupdater/PollyMCUpdater.cpp" line="+100"/>
         <source>Use a custom path as application root (use &apos;.&apos; for current directory).</source>
-        <translation type="unfinished">Use um caminho personalizado como raiz do aplicativo (use &apos;.&apos; para o diretório atual).</translation>
+        <translation>Use um caminho personalizado como raiz do aplicativo (use &apos;.&apos; para o diretório atual).</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>directory</source>
-        <translation type="unfinished">diretório</translation>
+        <translation>diretório</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Use this version as the installed launcher version. (provided because stdout can not be reliably captured on windows)</source>
-        <translation type="unfinished">Use esta versão como a versão do inicializador instalada. (fornecido porque o stdout não pode ser capturado de forma confiável no Windows)</translation>
+        <translation>Use esta versão como a versão instalada do inicializador. (fornecido porque stdout não pode ser capturado com confiabilidade no Windows)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>installed launcher version</source>
-        <translation type="unfinished">versão do launcher instalada</translation>
+        <translation>versão instalada do inicializador</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>version name</source>
-        <translation type="unfinished">nome da versão</translation>
+        <translation>nome da versão</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Update from the specified repo.</source>
-        <translation type="unfinished">Atualize do repositório especificado.</translation>
+        <translation>Atualizar a partir do repositório especificado.</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>github repo url</source>
-        <translation type="unfinished">url do repositório do github</translation>
+        <translation>url do repositório github</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Only check if an update is needed. Exit status 100 if true, 0 if false (or non 0 if there was an error).</source>
-        <translation type="unfinished">Verifique apenas se uma atualização é necessária. Status de saída 100 se verdadeiro, 0 se falso (ou diferente de 0 se houve um erro).</translation>
+        <translation>Apenas verificar se uma atualização é necessária. Código de saída 100 se verdadeiro, 0 se falso (ou diferente de 0 se houver um erro).</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Allow updating to pre-release releases</source>
-        <translation type="unfinished">Permitir atualização para versões de pré-lançamento</translation>
+        <translation>Permitir atualização para lançamentos de pré-lançamento</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Force an update, even if one is not needed.</source>
-        <translation type="unfinished">Forçar uma atualização, mesmo que não seja necessária.</translation>
+        <translation>Forçar uma atualização, mesmo que nenhuma seja necessária.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>List available releases.</source>
-        <translation type="unfinished">Listar versões disponíveis.</translation>
+        <translation>Listar lançamentos disponíveis.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Together with --check-only: report the latest release even if it is not newer (exit status 100 if there is one).</source>
-        <translation type="unfinished"></translation>
+        <translation>Junto com --check-only: relatar o lançamento mais recente mesmo que não seja mais novo (código de saída 100 se houver um).</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Log debug to console.</source>
-        <translation type="unfinished">Registrar depuração no console.</translation>
+        <translation>Registrar depuração no console.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Select the version to install with a GUI.</source>
-        <translation type="unfinished">Selecione a versão a ser instalada com uma GUI.</translation>
+        <translation>Selecionar a versão a instalar com uma interface gráfica.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Allow the updater to downgrade to previous versions.</source>
-        <translation type="unfinished">Permita que o atualizador faça downgrade para versões anteriores.</translation>
+        <translation>Permitir que o atualizador faça downgrade para versões anteriores.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Run without any UI (for automatic updates). Errors go to stderr and the update log.</source>
-        <translation type="unfinished"></translation>
+        <translation>Executar sem nenhuma interface (para atualizações automáticas). Os erros vão para stderr e para o log de atualização.</translation>
     </message>
     <message>
         <location line="+84"/>
         <source>The launcher data folder is not writable!</source>
-        <translation type="unfinished">A pasta de dados do launcher não é gravável!</translation>
+        <translation>A pasta de dados do inicializador não é gravável!</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -12451,173 +12587,175 @@ Make sure you have write permissions to the data folder.
 (%2)
 
 The updater cannot continue until you fix this problem.</source>
-        <translation type="unfinished">O atualizador não conseguiu criar um arquivo de registro - %1
+        <translation>O atualizador não conseguiu criar um arquivo de log - %1.
 
-Tenha certeza de que você têm permissões de escrever na pasta de dados
+Certifique-se de que você tem permissões de gravação na pasta de dados.
 (%2)
 
-O atualizador não pode continuar até você consertar esse problema.</translation>
+O atualizador não pode continuar até que você corrija este problema.</translation>
     </message>
     <message>
         <location line="+101"/>
         <source>MacOS Not Supported</source>
-        <translation type="unfinished">MacOS Não Suportado</translation>
+        <translation>MacOS Não Suportado</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>The updater does not support installations on MacOS</source>
-        <translation type="unfinished">O atualizador não suporta instalações em MacOS</translation>
+        <translation>O atualizador não oferece suporte a instalações no MacOS</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+13"/>
         <source>Unsupported Installation</source>
-        <translation type="unfinished">Instalação não Suportada</translation>
+        <translation>Instalação Não Suportada</translation>
     </message>
     <message>
         <location line="-12"/>
         <source>Updater is running as misconfigured AppImage? ($APPIMAGE environment variable is missing)</source>
-        <translation type="unfinished">O atualizador está sendo executado como AppImage mal configurado? (A variável de ambiente $APPIMAGE está faltando)</translation>
+        <translation>O atualizador está sendo executado como um AppImage mal configurado? (variável de ambiente $APPIMAGE ausente)</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>The updater can not find the main executable.</source>
-        <translation type="unfinished">O atualizador não consegue encontrar o executável principal.</translation>
+        <translation>O atualizador não consegue encontrar o executável principal.</translation>
     </message>
     <message>
         <location line="+149"/>
         <source>Updating flatpack not supported</source>
-        <translation type="unfinished">Atualização de flatpack não suportada</translation>
+        <translation>Atualização de flatpak não suportada</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Actions outside of checking if an update is available are not supported when running the flatpak version of PollyMC-Continued.</source>
-        <translation type="unfinished">Ações fora da verificação se uma atualização está disponível não são suportadas ao executar a versão flatpak do PollyMC-Continued.</translation>
+        <translation>Ações além de verificar se há uma atualização disponível não são suportadas ao executar a versão flatpak do PollyMC-Continued.</translation>
     </message>
     <message>
         <location line="+57"/>
         <location line="+486"/>
         <source>Reading manifest from %1</source>
-        <translation type="unfinished">Lendo o manifesto de %1</translation>
+        <translation>Lendo manifesto de %1</translation>
     </message>
     <message>
         <location line="-474"/>
         <source>Manifest empty, making best guess of the directory contents of %1</source>
-        <translation type="unfinished">Manifesto vazio, fazendo a melhor estimativa do conteúdo da pasta %1</translation>
+        <translation>Manifesto vazio, fazendo o melhor palpite do conteúdo do diretório %1</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Installing the following to %1 :
  %2</source>
-        <translation type="unfinished">Instalando o seguinte para %1 :
-%2</translation>
+        <translation>Instalando o seguinte em %1 :
+ %2</translation>
     </message>
     <message>
         <location line="+4"/>
         <location line="+8"/>
         <source>Installing from %1</source>
-        <translation type="unfinished">Instalando de %1</translation>
+        <translation>Instalando a partir de %1</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Installing %1 from %2</source>
-        <translation type="unfinished">Instalando %1 de %2</translation>
+        <translation>Instalando %1 a partir de %2</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Failed copy %1 to %2</source>
-        <translation type="unfinished">Copiar de %1 a %2 falhou</translation>
+        <translation>Falha ao copiar %1 para %2</translation>
     </message>
     <message>
         <location line="+15"/>
         <location line="+507"/>
         <source>File doesn&apos;t exist, ignoring: %1</source>
-        <translation type="unfinished">O arquivo não existe, ignorando: %1</translation>
+        <translation>O arquivo não existe, ignorando: %1</translation>
     </message>
     <message>
         <location line="-491"/>
         <source>There were errors installing the update.</source>
-        <translation type="unfinished">Houve erros instalando a atualização.</translation>
+        <translation>Houve erros ao instalar a atualização.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Update succeed.</source>
-        <translation type="unfinished">Atualização bem-sucedida.</translation>
+        <translation>Atualização bem-sucedida.</translation>
     </message>
     <message>
         <location line="+180"/>
         <source>No Valid Release Assets</source>
-        <translation type="unfinished">Nenhum Ativo Lançado Válido</translation>
+        <translation>Nenhum Recurso de Lançamento Válido</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Github release %1 has no valid assets for this platform: %2</source>
-        <translation type="unfinished">versão lançada no Github %1 não inclui ativos válidos para esta plataforma: %2</translation>
+        <translation>O lançamento do Github %1 não possui recursos válidos para esta plataforma: %2</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>%1 portable: %2</source>
-        <translation type="unfinished">%1 portátil: %2</translation>
+        <translation>%1 portátil: %2</translation>
     </message>
     <message>
         <location line="+0"/>
         <location line="+179"/>
         <source>yes</source>
-        <translation type="unfinished">sim</translation>
+        <translation>sim</translation>
     </message>
     <message>
         <location line="-179"/>
         <location line="+179"/>
         <source>no</source>
-        <translation type="unfinished">não</translation>
+        <translation>não</translation>
     </message>
     <message>
         <location line="-171"/>
         <source>No version selected.</source>
-        <translation type="unfinished">Nenhuma versão selecionada.</translation>
+        <translation>Nenhuma versão selecionada.</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>No version was selected.</source>
-        <translation type="unfinished">Nenhuma versão foi selecionada.</translation>
+        <translation>Nenhuma versão foi selecionada.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Failed to Download</source>
-        <translation type="unfinished">Falhou o download</translation>
+        <translation>Falha ao Baixar</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Failed to download the selected asset.</source>
-        <translation type="unfinished">Falha ao baixar o ativo selecionado.</translation>
+        <translation>Falha ao baixar o recurso selecionado.</translation>
     </message>
     <message>
         <location line="+114"/>
         <source>Update lock present, aborting silent update.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bloqueio de atualização presente, cancelando atualização silenciosa.</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+26"/>
         <source>Update Aborted</source>
-        <translation type="unfinished">Atualização abortada</translation>
+        <translation>Atualização Cancelada</translation>
     </message>
     <message>
         <location line="-26"/>
         <source>A previous update lock file is present.</source>
-        <translation type="unfinished"></translation>
+        <translation>Um arquivo de bloqueio de atualização anterior está presente.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Update interrupted</source>
-        <translation type="unfinished"></translation>
+        <translation>Atualização interrompida</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>A previous update attempt was interrupted, so an update lock file is still present.
 
 Make sure no other update is running. To delete the lock file and continue anyway, select &quot;Ignore&quot; below.</source>
-        <translation type="unfinished"></translation>
+        <translation>Uma tentativa de atualização anterior foi interrompida, portanto um arquivo de bloqueio de atualização ainda está presente.
+
+Certifique-se de que nenhuma outra atualização esteja em execução. Para excluir o arquivo de bloqueio e continuar mesmo assim, selecione &quot;Ignorar&quot; abaixo.</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -12627,103 +12765,108 @@ Updating from version %3 to %4
 Target install path: %5
 Data path: %6
 Updater log: %7</source>
-        <translation type="unfinished"></translation>
+        <translation>Arquivo de bloqueio: %1
+Carimbo de data/hora: %2
+Atualizando da versão %3 para %4
+Caminho de instalação de destino: %5
+Caminho de dados: %6
+Log do atualizador: %7</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Ignoring stale update lock file %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Ignorando arquivo de bloqueio de atualização obsoleto %1</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>The update attempt was aborted</source>
-        <translation type="unfinished">A tentativa de atualização foi abortada</translation>
+        <translation>A tentativa de atualização foi cancelada</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Updating from %1 to %2</source>
-        <translation type="unfinished">Atualizando de %1 para %2</translation>
+        <translation>Atualizando de %1 para %2</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Updating portable install at %1</source>
-        <translation type="unfinished">Atualizando a instalação portátil em %1</translation>
+        <translation>Atualizando instalação portátil em %1</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Running installer file at %1</source>
-        <translation type="unfinished">Executando o arquivo do instalador em %1</translation>
+        <translation>Executando arquivo instalador em %1</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Process start result: %1</source>
-        <translation type="unfinished">Resultado do início do processo: %1</translation>
+        <translation>Resultado da inicialização do processo: %1</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Backing up install</source>
-        <translation type="unfinished">Backup de instalação</translation>
+        <translation>Fazendo backup da instalação</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Starting new updater at &apos;%1&apos;</source>
-        <translation type="unfinished">Iniciando um novo atualizador em &apos;%1&apos;</translation>
+        <translation>Iniciando novo atualizador em &apos;%1&apos;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Failed to launch &apos;%1&apos; %2</source>
-        <translation type="unfinished">Falhou ao lançar &apos;%1&apos; %2</translation>
+        <translation>Falha ao iniciar &apos;%1&apos; %2</translation>
     </message>
     <message>
         <location line="+50"/>
         <source>Backing up:
   %1</source>
-        <translation type="unfinished">Fazendo backup:
-%1</translation>
+        <translation>Fazendo backup:
+  %1</translation>
     </message>
     <message>
         <location line="+10"/>
         <location line="+7"/>
         <source>Backing up install at %1</source>
-        <translation type="unfinished">Backup de instalação em %1</translation>
+        <translation>Fazendo backup da instalação em %1</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Backing up and then removing %1</source>
-        <translation type="unfinished">Fazendo backup e removendo %1</translation>
+        <translation>Fazendo backup e depois removendo %1</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Failed to backup %1 to %2</source>
-        <translation type="unfinished">Falha ao fazer backup de %1 para %2</translation>
+        <translation>Falha ao fazer backup de %1 para %2</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Failed to remove %1</source>
-        <translation type="unfinished">Falha ao remover %1</translation>
+        <translation>Falha ao remover %1</translation>
     </message>
     <message>
         <location line="+39"/>
         <source>Extracted the following to &quot;%1&quot;:
   %2</source>
-        <translation type="unfinished">Extraiu o seguinte para &quot;%1&quot;:
-%2</translation>
+        <translation>Extraído o seguinte para &quot;%1&quot;:
+  %2</translation>
     </message>
     <message>
         <location line="+2"/>
         <location line="+2"/>
         <source>Failed to extract %1 to %2</source>
-        <translation type="unfinished">Falhou em extrair %1 a %2</translation>
+        <translation>Falha ao extrair %1 para %2</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Failed to launch child process to read version, using the built-in version instead.</source>
-        <translation type="unfinished"></translation>
+        <translation>Falha ao iniciar processo filho para ler a versão, usando a versão integrada em vez disso.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Child launcher process did not finish in time, using the built-in version instead.</source>
-        <translation type="unfinished"></translation>
+        <translation>O processo filho do inicializador não terminou a tempo, usando a versão integrada em vez disso.</translation>
     </message>
     <message>
         <source>Failed to Check Version</source>
@@ -13401,17 +13544,17 @@ Escolha o seu nome com cuidado:</translation>
     <message>
         <location line="+5"/>
         <source>Could not open %1 for reading: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível abrir %1 para leitura: %2</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Could not parse %1 as json: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível analisar %1 como json: %2</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Could not parse %1: bad file format</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível analisar %1: formato de arquivo inválido</translation>
     </message>
     <message>
         <location filename="../launcher/ui/themes/DarkTheme.cpp" line="+51"/>
@@ -13536,14 +13679,16 @@ Deseja prosseguir com o truncamento?</translation>
     <message>
         <location line="+5"/>
         <source>Cannot rename instance folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Não é possível renomear a pasta da instância</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The instance folder cannot be renamed while the instance is running.
 
 Only the instance name will be changed. The folder will keep its current name.</source>
-        <translation type="unfinished"></translation>
+        <translation>A pasta da instância não pode ser renomeada enquanto a instância está em execução.
+
+Apenas o nome da instância será alterado. A pasta manterá seu nome atual.</translation>
     </message>
     <message>
         <location filename="../launcher/net/PasteUpload.cpp" line="+178"/>
@@ -14407,280 +14552,280 @@ Nome novo: %2</translation>
     <message>
         <location filename="../launcher/ui/pages/global/DeveloperPage.cpp" line="-153"/>
         <source>Developer tools</source>
-        <translation type="unfinished"></translation>
+        <translation>Ferramentas de desenvolvedor</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>The star reminder schedule has been reset.</source>
-        <translation type="unfinished"></translation>
+        <translation>O agendamento do lembrete de estrela foi redefinido.</translation>
     </message>
     <message>
         <location filename="../launcher/net/BugReportUpload.cpp" line="+51"/>
         <source>Too many reports, please try again later.</source>
-        <translation type="unfinished"></translation>
+        <translation>Muitos relatórios enviados, tente novamente mais tarde.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The report could not be sent: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível enviar o relatório: %1</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>The report server returned an unexpected response.</source>
-        <translation type="unfinished"></translation>
+        <translation>O servidor de relatórios retornou uma resposta inesperada.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/CustomMessageBox.cpp" line="+55"/>
         <source>Report Bug</source>
-        <translation type="unfinished"></translation>
+        <translation>Relatar Bug</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Send this error to the PollyMC developers</source>
-        <translation type="unfinished"></translation>
+        <translation>Enviar este erro aos desenvolvedores do PollyMC</translation>
     </message>
     <message>
         <location filename="../launcher/BugReportTracker.cpp" line="+264"/>
         <source>1 hour</source>
-        <translation type="unfinished"></translation>
+        <translation>1 hora</translation>
     </message>
     <message numerus="yes">
         <location line="+0"/>
         <source>%n minute(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n minuto(s)</numerusform>
+            <numerusform>%n minuto(s)</numerusform>
         </translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You are sending way too many reports. Please slow down and try again in about %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Você está enviando relatórios demais. Por favor, vá com calma e tente novamente em cerca de %1.</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Waiting for a dev to check it</source>
-        <translation type="unfinished"></translation>
+        <translation>Aguardando um desenvolvedor verificar</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Seen - the team is looking into it</source>
-        <translation type="unfinished"></translation>
+        <translation>Visto - a equipe está analisando</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>The team needs more information - please reach out on Discord</source>
-        <translation type="unfinished"></translation>
+        <translation>A equipe precisa de mais informações - entre em contato no Discord</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>A fix is being worked on</source>
-        <translation type="unfinished"></translation>
+        <translation>Uma correção está em andamento</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>The team couldn&apos;t reproduce it - more details would help</source>
-        <translation type="unfinished"></translation>
+        <translation>A equipe não conseguiu reproduzir - mais detalhes ajudariam</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Fixed - it will be in the next update</source>
-        <translation type="unfinished"></translation>
+        <translation>Corrigido - estará na próxima atualização</translation>
     </message>
     <message>
         <location line="+2"/>
         <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-199"/>
         <source>Fixed</source>
-        <translation type="unfinished"></translation>
+        <translation>Corrigido</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Fixed in version %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Corrigido na versão %1</translation>
     </message>
     <message>
         <location line="+2"/>
         <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+8"/>
         <source>Won&apos;t be fixed</source>
-        <translation type="unfinished"></translation>
+        <translation>Não será corrigido</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Duplicate of another report</source>
-        <translation type="unfinished"></translation>
+        <translation>Duplicado de outro relatório</translation>
     </message>
     <message>
         <location line="+2"/>
         <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+4"/>
         <source>Not a bug</source>
-        <translation type="unfinished"></translation>
+        <translation>Não é um bug</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Not caused by the launcher - most likely a mod, Java or the game</source>
-        <translation type="unfinished"></translation>
+        <translation>Não causado pelo inicializador - provavelmente um mod, Java ou o jogo</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Planned - it may come in a future update</source>
-        <translation type="unfinished"></translation>
+        <translation>Planejado - pode chegar em uma atualização futura</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Added - thanks for the suggestion</source>
-        <translation type="unfinished"></translation>
+        <translation>Adicionado - obrigado pela sugestão</translation>
     </message>
     <message>
         <location line="+1"/>
         <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+1"/>
         <source>Updated</source>
-        <translation type="unfinished"></translation>
+        <translation>Atualizado</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Crash</source>
-        <translation type="unfinished"></translation>
+        <translation>Travamento</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Suggestion</source>
-        <translation type="unfinished"></translation>
+        <translation>Sugestão</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Other</source>
-        <translation type="unfinished"></translation>
+        <translation>Outro</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Bug</source>
-        <translation type="unfinished"></translation>
+        <translation>Bug</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-23"/>
         <source>Waiting</source>
-        <translation type="unfinished"></translation>
+        <translation>Aguardando</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>In review</source>
-        <translation type="unfinished"></translation>
+        <translation>Em análise</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Needs info</source>
-        <translation type="unfinished"></translation>
+        <translation>Precisa de informações</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>In progress</source>
-        <translation type="unfinished"></translation>
+        <translation>Em andamento</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Can&apos;t reproduce</source>
-        <translation type="unfinished"></translation>
+        <translation>Não reproduzível</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Planned</source>
-        <translation type="unfinished"></translation>
+        <translation>Planejado</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Added</source>
-        <translation type="unfinished"></translation>
+        <translation>Adicionado</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Not the launcher</source>
-        <translation type="unfinished"></translation>
+        <translation>Não é o inicializador</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Duplicate</source>
-        <translation type="unfinished"></translation>
+        <translation>Duplicado</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>NEW</source>
-        <translation type="unfinished"></translation>
+        <translation>NOVO</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Sent</source>
-        <translation type="unfinished"></translation>
+        <translation>Enviado</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>(no title)</source>
-        <translation type="unfinished"></translation>
+        <translation>(sem título)</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>%1  ·  ID %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1  ·  ID %2</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+8"/>
         <source>Copy ID</source>
-        <translation type="unfinished"></translation>
+        <translation>Copiar ID</translation>
     </message>
     <message>
         <location line="-7"/>
         <source>Give this ID to the team if you contact them about this report.</source>
-        <translation type="unfinished"></translation>
+        <translation>Forneça este ID à equipe se entrar em contato sobre este relatório.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Copied!</source>
-        <translation type="unfinished"></translation>
+        <translation>Copiado!</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/PerformancePage.cpp" line="-603"/>
         <source>%1h %2m</source>
-        <translation type="unfinished"></translation>
+        <translation>%1h %2m</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>%1m %2s</source>
-        <translation type="unfinished"></translation>
+        <translation>%1m %2s</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>%1s</source>
-        <translation type="unfinished"></translation>
+        <translation>%1s</translation>
     </message>
     <message>
         <location filename="../launcher/SoftwareRenderer.cpp" line="+82"/>
         <source>The downloaded Mesa archive could not be read.</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível ler o arquivo Mesa baixado.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Could not create the folder %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível criar a pasta %1.</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>The Mesa archive does not contain a 64-bit opengl32.dll.</source>
-        <translation type="unfinished"></translation>
+        <translation>O arquivo Mesa não contém uma opengl32.dll de 64 bits.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Could not open %1 inside the Mesa archive.</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível abrir %1 dentro do arquivo Mesa.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 inside the Mesa archive is empty or damaged.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 dentro do arquivo Mesa está vazio ou danificado.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Could not write %1: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível gravar %1: %2</translation>
     </message>
 </context>
 <context>
@@ -15551,9 +15696,9 @@ Tem certeza de que deseja fazer isso?</translation>
     <message numerus="yes">
         <location line="+145"/>
         <source>%n update(s) found. You&apos;re about to update the following resources:</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n atualização(ões) encontrada(s). Você está prestes a atualizar os seguintes recursos:</numerusform>
+            <numerusform>%n atualização(ões) encontrada(s). Você está prestes a atualizar os seguintes recursos:</numerusform>
         </translation>
     </message>
     <message>
@@ -15650,74 +15795,76 @@ Tem certeza de que deseja fazer isso?</translation>
     <message>
         <location filename="../launcher/ui/dialogs/SaveTemplateDialog.cpp" line="+60"/>
         <source>Save instance as template</source>
-        <translation type="unfinished"></translation>
+        <translation>Salvar instância como modelo</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Template name:</source>
-        <translation type="unfinished"></translation>
+        <translation>Nome do modelo:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Change the template&apos;s icon.</source>
-        <translation type="unfinished"></translation>
+        <translation>Alterar o ícone do modelo.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Mods (mods/)</source>
-        <translation type="unfinished"></translation>
+        <translation>Mods (mods/)</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Configs (config/, options.txt)</source>
-        <translation type="unfinished"></translation>
+        <translation>Configurações (config/, options.txt)</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Resource packs (resourcepacks/)</source>
-        <translation type="unfinished"></translation>
+        <translation>Pacotes de recursos (resourcepacks/)</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Shader packs (shaderpacks/)</source>
-        <translation type="unfinished"></translation>
+        <translation>Pacotes de shaders (shaderpacks/)</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Servers list (servers.dat)</source>
-        <translation type="unfinished"></translation>
+        <translation>Lista de servidores (servers.dat)</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Worlds, logs, screenshots and crash reports are never included.</source>
-        <translation type="unfinished"></translation>
+        <translation>Mundos, logs, capturas de tela e relatórios de travamento nunca são incluídos.</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>OK</source>
-        <translation type="unfinished">OK</translation>
+        <translation>OK</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Cancel</source>
-        <translation type="unfinished">Cancelar</translation>
+        <translation>Cancelar</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>Template already exists</source>
-        <translation type="unfinished"></translation>
+        <translation>O modelo já existe</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>A template named %1 already exists.
 Do you want to overwrite it?</source>
-        <translation type="unfinished"></translation>
+        <translation>Já existe um modelo chamado %1.
+Deseja substituí-lo?</translation>
     </message>
     <message>
         <location line="+43"/>
         <source>The template will be saved in:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>O modelo será salvo em:
+%1</translation>
     </message>
 </context>
 <context>
@@ -15725,47 +15872,47 @@ Do you want to overwrite it?</source>
     <message>
         <location filename="../launcher/InstanceTemplateTask.cpp" line="-150"/>
         <source>The template name is empty after removing invalid characters.</source>
-        <translation type="unfinished"></translation>
+        <translation>O nome do modelo está vazio após remover caracteres inválidos.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Could not create the templates folder: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível criar a pasta de modelos: %1</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>A template named %1 already exists.</source>
-        <translation type="unfinished"></translation>
+        <translation>Já existe um modelo chamado %1.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Removing existing template %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Removendo modelo existente %1</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Could not remove the existing template: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível remover o modelo existente: %1</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Creating template %1 from instance %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Criando modelo %1 a partir da instância %2</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Template folder copy failed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Falha ao copiar a pasta do modelo.</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Could not write the template manifest.</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível gravar o manifesto do modelo.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Template folder copy has been aborted.</source>
-        <translation type="unfinished"></translation>
+        <translation>A cópia da pasta do modelo foi cancelada.</translation>
     </message>
 </context>
 <context>
@@ -16008,7 +16155,7 @@ Versão atualmente instalada: %1</translation>
     <message>
         <location line="+54"/>
         <source>This server is joined automatically on launch</source>
-        <translation type="unfinished"></translation>
+        <translation>Este servidor é acessado automaticamente ao iniciar</translation>
     </message>
     <message>
         <location line="-56"/>
@@ -16061,7 +16208,7 @@ Versão atualmente instalada: %1</translation>
     <message>
         <location line="+101"/>
         <source>Join on launch</source>
-        <translation type="unfinished"></translation>
+        <translation>Entrar ao iniciar</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -16486,78 +16633,78 @@ Tem certeza?</translation>
     <message>
         <location line="+48"/>
         <source>Offline Cape</source>
-        <translation type="unfinished"></translation>
+        <translation>Capa Offline</translation>
     </message>
     <message>
         <location line="+6"/>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-9"/>
         <source>No cape</source>
-        <translation type="unfinished"></translation>
+        <translation>Sem capa</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Shows the cape as an elytra on the 3D preview</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostra a capa como um élitro na pré-visualização 3D</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show Elytra</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar Élitro</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Browse capes online...</source>
-        <translation type="unfinished"></translation>
+        <translation>Explorar capas online...</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Look up capes online by scrolling or searching player names.</source>
-        <translation type="unfinished"></translation>
+        <translation>Procure capas online rolando a lista ou pesquisando nomes de jogadores.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Import from file...</source>
-        <translation type="unfinished"></translation>
+        <translation>Importar de arquivo...</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Import from URL...</source>
-        <translation type="unfinished"></translation>
+        <translation>Importar de URL...</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Remove cape</source>
-        <translation type="unfinished"></translation>
+        <translation>Remover capa</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>More actions</source>
-        <translation type="unfinished"></translation>
+        <translation>Mais ações</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>...</source>
-        <translation type="unfinished">…</translation>
+        <translation>...</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Import...</source>
-        <translation type="unfinished"></translation>
+        <translation>Importar...</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Import a skin from a URL, or from a Minecraft username</source>
-        <translation type="unfinished"></translation>
+        <translation>Importar uma skin de uma URL ou de um nome de usuário do Minecraft</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Import file...</source>
-        <translation type="unfinished"></translation>
+        <translation>Importar arquivo...</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Browse online...</source>
-        <translation type="unfinished"></translation>
+        <translation>Explorar online...</translation>
     </message>
     <message>
         <source>Browse online skins</source>
@@ -16651,81 +16798,81 @@ Tem certeza?</translation>
     <message>
         <location line="-432"/>
         <source>Open skins folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrir pasta de skins</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Close</source>
-        <translation type="unfinished">Fechar</translation>
+        <translation>Fechar</translation>
     </message>
     <message>
         <location line="+269"/>
         <location line="+6"/>
         <source>Cape Save</source>
-        <translation type="unfinished"></translation>
+        <translation>Salvar Capa</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Failed to save cape file!</source>
-        <translation type="unfinished"></translation>
+        <translation>Falha ao salvar o arquivo da capa!</translation>
     </message>
     <message>
         <location line="+18"/>
         <location line="+49"/>
         <source>Custom cape</source>
-        <translation type="unfinished"></translation>
+        <translation>Capa personalizada</translation>
     </message>
     <message>
         <location line="-49"/>
         <source>%1&apos;s cape</source>
-        <translation type="unfinished"></translation>
+        <translation>Capa de %1</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Select Cape Texture</source>
-        <translation type="unfinished"></translation>
+        <translation>Selecionar Textura de Capa</translation>
     </message>
     <message>
         <location line="+6"/>
         <location line="+19"/>
         <location line="+8"/>
         <source>Cape Import</source>
-        <translation type="unfinished"></translation>
+        <translation>Importar Capa</translation>
     </message>
     <message>
         <location line="-27"/>
         <source>The selected file is not a valid image.</source>
-        <translation type="unfinished"></translation>
+        <translation>O arquivo selecionado não é uma imagem válida.</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Import cape from URL</source>
-        <translation type="unfinished"></translation>
+        <translation>Importar capa de URL</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>URL of a cape PNG image:</source>
-        <translation type="unfinished"></translation>
+        <translation>URL de uma imagem PNG de capa:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Invalid URL</source>
-        <translation type="unfinished"></translation>
+        <translation>URL inválida</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>The URL did not contain a valid cape image.</source>
-        <translation type="unfinished"></translation>
+        <translation>A URL não continha uma imagem de capa válida.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Unable to download the cape: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível baixar a capa: %1</translation>
     </message>
     <message>
         <location line="+79"/>
         <source>Skins for this account are managed on your authentication provider&apos;s website.</source>
-        <translation type="unfinished"></translation>
+        <translation>As skins desta conta são gerenciadas no site do seu provedor de autenticação.</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -16755,12 +16902,12 @@ Tem certeza?</translation>
     <message>
         <location line="+40"/>
         <source>Import skin</source>
-        <translation type="unfinished"></translation>
+        <translation>Importar skin</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Skin URL or Minecraft username:</source>
-        <translation type="unfinished"></translation>
+        <translation>URL da skin ou nome de usuário do Minecraft:</translation>
     </message>
     <message>
         <location line="+40"/>
@@ -16943,22 +17090,22 @@ Tem certeza?</translation>
     <message>
         <location filename="../launcher/ui/widgets/SplashScreen.cpp" line="+273"/>
         <source>Loading icons…</source>
-        <translation type="unfinished"></translation>
+        <translation>Carregando ícones…</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Loading instances…</source>
-        <translation type="unfinished"></translation>
+        <translation>Carregando instâncias…</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Loading accounts…</source>
-        <translation type="unfinished"></translation>
+        <translation>Carregando contas…</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Almost ready…</source>
-        <translation type="unfinished"></translation>
+        <translation>Quase pronto…</translation>
     </message>
 </context>
 <context>
@@ -16966,7 +17113,7 @@ Tem certeza?</translation>
     <message>
         <location filename="../launcher/bot/BotScriptEditor.cpp" line="-759"/>
         <source>Step</source>
-        <translation type="unfinished"></translation>
+        <translation>Etapa</translation>
     </message>
 </context>
 <context>
@@ -17047,12 +17194,12 @@ Tem certeza?</translation>
     <message>
         <location line="+31"/>
         <source>Could not extract modpack</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível extrair o modpack</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Instance import was aborted.</source>
-        <translation type="unfinished"></translation>
+        <translation>A importação da instância foi cancelada.</translation>
     </message>
 </context>
 <context>
@@ -17422,22 +17569,22 @@ Você tem certeza de que deseja fazer isso?</translation>
     <message>
         <location filename="../launcher/ui/dialogs/UntrustedModsDialog.ui" line="+14"/>
         <source>Easy There!</source>
-        <translation type="unfinished"></translation>
+        <translation>Calma aí!</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The modpack you are installing includes mods which are not hosted on Modrinth or CurseForge:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;O modpack que você está instalando inclui mods que não estão hospedados no Modrinth ou no CurseForge:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;b&gt;Malicious mods are often distributed through links sent on platforms such as Discord.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;We strongly recommend only importing modpacks from trusted sources.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;b&gt;Mods maliciosos são frequentemente distribuídos por meio de links enviados em plataformas como o Discord.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Recomendamos fortemente importar modpacks apenas de fontes confiáveis.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>I trust this modpack and wish to proceed regardless</source>
-        <translation type="unfinished"></translation>
+        <translation>Eu confio neste modpack e desejo prosseguir mesmo assim</translation>
     </message>
 </context>
 <context>
@@ -17472,17 +17619,17 @@ Você tem certeza de que deseja fazer isso?</translation>
         <location line="+11"/>
         <location line="+1"/>
         <source>%1 (preview)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 (pré-visualização)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Disabled in preview mode.</source>
-        <translation type="unfinished"></translation>
+        <translation>Desativado no modo de pré-visualização.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Close</source>
-        <translation type="unfinished">Fechar</translation>
+        <translation>Fechar</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/UpdateAvailableDialog.ui" line="+29"/>
@@ -18072,37 +18219,37 @@ Adicione uma conta da Microsoft.</translation>
     <message>
         <location filename="../launcher/ui/dialogs/WhatsNewBrowserDialog.cpp" line="+57"/>
         <source>What&apos;s New</source>
-        <translation type="unfinished"></translation>
+        <translation>Novidades</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>All releases</source>
-        <translation type="unfinished"></translation>
+        <translation>Todos os lançamentos</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Close</source>
-        <translation type="unfinished">Fechar</translation>
+        <translation>Fechar</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>What&apos;s new in %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Novidades em %1</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>The changelog could not be read. Use &quot;All releases&quot; to read the release notes on GitHub.</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível ler o registro de alterações. Use &quot;Todos os lançamentos&quot; para ler as notas de lançamento no GitHub.</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>The version this launcher is running.</source>
-        <translation type="unfinished"></translation>
+        <translation>A versão que este inicializador está executando.</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>What&apos;s new in %1 %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Novidades em %1 %2</translation>
     </message>
 </context>
 <context>
@@ -18110,47 +18257,47 @@ Adicione uma conta da Microsoft.</translation>
     <message>
         <location filename="../launcher/ui/dialogs/WhatsNewDialog.cpp" line="+56"/>
         <source>What&apos;s New</source>
-        <translation type="unfinished"></translation>
+        <translation>Novidades</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>What&apos;s new in %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Novidades em %1</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>What&apos;s new in %1 %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Novidades em %1 %2</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>You updated from %1 to %2.</source>
-        <translation type="unfinished"></translation>
+        <translation>Você atualizou de %1 para %2.</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>The release notes for this version are not stored on this computer. Use &quot;All releases&quot; to read them on GitHub.</source>
-        <translation type="unfinished"></translation>
+        <translation>As notas de lançamento desta versão não estão armazenadas neste computador. Use &quot;Todos os lançamentos&quot; para lê-las no GitHub.</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Show this after updates</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar isto após atualizações</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>You can always open this window again from Help &gt; What&apos;s New.</source>
-        <translation type="unfinished"></translation>
+        <translation>Você pode sempre abrir esta janela novamente em Ajuda &gt; Novidades.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>All releases</source>
-        <translation type="unfinished"></translation>
+        <translation>Todos os lançamentos</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Got it</source>
-        <translation type="unfinished"></translation>
+        <translation>Entendi</translation>
     </message>
 </context>
 <context>
