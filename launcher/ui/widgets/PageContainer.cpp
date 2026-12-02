@@ -411,6 +411,14 @@ void PageContainer::createUI()
     searchHolderLayout->addWidget(m_searchBox);
     connect(m_searchBox, &QLineEdit::textChanged, this, &PageContainer::searchTextChanged);
     connect(m_searchBox, &QLineEdit::returnPressed, this, &PageContainer::searchReturnPressed);
+    // a QLineEdit has one font for text and placeholder, so the bolder weight is only on while the placeholder shows
+    const auto updatePlaceholderWeight = [box = m_searchBox](const QString& text) {
+        QFont f = box->font();
+        f.setWeight(text.isEmpty() ? QFont::DemiBold : QFont::Normal);
+        box->setFont(f);
+    };
+    connect(m_searchBox, &QLineEdit::textChanged, m_searchBox, updatePlaceholderWeight);
+    updatePlaceholderWeight(QString());
 
     m_searchResultsModel = new QStandardItemModel(this);
     m_searchResults = new QListView(this);
@@ -485,10 +493,9 @@ void PageContainer::applySidebarStyle()
     const QColor window = pal.color(QPalette::Window);
     const bool dark = window.lightness() < 128;
     const QColor panel = dark ? window.lighter(115) : window.darker(104);
-    QColor handle = pal.color(QPalette::Text);
-    handle.setAlphaF(0.35);
-    QColor handleHover = handle;
-    handleHover.setAlphaF(0.6);
+    // sidebar scroll bar: a fully round pill in a fixed #454545 (a touch lighter on hover)
+    const QColor handle(0x45, 0x45, 0x45);
+    const QColor handleHover(0x5a, 0x5a, 0x5a);
 
     const auto rgba = [](const QColor& c) {
         return QStringLiteral("rgba(%1, %2, %3, %4)").arg(c.red()).arg(c.green()).arg(c.blue()).arg(c.alpha());
@@ -503,7 +510,7 @@ void PageContainer::applySidebarStyle()
         const QString listStyle = QStringLiteral(
             "QListView#%1 { background: transparent; border: none; padding: 4px 0 2px 2px; outline: 0; }"
             "QListView#%1 QScrollBar:vertical { background: transparent; width: 6px; margin: 6px 2px 6px 0px; border: none; }"
-            "QListView#%1 QScrollBar::handle:vertical { background: %2; border-radius: 3px; min-height: 28px; }"
+            "QListView#%1 QScrollBar::handle:vertical { background: %2; border-radius: 99px; min-height: 28px; }"
             "QListView#%1 QScrollBar::handle:vertical:hover { background: %3; }"
             "QListView#%1 QScrollBar::add-line:vertical, QListView#%1 QScrollBar::sub-line:vertical { height: 0px; background: none; border: none; }"
             "QListView#%1 QScrollBar::add-page:vertical, QListView#%1 QScrollBar::sub-page:vertical { background: none; }");
@@ -523,7 +530,7 @@ void PageContainer::applySidebarStyle()
     const QString listStyle = QStringLiteral(
         "QListView#%1 { background-color: %2; border: none; border-radius: 10px; padding: 6px 2px 6px 4px; margin: 0px 12px 12px 12px; outline: 0; }"
         "QListView#%1 QScrollBar:vertical { background: transparent; width: 6px; margin: 6px 2px 6px 0px; border: none; }"
-        "QListView#%1 QScrollBar::handle:vertical { background: %3; border-radius: 3px; min-height: 28px; }"
+        "QListView#%1 QScrollBar::handle:vertical { background: %3; border-radius: 99px; min-height: 28px; }"
         "QListView#%1 QScrollBar::handle:vertical:hover { background: %4; }"
         "QListView#%1 QScrollBar::add-line:vertical, QListView#%1 QScrollBar::sub-line:vertical { height: 0px; background: none; border: none; }"
         "QListView#%1 QScrollBar::add-page:vertical, QListView#%1 QScrollBar::sub-page:vertical { background: none; }");

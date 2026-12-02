@@ -57,6 +57,7 @@ class PageViewDelegate : public QStyledItemDelegate {
             QFont font = option.font;
             if (font.pointSizeF() > 1)
                 font.setPointSizeF(font.pointSizeF() - 1);
+            font.setWeight(QFont::Medium);  // only a little bolder than the entries
             painter->setFont(font);
             painter->setPen(option.palette.color(QPalette::PlaceholderText));
             const QRect headerRect(option.rect.left() + SideMargin + PillPadding, option.rect.top(), option.rect.width() - 2 * SideMargin - 2 * PillPadding,

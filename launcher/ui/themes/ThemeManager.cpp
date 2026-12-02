@@ -328,7 +328,7 @@ QPalette ThemeManager::paletteFor(const QString& mode)
         darkPalette.setColor(QPalette::WindowText, Qt::white);
         darkPalette.setColor(QPalette::Base, QColor(34, 34, 34));
         darkPalette.setColor(QPalette::AlternateBase, QColor(42, 42, 42));
-        darkPalette.setColor(QPalette::ToolTipBase, Qt::white);
+        darkPalette.setColor(QPalette::ToolTipBase, QColor(24, 24, 24));  // was white: white text on a white box
         darkPalette.setColor(QPalette::ToolTipText, Qt::white);
         darkPalette.setColor(QPalette::Text, Qt::white);
         darkPalette.setColor(QPalette::Button, QColor(48, 48, 48));
