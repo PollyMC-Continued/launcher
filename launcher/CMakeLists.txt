@@ -1381,6 +1381,7 @@ if (NOT Apple)
 endif()
 
 qt_add_resources(LAUNCHER_RESOURCES
+    resources/arrows/arrows.qrc
     resources/backgrounds/backgrounds.qrc
     resources/branding/branding.qrc
     resources/multimc/multimc.qrc

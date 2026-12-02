@@ -36,6 +36,7 @@
 
 #pragma once
 
+#include <QEvent>
 #include <QWidget>
 #include <QComboBox>
 #include "JavaSettingsWidget.h"
@@ -57,12 +58,17 @@ class MinecraftSettingsWidget : public QWidget {
     void openGlobalSettings();
     void updateAccountsMenu(SettingsObject& settings);
     bool isQuickPlaySupported();
+    // Visuals only: palette-derived stylesheets (cards, pill tabs, rounded controls, scroll bars).
+    void applyTheme();
+    // Puts the 1px hairline between the visible rows of every card.
+    void updateRowDividers();
    private slots:
     void saveSelectedLoaders();
     void saveDataPacksPath();
     void selectDataPacksFolder();
 
    protected:
+    void changeEvent(QEvent* event) override;
     MinecraftInstance* m_instance;
 
    public:
