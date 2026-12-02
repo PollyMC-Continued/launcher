@@ -36,9 +36,6 @@
 #pragma once
 
 #include <QDialog>
-#include <QIcon>
-#include <QModelIndex>
-#include <QToolButton>
 
 #include "InstanceTask.h"
 #include "ui/pages/BasePageProvider.h"
@@ -48,37 +45,11 @@ class NewInstanceDialog;
 }
 
 class PageContainer;
-class DialogButton;
+class QDialogButtonBox;
 class ImportPage;
-class ModrinthPage;
 class FlamePage;
-class ModpackSearchBox;
-class QDragEnterEvent;
-class QDragLeaveEvent;
-class QDropEvent;
 class QHideEvent;
-class QLabel;
-class QMenu;
 class QShowEvent;
-
-/**
- * The group control of the header row: a pill-shaped button with a folder icon, the group
- * name and a small chevron, opening the group menu. InstantPopup (set in the .ui) keeps
- * the menu behaviour of the plain QToolButton it replaces; only the painting is custom
- * (palette colours, radius half the height, like the filter chips).
- */
-class GroupChipButton : public QToolButton {
-   public:
-    explicit GroupChipButton(QWidget* parent = nullptr);
-
-    QSize sizeHint() const override;
-
-   protected:
-    void paintEvent(QPaintEvent* event) override;
-
-   private:
-    QIcon m_folderIcon;
-};
 
 class NewInstanceDialog : public QDialog, public BasePageProvider {
     Q_OBJECT
@@ -114,45 +85,18 @@ class NewInstanceDialog : public QDialog, public BasePageProvider {
     void showEvent(QShowEvent* event) override;
     void hideEvent(QHideEvent* event) override;
 
-    void dragEnterEvent(QDragEnterEvent* event) override;
-    void dragLeaveEvent(QDragLeaveEvent* event) override;
-    void dropEvent(QDropEvent* event) override;
-
    private slots:
     void on_iconButton_clicked();
     void on_instNameTextBox_textChanged(const QString& arg1);
     void selectedPageChanged(BasePage* previous, BasePage* selected);
-    void groupChosen(QAction* action);
-    void newGroupRequested();
-
-    void modpackSearchRequested(const QString& term);
-    void modpackSearchResultActivated(const QString& sourceId, const QModelIndex& sourceIndex);
 
    private:
-    void buildGroupMenu();
-    void setCurrentGroup(const QString& group);
-    void updatePrimaryAction();
-    QString pageActionText(BasePage* page) const;
-    QString pageHintText(BasePage* page) const;
-    void rememberState();
-
     Ui::NewInstanceDialog* ui = nullptr;
     PageContainer* m_container = nullptr;
-    ModpackSearchBox* m_searchBox = nullptr;
-    DialogButton* m_helpButton = nullptr;
-    DialogButton* m_cancelButton = nullptr;
-    DialogButton* m_primaryButton = nullptr;
-    QLabel* m_hintLabel = nullptr;
-
-    QMenu* m_groupMenu = nullptr;
-    GroupChipButton* m_groupChip = nullptr;
-    QString m_currentGroup;
-    QStringList m_groups;
+    QDialogButtonBox* m_buttons = nullptr;
 
     QString InstIconKey;
     ImportPage* importPage = nullptr;
-    ModrinthPage* modrinthPage = nullptr;
-    FlamePage* flamePage = nullptr;
     std::unique_ptr<InstanceTask> creationTask;
 
     bool importIcon = false;

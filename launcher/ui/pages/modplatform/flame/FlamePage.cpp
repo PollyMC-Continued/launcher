@@ -41,7 +41,6 @@
 #include "ui/widgets/ModFilterWidget.h"
 #include "ui_FlamePage.h"
 
-#include <QGraphicsOpacityEffect>
 #include <QKeyEvent>
 #include <memory>
 
@@ -50,8 +49,6 @@
 #include "StringUtils.h"
 #include "modplatform/flame/FlameAPI.h"
 #include "ui/dialogs/NewInstanceDialog.h"
-#include "ui/widgets/ModpackFilterBar.h"
-#include "ui/widgets/ModpackItemDelegate.h"
 #include "ui/widgets/ProjectItem.h"
 
 static FlameAPI api;
@@ -61,47 +58,12 @@ FlamePage::FlamePage(NewInstanceDialog* dialog, QWidget* parent)
 {
     m_ui->setupUi(this);
     m_ui->searchEdit->installEventFilter(this);
-    m_ui->packView->installEventFilter(this);
     m_listModel = new Flame::ListModel(this);
     m_ui->packView->setModel(m_listModel);
-    m_ui->packView->setItemDelegate(new ModpackItemDelegate(this));
-    m_ui->packView->setEmptyText(tr("No modpacks found"));
-    m_ui->splitter->setStretchFactor(0, 1);
-    m_ui->splitter->setStretchFactor(1, 1);
-
-    // don't let the description pane swallow drag and drop meant for the dialog
-    m_ui->packDescription->setAcceptDrops(false);
-    m_ui->packDescription->viewport()->setAcceptDrops(false);
 
     m_ui->versionSelectionBox->view()->setVerticalScrollBarPolicy(Qt::ScrollBarAsNeeded);
     m_ui->versionSelectionBox->view()->setVerticalScrollMode(QAbstractItemView::ScrollPerPixel);
     m_ui->versionSelectionBox->view()->parentWidget()->setMaximumHeight(300);
-
-    // details header: the pack name in bold 16px, the byline ("by author · CurseForge") muted
-    QFont nameFont = m_ui->packNameLabel->font();
-    if (nameFont.pointSizeF() > 2.)
-        nameFont.setPointSizeF(nameFont.pointSizeF() + 3.);
-    nameFont.setBold(true);
-    m_ui->packNameLabel->setFont(nameFont);
-    const auto muteLabel = [](QLabel* label) {
-        auto* muted = new QGraphicsOpacityEffect(label);
-        muted->setOpacity(0.65);
-        label->setGraphicsEffect(muted);
-    };
-    muteLabel(m_ui->packAuthorLabel);
-    muteLabel(m_ui->selectHintLabel);
-
-    // the pack tile follows the selected row, also while its logo is still downloading
-    connect(m_listModel, &QAbstractItemModel::dataChanged, this,
-            [this](const QModelIndex& topLeft, const QModelIndex& bottomRight, const QVector<int>& roles) {
-                if (!roles.contains(Qt::DecorationRole))
-                    return;
-                const QModelIndex current = m_ui->packView->currentIndex();
-                if (!current.isValid() || current.row() < topLeft.row() || current.row() > bottomRight.row())
-                    return;
-                m_ui->packTile->setPack(m_current ? m_current->name : QString(),
-                                       current.data(Qt::DecorationRole).value<QIcon>());
-            });
 
     m_search_timer.setTimerType(Qt::TimerType::CoarseTimer);
     m_search_timer.setSingleShot(true);
@@ -112,7 +74,7 @@ FlamePage::FlamePage(NewInstanceDialog* dialog, QWidget* parent)
     m_fetch_progress.setFixedHeight(24);
     m_fetch_progress.progressFormat("");
 
-    m_ui->verticalLayout->insertWidget(3, &m_fetch_progress);
+    m_ui->verticalLayout->insertWidget(2, &m_fetch_progress);
 
     // index is used to set the sorting with the curseforge api
     m_ui->sortByBox->addItem(tr("Sort by Featured"));
@@ -126,6 +88,7 @@ FlamePage::FlamePage(NewInstanceDialog* dialog, QWidget* parent)
     connect(m_ui->packView->selectionModel(), &QItemSelectionModel::currentChanged, this, &FlamePage::onSelectionChanged);
     connect(m_ui->versionSelectionBox, &QComboBox::currentIndexChanged, this, &FlamePage::onVersionSelectionChanged);
 
+    m_ui->packView->setItemDelegate(new ProjectItemDelegate(this));
     m_ui->packDescription->setMetaEntry("FlamePacks");
     createFilterWidget();
 }
@@ -148,15 +111,6 @@ bool FlamePage::eventFilter(QObject* watched, QEvent* event)
                 m_search_timer.stop();
 
             m_search_timer.start(350);
-        }
-    }
-    // Enter on a selected pack installs it, like double clicking
-    if (watched == m_ui->packView && event->type() == QEvent::KeyPress) {
-        QKeyEvent* keyEvent = static_cast<QKeyEvent*>(event);
-        if ((keyEvent->key() == Qt::Key_Return || keyEvent->key() == Qt::Key_Enter) && m_ui->packView->currentIndex().isValid()) {
-            m_dialog->accept();
-            keyEvent->accept();
-            return true;
         }
     }
     return QWidget::eventFilter(watched, event);
@@ -182,30 +136,11 @@ void FlamePage::triggerSearch()
 {
     m_ui->packView->selectionModel()->setCurrentIndex({}, QItemSelectionModel::SelectionFlag::ClearAndSelect);
     m_ui->packView->clearSelection();
-    m_ui->detailsStack->setCurrentWidget(m_ui->selectPlaceholderPage);
     m_ui->packDescription->clear();
-    m_ui->packNameLabel->setText(QString());
     m_ui->versionSelectionBox->clear();
-    m_ui->packView->setLoading(true);
     bool filterChanged = m_filterWidget->changed();
     m_listModel->searchWithTerm(m_ui->searchEdit->text(), m_ui->sortByBox->currentIndex(), m_filterWidget->getFilter(), filterChanged);
     m_fetch_progress.watch(m_listModel->activeSearchJob().get());
-}
-
-QAbstractItemModel* FlamePage::searchModel() const
-{
-    return m_listModel;
-}
-
-void FlamePage::searchModpacks(const QString& term)
-{
-    m_ui->searchEdit->setText(term);
-    triggerSearch();
-}
-
-void FlamePage::setCurrentIndex(const QModelIndex& index)
-{
-    m_ui->packView->setCurrentIndex(index);
 }
 
 void FlamePage::onSelectionChanged(QModelIndex curr, [[maybe_unused]] QModelIndex prev)
@@ -216,22 +151,10 @@ void FlamePage::onSelectionChanged(QModelIndex curr, [[maybe_unused]] QModelInde
         if (isOpened) {
             m_dialog->setSuggestedPack();
         }
-        m_ui->packNameLabel->setText(QString());
-        m_ui->detailsStack->setCurrentWidget(m_ui->selectPlaceholderPage);
         return;
     }
 
-    m_ui->detailsStack->setCurrentWidget(m_ui->detailsContentPage);
     m_current = m_listModel->data(curr, Qt::UserRole).value<ModPlatform::IndexedPack::Ptr>();
-    m_ui->packNameLabel->setText(m_current->name);
-
-    // the byline under the name: "by <author> · CurseForge", the platform alone when
-    // the search result does not carry an author
-    m_ui->packAuthorLabel->setText(m_current->authors.isEmpty()
-                                       ? tr("CurseForge")
-                                       : tr("by %1 · CurseForge").arg(m_current->authors.constFirst().name.toHtmlEscaped()));
-    // the tile shows the logo once it arrives; until then the coloured initial
-    m_ui->packTile->setPack(m_current->name, curr.data(Qt::DecorationRole).value<QIcon>());
 
     if (!m_current->versionsLoaded || m_filterWidget->changed()) {
         qDebug() << "Loading flame modpack versions";
@@ -343,14 +266,31 @@ void FlamePage::onVersionSelectionChanged(int index)
 
 void FlamePage::updateUi()
 {
-    // name and author live in the details header now; the description keeps the
-    // external links and the pack body
     QString text = "";
+    QString name = m_current->name;
+
+    if (m_current->websiteUrl.isEmpty())
+        text = name;
+    else
+        text = "<a href=\"" + m_current->websiteUrl + "\">" + name + "</a>";
+    if (!m_current->authors.empty()) {
+        auto authorToStr = [](ModPlatform::ModpackAuthor& author) {
+            if (author.url.isEmpty()) {
+                return author.name;
+            }
+            return QString("<a href=\"%1\">%2</a>").arg(author.url, author.name);
+        };
+        QStringList authorStrs;
+        for (auto& author : m_current->authors) {
+            authorStrs.push_back(authorToStr(author));
+        }
+        text += "<br>" + tr(" by ") + authorStrs.join(", ");
+    }
 
     if (m_current->extraDataLoaded) {
         if (!m_current->extraData.issuesUrl.isEmpty() || !m_current->extraData.sourceUrl.isEmpty() ||
             !m_current->extraData.wikiUrl.isEmpty()) {
-            text += tr("External links:") + "<br>";
+            text += "<br><br>" + tr("External links:") + "<br>";
         }
 
         if (!m_current->extraData.issuesUrl.isEmpty())
@@ -361,9 +301,7 @@ void FlamePage::updateUi()
             text += "- " + tr("Source code: <a href=%1>%1</a>").arg(m_current->extraData.sourceUrl) + "<br>";
     }
 
-    if (!text.isEmpty())
-        text += "<hr>";
-
+    text += "<hr>";
     text += api.getModDescription(m_current->addonId.toInt()).toUtf8();
 
     m_ui->packDescription->setHtml(StringUtils::htmlListPatch(text + m_current->description));
@@ -383,10 +321,13 @@ void FlamePage::createFilterWidget()
 {
     auto widget = ModFilterWidget::create(nullptr, false);
     m_filterWidget.swap(widget);
+    auto old = m_ui->splitter->replaceWidget(0, m_filterWidget.get());
+    // because we replaced the widget we also need to delete it
+    if (old) {
+        delete old;
+    }
 
-    // the active-filter chip row and the "+ Filters" popup hosting the full filter widget
-    auto* filterBar = new ModpackFilterBar(m_filterWidget.get(), this);
-    m_ui->verticalLayout->insertWidget(2, filterBar);
+    connect(m_ui->filterButton, &QPushButton::clicked, this, [this] { m_filterWidget->setHidden(!m_filterWidget->isHidden()); });
 
     connect(m_filterWidget.get(), &ModFilterWidget::filterChanged, this, &FlamePage::triggerSearch);
     auto [task, response] = FlameAPI::getCategories(ModPlatform::ResourceType::Modpack);

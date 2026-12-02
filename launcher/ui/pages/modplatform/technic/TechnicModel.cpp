@@ -72,10 +72,9 @@ QVariant Technic::ListModel::data(const QModelIndex& index, int role) const
             if (m_logoMap.contains(pack.logoName)) {
                 return (m_logoMap.value(pack.logoName));
             }
-            // no placeholder icon: while the logo is missing, the delegate draws a coloured
-            // initial tile instead of the camera placeholder
+            QIcon icon = QIcon::fromTheme("screenshot-placeholder");
             ((ListModel*)this)->requestLogo(pack.logoName, pack.logoUrl);
-            return {};
+            return icon;
         }
         case Qt::UserRole: {
             QVariant v;

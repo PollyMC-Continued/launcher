@@ -470,6 +470,17 @@ void PageContainer::createUI()
 // Colours come from the current palette so every theme gets a matching look.
 void PageContainer::applySidebarStyle()
 {
+    if (!m_sidebarStyle) {
+        // plain sidebar: the New Instance dialog keeps its pre-overhaul look, while the
+        // settings dialogs continue to use the rounded panel below
+        m_pageList->setStyleSheet(QString());
+        m_searchResults->setStyleSheet(QString());
+        m_searchBox->setStyleSheet(QString());
+        if (m_sidePanel)
+            m_sidePanel->setStyleSheet(QString());
+        return;
+    }
+
     const QPalette pal = palette();
     const QColor window = pal.color(QPalette::Window);
     const bool dark = window.lightness() < 128;
@@ -528,7 +539,7 @@ void PageContainer::applySidebarStyle()
 void PageContainer::styleSearchField(const QString& style)
 {
     m_searchBox->setStyleSheet(style);
-    // the installed search widget (e.g. ModpackSearchBox) keeps its own QLineEdit child
+    // an installed custom search widget keeps its own QLineEdit child
     if (m_customSearchWidget)
         if (auto* edit = m_customSearchWidget->findChild<QLineEdit*>())
             edit->setStyleSheet(style);
@@ -563,7 +574,9 @@ void PageContainer::addButtons(QLayout* buttons)
 
 void PageContainer::useSidebarStyle(bool sidebar)
 {
+    m_sidebarStyle = sidebar;
     m_pageList->setProperty("_kde_side_panel_view", sidebar);
+    applySidebarStyle();
 }
 
 void PageContainer::setSearchWidget(QWidget* widget)

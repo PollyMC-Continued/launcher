@@ -19,7 +19,7 @@
       </font>
      </property>
      <property name="text">
-      <string>Note: CurseForge allows creators to block access to third-party tools. As such, you may need to manually download some mods to be able to install a modpack.</string>
+       <string>Note: CurseForge allows creators to block access to third-party tools. As such, you may need to manually download some mods to be able to install a modpack.</string>
      </property>
      <property name="alignment">
       <set>Qt::AlignCenter</set>
@@ -30,19 +30,20 @@
     </widget>
    </item>
    <item>
-    <layout class="QHBoxLayout" name="searchRowLayout">
+    <layout class="QHBoxLayout" name="horizontalLayout">
      <item>
-      <widget class="QLineEdit" name="searchEdit">
-       <property name="clearButtonEnabled">
-        <bool>true</bool>
-       </property>
-       <property name="placeholderText">
-        <string>Search modpacks</string>
+      <widget class="QPushButton" name="filterButton">
+       <property name="text">
+        <string>Filter options</string>
        </property>
       </widget>
      </item>
      <item>
-      <widget class="QComboBox" name="sortByBox"/>
+      <widget class="QLineEdit" name="searchEdit">
+       <property name="placeholderText">
+        <string>Search and filter...</string>
+       </property>
+      </widget>
      </item>
     </layout>
    </item>
@@ -57,149 +58,53 @@
      <property name="orientation">
       <enum>Qt::Horizontal</enum>
      </property>
-     <widget class="ModpackListView" name="packView">
+     <widget class="QWidget" name="widget" native="true"/>
+     <widget class="QListView" name="packView">
+      <property name="horizontalScrollBarPolicy">
+       <enum>Qt::ScrollBarAlwaysOff</enum>
+      </property>
+      <property name="alternatingRowColors">
+       <bool>true</bool>
+      </property>
       <property name="iconSize">
        <size>
         <width>48</width>
         <height>48</height>
        </size>
       </property>
+      <property name="verticalScrollMode">
+       <enum>QAbstractItemView::ScrollPerPixel</enum>
+      </property>
      </widget>
-     <widget class="QWidget" name="detailsPane" native="true">
-      <layout class="QVBoxLayout" name="detailsLayout">
-       <property name="leftMargin">
-        <number>0</number>
-       </property>
-       <property name="topMargin">
-        <number>0</number>
-       </property>
-       <property name="rightMargin">
-        <number>0</number>
-       </property>
-       <property name="bottomMargin">
-        <number>0</number>
-       </property>
-       <item>
-        <widget class="QStackedWidget" name="detailsStack">
-         <property name="currentIndex">
-          <number>0</number>
-         </property>
-         <widget class="QWidget" name="selectPlaceholderPage">
-          <layout class="QVBoxLayout" name="placeholderLayout">
-           <item>
-            <spacer name="placeholderTopSpacer">
-             <property name="orientation">
-              <enum>Qt::Vertical</enum>
-             </property>
-             <property name="sizeHint" stdset="0">
-              <size>
-               <width>20</width>
-               <height>40</height>
-              </size>
-             </property>
-            </spacer>
-           </item>
-           <item alignment="Qt::AlignHCenter">
-            <widget class="QLabel" name="selectHintLabel">
-             <property name="text">
-              <string>Select a modpack</string>
-             </property>
-            </widget>
-           </item>
-           <item>
-            <spacer name="placeholderBottomSpacer">
-             <property name="orientation">
-              <enum>Qt::Vertical</enum>
-             </property>
-             <property name="sizeHint" stdset="0">
-              <size>
-               <width>20</width>
-               <height>40</height>
-              </size>
-             </property>
-            </spacer>
-           </item>
-          </layout>
-         </widget>
-         <widget class="QWidget" name="detailsContentPage">
-          <layout class="QVBoxLayout" name="detailsContentLayout">
-           <property name="spacing">
-            <number>8</number>
-           </property>
-           <item>
-            <layout class="QHBoxLayout" name="packHeaderLayout">
-             <property name="spacing">
-              <number>10</number>
-             </property>
-             <item>
-              <widget class="ModpackTile" name="packTile"/>
-             </item>
-             <item>
-              <layout class="QVBoxLayout" name="packTitleLayout">
-               <property name="spacing">
-                <number>2</number>
-               </property>
-               <item>
-                <widget class="ElidedLabel" name="packNameLabel">
-                 <property name="font">
-                  <font>
-                   <bold>true</bold>
-                  </font>
-                 </property>
-                </widget>
-               </item>
-               <item>
-                <widget class="QLabel" name="packAuthorLabel">
-                 <property name="text">
-                  <string/>
-                 </property>
-                </widget>
-               </item>
-              </layout>
-             </item>
-            </layout>
-           </item>
-           <item>
-            <layout class="QHBoxLayout" name="versionRowLayout">
-             <property name="spacing">
-              <number>8</number>
-             </property>
-             <item>
-              <widget class="QLabel" name="versionLabel">
-               <property name="text">
-                <string>Version</string>
-               </property>
-              </widget>
-             </item>
-             <item>
-              <widget class="QComboBox" name="versionSelectionBox">
-               <property name="sizePolicy">
-                <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
-                 <horstretch>0</horstretch>
-                 <verstretch>0</verstretch>
-                </sizepolicy>
-               </property>
-              </widget>
-             </item>
-            </layout>
-           </item>
-           <item>
-            <widget class="ProjectDescriptionPage" name="packDescription">
-             <property name="openExternalLinks">
-              <bool>true</bool>
-             </property>
-             <property name="openLinks">
-              <bool>true</bool>
-             </property>
-            </widget>
-           </item>
-          </layout>
-         </widget>
-        </widget>
-       </item>
-      </layout>
+     <widget class="ProjectDescriptionPage" name="packDescription">
+      <property name="openExternalLinks">
+       <bool>true</bool>
+      </property>
+      <property name="openLinks">
+       <bool>true</bool>
+      </property>
      </widget>
     </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout">
+     <item>
+      <widget class="QComboBox" name="sortByBox"/>
+     </item>
+     <item>
+      <widget class="QLabel" name="label">
+       <property name="text">
+        <string>Version selected:</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QComboBox" name="versionSelectionBox"/>
+     </item>
+    </layout>
    </item>
   </layout>
  </widget>
@@ -209,27 +114,11 @@
    <extends>QTextBrowser</extends>
    <header>ui/widgets/ProjectDescriptionPage.h</header>
   </customwidget>
-  <customwidget>
-   <class>ModpackListView</class>
-   <extends>QListView</extends>
-   <header>ui/widgets/ModpackListView.h</header>
-  </customwidget>
-  <customwidget>
-   <class>ElidedLabel</class>
-   <extends>QLabel</extends>
-   <header>ui/widgets/ElidedLabel.h</header>
-  </customwidget>
-  <customwidget>
-   <class>ModpackTile</class>
-   <extends>QWidget</extends>
-   <header>ui/widgets/ModpackTile.h</header>
-  </customwidget>
  </customwidgets>
  <tabstops>
-  <tabstop>searchEdit</tabstop>
-  <tabstop>sortByBox</tabstop>
   <tabstop>packView</tabstop>
   <tabstop>packDescription</tabstop>
+  <tabstop>sortByBox</tabstop>
   <tabstop>versionSelectionBox</tabstop>
  </tabstops>
  <resources/>

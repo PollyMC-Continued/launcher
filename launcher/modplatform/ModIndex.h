@@ -176,13 +176,6 @@ struct IndexedPack {
     QString websiteUrl;
     Side side;
 
-    // Search-hit display data: filled by the providers that return it with the search
-    // results (downloads, newest game version, loaders shown by the hit). Used for the
-    // metadata line in modpack result rows; -1 / empty / no flags = not provided.
-    qint64 downloads = -1;
-    QStringList gameVersions;
-    ModLoaderTypes loaders;
-
     bool versionsLoaded = false;
     QList<IndexedVersion> versions;
 

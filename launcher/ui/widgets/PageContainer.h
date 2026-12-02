@@ -76,9 +76,9 @@ class PageContainer : public QWidget, public BasePageContainer {
     void useSidebarStyle(bool sidebar);
 
     /**
-     * Replace the built-in "Search settings…" box with a custom widget in the same spot (the
-     * "Search all modpacks" box of NewInstanceDialog). The settings search is disabled while
-     * a custom widget is installed, and Ctrl+F focuses the custom widget instead.
+     * Replace the built-in "Search settings…" box with a custom widget in the same spot.
+     * The settings search is disabled while a custom widget is installed, and Ctrl+F
+     * focuses the custom widget instead.
      */
     void setSearchWidget(QWidget* widget);
 
@@ -166,6 +166,7 @@ class PageContainer : public QWidget, public BasePageContainer {
     QGridLayout* m_layout;
     QWidget* m_sidePanel = nullptr;  // wraps search box + page list in one rounded panel
     bool m_panelMode = false;
+    bool m_sidebarStyle = true;  // false keeps the plain sidebar used by the New Instance dialog
 
     // ---- settings search ----
     struct SearchEntry {

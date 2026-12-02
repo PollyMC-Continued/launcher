@@ -30,8 +30,7 @@ enum class DialogButtonRole {
 };
 
 // A flat, rounded button that takes all of its colours from the palette (so it follows the
-// theme). Originally a local class of PageDialog; moved here so NewInstanceDialog can use the
-// same buttons.
+// theme). Originally a local class of PageDialog; moved here so other dialogs can share it.
 class DialogButton : public QPushButton {
    public:
     DialogButton(const QString& text, DialogButtonRole role, QWidget* parent = nullptr) : QPushButton(text, parent), m_role(role)

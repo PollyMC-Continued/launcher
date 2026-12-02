@@ -37,40 +37,6 @@ void FlameMod::loadIndexedPack(ModPlatform::IndexedPack& pack, QJsonObject& obj)
         }
     }
 
-    // search-hit display data: total downloads plus the game version / mod loader of
-    // the newest file indexes (modLoader: 1 Forge, 2 Cauldron, 3 LiteLoader, 4 Fabric,
-    // 5 Quilt, 6 NeoForge)
-    if (obj.contains("downloadCount"))
-        pack.downloads = obj["downloadCount"].toInteger(-1);
-    for (const auto& file : obj["latestFilesIndexes"].toArray()) {
-        const auto entry = file.toObject();
-        const QString gameVersion = entry["gameVersion"].toString();
-        if (!gameVersion.isEmpty() && !pack.gameVersions.contains(gameVersion))
-            pack.gameVersions.append(gameVersion);
-        switch (entry["modLoader"].toInt()) {
-            case 1:
-                pack.loaders |= ModPlatform::Forge;
-                break;
-            case 2:
-                pack.loaders |= ModPlatform::Cauldron;
-                break;
-            case 3:
-                pack.loaders |= ModPlatform::LiteLoader;
-                break;
-            case 4:
-                pack.loaders |= ModPlatform::Fabric;
-                break;
-            case 5:
-                pack.loaders |= ModPlatform::Quilt;
-                break;
-            case 6:
-                pack.loaders |= ModPlatform::NeoForge;
-                break;
-            default:
-                break;
-        }
-    }
-
     pack.extraDataLoaded = false;
     loadURLs(pack, obj);
 }

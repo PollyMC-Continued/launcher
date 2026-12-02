@@ -38,16 +38,12 @@
 #include "FtbPage.h"
 #include "ui_FtbPage.h"
 
-#include <QGraphicsOpacityEffect>
 #include <QKeyEvent>
-#include <QSortFilterProxyModel>
 
 #include "modplatform/ftb/FTBPackInstallTask.h"
 #include "ui/dialogs/NewInstanceDialog.h"
 
 #include "Markdown.h"
-#include "ui/widgets/ModpackItemDelegate.h"
-#include "ui/widgets/ProjectItem.h"
 
 FtbPage::FtbPage(NewInstanceDialog* dialog, QWidget* parent) : QWidget(parent), m_ui(new Ui::FtbPage), m_dialog(dialog)
 {
@@ -57,53 +53,15 @@ FtbPage::FtbPage(NewInstanceDialog* dialog, QWidget* parent) : QWidget(parent), 
     m_listModel = new Ftb::ListModel(this);
     m_filterModel->setSourceModel(m_listModel);
     m_ui->packView->setModel(m_filterModel);
-    m_ui->packView->setItemDelegate(new ModpackItemDelegate(this));
-    m_ui->packView->setEmptyText(tr("No modpacks found"));
-    m_ui->splitter->setStretchFactor(0, 1);
-    m_ui->splitter->setStretchFactor(1, 1);
-
-    // don't let the description pane swallow drag and drop meant for the dialog
-    m_ui->packDescription->setAcceptDrops(false);
-    m_ui->packDescription->viewport()->setAcceptDrops(false);
+    m_ui->packView->setSortingEnabled(true);
+    m_ui->packView->header()->hide();
+    m_ui->packView->setIndentation(0);
 
     m_ui->searchEdit->installEventFilter(this);
-    m_ui->packView->installEventFilter(this);
 
     m_ui->versionSelectionBox->view()->setVerticalScrollBarPolicy(Qt::ScrollBarAsNeeded);
     m_ui->versionSelectionBox->view()->setVerticalScrollMode(QAbstractItemView::ScrollPerPixel);
     m_ui->versionSelectionBox->view()->parentWidget()->setMaximumHeight(300);
-
-    // details header: the pack name in bold 16px, the byline ("by author · FTB") muted
-    QFont nameFont = m_ui->packNameLabel->font();
-    if (nameFont.pointSizeF() > 2.)
-        nameFont.setPointSizeF(nameFont.pointSizeF() + 3.);
-    nameFont.setBold(true);
-    m_ui->packNameLabel->setFont(nameFont);
-    const auto muteLabel = [](QLabel* label) {
-        auto* muted = new QGraphicsOpacityEffect(label);
-        muted->setOpacity(0.65);
-        label->setGraphicsEffect(muted);
-    };
-    muteLabel(m_ui->packAuthorLabel);
-    muteLabel(m_ui->selectHintLabel);
-
-    // the pack tile follows the selected row, also while its logo is still downloading;
-    // FtbListModel reports source rows, so map them through the filter
-    connect(m_listModel, &QAbstractItemModel::dataChanged, this,
-            [this](const QModelIndex& topLeft, const QModelIndex& bottomRight, const QVector<int>& roles) {
-                if (!roles.contains(Qt::DecorationRole))
-                    return;
-                const QModelIndex current = m_ui->packView->currentIndex();
-                if (!current.isValid())
-                    return;
-                const QModelIndex topMapped = m_filterModel->mapFromSource(topLeft);
-                const QModelIndex bottomMapped = m_filterModel->mapFromSource(bottomRight);
-                if (!topMapped.isValid() || !bottomMapped.isValid())
-                    return;
-                if (current.row() < topMapped.row() || current.row() > bottomMapped.row())
-                    return;
-                m_ui->packTile->setPack(m_selected.name, current.data(Qt::DecorationRole).value<QIcon>());
-            });
 
     for (int i = 0; i < m_filterModel->getAvailableSortings().size(); i++) {
         m_ui->sortByBox->addItem(m_filterModel->getAvailableSortings().keys().at(i));
@@ -116,7 +74,6 @@ FtbPage::FtbPage(NewInstanceDialog* dialog, QWidget* parent) : QWidget(parent), 
     connect(m_ui->versionSelectionBox, &QComboBox::currentTextChanged, this, &FtbPage::onVersionSelectionChanged);
 
     m_ui->packDescription->setMetaEntry("FTBPacks");
-    m_ui->packView->setLoading(true);
 }
 
 FtbPage::~FtbPage()
@@ -130,15 +87,6 @@ bool FtbPage::eventFilter(QObject* watched, QEvent* event)
         QKeyEvent* keyEvent = static_cast<QKeyEvent*>(event);
         if (keyEvent->key() == Qt::Key_Return) {
             triggerSearch();
-            keyEvent->accept();
-            return true;
-        }
-    }
-    // Enter on a selected pack installs it, like double clicking
-    if (watched == m_ui->packView && event->type() == QEvent::KeyPress) {
-        QKeyEvent* keyEvent = static_cast<QKeyEvent*>(event);
-        if ((keyEvent->key() == Qt::Key_Return || keyEvent->key() == Qt::Key_Enter) && m_ui->packView->currentIndex().isValid()) {
-            m_dialog->accept();
             keyEvent->accept();
             return true;
         }
@@ -161,7 +109,6 @@ void FtbPage::openedImpl()
     if (!m_initialised || m_listModel->wasAborted()) {
         m_listModel->request();
         m_initialised = true;
-        m_ui->packView->setLoading(true);
     }
 
     suggestCurrent();
@@ -213,21 +160,10 @@ void FtbPage::onSelectionChanged(QModelIndex first, QModelIndex /*second*/)
         if (isOpened) {
             m_dialog->setSuggestedPack();
         }
-        m_ui->packNameLabel->setText(QString());
-        m_ui->detailsStack->setCurrentWidget(m_ui->selectPlaceholderPage);
         return;
     }
 
-    m_ui->detailsStack->setCurrentWidget(m_ui->detailsContentPage);
     m_selected = m_filterModel->data(first, Qt::UserRole).value<FTB::Modpack>();
-    m_ui->packNameLabel->setText(m_selected.name);
-
-    // the byline under the name: "by <author> · FTB", the platform alone without an author
-    m_ui->packAuthorLabel->setText(m_selected.authors.isEmpty()
-                                       ? tr("FTB")
-                                       : tr("by %1 · FTB").arg(m_selected.authors.constFirst().name.toHtmlEscaped()));
-    // the tile shows the logo once it arrives; until then the coloured initial
-    m_ui->packTile->setPack(m_selected.name, first.data(Qt::DecorationRole).value<QIcon>());
 
     QString output = markdownToHTML(m_selected.description.toUtf8());
     m_ui->packDescription->setHtml(output);

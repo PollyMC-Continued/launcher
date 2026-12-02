@@ -6,8 +6,7 @@
 enum UserDataTypes {
     TITLE = 257,        // QString
     DESCRIPTION = 258,  // QString
-    INSTALLED = 259,   // bool
-    METADATA = 260,    // QString: small extra line for modpack rows (downloads, loader, game version)
+    INSTALLED = 259     // bool
 };
 
 /** This is an item delegate composed of:

@@ -61,18 +61,6 @@ void Modrinth::loadIndexedPack(ModPlatform::IndexedPack& pack, QJsonObject& obj)
         pack.authors = { modAuthor };
     }
 
-    // search-hit display data: downloads, supported game versions and the loaders
-    // shown by the hit (the categories array also carries the plain categories)
-    if (obj.contains("downloads"))
-        pack.downloads = obj["downloads"].toInteger(-1);
-    for (const auto& version : obj["versions"].toArray())
-        pack.gameVersions.append(version.toString());
-    for (const auto& category : obj["categories"].toArray()) {
-        if (const auto loader = ModPlatform::getModLoaderFromString(category.toString());
-            loader != ModPlatform::ModLoaderType{})
-            pack.loaders |= loader;
-    }
-
     auto client = shouldDownloadOnSide(obj["client_side"].toString());
     auto server = shouldDownloadOnSide(obj["server_side"].toString());
 

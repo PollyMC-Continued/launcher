@@ -35,11 +35,9 @@
 
 #include "TechnicPage.h"
 #include "ui/dialogs/CustomMessageBox.h"
-#include "ui/widgets/ModpackItemDelegate.h"
 #include "ui/widgets/ProjectItem.h"
 #include "ui_TechnicPage.h"
 
-#include <QGraphicsOpacityEffect>
 #include <QKeyEvent>
 
 #include "ui/dialogs/NewInstanceDialog.h"
@@ -61,46 +59,11 @@ TechnicPage::TechnicPage(NewInstanceDialog* dialog, QWidget* parent)
 {
     ui->setupUi(this);
     ui->searchEdit->installEventFilter(this);
-    ui->packView->installEventFilter(this);
     model = new Technic::ListModel(this);
     ui->packView->setModel(model);
-    ui->packView->setItemDelegate(new ModpackItemDelegate(this));
-    ui->packView->setEmptyText(tr("No modpacks found"));
-    ui->splitter->setStretchFactor(0, 1);
-    ui->splitter->setStretchFactor(1, 1);
-
-    // don't let the description pane swallow drag and drop meant for the dialog
-    ui->packDescription->setAcceptDrops(false);
-    ui->packDescription->viewport()->setAcceptDrops(false);
-
     ui->versionSelectionBox->view()->setVerticalScrollBarPolicy(Qt::ScrollBarAsNeeded);
     ui->versionSelectionBox->view()->setVerticalScrollMode(QAbstractItemView::ScrollPerPixel);
     ui->versionSelectionBox->view()->parentWidget()->setMaximumHeight(300);
-
-    // details header: the pack name in bold 16px, the byline ("by author · Technic") muted
-    QFont nameFont = ui->packNameLabel->font();
-    if (nameFont.pointSizeF() > 2.)
-        nameFont.setPointSizeF(nameFont.pointSizeF() + 3.);
-    nameFont.setBold(true);
-    ui->packNameLabel->setFont(nameFont);
-    const auto muteLabel = [](QLabel* label) {
-        auto* muted = new QGraphicsOpacityEffect(label);
-        muted->setOpacity(0.65);
-        label->setGraphicsEffect(muted);
-    };
-    muteLabel(ui->packAuthorLabel);
-    muteLabel(ui->selectHintLabel);
-
-    // the pack tile follows the selected row, also while its logo is still downloading
-    connect(model, &QAbstractItemModel::dataChanged, this,
-            [this](const QModelIndex& topLeft, const QModelIndex& bottomRight, const QVector<int>& roles) {
-                if (!roles.contains(Qt::DecorationRole))
-                    return;
-                const QModelIndex selected = ui->packView->currentIndex();
-                if (!selected.isValid() || selected.row() < topLeft.row() || selected.row() > bottomRight.row())
-                    return;
-                ui->packTile->setPack(current.name, selected.data(Qt::DecorationRole).value<QIcon>());
-            });
 
     m_search_timer.setTimerType(Qt::TimerType::CoarseTimer);
     m_search_timer.setSingleShot(true);
@@ -115,6 +78,8 @@ TechnicPage::TechnicPage(NewInstanceDialog* dialog, QWidget* parent)
 
     connect(ui->packView->selectionModel(), &QItemSelectionModel::currentChanged, this, &TechnicPage::onSelectionChanged);
     connect(ui->versionSelectionBox, &QComboBox::currentTextChanged, this, &TechnicPage::onVersionSelectionChanged);
+
+    ui->packView->setItemDelegate(new ProjectItemDelegate(this));
 }
 
 bool TechnicPage::eventFilter(QObject* watched, QEvent* event)
@@ -130,15 +95,6 @@ bool TechnicPage::eventFilter(QObject* watched, QEvent* event)
                 m_search_timer.stop();
 
             m_search_timer.start(350);
-        }
-    }
-    // Enter on a selected pack installs it, like double clicking
-    if (watched == ui->packView && event->type() == QEvent::KeyPress) {
-        QKeyEvent* keyEvent = static_cast<QKeyEvent*>(event);
-        if ((keyEvent->key() == Qt::Key_Return || keyEvent->key() == Qt::Key_Enter) && ui->packView->currentIndex().isValid()) {
-            dialog->accept();
-            keyEvent->accept();
-            return true;
         }
     }
     return QWidget::eventFilter(watched, event);
@@ -167,7 +123,6 @@ void TechnicPage::openedImpl()
 
 void TechnicPage::triggerSearch()
 {
-    ui->packView->setLoading(true);
     model->searchWithTerm(ui->searchEdit->text());
     m_fetch_progress.watch(model->activeSearchJob().get());
 }
@@ -180,21 +135,12 @@ void TechnicPage::onSelectionChanged(QModelIndex first, [[maybe_unused]] QModelI
         if (isOpened) {
             dialog->setSuggestedPack();
         }
-        ui->packNameLabel->setText(QString());
-        ui->detailsStack->setCurrentWidget(ui->selectPlaceholderPage);
         return;
     }
 
-    ui->detailsStack->setCurrentWidget(ui->detailsContentPage);
     QVariant raw = model->data(first, Qt::UserRole);
     Q_ASSERT(raw.canConvert<Technic::Modpack>());
     current = raw.value<Technic::Modpack>();
-    ui->packNameLabel->setText(current.name);
-    // the byline fills in once the pack metadata arrives (metadataLoaded), until
-    // then the platform alone is shown
-    ui->packAuthorLabel->setText(current.author.isEmpty() ? tr("Technic") : tr("by %1 · Technic").arg(current.author));
-    // the tile shows the logo once it arrives; until then the coloured initial
-    ui->packTile->setPack(current.name, first.data(Qt::DecorationRole).value<QIcon>());
     suggestCurrent();
 }
 
@@ -281,10 +227,21 @@ void TechnicPage::suggestCurrent()
 // expects current.metadataLoaded to be true
 void TechnicPage::metadataLoaded()
 {
-    // name and author live in the details header now; the description is plain
-    // text with any HTML stripped
-    ui->packAuthorLabel->setText(current.author.isEmpty() ? tr("Technic") : tr("by %1 · Technic").arg(current.author));
-    ui->packDescription->setHtml(StringUtils::htmlListPatch(stripHtml(current.description).toHtmlEscaped().replace("\n", "<br>")));
+    QString text = "";
+    QString name = current.name;
+
+    if (current.websiteUrl.isEmpty())
+        text = name.toHtmlEscaped();
+    else
+        text = "<a href=\"" + current.websiteUrl.toHtmlEscaped() + "\">" + name.toHtmlEscaped() + "</a>";
+
+    if (!current.author.isEmpty()) {
+        text += "<br>" + tr(" by ") + current.author.toHtmlEscaped();
+    }
+
+    text += "<br><br>";
+
+    ui->packDescription->setHtml(StringUtils::htmlListPatch(text + current.description));
 
     // Strip trailing forward-slashes from Solder URL's
     if (current.isSolder) {

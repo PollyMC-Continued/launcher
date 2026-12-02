@@ -49,14 +49,11 @@
 #include "Markdown.h"
 #include "StringUtils.h"
 
-#include "ui/widgets/ModpackFilterBar.h"
-#include "ui/widgets/ModpackItemDelegate.h"
 #include "ui/widgets/ProjectItem.h"
 
 #include "net/ApiDownload.h"
 
 #include <QComboBox>
-#include <QGraphicsOpacityEffect>
 #include <QKeyEvent>
 #include <QPushButton>
 
@@ -67,46 +64,12 @@ ModrinthPage::ModrinthPage(NewInstanceDialog* dialog, QWidget* parent)
     createFilterWidget();
 
     m_ui->searchEdit->installEventFilter(this);
-    m_ui->packView->installEventFilter(this);
     m_model = new Modrinth::ModpackListModel(this);
     m_ui->packView->setModel(m_model);
-    m_ui->packView->setItemDelegate(new ModpackItemDelegate(this));
-    m_ui->packView->setEmptyText(tr("No modpacks found"));
-    m_ui->splitter->setStretchFactor(0, 1);
-    m_ui->splitter->setStretchFactor(1, 1);
-
-    // don't let the description pane swallow drag and drop meant for the dialog
-    m_ui->packDescription->setAcceptDrops(false);
-    m_ui->packDescription->viewport()->setAcceptDrops(false);
 
     m_ui->versionSelectionBox->view()->setVerticalScrollBarPolicy(Qt::ScrollBarAsNeeded);
     m_ui->versionSelectionBox->view()->setVerticalScrollMode(QAbstractItemView::ScrollPerPixel);
     m_ui->versionSelectionBox->view()->parentWidget()->setMaximumHeight(300);
-
-    // details header: the pack name in bold 16px, the byline ("by author · Modrinth") muted
-    QFont nameFont = m_ui->packNameLabel->font();
-    if (nameFont.pointSizeF() > 2.)
-        nameFont.setPointSizeF(nameFont.pointSizeF() + 3.);
-    nameFont.setBold(true);
-    m_ui->packNameLabel->setFont(nameFont);
-    const auto muteLabel = [](QLabel* label) {
-        auto* muted = new QGraphicsOpacityEffect(label);
-        muted->setOpacity(0.65);
-        label->setGraphicsEffect(muted);
-    };
-    muteLabel(m_ui->packAuthorLabel);
-    muteLabel(m_ui->selectHintLabel);
-
-    // the pack tile follows the selected row, also while its logo is still downloading
-    connect(m_model, &QAbstractItemModel::dataChanged, this, [this](const QModelIndex& topLeft, const QModelIndex& bottomRight,
-                                                                   const QVector<int>& roles) {
-        if (!roles.contains(Qt::DecorationRole))
-            return;
-        const QModelIndex current = m_ui->packView->currentIndex();
-        if (!current.isValid() || current.row() < topLeft.row() || current.row() > bottomRight.row())
-            return;
-        m_ui->packTile->setPack(m_current ? m_current->name : QString(), current.data(Qt::DecorationRole).value<QIcon>());
-    });
 
     m_search_timer.setTimerType(Qt::TimerType::CoarseTimer);
     m_search_timer.setSingleShot(true);
@@ -117,7 +80,7 @@ ModrinthPage::ModrinthPage(NewInstanceDialog* dialog, QWidget* parent)
     m_fetch_progress.setFixedHeight(24);
     m_fetch_progress.progressFormat("");
 
-    m_ui->verticalLayout->insertWidget(2, &m_fetch_progress);
+    m_ui->verticalLayout->insertWidget(1, &m_fetch_progress);
 
     m_ui->sortByBox->addItem(tr("Sort by Relevance"));
     m_ui->sortByBox->addItem(tr("Sort by Total Downloads"));
@@ -129,6 +92,7 @@ ModrinthPage::ModrinthPage(NewInstanceDialog* dialog, QWidget* parent)
     connect(m_ui->packView->selectionModel(), &QItemSelectionModel::currentChanged, this, &ModrinthPage::onSelectionChanged);
     connect(m_ui->versionSelectionBox, &QComboBox::currentIndexChanged, this, &ModrinthPage::onVersionSelectionChanged);
 
+    m_ui->packView->setItemDelegate(new ProjectItemDelegate(this));
     m_ui->packDescription->setMetaEntry(metaEntryBase());
 }
 
@@ -164,15 +128,6 @@ bool ModrinthPage::eventFilter(QObject* watched, QEvent* event)
             m_search_timer.start(350);
         }
     }
-    // Enter on a selected pack installs it, like double clicking
-    if (watched == m_ui->packView && event->type() == QEvent::KeyPress) {
-        auto* keyEvent = reinterpret_cast<QKeyEvent*>(event);
-        if ((keyEvent->key() == Qt::Key_Return || keyEvent->key() == Qt::Key_Enter) && m_ui->packView->currentIndex().isValid()) {
-            m_dialog->accept();
-            keyEvent->accept();
-            return true;
-        }
-    }
     return QObject::eventFilter(watched, event);
 }
 
@@ -184,23 +139,11 @@ void ModrinthPage::onSelectionChanged(QModelIndex curr, [[maybe_unused]] QModelI
         if (isOpened) {
             m_dialog->setSuggestedPack();
         }
-        m_ui->packNameLabel->setText(QString());
-        m_ui->detailsStack->setCurrentWidget(m_ui->selectPlaceholderPage);
         return;
     }
 
-    m_ui->detailsStack->setCurrentWidget(m_ui->detailsContentPage);
     m_current = m_model->data(curr, Qt::UserRole).value<ModPlatform::IndexedPack::Ptr>();
     auto name = m_current->name;
-    m_ui->packNameLabel->setText(name);
-
-    // the byline under the name: "by <author> · Modrinth", the platform alone when
-    // the search result does not carry an author
-    m_ui->packAuthorLabel->setText(m_current->authors.isEmpty()
-                                       ? tr("Modrinth")
-                                       : tr("by %1 · Modrinth").arg(m_current->authors.constFirst().name.toHtmlEscaped()));
-    // the tile shows the logo once it arrives; until then the coloured initial
-    m_ui->packTile->setPack(name, curr.data(Qt::DecorationRole).value<QIcon>());
 
     if (!m_current->extraDataLoaded) {
         qDebug() << "Loading modrinth modpack information";
@@ -296,17 +239,35 @@ void ModrinthPage::onSelectionChanged(QModelIndex curr, [[maybe_unused]] QModelI
 
 void ModrinthPage::updateUI()
 {
-    // name and author live in the details header now; the description keeps the
-    // extra info (archived notice, donate, links) and the pack body
-    QStringList sections;
+    QString text = "";
+
+    if (m_current->websiteUrl.isEmpty())
+        text = m_current->name;
+    else
+        text = "<a href=\"" + m_current->websiteUrl + "\">" + m_current->name + "</a>";
+
+    if (!m_current->authors.empty()) {
+        auto authorToStr = [](ModPlatform::ModpackAuthor& author) {
+            if (author.url.isEmpty()) {
+                return author.name;
+            }
+            return QString("<a href=\"%1\">%2</a>").arg(author.url, author.name);
+        };
+        QStringList authorStrs;
+        for (auto& author : m_current->authors) {
+            authorStrs.push_back(authorToStr(author));
+        }
+        text += "<br>" + tr(" by ") + authorStrs.join(", ");
+    }
 
     if (m_current->extraDataLoaded) {
         if (m_current->extraData.status == "archived") {
-            sections << tr("<b>This project has been archived. It will not receive any further updates unless the author decides "
-                           "to unarchive the project.</b>");
+            text += "<br><br>" + tr("<b>This project has been archived. It will not receive any further updates unless the author decides "
+                                    "to unarchive the project.</b>");
         }
 
         if (!m_current->extraData.donate.isEmpty()) {
+            text += "<br><br>" + tr("Donate information: ");
             auto donateToStr = [](ModPlatform::DonationData& donate) -> QString {
                 return QString("<a href=\"%1\">%2</a>").arg(donate.url, donate.platform);
             };
@@ -314,25 +275,29 @@ void ModrinthPage::updateUI()
             for (auto& donate : m_current->extraData.donate) {
                 donates.append(donateToStr(donate));
             }
-            sections << tr("Donate information: ") + donates.join(", ");
+            text += donates.join(", ");
         }
 
-        QStringList links;
+        if (!m_current->extraData.issuesUrl.isEmpty() || !m_current->extraData.sourceUrl.isEmpty() ||
+            !m_current->extraData.wikiUrl.isEmpty() || !m_current->extraData.discordUrl.isEmpty()) {
+            text += "<br><br>" + tr("External links:") + "<br>";
+        }
+
         if (!m_current->extraData.issuesUrl.isEmpty())
-            links << tr("Issues: <a href=%1>%1</a>").arg(m_current->extraData.issuesUrl);
+            text += "- " + tr("Issues: <a href=%1>%1</a>").arg(m_current->extraData.issuesUrl) + "<br>";
         if (!m_current->extraData.wikiUrl.isEmpty())
-            links << tr("Wiki: <a href=%1>%1</a>").arg(m_current->extraData.wikiUrl);
+            text += "- " + tr("Wiki: <a href=%1>%1</a>").arg(m_current->extraData.wikiUrl) + "<br>";
         if (!m_current->extraData.sourceUrl.isEmpty())
-            links << tr("Source code: <a href=%1>%1</a>").arg(m_current->extraData.sourceUrl);
+            text += "- " + tr("Source code: <a href=%1>%1</a>").arg(m_current->extraData.sourceUrl) + "<br>";
         if (!m_current->extraData.discordUrl.isEmpty())
-            links << tr("Discord: <a href=%1>%1</a>").arg(m_current->extraData.discordUrl);
-        if (!links.isEmpty())
-            sections << tr("External links:<br>") + links.join("<br>");
+            text += "- " + tr("Discord: <a href=%1>%1</a>").arg(m_current->extraData.discordUrl) + "<br>";
     }
 
-    sections << markdownToHTML(m_current->extraData.body.toUtf8());
+    text += "<hr>";
 
-    m_ui->packDescription->setHtml(StringUtils::htmlListPatch(sections.join("<br><br>") + m_current->description));
+    text += markdownToHTML(m_current->extraData.body.toUtf8());
+
+    m_ui->packDescription->setHtml(StringUtils::htmlListPatch(text + m_current->description));
     m_ui->packDescription->flush();
 }
 
@@ -368,30 +333,11 @@ void ModrinthPage::triggerSearch()
 {
     m_ui->packView->selectionModel()->setCurrentIndex({}, QItemSelectionModel::SelectionFlag::ClearAndSelect);
     m_ui->packView->clearSelection();
-    m_ui->detailsStack->setCurrentWidget(m_ui->selectPlaceholderPage);
     m_ui->packDescription->clear();
-    m_ui->packNameLabel->setText(QString());
     m_ui->versionSelectionBox->clear();
-    m_ui->packView->setLoading(true);
     bool filterChanged = m_filterWidget->changed();
     m_model->searchWithTerm(m_ui->searchEdit->text(), m_ui->sortByBox->currentIndex(), m_filterWidget->getFilter(), filterChanged);
     m_fetch_progress.watch(m_model->activeSearchJob().get());
-}
-
-QAbstractItemModel* ModrinthPage::searchModel() const
-{
-    return m_model;
-}
-
-void ModrinthPage::searchModpacks(const QString& term)
-{
-    m_ui->searchEdit->setText(term);
-    triggerSearch();
-}
-
-void ModrinthPage::setCurrentIndex(const QModelIndex& index)
-{
-    m_ui->packView->setCurrentIndex(index);
 }
 
 void ModrinthPage::onVersionSelectionChanged(int index)
@@ -418,10 +364,13 @@ void ModrinthPage::createFilterWidget()
 {
     auto widget = ModFilterWidget::create(nullptr, true);
     m_filterWidget.swap(widget);
+    auto old = m_ui->splitter->replaceWidget(0, m_filterWidget.get());
+    // because we replaced the widget we also need to delete it
+    if (old) {
+        delete old;
+    }
 
-    // the active-filter chip row and the "+ Filters" popup hosting the full filter widget
-    auto* filterBar = new ModpackFilterBar(m_filterWidget.get(), this);
-    m_ui->verticalLayout->insertWidget(1, filterBar);
+    connect(m_ui->filterButton, &QPushButton::clicked, this, [this] { m_filterWidget->setHidden(!m_filterWidget->isHidden()); });
 
     connect(m_filterWidget.get(), &ModFilterWidget::filterChanged, this, &ModrinthPage::triggerSearch);
     auto [categoriesTask, response] = ModrinthAPI::getModCategories();
