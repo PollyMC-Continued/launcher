@@ -260,6 +260,8 @@ set(MINECRAFT_SOURCES
     minecraft/update/AssetUpdateTask.cpp
     minecraft/update/LegacyFMLLibrariesTask.cpp
     minecraft/update/LegacyFMLLibrariesTask.h
+    minecraft/update/DiskSpaceTask.cpp
+    minecraft/update/DiskSpaceTask.h
     minecraft/update/FoldersTask.cpp
     minecraft/update/FoldersTask.h
     minecraft/update/LibrariesTask.cpp

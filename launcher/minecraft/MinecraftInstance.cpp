@@ -72,6 +72,7 @@
 #include "minecraft/launch/VerifyJavaInstall.h"
 
 #include "minecraft/update/AssetUpdateTask.h"
+#include "minecraft/update/DiskSpaceTask.h"
 #include "minecraft/update/FoldersTask.h"
 #include "minecraft/update/LegacyFMLLibrariesTask.h"
 #include "minecraft/update/LibrariesTask.h"
@@ -1142,6 +1143,8 @@ QString MinecraftInstance::getStatusbarDescription()
 QList<LaunchStep::Ptr> MinecraftInstance::createUpdateTask()
 {
     return {
+        // stop early, with one clear message, when the drive is (nearly) full
+        makeShared<DiskSpaceTask>(this),
         // create folders
         makeShared<FoldersTask>(this),
         // libraries download

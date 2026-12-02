@@ -53,6 +53,19 @@ QString accessHint(const QString& errorString)
         return " Another program (such as antivirus software, ransomware protection or a cloud-sync client) may be blocking or locking this file.";
     return {};
 }
+
+// Windows/Qt report a full disk in the OS language ("Espacio en disco insuficiente"), so ask the
+// drive itself instead of parsing the message. Returns an empty string when there is room.
+QString diskFullHint(const QString& path)
+{
+    constexpr qint64 lowBytes = 50LL * 1024 * 1024;
+    const auto info = FS::statFS(path);
+    if (info.bytesTotal <= 0 || info.bytesAvailable < 0 || info.bytesAvailable >= lowBytes)
+        return {};
+    return QStringLiteral("Not enough disk space on %1 (only %2 MiB free). ")
+        .arg(QDir::toNativeSeparators(info.rootPath))
+        .arg(info.bytesAvailable / (1024 * 1024));
+}
 }  // namespace
 
 Task::State FileSink::init(QNetworkRequest& request)
@@ -112,7 +125,7 @@ Task::State FileSink::write(QByteArray& data)
         if (m_output_file->error() == QFileDevice::NoError) {
             error = error.arg("Validators failed");
         } else {
-            error = error.arg(m_output_file->errorString());
+            error = diskFullHint(m_filename) + error.arg(m_output_file->errorString());
         }
         qCCritical(taskNetLogC) << error;
         m_fail_reason = error;
@@ -158,7 +171,7 @@ Task::State FileSink::finalize(QNetworkReply& reply)
 
         // nothing went wrong...
         if (!m_output_file->commit()) {
-            const auto error = QString("Could not save downloaded file %1: %2.%3")
+            const auto error = diskFullHint(m_filename) + QString("Could not save downloaded file %1: %2.%3")
                                .arg(m_output_file->fileName(), m_output_file->errorString(), accessHint(m_output_file->errorString()));
             qCCritical(taskNetLogC) << error;
             m_fail_reason = error;

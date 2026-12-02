@@ -65,6 +65,8 @@ class NetworkJobFailedDialog : public QDialog {
     /// Rewrites the dialog for the connection-problem case: friendly text, details collapsed,
     /// report button out of sight.
     void showConnectionTroubleLayout(const QString& host);
+    /// Same idea for a full disk: one message instead of hundreds of identical write errors.
+    void showDiskFullLayout();
 
     Ui::NetworkJobFailedDialog* m_ui;
     QString m_jobName;
@@ -78,6 +80,7 @@ class NetworkJobFailedDialog : public QDialog {
     // connection-trouble detection, filled by addFailedRequest
     int m_totalFailures = 0;
     int m_connectionFailures = 0;
+    int m_diskFailures = 0;
     QHash<QString, int> m_failuresPerHost;
     bool m_friendlyLayout = false;
 };

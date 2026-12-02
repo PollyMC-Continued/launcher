@@ -150,6 +150,9 @@ void NetworkJobFailedDialog::addFailedRequest(const QUrl& url, QString error, QN
     }
 
     m_totalFailures++;
+    if (FriendlyError::categorize(error) == FriendlyError::Category::DiskFull) {
+        m_diskFailures++;
+    }
     const bool connectionTrouble = isConnectionError(errorCode) ||
                                     (errorCode == QNetworkReply::NoError && FriendlyError::categorize(error) == FriendlyError::Category::Network);
     if (connectionTrouble) {
@@ -170,6 +173,11 @@ void NetworkJobFailedDialog::addFailedRequest(const QUrl& url, QString error, QN
 void NetworkJobFailedDialog::finalizeFailedRequests()
 {
     if (m_friendlyLayout || m_totalFailures == 0) {
+        return;
+    }
+    // ">= 80% are "disk is full" write errors: say that once, in plain words.
+    if (m_diskFailures * 10 >= m_totalFailures * 8) {
+        showDiskFullLayout();
         return;
     }
     // ">= 80% are timeouts or connection errors to the same host" - one host, named once in the
@@ -215,6 +223,33 @@ void NetworkJobFailedDialog::showConnectionTroubleLayout(const QString& host)
 
     // a connection problem is not something the developers can fix: keep Retry / Abort / Copy,
     // and keep the report path out of sight (the banner in the report dialog still allows it)
+    if (m_reportButton) {
+        m_reportButton->setVisible(false);
+    }
+}
+
+void NetworkJobFailedDialog::showDiskFullLayout()
+{
+    m_friendlyLayout = true;
+
+    const auto advice = FriendlyError::adviceFor(FriendlyError::Category::DiskFull);
+    m_ui->failLabel->setText(advice.title);
+    m_ui->requestCountLabel->setText(advice.explanation);
+
+    QStringList lines = advice.steps;
+    lines.prepend(tr("This is a problem with free space on your drive, not a launcher bug. "
+                     "Free up some space, then press Retry."));
+    auto* stepsLabel = new QLabel(lines.join(QStringLiteral("\n")), this);
+    stepsLabel->setWordWrap(true);
+    stepsLabel->setStyleSheet(QStringLiteral("color: gray;"));
+    m_ui->verticalLayout->insertWidget(2, stepsLabel);
+
+    // the long list of identical errors stays one click away
+    m_detailsToggle->setVisible(true);
+    m_detailsToggle->setToolTip(tr("Show every file that failed"));
+    toggleDetails();
+    m_ui->detailsTable->clearSelection();
+
     if (m_reportButton) {
         m_reportButton->setVisible(false);
     }

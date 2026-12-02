@@ -41,9 +41,12 @@ QString statusColor(const QString& status)
 {
     if (status == QLatin1String("fixed") || status == QLatin1String("fixed_next") || status == QLatin1String("added"))
         return QStringLiteral("#2e9e5b");  // green
-    if (status == QLatin1String("need_info") || status == QLatin1String("cannot_reproduce"))
+    if (status == QLatin1String("need_info") || status == QLatin1String("cannot_reproduce") || status == QLatin1String("network_issue") ||
+        status == QLatin1String("disk_full") || status == QLatin1String("update_launcher") || status == QLatin1String("antivirus_blocked") ||
+        status == QLatin1String("secure_connection"))
         return QStringLiteral("#c77c0e");  // amber: the user has to do something
-    if (status == QLatin1String("seen") || status == QLatin1String("in_progress") || status == QLatin1String("planned"))
+    if (status == QLatin1String("seen") || status == QLatin1String("in_progress") || status == QLatin1String("planned") ||
+        status == QLatin1String("service_down"))
         return QStringLiteral("#3b7dd8");  // blue
     if (status == QLatin1String("wont_fix") || status == QLatin1String("not_a_bug") || status == QLatin1String("duplicate") ||
         status == QLatin1String("not_launcher"))
@@ -66,6 +69,18 @@ QString pillText(const QString& status)
         return QObject::tr("Can't reproduce");
     if (status == QLatin1String("fixed_next") || status == QLatin1String("fixed"))
         return QObject::tr("Fixed");
+    if (status == QLatin1String("network_issue"))
+        return QObject::tr("Network");
+    if (status == QLatin1String("disk_full"))
+        return QObject::tr("Disk space");
+    if (status == QLatin1String("update_launcher"))
+        return QObject::tr("Update needed");
+    if (status == QLatin1String("antivirus_blocked"))
+        return QObject::tr("Antivirus");
+    if (status == QLatin1String("secure_connection"))
+        return QObject::tr("Secure connection");
+    if (status == QLatin1String("service_down"))
+        return QObject::tr("Server down");
     if (status == QLatin1String("planned"))
         return QObject::tr("Planned");
     if (status == QLatin1String("added"))

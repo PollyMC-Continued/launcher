@@ -49,6 +49,10 @@ Category categorize(const QString& errorText)
     if (containsAny(text, { u"write failed", u"file size could not be restored", u"not enough free space to extract" })) {
         return Category::Extraction;
     }
+    // Our own explicit wording (FileSink, DiskSpaceTask) wins over the vaguer word checks below.
+    if (containsAny(text, { u"not enough disk space" })) {
+        return Category::DiskFull;
+    }
     if (containsAny(text, { u"ssl", u"tls", u"certificate", u"handshake failed" })) {
         return Category::Ssl;
     }

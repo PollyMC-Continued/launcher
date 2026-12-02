@@ -272,7 +272,11 @@ bool isFinal(const QString& status)
     // "cannot_reproduce", "planned" and "in_progress" are deliberately not final: more details can still arrive, or the
     // report moves on to "fixed" / "added" later, so the launcher keeps asking about them.
     return status == QLatin1String("fixed") || status == QLatin1String("wont_fix") || status == QLatin1String("duplicate") ||
-           status == QLatin1String("not_a_bug") || status == QLatin1String("not_launcher") || status == QLatin1String("added");
+           status == QLatin1String("not_a_bug") || status == QLatin1String("not_launcher") || status == QLatin1String("added") ||
+           // answers that tell the user what to do on their side: nothing more to wait for
+           status == QLatin1String("network_issue") || status == QLatin1String("disk_full") ||
+           status == QLatin1String("update_launcher") || status == QLatin1String("antivirus_blocked") ||
+           status == QLatin1String("secure_connection") || status == QLatin1String("service_down");
 }
 
 QString displayId(const QString& id)
@@ -304,6 +308,18 @@ QString statusText(const QString& status, const QString& version)
         return QObject::tr("Not a bug");
     if (status == QLatin1String("not_launcher"))
         return QObject::tr("Not caused by the launcher - most likely a mod, Java or the game");
+    if (status == QLatin1String("network_issue"))
+        return QObject::tr("A connection problem on your side - check your internet, VPN, proxy or firewall, then try again");
+    if (status == QLatin1String("disk_full"))
+        return QObject::tr("Not enough free disk space - free up space on the drive the launcher uses, then try again");
+    if (status == QLatin1String("update_launcher"))
+        return QObject::tr("Already fixed - please update the launcher to the latest version");
+    if (status == QLatin1String("antivirus_blocked"))
+        return QObject::tr("Blocked by antivirus software or folder permissions - add the launcher and its folder to your antivirus exclusions");
+    if (status == QLatin1String("secure_connection"))
+        return QObject::tr("A secure connection problem - check your computer's date and time, and turn off HTTPS scanning in your antivirus or proxy");
+    if (status == QLatin1String("service_down"))
+        return QObject::tr("A server was down or overloaded (Mojang, Microsoft or a mod site) - please try again later");
     if (status == QLatin1String("planned"))
         return QObject::tr("Planned - it may come in a future update");
     if (status == QLatin1String("added"))
