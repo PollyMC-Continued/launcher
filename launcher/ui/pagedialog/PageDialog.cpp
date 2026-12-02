@@ -43,6 +43,7 @@
 #include "ui/widgets/DialogButton.h"
 #include "ui/widgets/LanguageSelectionWidget.h"
 #include "ui/widgets/PageContainer.h"
+#include "ui/widgets/SettingsPageStyle.h"
 
 namespace {
 bool isInsideLanguagePicker(const QWidget* widget)
@@ -94,6 +95,8 @@ PageDialog::PageDialog(BasePageProvider* pageProvider, QString defaultId, QWidge
     connect(m_helpButton, &QPushButton::clicked, m_container, &PageContainer::help);
 
     watchPageWidgets();
+    applyPageStyle();
+    spaceCards();
 
     restoreGeometry(QByteArray::fromBase64(APPLICATION->settings()->get("PagedGeometry").toString().toUtf8()));
 }
@@ -105,10 +108,41 @@ void PageDialog::updateButtonTexts()
     m_helpButton->setText(tr("Help"));
 }
 
+// Flat cards instead of Fusion's near-black group box / scroll area outlines, on every page.
+void PageDialog::applyPageStyle()
+{
+    const QString sheet = settingsPageStyleSheet(palette());
+    for (auto* page : m_container->getPages()) {
+        auto* root = dynamic_cast<QWidget*>(page);
+        if (!root)
+            continue;
+        root->setStyleSheet(sheet);
+    }
+}
+
+// More air between cards, so a heading is clearly closer to its own card than to the one above.
+void PageDialog::spaceCards()
+{
+    for (auto* page : m_container->getPages()) {
+        auto* root = dynamic_cast<QWidget*>(page);
+        if (!root)
+            continue;
+        for (auto* box : root->findChildren<QGroupBox*>()) {
+            QWidget* parent = box->parentWidget();
+            if (!parent || qobject_cast<QGroupBox*>(parent))
+                continue;
+            if (auto* layout = qobject_cast<QVBoxLayout*>(parent->layout()))
+                layout->setSpacing(18);
+        }
+    }
+}
+
 void PageDialog::changeEvent(QEvent* event)
 {
     if (event->type() == QEvent::LanguageChange && m_okButton)
         updateButtonTexts();
+    if (event->type() == QEvent::PaletteChange || event->type() == QEvent::ApplicationPaletteChange)
+        applyPageStyle();
     QDialog::changeEvent(event);
 }
 

@@ -40,6 +40,8 @@ class PageDialog : public QDialog {
 
     // "OK" turns into "Apply" as soon as something was changed; applying turns it back into "OK".
     void watchPageWidgets();
+    void applyPageStyle();
+    void spaceCards();
     void markDirty();
     void setDirty(bool dirty);
     void updateButtonTexts();
