@@ -587,6 +587,16 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location line="+69"/>
+        <source>Skins</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website (for example ely.by), not in the launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <source>You must add a Microsoft account that owns Minecraft before you can add an offline account.&lt;br&gt;&lt;br&gt;If you have lost your account you can contact Microsoft for support.</source>
         <translation type="vanished">คุณต้องเพิ่มบัญชี Microsoft ที่เป็นเจ้าของ Minecraft ก่อนจึงจะสามารถเพิ่มบัญชีออฟไลน์ได้&lt;br&gt;&lt;br&gt;หากคุณสูญเสียบัญชี คุณสามารถติดต่อฝ่ายสนับสนุนของ Microsoft ได้</translation>
     </message>
@@ -2714,7 +2724,7 @@ Instances skipped: %5</source>
 <context>
     <name>ConcurrentTask</name>
     <message>
-        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+251"/>
+        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+262"/>
         <source>Waiting for a task to start...</source>
         <translation>กำลังรอระบบเริ่มการทำงาน...</translation>
     </message>
@@ -2726,12 +2736,17 @@ Instances skipped: %5</source>
 %1</translation>
     </message>
     <message>
-        <location line="-14"/>
+        <location line="-24"/>
         <source>Task failed</source>
         <translation>ดำเนินการล้มเหลว</translation>
     </message>
     <message>
-        <location line="+119"/>
+        <location line="+19"/>
+        <source>%1 (x%2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+110"/>
         <source>Executing %1 task(s) (%2 out of %3 are done)</source>
         <translation>กำลังเริ่มต้น %1 งาน (%2 จาก %3 งานเสร็จสิ้น)</translation>
     </message>
@@ -2741,12 +2756,12 @@ Instances skipped: %5</source>
         <translation>งานย่อยหลายรายการล้มเหลว</translation>
     </message>
     <message>
-        <location line="-45"/>
+        <location line="-55"/>
         <source>Failed to abort all running tasks.</source>
         <translation>ไม่สามารถยกเลิกงานที่กำลังทำอยู่ทั้งหมด</translation>
     </message>
     <message>
-        <location line="+161"/>
+        <location line="+171"/>
         <source>Task finished.</source>
         <translation>การทำงานเสร็จสิ้น</translation>
     </message>
@@ -10782,7 +10797,7 @@ Please update %1!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+77"/>
+        <location line="+80"/>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
         <translation type="unfinished"></translation>
@@ -10805,7 +10820,7 @@ Please update %1!</source>
         <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
-        <location line="+116"/>
+        <location line="+122"/>
         <source>Download was rate limited. Server asked to retry after %1 (%n second(s)).</source>
         <comment>seconds</comment>
         <translation type="unfinished">
@@ -10819,6 +10834,11 @@ Please update %1!</source>
         <translation type="unfinished">
             <numerusform></numerusform>
         </translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>Could not look up %1 (DNS lookup failed)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -15557,19 +15577,19 @@ Are you sure?</source>
         <translation>ดาวน์โหลดผ้าคลุม</translation>
     </message>
     <message>
-        <location line="+238"/>
+        <location line="+247"/>
         <location line="+7"/>
         <source>Skin Save</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-157"/>
-        <location line="+150"/>
+        <location line="-166"/>
+        <location line="+159"/>
         <source>Failed to create skins directory!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-423"/>
+        <location line="-432"/>
         <source>Open skins folder</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15643,7 +15663,12 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+89"/>
+        <location line="+79"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+19"/>
         <source>Failed to copy skin file!</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15668,7 +15693,7 @@ Are you sure?</source>
         <translation>อัปโหลดสกินล้มเหลว</translation>
     </message>
     <message>
-        <location line="+35"/>
+        <location line="+39"/>
         <source>Context menu</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15781,8 +15806,9 @@ Are you sure?</source>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="+14"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-309"/>
-        <location line="+42"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-322"/>
+        <location line="+6"/>
+        <location line="+45"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation type="unfinished"></translation>
@@ -15804,7 +15830,7 @@ Are you sure?</source>
     </message>
     <message>
         <location line="+10"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-223"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-232"/>
         <source>Cape</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15924,17 +15950,17 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+258"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+271"/>
         <source>Skin Delete</source>
         <translation>ลบสกิน</translation>
     </message>
     <message>
-        <location line="-318"/>
+        <location line="-331"/>
         <source>No Cape</source>
         <translation>ไม่มีผ้าคลุม</translation>
     </message>
     <message>
-        <location line="+318"/>
+        <location line="+331"/>
         <source>Failed to delete current skin!</source>
         <translation>เกิดข้อผิดพลาดในการลบสกินปัจจุบัน!</translation>
     </message>
@@ -15953,18 +15979,18 @@ Are you sure?</source>
         <translation>&amp;ลบสกิน</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-552"/>
-        <location line="+491"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-565"/>
+        <location line="+504"/>
         <source>Reset skin</source>
         <translation>รีเซ็ตสกิน</translation>
     </message>
     <message>
-        <location line="-79"/>
+        <location line="-92"/>
         <source>Skin file does not exist!</source>
         <translation>ไฟล์สกินไม่ถูกต้อง</translation>
     </message>
     <message>
-        <location line="+46"/>
+        <location line="+55"/>
         <source>Change skin</source>
         <translation>เปลี่ยนสกิน</translation>
     </message>

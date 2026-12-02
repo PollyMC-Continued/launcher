@@ -540,6 +540,16 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation>Ⲟⲩⲟⲛ ⲕⲉⲗⲟⲅⲟⲥ ⲉϥⲥⲁⲃⲟⲗ ⲙ̀ⲡⲓⲭⲁⲣⲧⲏⲥ ⲉⲩⲙⲟⲩϯ ⲉ̀ⲣⲟϥ ϩⲏⲇⲏ ϫⲉ &apos;%1&apos;.</translation>
     </message>
     <message>
+        <location line="+69"/>
+        <source>Skins</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website (for example ely.by), not in the launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/global/AccountListPage.h" line="+58"/>
         <source>Accounts</source>
         <translation>Ⲛⲓⲗⲟⲅⲟⲥ</translation>
@@ -2599,7 +2609,7 @@ Instances skipped: %5</source>
 <context>
     <name>ConcurrentTask</name>
     <message>
-        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+94"/>
+        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+95"/>
         <source>Failed to abort all running tasks.</source>
         <translation>Ⲁϥⲃⲱⲕⲓ ⲉ̀ⲧⲁϩⲛⲟ ⲛ̀ⲛⲓϩⲱⲃ ⲧⲏⲣⲟⲩ ⲉⲧϭⲟϫⲓ.</translation>
     </message>
@@ -2609,7 +2619,12 @@ Instances skipped: %5</source>
         <translation>Ⲁϥⲃⲱⲕⲓ ⲡⲓϩⲱⲃ</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+19"/>
+        <source>%1 (x%2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
         <source>Multiple subtasks failed</source>
         <translation>Ⲁⲩⲃⲱⲕⲓ ϩⲁⲛⲙⲏϣ ⲛ̀ⲕⲟⲩϫⲓ ⲛ̀ϩⲱⲃ</translation>
     </message>
@@ -10572,7 +10587,7 @@ Please update %1!</source>
         <translation>Ⲛ̀ϥ̀ⲧⲱⲃϩ ⲛ̀%1</translation>
     </message>
     <message>
-        <location line="+77"/>
+        <location line="+80"/>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
         <translation>%1 / %2</translation>
@@ -10595,7 +10610,7 @@ Please update %1!</source>
         <translation>0 B/s</translation>
     </message>
     <message numerus="yes">
-        <location line="+116"/>
+        <location line="+122"/>
         <source>Download was rate limited. Server asked to retry after %1 (%n second(s)).</source>
         <comment>seconds</comment>
         <translation>
@@ -10611,6 +10626,11 @@ Please update %1!</source>
             <numerusform>Ⲁⲩϩⲓⲟⲩⲓ ⲛ̀ⲟⲩϣⲓ: Ⲛ̀ϥ̀ϫⲟⲩϣⲧ ⲛ̀%n ⲛ̀ⲇⲉⲩⲧⲉⲣⲟⲛ</numerusform>
             <numerusform>Ⲁⲩϩⲓⲟⲩⲓ ⲛ̀ⲟⲩϣⲓ: Ⲛ̀ϥ̀ϫⲟⲩϣⲧ ⲛ̀%n ⲛ̀ⲇⲉⲩⲧⲉⲣⲟⲛ</numerusform>
         </translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>Could not look up %1 (DNS lookup failed)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -15300,7 +15320,8 @@ Are you sure?</source>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="+14"/>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+562"/>
-        <location line="+42"/>
+        <location line="+6"/>
+        <location line="+45"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation>Ⲧⲁⲗⲟ ⲛ̀Ϣⲁⲣ</translation>
@@ -15322,7 +15343,7 @@ Are you sure?</source>
     </message>
     <message>
         <location line="+10"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-223"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-232"/>
         <source>Cape</source>
         <translation>Ⲭ̀ⲗⲁⲙⲓⲥ</translation>
     </message>
@@ -15449,12 +15470,12 @@ Are you sure?</source>
     </message>
     <message>
         <location line="+1"/>
-        <location line="+491"/>
+        <location line="+504"/>
         <source>Reset skin</source>
         <translation>Ⲧⲁⲥⲑⲟ ⲙ̀ⲡⲓϣⲁⲣ</translation>
     </message>
     <message>
-        <location line="-488"/>
+        <location line="-501"/>
         <source>Close</source>
         <translation>Ⲙⲁϣⲑⲁⲙ</translation>
     </message>
@@ -15507,12 +15528,12 @@ Are you sure?</source>
     </message>
     <message>
         <location line="-6"/>
-        <location line="+150"/>
+        <location line="+159"/>
         <source>Failed to create skins directory!</source>
         <translation>Ⲁϥⲃⲱⲕⲓ ⲉ̀ⲑⲁⲙⲓⲟ ⲙ̀ⲡⲓⲫⲁⲕⲉⲗⲟⲥ ⲛ̀ϣⲁⲣ!</translation>
     </message>
     <message>
-        <location line="-144"/>
+        <location line="-153"/>
         <source>Failed to save cape file!</source>
         <translation>Ⲁϥⲃⲱⲕⲓ ⲉ̀ⲧⲟⲩϫⲟ ⲙ̀ⲡⲓⲁⲣⲭⲓⲟⲛ ⲛ̀ⲭ̀ⲗⲁⲙⲓⲥ!</translation>
     </message>
@@ -15575,7 +15596,12 @@ Are you sure?</source>
         <translation>Ⲡⲓⲁⲣⲭⲓⲟⲛ ⲛ̀ϣⲁⲣ ϥ̀ϣⲟⲡ ⲁⲛ!</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+7"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+12"/>
         <location line="+7"/>
         <source>Skin Save</source>
         <translation>Ⲧⲟⲩϫⲟ ⲛ̀Ϣⲁⲣ</translation>
@@ -15611,7 +15637,7 @@ Are you sure?</source>
         <translation>Ⲁϥⲃⲱⲕⲓ ⲉ̀ⲧⲁⲗⲟ ⲙ̀ⲡⲓϣⲁⲣ!</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+30"/>
         <source>Skin Delete</source>
         <translation>Ⲫⲱϯ ⲛ̀Ϣⲁⲣ</translation>
     </message>

@@ -593,6 +593,16 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location line="+69"/>
+        <source>Skins</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website (for example ely.by), not in the launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <source>You must add a Microsoft account that owns Minecraft before you can add an offline account.&lt;br&gt;&lt;br&gt;If you have lost your account you can contact Microsoft for support.</source>
         <translation type="vanished">Jy moet &apos;n Microsoft rekening byvoeg wat reeds Minecraft besit voordat jy &apos;n vanlyn rekening kan byvoeg.&lt;br&gt;&lt;br&gt;As jy jou rekening verloor het kan jy Microsoft kontak vir ondersteuning.</translation>
     </message>
@@ -2777,7 +2787,7 @@ Instances skipped: %5</source>
 <context>
     <name>ConcurrentTask</name>
     <message>
-        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+94"/>
+        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+95"/>
         <source>Failed to abort all running tasks.</source>
         <translation>Kon nie al die lopende take staak nie.</translation>
     </message>
@@ -2787,7 +2797,12 @@ Instances skipped: %5</source>
         <translation>Taak misluk</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+19"/>
+        <source>%1 (x%2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
         <source>Multiple subtasks failed</source>
         <translation>Verskeie subtake misluk</translation>
     </message>
@@ -10801,7 +10816,7 @@ Dateer %1 asseblief op!</translation>
         <translation>Versoek %1</translation>
     </message>
     <message>
-        <location line="+77"/>
+        <location line="+80"/>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
         <translation>%1 / %2</translation>
@@ -10824,13 +10839,18 @@ Dateer %1 asseblief op!</translation>
         <translation>0 B/s</translation>
     </message>
     <message numerus="yes">
-        <location line="+116"/>
+        <location line="+122"/>
         <source>Download was rate limited. Server asked to retry after %1 (%n second(s)).</source>
         <comment>seconds</comment>
         <translation type="unfinished">
             <numerusform></numerusform>
             <numerusform></numerusform>
         </translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>Could not look up %1 (DNS lookup failed)</source>
+        <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
         <source>Request Rate Limited for %n second(s): Retry After %1</source>
@@ -10841,7 +10861,7 @@ Dateer %1 asseblief op!</translation>
         </translation>
     </message>
     <message numerus="yes">
-        <location line="+5"/>
+        <location line="-37"/>
         <source>Rate Limited: Waiting %n second(s)</source>
         <comment>seconds</comment>
         <translation>
@@ -16155,14 +16175,14 @@ Is jy seker?</translation>
         <translation>Vel-lêer bestaan nie!</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+19"/>
         <location line="+7"/>
         <source>Skin Save</source>
         <translation>Velstoor</translation>
     </message>
     <message>
-        <location line="-157"/>
-        <location line="+150"/>
+        <location line="-166"/>
+        <location line="+159"/>
         <source>Failed to create skins directory!</source>
         <translation>Kon nie die velle-gids skep nie!</translation>
     </message>
@@ -16197,13 +16217,13 @@ Is jy seker?</translation>
         <translation>Kon nie die vel oplaai nie!</translation>
     </message>
     <message>
-        <location line="-469"/>
-        <location line="+491"/>
+        <location line="-478"/>
+        <location line="+504"/>
         <source>Reset skin</source>
         <translation>Stel vel terug</translation>
     </message>
     <message>
-        <location line="-492"/>
+        <location line="-505"/>
         <source>Open skins folder</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16277,7 +16297,12 @@ Is jy seker?</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+155"/>
+        <location line="+79"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+89"/>
         <source>Skin Delete</source>
         <translation>Vel-uitveeing</translation>
     </message>
@@ -16402,8 +16427,9 @@ Is jy seker?</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="+14"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-309"/>
-        <location line="+42"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-322"/>
+        <location line="+6"/>
+        <location line="+45"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation>Vel-oplaai</translation>
@@ -16425,7 +16451,7 @@ Is jy seker?</translation>
     </message>
     <message>
         <location line="+10"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-223"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-232"/>
         <source>Cape</source>
         <translation>Kappie</translation>
     </message>
@@ -16574,7 +16600,7 @@ Is jy seker?</translation>
         <translation>F2</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+267"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+280"/>
         <source>Context menu</source>
         <translation>Kontekslys</translation>
     </message>

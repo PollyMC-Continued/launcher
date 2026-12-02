@@ -584,6 +584,16 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location line="+69"/>
+        <source>Skins</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website (for example ely.by), not in the launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <source>You must add a Microsoft account that owns Minecraft before you can add an offline account.&lt;br&gt;&lt;br&gt;If you have lost your account you can contact Microsoft for support.</source>
         <translation type="vanished">இணைப்பில்லாத கணக்கைச் சேர்ப்பதற்கு முன்பு Minecraft ஐக் கொண்ட நுண்மென் கணக்கை நீங்கள் சேர்க்க வேண்டும். &lt;br&gt; &lt;br&gt; உங்கள் கணக்கை இழந்துவிட்டால், ஆதரவுக்காக மைக்ரோசாப்ட் தொடர்பு கொள்ளலாம்.</translation>
     </message>
@@ -2708,7 +2718,7 @@ Instances skipped: %5</source>
 <context>
     <name>ConcurrentTask</name>
     <message>
-        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+251"/>
+        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+262"/>
         <source>Waiting for a task to start...</source>
         <translation>ஒரு பணி தொடங்க காத்திருக்கிறது ...</translation>
     </message>
@@ -2720,12 +2730,17 @@ Instances skipped: %5</source>
 %1</translation>
     </message>
     <message>
-        <location line="-14"/>
+        <location line="-24"/>
         <source>Task failed</source>
         <translation>பணி தோல்வியடைந்தது</translation>
     </message>
     <message>
-        <location line="+119"/>
+        <location line="+19"/>
+        <source>%1 (x%2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+110"/>
         <source>Executing %1 task(s) (%2 out of %3 are done)</source>
         <translation>%1 பணி (களை) செயல்படுத்துதல் ( %3 இல் %2 செய்யப்படுகிறது)</translation>
     </message>
@@ -2735,12 +2750,12 @@ Instances skipped: %5</source>
         <translation>பல துணைப்பிரிவுகள் தோல்வியடைந்தன</translation>
     </message>
     <message>
-        <location line="-45"/>
+        <location line="-55"/>
         <source>Failed to abort all running tasks.</source>
         <translation>இயங்கும் அனைத்து பணிகளையும் கருக்கலைப்பு செய்யத் தவறிவிட்டது.</translation>
     </message>
     <message>
-        <location line="+161"/>
+        <location line="+171"/>
         <source>Task finished.</source>
         <translation>பணி முடிந்தது.</translation>
     </message>
@@ -10747,24 +10762,24 @@ Please update %1!</source>
 <context>
     <name>Net::NetRequest</name>
     <message>
-        <location filename="../launcher/net/NetRequest.cpp" line="+159"/>
+        <location filename="../launcher/net/NetRequest.cpp" line="+162"/>
         <source>0 B/s</source>
         <extracomment>Download speed at 0 bytes per second</extracomment>
         <translation>0 பி/வி</translation>
     </message>
     <message>
-        <location line="-86"/>
+        <location line="-89"/>
         <source>Requesting %1</source>
         <translation>%1 கோருகிறது</translation>
     </message>
     <message>
-        <location line="+83"/>
+        <location line="+86"/>
         <source>%1 /s (%2)</source>
         <extracomment>Download speed, in bytes per second (remaining download time in parenthesis)</extracomment>
         <translation>%1 /s (%2)</translation>
     </message>
     <message numerus="yes">
-        <location line="+119"/>
+        <location line="+125"/>
         <source>Download was rate limited. Server asked to retry after %1 (%n second(s)).</source>
         <comment>seconds</comment>
         <translation type="unfinished">
@@ -10782,7 +10797,12 @@ Please update %1!</source>
         </translation>
     </message>
     <message>
-        <location line="-130"/>
+        <location line="+37"/>
+        <source>Could not look up %1 (DNS lookup failed)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-173"/>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
         <translation>%1 / %2</translation>
@@ -16127,7 +16147,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+316"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+329"/>
         <source>You are about to delete &quot;%1&quot;.
 Are you sure?</source>
         <translation>நீங்கள் &quot;%1&quot; ஐ நீக்க உள்ளீர்கள்.
@@ -16139,7 +16159,7 @@ Are you sure?</source>
         <translation>மாதிரியுரு</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-369"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-382"/>
         <source>Download capes</source>
         <translation>தொப்பிகளைப் பதிவிறக்கவும்</translation>
     </message>
@@ -16149,7 +16169,7 @@ Are you sure?</source>
         <translation>தேர்ந்தெடுக்கப்பட்ட சருமத்தை நீக்குகிறது</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+503"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+516"/>
         <source>user id is empty</source>
         <translation>பயனர் ஐடி காலியாக உள்ளது</translation>
     </message>
@@ -16174,12 +16194,12 @@ Are you sure?</source>
         <translation>தவறான முகவரி</translation>
     </message>
     <message>
-        <location line="-101"/>
+        <location line="-105"/>
         <source>Failed to upload skin!</source>
         <translation>சருமத்தை பதிவேற்றுவதில் தோல்வி!</translation>
     </message>
     <message>
-        <location line="-371"/>
+        <location line="-380"/>
         <location line="+8"/>
         <source>Skin Import</source>
         <translation type="unfinished"></translation>
@@ -16195,19 +16215,19 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+316"/>
+        <location line="+325"/>
         <location line="+7"/>
         <source>Skin Save</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-157"/>
-        <location line="+150"/>
+        <location line="-166"/>
+        <location line="+159"/>
         <source>Failed to create skins directory!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-423"/>
+        <location line="-432"/>
         <source>Open skins folder</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16281,7 +16301,12 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+89"/>
+        <location line="+79"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+19"/>
         <source>Failed to copy skin file!</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16301,7 +16326,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+130"/>
+        <location line="+134"/>
         <source>Skin images must be 64x64 or 64x32 pixel PNG files.</source>
         <translation>தோல் படங்கள் 64x64 அல்லது 64x32 படப்புள்ளி பிஎன்சி கோப்புகளாக இருக்க வேண்டும்.</translation>
     </message>
@@ -16344,25 +16369,26 @@ Are you sure?</source>
         <translation>தோலைப் பதிவிறக்கத் தவறிவிட்டது</translation>
     </message>
     <message>
-        <location line="-491"/>
+        <location line="-504"/>
         <source>No Cape</source>
         <translation>கேப் இல்லை</translation>
     </message>
     <message>
-        <location line="+543"/>
+        <location line="+556"/>
         <source>Username not found</source>
         <translation>பயனர்பெயர் காணப்படவில்லை</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="-247"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-308"/>
-        <location line="+42"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-321"/>
+        <location line="+6"/>
+        <location line="+45"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation>தோல் பதிவேற்றம்</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+26"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+30"/>
         <source>Failed to delete current skin!</source>
         <translation>தற்போதைய சருமத்தை நீக்குவதில் தோல்வி!</translation>
     </message>
@@ -16378,12 +16404,12 @@ Are you sure?</source>
         <translation type="vanished">இறக்குமதி முகவரி</translation>
     </message>
     <message>
-        <location line="-648"/>
+        <location line="-661"/>
         <source>Select Skin Texture</source>
         <translation>தோல் அமைப்பைத் தேர்ந்தெடுக்கவும்</translation>
     </message>
     <message>
-        <location line="+479"/>
+        <location line="+492"/>
         <source>Confirm Deletion</source>
         <translation>நீக்குதலை உறுதிப்படுத்தவும்</translation>
     </message>
@@ -16441,8 +16467,8 @@ Are you sure?</source>
         <translation type="vanished">சருமத்தை மீட்டமைக்கவும்</translation>
     </message>
     <message>
-        <location line="-574"/>
-        <location line="+491"/>
+        <location line="-587"/>
+        <location line="+504"/>
         <source>Reset skin</source>
         <translation>சருமத்தை மீட்டமைக்கவும்</translation>
     </message>
@@ -16452,12 +16478,12 @@ Are you sure?</source>
         <translation>முன்னோட்ட எலிட்ரா</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-79"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-92"/>
         <source>Skin file does not exist!</source>
         <translation>தோல் கோப்பு இல்லை!</translation>
     </message>
     <message>
-        <location line="+46"/>
+        <location line="+55"/>
         <source>Change skin</source>
         <translation>சருமத்தை மாற்றவும்</translation>
     </message>
@@ -16467,12 +16493,12 @@ Are you sure?</source>
         <translation>தேர்ந்தெடுக்கப்பட்ட சருமத்தை மறுபெயரிடுங்கள்</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-379"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-388"/>
         <source>Selected file is not a valid skin</source>
         <translation>தேர்ந்தெடுக்கப்பட்ட கோப்பு சரியான தோல் அல்ல</translation>
     </message>
     <message>
-        <location line="+563"/>
+        <location line="+576"/>
         <source>Download user skin</source>
         <translation>பயனர் தோலைப் பதிவிறக்கவும்</translation>
     </message>

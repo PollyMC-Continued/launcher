@@ -540,6 +540,16 @@ Ta UUID yn choontys tannaghtyn cheddin, myr shen ta dty ghleashaght un-chloieder
         <translation>Ta coontys ass-linney elley enmyssit &apos;%1&apos; hannah.</translation>
     </message>
     <message>
+        <location line="+69"/>
+        <source>Skins</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website (for example ely.by), not in the launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/global/AccountListPage.h" line="+58"/>
         <source>Accounts</source>
         <translation>Coontyssyn</translation>
@@ -2601,7 +2611,7 @@ Sampyryn lhiggit shaghey: %5</translation>
 <context>
     <name>ConcurrentTask</name>
     <message>
-        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+94"/>
+        <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+95"/>
         <source>Failed to abort all running tasks.</source>
         <translation>Cha ren eh rah cur foast ooilley ny obbraghyn roie.</translation>
     </message>
@@ -2611,7 +2621,12 @@ Sampyryn lhiggit shaghey: %5</translation>
         <translation>Cha ren yn obbyr rah</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+19"/>
+        <source>%1 (x%2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
         <source>Multiple subtasks failed</source>
         <translation>Cha ren ymmodee fo-obbraghyn rah</translation>
     </message>
@@ -10589,7 +10604,7 @@ Noaghey %1 my saillt!</translation>
         <translation>Shirrey %1</translation>
     </message>
     <message>
-        <location line="+77"/>
+        <location line="+80"/>
         <source>%1 / %2</source>
         <extracomment>Current amount of bytes downloaded, out of the total amount of bytes in the download</extracomment>
         <translation>%1 / %2</translation>
@@ -10612,7 +10627,7 @@ Noaghey %1 my saillt!</translation>
         <translation>0 B/s</translation>
     </message>
     <message numerus="yes">
-        <location line="+116"/>
+        <location line="+122"/>
         <source>Download was rate limited. Server asked to retry after %1 (%n second(s)).</source>
         <comment>seconds</comment>
         <translation>
@@ -10630,6 +10645,11 @@ Noaghey %1 my saillt!</translation>
             <numerusform>Lhiettalit Ec Reih-leahys: Fuirraghtyn %n shickind(yn)</numerusform>
             <numerusform>Lhiettalit Ec Reih-leahys: Fuirraghtyn %n shickind(yn)</numerusform>
         </translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>Could not look up %1 (DNS lookup failed)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -15328,7 +15348,8 @@ Vel oo shickyr?</translation>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="+14"/>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+562"/>
-        <location line="+42"/>
+        <location line="+6"/>
+        <location line="+45"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation>Laad Seose Crackan</translation>
@@ -15350,7 +15371,7 @@ Vel oo shickyr?</translation>
     </message>
     <message>
         <location line="+10"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-223"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-232"/>
         <source>Cape</source>
         <translation>Broogh</translation>
     </message>
@@ -15517,14 +15538,14 @@ Vel oo shickyr?</translation>
         <translation>Cha nel coadan crackan ayn!</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+19"/>
         <location line="+7"/>
         <source>Skin Save</source>
         <translation>Sauail Crackan</translation>
     </message>
     <message>
-        <location line="-157"/>
-        <location line="+150"/>
+        <location line="-166"/>
+        <location line="+159"/>
         <source>Failed to create skins directory!</source>
         <translation>Cha ren eh rah croo oayll ny cracknyn!</translation>
     </message>
@@ -15559,13 +15580,13 @@ Vel oo shickyr?</translation>
         <translation>Cha ren eh rah laadey seose crackan!</translation>
     </message>
     <message>
-        <location line="-469"/>
-        <location line="+491"/>
+        <location line="-478"/>
+        <location line="+504"/>
         <source>Reset skin</source>
         <translation>Aahoiaghey crackan</translation>
     </message>
     <message>
-        <location line="-492"/>
+        <location line="-505"/>
         <source>Open skins folder</source>
         <translation>Foshley filltag ny cracknyn</translation>
     </message>
@@ -15639,7 +15660,12 @@ Vel oo shickyr?</translation>
         <translation>Cha noddym laadey neose yn broogh: %1</translation>
     </message>
     <message>
-        <location line="+155"/>
+        <location line="+79"/>
+        <source>Skins for this account are managed on your authentication provider&apos;s website.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+89"/>
         <source>Skin Delete</source>
         <translation>Scryssey Crackan</translation>
     </message>
