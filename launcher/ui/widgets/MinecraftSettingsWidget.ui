@@ -18,10 +18,13 @@
     <number>0</number>
    </property>
    <property name="rightMargin">
-    <number>6</number>
+    <number>0</number>
    </property>
    <property name="bottomMargin">
     <number>0</number>
+   </property>
+   <property name="spacing">
+    <number>8</number>
    </property>
    <item>
     <widget class="QCommandLinkButton" name="openGlobalSettingsButton">
@@ -38,11 +41,26 @@
      <property name="currentIndex">
       <number>0</number>
      </property>
+     <property name="usesScrollButtons">
+      <bool>false</bool>
+     </property>
      <widget class="QWidget" name="generalPage">
       <attribute name="title">
        <string>General</string>
       </attribute>
       <layout class="QVBoxLayout" name="verticalLayout_3">
+       <property name="leftMargin">
+        <number>0</number>
+       </property>
+       <property name="topMargin">
+        <number>6</number>
+       </property>
+       <property name="rightMargin">
+        <number>0</number>
+       </property>
+       <property name="bottomMargin">
+        <number>0</number>
+       </property>
        <item>
         <widget class="QScrollArea" name="scrollArea">
          <property name="sizePolicy">
@@ -50,6 +68,9 @@
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::NoFrame</enum>
          </property>
          <property name="widgetResizable">
           <bool>true</bool>
@@ -64,6 +85,21 @@
            </rect>
           </property>
           <layout class="QVBoxLayout" name="verticalLayout_5">
+           <property name="leftMargin">
+            <number>0</number>
+           </property>
+           <property name="topMargin">
+            <number>0</number>
+           </property>
+           <property name="rightMargin">
+            <number>6</number>
+           </property>
+           <property name="bottomMargin">
+            <number>0</number>
+           </property>
+           <property name="spacing">
+            <number>4</number>
+           </property>
            <item>
             <widget class="QGroupBox" name="windowSizeGroupBox">
              <property name="enabled">
@@ -78,8 +114,33 @@
              <property name="checked">
               <bool>false</bool>
              </property>
-             <layout class="QGridLayout" name="gridLayout">
-              <item row="1" column="0" colspan="6">
+             <layout class="QVBoxLayout" name="gridLayout">
+              <property name="leftMargin">
+               <number>0</number>
+              </property>
+              <property name="topMargin">
+               <number>0</number>
+              </property>
+              <property name="rightMargin">
+               <number>0</number>
+              </property>
+              <property name="bottomMargin">
+               <number>0</number>
+              </property>
+              <property name="spacing">
+               <number>0</number>
+              </property>
+              <item>
+               <widget class="ToggleSwitch" name="maximizedCheckBox">
+                <property name="toolTip">
+                 <string>Start the game in a maximized window instead of the size below.</string>
+                </property>
+                <property name="text">
+                 <string>Start Minecraft maximized</string>
+                </property>
+               </widget>
+              </item>
+              <item>
                <widget class="QLabel" name="maximizedWarning">
                 <property name="toolTip">
                  <string>The base game only supports resolution. In order to simulate the maximized behavior the current implementation approximates the maximum display size.</string>
@@ -87,128 +148,220 @@
                 <property name="text">
                  <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: The maximized option may not be fully supported on all Minecraft versions.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
                 </property>
-               </widget>
-              </item>
-              <item row="5" column="0" colspan="6">
-               <widget class="QCheckBox" name="quitAfterGameStopCheck">
-                <property name="text">
-                 <string>When the game window closes, quit the launcher</string>
+                <property name="wordWrap">
+                 <bool>true</bool>
                 </property>
                </widget>
               </item>
-              <item row="0" column="0" colspan="6">
-               <widget class="QCheckBox" name="maximizedCheckBox">
-                <property name="text">
-                 <string>Start Minecraft maximized</string>
+              <item>
+               <widget class="QWidget" name="windowSizeRow" native="true">
+                <property name="settingsRow" stdset="0">
+                 <bool>true</bool>
                 </property>
+                <layout class="QHBoxLayout" name="windowSizeRowLayout">
+                 <property name="leftMargin">
+                  <number>0</number>
+                 </property>
+                 <property name="topMargin">
+                  <number>0</number>
+                 </property>
+                 <property name="rightMargin">
+                  <number>0</number>
+                 </property>
+                 <property name="bottomMargin">
+                  <number>0</number>
+                 </property>
+                 <property name="spacing">
+                  <number>6</number>
+                 </property>
+                 <item>
+                  <layout class="QVBoxLayout" name="windowSizeLabelLayout">
+                   <property name="leftMargin">
+                    <number>0</number>
+                   </property>
+                   <property name="topMargin">
+                    <number>2</number>
+                   </property>
+                   <property name="rightMargin">
+                    <number>0</number>
+                   </property>
+                   <property name="bottomMargin">
+                    <number>2</number>
+                   </property>
+                   <property name="spacing">
+                    <number>2</number>
+                   </property>
+                   <item>
+                    <widget class="QLabel" name="labelWindowWidth">
+                     <property name="text">
+                      <string>&amp;Window Size:</string>
+                     </property>
+                     <property name="buddy">
+                      <cstring>windowWidthSpinBox</cstring>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QLabel" name="windowSizeDescription">
+                     <property name="text">
+                      <string>Size of the game window, in pixels</string>
+                     </property>
+                     <property name="settingDescription" stdset="0">
+                      <bool>true</bool>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </item>
+                 <item>
+                  <spacer name="horizontalSpacer">
+                   <property name="orientation">
+                    <enum>Qt::Horizontal</enum>
+                   </property>
+                   <property name="sizeHint" stdset="0">
+                    <size>
+                     <width>40</width>
+                     <height>0</height>
+                    </size>
+                   </property>
+                  </spacer>
+                 </item>
+                 <item>
+                  <widget class="QSpinBox" name="windowWidthSpinBox">
+                   <property name="sizePolicy">
+                    <sizepolicy hsizetype="Maximum" vsizetype="Fixed">
+                     <horstretch>0</horstretch>
+                     <verstretch>0</verstretch>
+                    </sizepolicy>
+                   </property>
+                   <property name="minimumSize">
+                    <size>
+                     <width>72</width>
+                     <height>0</height>
+                    </size>
+                   </property>
+                   <property name="suffix">
+                    <string/>
+                   </property>
+                   <property name="minimum">
+                    <number>1</number>
+                   </property>
+                   <property name="maximum">
+                    <number>65536</number>
+                   </property>
+                   <property name="singleStep">
+                    <number>1</number>
+                   </property>
+                   <property name="value">
+                    <number>854</number>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QLabel" name="label">
+                   <property name="text">
+                    <string>×</string>
+                   </property>
+                   <property name="alignment">
+                    <set>Qt::AlignCenter</set>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QSpinBox" name="windowHeightSpinBox">
+                   <property name="sizePolicy">
+                    <sizepolicy hsizetype="Maximum" vsizetype="Fixed">
+                     <horstretch>0</horstretch>
+                     <verstretch>0</verstretch>
+                    </sizepolicy>
+                   </property>
+                   <property name="minimumSize">
+                    <size>
+                     <width>72</width>
+                     <height>0</height>
+                    </size>
+                   </property>
+                   <property name="suffix">
+                    <string/>
+                   </property>
+                   <property name="minimum">
+                    <number>1</number>
+                   </property>
+                   <property name="maximum">
+                    <number>65536</number>
+                   </property>
+                   <property name="value">
+                    <number>480</number>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QLabel" name="label_2">
+                   <property name="text">
+                    <string>px</string>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
                </widget>
               </item>
-              <item row="4" column="0" colspan="6">
-               <widget class="QCheckBox" name="closeAfterLaunchCheck">
+              <item>
+               <widget class="ToggleSwitch" name="closeAfterLaunchCheck">
                 <property name="text">
                  <string>When the game window opens, hide the launcher</string>
                 </property>
                </widget>
               </item>
-              <item row="2" column="1">
-               <widget class="QSpinBox" name="windowWidthSpinBox">
-                <property name="sizePolicy">
-                 <sizepolicy hsizetype="Maximum" vsizetype="Fixed">
-                  <horstretch>0</horstretch>
-                  <verstretch>0</verstretch>
-                 </sizepolicy>
-                </property>
-                <property name="suffix">
-                 <string/>
-                </property>
-                <property name="minimum">
-                 <number>1</number>
-                </property>
-                <property name="maximum">
-                 <number>65536</number>
-                </property>
-                <property name="singleStep">
-                 <number>1</number>
-                </property>
-                <property name="value">
-                 <number>854</number>
-                </property>
-               </widget>
-              </item>
-              <item row="3" column="0">
-               <spacer name="verticalSpacer_3">
-                <property name="orientation">
-                 <enum>Qt::Vertical</enum>
-                </property>
-                <property name="sizeType">
-                 <enum>QSizePolicy::Fixed</enum>
-                </property>
-                <property name="sizeHint" stdset="0">
-                 <size>
-                  <width>0</width>
-                  <height>6</height>
-                 </size>
-                </property>
-               </spacer>
-              </item>
-              <item row="2" column="3">
-               <widget class="QSpinBox" name="windowHeightSpinBox">
-                <property name="sizePolicy">
-                 <sizepolicy hsizetype="Maximum" vsizetype="Fixed">
-                  <horstretch>0</horstretch>
-                  <verstretch>0</verstretch>
-                 </sizepolicy>
-                </property>
-                <property name="suffix">
-                 <string/>
-                </property>
-                <property name="minimum">
-                 <number>1</number>
-                </property>
-                <property name="maximum">
-                 <number>65536</number>
-                </property>
-                <property name="value">
-                 <number>480</number>
-                </property>
-               </widget>
-              </item>
-              <item row="2" column="0">
-               <widget class="QLabel" name="labelWindowWidth">
+              <item>
+               <widget class="ToggleSwitch" name="quitAfterGameStopCheck">
                 <property name="text">
-                 <string>&amp;Window Size:</string>
-                </property>
-                <property name="buddy">
-                 <cstring>windowWidthSpinBox</cstring>
+                 <string>When the game window closes, quit the launcher</string>
                 </property>
                </widget>
               </item>
-              <item row="2" column="2">
-               <widget class="QLabel" name="label">
-                <property name="text">
-                 <string>×</string>
+              <item>
+               <widget class="QWidget" name="resolutionPresetRow" native="true">
+                <property name="settingsRow" stdset="0">
+                 <bool>true</bool>
                 </property>
+                <layout class="QHBoxLayout" name="resolutionPresetRowLayout">
+                 <property name="leftMargin">
+                  <number>0</number>
+                 </property>
+                 <property name="topMargin">
+                  <number>0</number>
+                 </property>
+                 <property name="rightMargin">
+                  <number>0</number>
+                 </property>
+                 <property name="bottomMargin">
+                  <number>0</number>
+                 </property>
+                 <property name="spacing">
+                  <number>6</number>
+                 </property>
+                 <item>
+                  <widget class="QLabel" name="labelResolutionPreset">
+                   <property name="text">
+                    <string>Pre&amp;set</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <spacer name="horizontalSpacerPreset">
+                   <property name="orientation">
+                    <enum>Qt::Horizontal</enum>
+                   </property>
+                   <property name="sizeHint" stdset="0">
+                    <size>
+                     <width>40</width>
+                     <height>0</height>
+                    </size>
+                   </property>
+                  </spacer>
+                 </item>
+                </layout>
                </widget>
-              </item>
-              <item row="2" column="4">
-               <widget class="QLabel" name="label_2">
-                <property name="text">
-                 <string>pixels</string>
-                </property>
-               </widget>
-              </item>
-              <item row="2" column="5">
-               <spacer name="horizontalSpacer">
-                <property name="orientation">
-                 <enum>Qt::Horizontal</enum>
-                </property>
-                <property name="sizeHint" stdset="0">
-                 <size>
-                  <width>0</width>
-                  <height>0</height>
-                 </size>
-                </property>
-               </spacer>
               </item>
              </layout>
             </widget>
@@ -228,22 +381,37 @@
               <bool>false</bool>
              </property>
              <layout class="QVBoxLayout" name="verticalLayout_2">
+              <property name="leftMargin">
+               <number>0</number>
+              </property>
+              <property name="topMargin">
+               <number>0</number>
+              </property>
+              <property name="rightMargin">
+               <number>0</number>
+              </property>
+              <property name="bottomMargin">
+               <number>0</number>
+              </property>
+              <property name="spacing">
+               <number>0</number>
+              </property>
               <item>
-               <widget class="QCheckBox" name="showConsoleCheck">
+               <widget class="ToggleSwitch" name="showConsoleCheck">
                 <property name="text">
                  <string>When the game is launched, show the console window</string>
                 </property>
                </widget>
               </item>
               <item>
-               <widget class="QCheckBox" name="showConsoleErrorCheck">
+               <widget class="ToggleSwitch" name="showConsoleErrorCheck">
                 <property name="text">
                  <string>When the game crashes, show the console window</string>
                 </property>
                </widget>
               </item>
               <item>
-               <widget class="QCheckBox" name="autoCloseConsoleCheck">
+               <widget class="ToggleSwitch" name="autoCloseConsoleCheck">
                 <property name="text">
                  <string>When the game quits, hide the console window</string>
                 </property>
@@ -264,39 +432,50 @@
               <bool>true</bool>
              </property>
              <layout class="QVBoxLayout" name="verticalLayout_18">
+              <property name="leftMargin">
+               <number>0</number>
+              </property>
+              <property name="topMargin">
+               <number>0</number>
+              </property>
+              <property name="rightMargin">
+               <number>0</number>
+              </property>
+              <property name="bottomMargin">
+               <number>0</number>
+              </property>
+              <property name="spacing">
+               <number>0</number>
+              </property>
               <item>
                <widget class="QLabel" name="label_3">
                 <property name="text">
                  <string>Allows installing data packs across all worlds if an applicable mod is installed.
 It is most likely you will need to change the path - please refer to the mod's website.</string>
                 </property>
+                <property name="wordWrap">
+                 <bool>true</bool>
+                </property>
+                <property name="settingDescription" stdset="0">
+                 <bool>true</bool>
+                </property>
                </widget>
-              </item>
-              <item>
-               <spacer name="verticalSpacer_4">
-                <property name="orientation">
-                 <enum>Qt::Vertical</enum>
-                </property>
-                <property name="sizeType">
-                 <enum>QSizePolicy::Fixed</enum>
-                </property>
-                <property name="sizeHint" stdset="0">
-                 <size>
-                  <width>0</width>
-                  <height>6</height>
-                 </size>
-                </property>
-               </spacer>
               </item>
               <item>
                <widget class="QLabel" name="label_4">
                 <property name="text">
                  <string>Folder Path</string>
                 </property>
+                <property name="buddy">
+                 <cstring>dataPacksPathEdit</cstring>
+                </property>
                </widget>
               </item>
               <item>
                <layout class="QHBoxLayout" name="horizontalLayout_2">
+                <property name="spacing">
+                 <number>6</number>
+                </property>
                 <item>
                  <widget class="QLineEdit" name="dataPacksPathEdit">
                   <property name="placeholderText">
@@ -331,29 +510,44 @@ It is most likely you will need to change the path - please refer to the mod's w
               <bool>false</bool>
              </property>
              <layout class="QVBoxLayout" name="verticalLayout_10">
+              <property name="leftMargin">
+               <number>0</number>
+              </property>
+              <property name="topMargin">
+               <number>0</number>
+              </property>
+              <property name="rightMargin">
+               <number>0</number>
+              </property>
+              <property name="bottomMargin">
+               <number>0</number>
+              </property>
+              <property name="spacing">
+               <number>0</number>
+              </property>
               <item>
-               <widget class="QCheckBox" name="showGameTime">
+               <widget class="ToggleSwitch" name="showGameTime">
                 <property name="text">
                  <string>Show time spent &amp;playing instances</string>
                 </property>
                </widget>
               </item>
               <item>
-               <widget class="QCheckBox" name="recordGameTime">
+               <widget class="ToggleSwitch" name="recordGameTime">
                 <property name="text">
                  <string>&amp;Record time spent playing instances</string>
                 </property>
                </widget>
               </item>
               <item>
-               <widget class="QCheckBox" name="showGlobalGameTime">
+               <widget class="ToggleSwitch" name="showGlobalGameTime">
                 <property name="text">
                  <string>Show the &amp;total time played across instances</string>
                 </property>
                </widget>
               </item>
               <item>
-               <widget class="QCheckBox" name="showGameTimeWithoutDays">
+               <widget class="ToggleSwitch" name="showGameTimeWithoutDays">
                 <property name="text">
                  <string>Always show durations in &amp;hours</string>
                 </property>
@@ -374,20 +568,28 @@ It is most likely you will need to change the path - please refer to the mod's w
               <bool>false</bool>
              </property>
              <layout class="QHBoxLayout" name="horizontalLayout">
+              <property name="leftMargin">
+               <number>0</number>
+              </property>
+              <property name="topMargin">
+               <number>0</number>
+              </property>
+              <property name="rightMargin">
+               <number>0</number>
+              </property>
+              <property name="bottomMargin">
+               <number>0</number>
+              </property>
+              <property name="spacing">
+               <number>6</number>
+              </property>
               <item>
                <widget class="QLabel" name="instanceAccountNameLabel">
                 <property name="text">
                  <string>Account:</string>
                 </property>
-               </widget>
-              </item>
-              <item>
-               <widget class="QComboBox" name="instanceAccountSelector">
-                <property name="sizePolicy">
-                 <sizepolicy hsizetype="Maximum" vsizetype="Fixed">
-                  <horstretch>0</horstretch>
-                  <verstretch>0</verstretch>
-                 </sizepolicy>
+                <property name="buddy">
+                 <cstring>instanceAccountSelector</cstring>
                 </property>
                </widget>
               </item>
@@ -398,11 +600,21 @@ It is most likely you will need to change the path - please refer to the mod's w
                 </property>
                 <property name="sizeHint" stdset="0">
                  <size>
-                  <width>0</width>
+                  <width>40</width>
                   <height>0</height>
                  </size>
                 </property>
                </spacer>
+              </item>
+              <item>
+               <widget class="QComboBox" name="instanceAccountSelector">
+                <property name="sizePolicy">
+                 <sizepolicy hsizetype="Maximum" vsizetype="Fixed">
+                  <horstretch>0</horstretch>
+                  <verstretch>0</verstretch>
+                 </sizepolicy>
+                </property>
+               </widget>
               </item>
              </layout>
             </widget>
@@ -419,6 +631,21 @@ It is most likely you will need to change the path - please refer to the mod's w
               <bool>false</bool>
              </property>
              <layout class="QGridLayout" name="gridLayout_2">
+              <property name="leftMargin">
+               <number>0</number>
+              </property>
+              <property name="topMargin">
+               <number>0</number>
+              </property>
+              <property name="rightMargin">
+               <number>0</number>
+              </property>
+              <property name="bottomMargin">
+               <number>0</number>
+              </property>
+              <property name="horizontalSpacing">
+               <number>6</number>
+              </property>
               <item row="1" column="1">
                <widget class="QComboBox" name="worldsCb">
                 <property name="sizePolicy">
@@ -460,7 +687,7 @@ It is most likely you will need to change the path - please refer to the mod's w
                 </property>
                 <property name="sizeHint" stdset="0">
                  <size>
-                  <width>0</width>
+                  <width>40</width>
                   <height>0</height>
                  </size>
                 </property>
@@ -481,71 +708,86 @@ It is most likely you will need to change the path - please refer to the mod's w
               <bool>false</bool>
              </property>
              <layout class="QVBoxLayout" name="verticalLayout_4">
+              <property name="leftMargin">
+               <number>0</number>
+              </property>
+              <property name="topMargin">
+               <number>0</number>
+              </property>
+              <property name="rightMargin">
+               <number>0</number>
+              </property>
+              <property name="bottomMargin">
+               <number>0</number>
+              </property>
+              <property name="spacing">
+               <number>0</number>
+              </property>
               <item>
-               <widget class="QCheckBox" name="neoForge">
+               <widget class="ToggleSwitch" name="neoForge">
                 <property name="text">
                  <string>NeoForge</string>
                 </property>
                </widget>
               </item>
               <item>
-               <widget class="QCheckBox" name="forge">
+               <widget class="ToggleSwitch" name="forge">
                 <property name="text">
                  <string>Forge</string>
                 </property>
                </widget>
               </item>
               <item>
-               <widget class="QCheckBox" name="fabric">
+               <widget class="ToggleSwitch" name="fabric">
                 <property name="text">
                  <string>Fabric</string>
                 </property>
                </widget>
               </item>
               <item>
-               <widget class="QCheckBox" name="quilt">
+               <widget class="ToggleSwitch" name="quilt">
                 <property name="text">
                  <string>Quilt</string>
                 </property>
                </widget>
               </item>
               <item>
-               <widget class="QCheckBox" name="liteLoader">
+               <widget class="ToggleSwitch" name="liteLoader">
                 <property name="text">
                  <string>LiteLoader</string>
                 </property>
                </widget>
               </item>
               <item>
-               <widget class="QCheckBox" name="babric">
+               <widget class="ToggleSwitch" name="babric">
                 <property name="text">
                  <string>Babric</string>
                 </property>
                </widget>
               </item>
               <item>
-               <widget class="QCheckBox" name="btaBabric">
+               <widget class="ToggleSwitch" name="btaBabric">
                 <property name="text">
                  <string>BTA (Babric)</string>
                 </property>
                </widget>
               </item>
               <item>
-               <widget class="QCheckBox" name="legacyFabric">
+               <widget class="ToggleSwitch" name="legacyFabric">
                 <property name="text">
                  <string>Legacy Fabric</string>
                 </property>
                </widget>
               </item>
               <item>
-               <widget class="QCheckBox" name="ornithe">
+               <widget class="ToggleSwitch" name="ornithe">
                 <property name="text">
                  <string>Ornithe</string>
                 </property>
                </widget>
               </item>
               <item>
-               <widget class="QCheckBox" name="rift">
+               <widget class="ToggleSwitch" name="rift">
                 <property name="text">
                  <string>Rift</string>
                 </property>
@@ -578,8 +820,23 @@ It is most likely you will need to change the path - please refer to the mod's w
        <string>Java</string>
       </attribute>
       <layout class="QVBoxLayout" name="verticalLayout_11">
+       <property name="leftMargin">
+        <number>0</number>
+       </property>
+       <property name="topMargin">
+        <number>6</number>
+       </property>
+       <property name="rightMargin">
+        <number>0</number>
+       </property>
+       <property name="bottomMargin">
+        <number>0</number>
+       </property>
        <item>
         <widget class="QScrollArea" name="javaScrollArea">
+         <property name="frameShape">
+          <enum>QFrame::NoFrame</enum>
+         </property>
          <property name="widgetResizable">
           <bool>true</bool>
          </property>
@@ -602,8 +859,23 @@ It is most likely you will need to change the path - please refer to the mod's w
        <string>Tweaks</string>
       </attribute>
       <layout class="QVBoxLayout" name="verticalLayout_8">
+       <property name="leftMargin">
+        <number>0</number>
+       </property>
+       <property name="topMargin">
+        <number>6</number>
+       </property>
+       <property name="rightMargin">
+        <number>0</number>
+       </property>
+       <property name="bottomMargin">
+        <number>0</number>
+       </property>
        <item>
         <widget class="QScrollArea" name="scrollArea_2">
+         <property name="frameShape">
+          <enum>QFrame::NoFrame</enum>
+         </property>
          <property name="widgetResizable">
           <bool>true</bool>
          </property>
@@ -617,6 +889,21 @@ It is most likely you will need to change the path - please refer to the mod's w
            </rect>
           </property>
           <layout class="QVBoxLayout" name="verticalLayout_7">
+           <property name="leftMargin">
+            <number>0</number>
+           </property>
+           <property name="topMargin">
+            <number>0</number>
+           </property>
+           <property name="rightMargin">
+            <number>6</number>
+           </property>
+           <property name="bottomMargin">
+            <number>0</number>
+           </property>
+           <property name="spacing">
+            <number>4</number>
+           </property>
            <item>
             <widget class="QGroupBox" name="legacySettingsGroupBox">
              <property name="title">
@@ -629,8 +916,26 @@ It is most likely you will need to change the path - please refer to the mod's w
               <bool>false</bool>
              </property>
              <layout class="QVBoxLayout" name="verticalLayout_17">
+              <property name="leftMargin">
+               <number>0</number>
+              </property>
+              <property name="topMargin">
+               <number>0</number>
+              </property>
+              <property name="rightMargin">
+               <number>0</number>
+              </property>
+              <property name="bottomMargin">
+               <number>0</number>
+              </property>
+              <property name="spacing">
+               <number>0</number>
+              </property>
               <item>
                <widget class="QCheckBox" name="onlineFixes">
+                <property name="settingsRow" stdset="0">
+                 <bool>true</bool>
+                </property>
                 <property name="toolTip">
                  <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Emulates usages of old online services which are no longer operating.&lt;/p&gt;&lt;p&gt;Current fixes include: skin and online mode support.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
                 </property>
@@ -705,6 +1010,9 @@ It is most likely you will need to change the path - please refer to the mod's w
               </item>
               <item row="1" column="0" colspan="2">
                <widget class="QCheckBox" name="useNativeGLFWCheck">
+                <property name="settingsRow" stdset="0">
+                 <bool>true</bool>
+                </property>
                 <property name="text">
                  <string>Use system installation of GLFW</string>
                 </property>
@@ -712,6 +1020,9 @@ It is most likely you will need to change the path - please refer to the mod's w
               </item>
               <item row="5" column="0" colspan="2">
                <widget class="QCheckBox" name="useNativeOpenALCheck">
+                <property name="settingsRow" stdset="0">
+                 <bool>true</bool>
+                </property>
                 <property name="text">
                  <string>Use system installation of OpenAL</string>
                 </property>
@@ -742,8 +1053,26 @@ It is most likely you will need to change the path - please refer to the mod's w
               <bool>false</bool>
              </property>
              <layout class="QVBoxLayout" name="verticalLayout_13">
+              <property name="leftMargin">
+               <number>0</number>
+              </property>
+              <property name="topMargin">
+               <number>0</number>
+              </property>
+              <property name="rightMargin">
+               <number>0</number>
+              </property>
+              <property name="bottomMargin">
+               <number>0</number>
+              </property>
+              <property name="spacing">
+               <number>0</number>
+              </property>
               <item>
                <widget class="QCheckBox" name="enableFeralGamemodeCheck">
+                <property name="settingsRow" stdset="0">
+                 <bool>true</bool>
+                </property>
                 <property name="toolTip">
                  <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable Feral Interactive's GameMode, to potentially improve gaming performance.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
                 </property>
@@ -754,6 +1083,9 @@ It is most likely you will need to change the path - please refer to the mod's w
               </item>
               <item>
                <widget class="QCheckBox" name="enableMangoHud">
+                <property name="settingsRow" stdset="0">
+                 <bool>true</bool>
+                </property>
                 <property name="toolTip">
                  <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable MangoHud's advanced performance overlay.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
                 </property>
@@ -764,6 +1096,9 @@ It is most likely you will need to change the path - please refer to the mod's w
               </item>
               <item>
                <widget class="QCheckBox" name="useDiscreteGpuCheck">
+                <property name="settingsRow" stdset="0">
+                 <bool>true</bool>
+                </property>
                 <property name="toolTip">
                  <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Use the discrete GPU instead of the primary GPU.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
                 </property>
@@ -774,6 +1109,9 @@ It is most likely you will need to change the path - please refer to the mod's w
               </item>
               <item>
                <widget class="QCheckBox" name="useZink">
+                <property name="settingsRow" stdset="0">
+                 <bool>true</bool>
+                </property>
                 <property name="toolTip">
                  <string>Use Zink, a Mesa OpenGL driver that implements OpenGL on top of Vulkan. Performance may vary depending on the situation. Note: If no suitable Vulkan driver is found, software rendering will be used.</string>
                 </property>
@@ -784,6 +1122,9 @@ It is most likely you will need to change the path - please refer to the mod's w
               </item>
               <item>
                <widget class="QCheckBox" name="useSoftwareRendering">
+                <property name="settingsRow" stdset="0">
+                 <bool>true</bool>
+                </property>
                 <property name="toolTip">
                  <string>Runs OpenGL on the CPU (Mesa llvmpipe). Use this only if Minecraft crashes at startup because your graphics hardware or driver is too old or missing. It works on almost any PC but is slow. The renderer (about 40 MB) is downloaded once on the first launch.</string>
                 </property>
@@ -870,6 +1211,11 @@ It is most likely you will need to change the path - please refer to the mod's w
    <header>ui/widgets/EnvironmentVariables.h</header>
    <container>1</container>
   </customwidget>
+  <customwidget>
+   <class>ToggleSwitch</class>
+   <extends>QCheckBox</extends>
+   <header>ui/widgets/ToggleSwitch.h</header>
+  </customwidget>
  </customwidgets>
  <tabstops>
   <tabstop>openGlobalSettingsButton</tabstop>
@@ -895,7 +1241,7 @@ It is most likely you will need to change the path - please refer to the mod's w
   <tabstop>dataPacksPathEdit</tabstop>
   <tabstop>dataPacksPathBrowse</tabstop>
 
-  <!-- game time -->-->
+  <!-- game time -->
   <tabstop>gameTimeGroupBox</tabstop>
   <tabstop>showGameTime</tabstop>
   <tabstop>recordGameTime</tabstop>
@@ -939,7 +1285,7 @@ It is most likely you will need to change the path - please refer to the mod's w
   <tabstop>lineEditGLFWPath</tabstop>
   <tabstop>useNativeOpenALCheck</tabstop>
   <tabstop>lineEditOpenALPath</tabstop>
-  
+
   <tabstop>enableFeralGamemodeCheck</tabstop>
   <tabstop>enableMangoHud</tabstop>
   <tabstop>useDiscreteGpuCheck</tabstop>

@@ -1,0 +1,113 @@
+// SPDX-License-Identifier: GPL-3.0-only
+#pragma once
+
+#include <QColor>
+#include <QPalette>
+#include <QString>
+
+// The card look shared by every settings page (global settings dialog and the instance settings): group boxes are
+// flat rounded cards without Fusion's near-black outline, scroll areas and item views have no frame, inputs are
+// rounded, tabs are pills, scroll bars are round. All colours come from the palette, so the Light theme works.
+inline QString settingsPageStyleSheet(const QPalette& pal)
+{
+    const QColor window = pal.color(QPalette::Window);
+    const bool dark = window.lightness() < 128;
+    // same derivation as the settings sidebar panel
+    const QColor card = dark ? window.lighter(115) : window.darker(104);
+    const QColor input = dark ? QColor(0x26, 0x26, 0x26) : pal.color(QPalette::Base);
+    const QColor accent = pal.color(QPalette::Active, QPalette::Highlight);
+    const QColor accentText = pal.color(QPalette::Active, QPalette::HighlightedText);
+    const QColor text = pal.color(QPalette::Active, QPalette::WindowText);
+    // hairline between rows: light on dark cards, dark on light cards
+    const QColor divider(dark ? 255 : 0, dark ? 255 : 0, dark ? 255 : 0, dark ? 15 : 22);
+    // chevrons for the rounded inputs: light ink on the dark theme, dark ink on the light theme
+    const QString arrowDown = dark ? QStringLiteral(":/icons/arrows/down-light.svg") : QStringLiteral(":/icons/arrows/down-dark.svg");
+    const QString arrowUp = dark ? QStringLiteral(":/icons/arrows/up-light.svg") : QStringLiteral(":/icons/arrows/up-dark.svg");
+    // fixed like the settings sidebar scroll bar
+    const QColor scrollHandle(0x45, 0x45, 0x45);
+    const QColor scrollHandleHover(0x5a, 0x5a, 0x5a);
+
+    const auto rgba = [](const QColor& c) {
+        return QStringLiteral("rgba(%1, %2, %3, %4)").arg(c.red()).arg(c.green()).arg(c.blue()).arg(c.alpha());
+    };
+    const auto tinted = [&](QColor c, qreal alpha) {
+        c.setAlphaF(alpha);
+        return rgba(c);
+    };
+
+    return QStringLiteral(
+        // rows inside a card are separated by a 1px hairline
+        "QWidget[rowDivider='true'] { border-bottom: 1px solid %1; }"
+
+        // cards: 10px radius, no border; the Fusion group box outline never shows
+        "QGroupBox { background-color: %2; border: none; border-radius: 10px; margin-top: 26px; padding: 4px 14px 4px 14px; }"
+        "QGroupBox::title { subcontrol-origin: margin; subcontrol-position: top left; left: 14px; top: 6px; padding: 0; color: %3;"
+        " font-weight: 500; }"
+        // the override checkbox of a checkable card sits next to its heading
+        "QGroupBox::indicator { subcontrol-origin: margin; width: 16px; height: 16px; border-radius: 5px;"
+        " border: 1px solid %4; background: %5; }"
+        "QGroupBox::indicator:hover { border-color: %6; }"
+        "QGroupBox::indicator:checked { border-color: %6; background: %6; }"
+
+        // pill tab bar: a rounded strip, the active tab is a green pill with dark text
+        "QTabWidget::pane { border: none; }"
+        "QTabBar { background-color: %2; border-radius: 9px; padding: 3px; }"
+        "QTabBar::tab { background: transparent; color: %7; border: none; border-radius: 6px;"
+        " padding: 5px 14px 5px 14px; margin-left: 1px; margin-right: 1px; font-weight: 400; }"
+        "QTabBar::tab:selected { background-color: %6; color: %8; font-weight: 500; }"
+        "QTabBar::tab:!selected:hover { background-color: %9; }"
+
+        // inputs: rounded, flat
+        "QLineEdit { background-color: %5; border: 1px solid %18; border-radius: 8px; padding: 5px 10px;"
+        " selection-background-color: %6; selection-color: %8; }"
+        "QLineEdit:focus { border: 1px solid %6; }"
+        "QComboBox { background-color: %5; border: 1px solid %18; border-radius: 8px; padding: 4px 10px; }"
+        "QComboBox:focus { border: 1px solid %6; }"
+        "QComboBox:hover { border: 1px solid %10; }"
+        "QComboBox::drop-down { border: none; width: 24px; }"
+        "QComboBox::down-arrow { width: 12px; height: 8px; image: url(%16); }"
+        "QComboBox QAbstractItemView { background-color: %5; border: 1px solid %10; padding: 4px;"
+        " selection-background-color: %6; selection-color: %8; outline: 0; }"
+        "QSpinBox { background-color: %5; border: 1px solid %18; border-radius: 8px; padding: 3px 8px; }"
+        "QSpinBox:focus { border: 1px solid %6; }"
+        "QSpinBox::up-button { subcontrol-origin: border; subcontrol-position: top right; width: 18px; border: none;"
+        " background: transparent; }"
+        "QSpinBox::down-button { subcontrol-origin: border; subcontrol-position: bottom right; width: 18px; border: none;"
+        " background: transparent; }"
+        "QSpinBox::up-button:hover, QSpinBox::down-button:hover { background-color: %9; }"
+        "QSpinBox::up-arrow { width: 12px; height: 8px; image: url(%17); }"
+        "QSpinBox::down-arrow { width: 12px; height: 8px; image: url(%16); }"
+
+        // buttons: soft, rounded
+        "QPushButton { background-color: %11; border: none; border-radius: 8px; padding: 6px 14px; }"
+        "QPushButton:hover { background-color: %12; }"
+        "QPushButton:pressed { background-color: %13; }"
+
+        // radio / check indicators: round, green when on
+        "QRadioButton::indicator { width: 16px; height: 16px; border-radius: 8px; border: 1px solid %4; background: %5; }"
+        "QRadioButton::indicator:hover { border-color: %6; }"
+        "QRadioButton::indicator:checked { border-color: %6; background-color: %6; }"
+        "QCheckBox::indicator { width: 16px; height: 16px; border-radius: 5px; border: 1px solid %4; background: %5; }"
+        "QCheckBox::indicator:hover { border-color: %6; }"
+        "QCheckBox::indicator:checked { border-color: %6; background-color: %6; }"
+
+        // scroll areas melt into the page
+        "QScrollArea { border: none; background: transparent; }"
+        "QAbstractItemView { border: none; }"
+        "QFrame[frameShape=\"1\"], QFrame[frameShape=\"2\"], QFrame[frameShape=\"6\"] { border: none; }"
+
+        // scroll bars: 6px, fully round, no arrows (same as the settings sidebar)
+        "QScrollBar:vertical { background: transparent; width: 6px; margin: 2px 2px 2px 0px; border: none; }"
+        "QScrollBar::handle:vertical { background: %14; border-radius: 99px; min-height: 28px; }"
+        "QScrollBar::handle:vertical:hover { background: %15; }"
+        "QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0px; background: none; border: none; }"
+        "QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical { background: none; }"
+        "QScrollBar:horizontal { background: transparent; height: 6px; margin: 0px 2px 0px 2px; border: none; }"
+        "QScrollBar::handle:horizontal { background: %14; border-radius: 99px; min-width: 28px; }"
+        "QScrollBar::handle:horizontal:hover { background: %15; }"
+        "QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal { width: 0px; background: none; border: none; }"
+        "QScrollBar::add-page:horizontal, QScrollBar::sub-page:horizontal { background: none; }")
+                      .arg(rgba(divider), rgba(card), tinted(text, dark ? 0.62 : 0.68), tinted(text, 0.28), rgba(input), rgba(accent), rgba(text), rgba(accentText),
+                           tinted(text, 0.08), tinted(text, 0.15), tinted(text, 0.07), tinted(text, 0.12), tinted(text, 0.18),
+                           rgba(scrollHandle), rgba(scrollHandleHover), arrowDown, arrowUp, tinted(text, 0.12));
+}
