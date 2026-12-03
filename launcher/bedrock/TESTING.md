@@ -21,6 +21,12 @@ launcher must surface a clear error (never a wrong download or a silent wrong be
       Windows-only — the WinRT/COM code is behind `Q_OS_WIN`).
 - [ ] macOS: builds; launching a Bedrock instance fails with the "no backend on this
       platform" message (expected — decision 6: no macOS support).
+      2026-12-04 fix: the first macOS CI attempt failed compiling `BedrockLaunchSteps.cpp`
+      (the skin-pack helper `writeSkinPackJson()` used `Q_OS_WIN`/`Q_OS_LINUX`-guarded
+      constants outside the guard); its body now sits behind the same guard with a
+      compile-only stub on macOS, and every bedrock source now passes a per-platform
+      (Win/Linux/mac) preprocessor scenario check (brace balance, guarded-symbol use,
+      Windows-only tokens off Windows). Re-run the CI to confirm.
 
 ## 1. Java regression (rule 5: shared-code changes need explicit verification)
 
@@ -258,6 +264,10 @@ under `games/com.mojang/skin_packs/launcher_personal/`.
       Bedrock/games/com.mojang/skin_packs/launcher_personal/` (the WineGDK game is a
       Windows GDK title; steamuser is umu's Wine user). Verify the game actually reads
       skin packs from there.
+- [ ] macOS: the step compiles as a silent no-op (both `executeTask()` and the
+      `writeSkinPackJson()` helper are behind the `Q_OS_WIN`/`Q_OS_LINUX` guard with
+      no-op `#else` branches — the 2026-12-04 build fix) and a configured skin changes
+      nothing there (no Bedrock backend on macOS).
 
 ## 8. Packaging — every distro (2026-12)
 

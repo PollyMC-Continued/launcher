@@ -962,6 +962,7 @@ bool BedrockSkinSyncStep::copyIfDifferent(const QString& source, const QString& 
 
 bool BedrockSkinSyncStep::writeSkinPackJson(const QString& packDir, bool withCape)
 {
+#if defined(Q_OS_WIN) || defined(Q_OS_LINUX)
     /*
      * The skins.json shape follows Microsoft's skin pack reference
      * (serialize_name / localization_name / skins[] with localization_name,
@@ -1018,4 +1019,13 @@ bool BedrockSkinSyncStep::writeSkinPackJson(const QString& packDir, bool withCap
     languagesFile.write(QJsonDocument(QJsonArray{ QStringLiteral("en_US") }).toJson(QJsonDocument::Compact));
     languagesFile.close();
     return true;
+#else
+    /*
+     * No Bedrock backend on this platform (macOS): executeTask() short-circuits
+     * before reaching this helper, this stub only keeps the file compiling.
+     */
+    Q_UNUSED(packDir);
+    Q_UNUSED(withCape);
+    return true;
+#endif
 }
