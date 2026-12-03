@@ -90,6 +90,25 @@ class BedrockVersion : public BaseVersion {
     const QString& fileName() const { return m_fileName; }
     bool isLegacyUwp() const { return m_packaging == Packaging::Appx; }
 
+    /*
+     * The documented packaging boundary: versions up to 1.21.120.20 shipped
+     * as legacy UWP packages (.appx), everything after them as encrypted GDK
+     * packages (.msixvc). Verified against the Metadata database: preview
+     * 1.21.120.20 is the last .Appx file and 1.21.120.21 the first .msixvc
+     * one, while release 1.21.120.4 was already .msixvc - which is exactly
+     * why the file-name/URL extension stays the primary classification and
+     * this boundary is only the fallback below.
+     */
+    static QString legacyUwpBoundaryVersion();
+
+    /*
+     * The packaging a version carries when no source provided a file name or
+     * URL extension for it (the mirror-only entries): classified against the
+     * boundary above. Only ever a fallback - whenever any source classified a
+     * version itself, that classification wins.
+     */
+    static Packaging packagingForUnresolvedVersion(const QString& versionId);
+
     ////// package data (may be empty when the sources do not provide it) //////
     const QString& sha256() const { return m_sha256; }
     void setSha256(const QString& sha256) { m_sha256 = sha256; }

@@ -104,6 +104,17 @@ QString aumidForPackage(const QString& fullName);
 /* Activates an installed application through its AppUserModelID; the PID, or -1 on failure. */
 qint64 activateAumid(const QString& aumid, const QString& arguments, QString* error);
 
+/*
+ * Watches an activated game process for the first timeoutMs milliseconds: a
+ * game that dies that early failed to start, so the launch is reported as
+ * failed with the process's exit code and its likely causes in *cause. True
+ * when the process is still running after the watch window (the normal case -
+ * the game can take far longer than that to show its window), and also true
+ * when the process cannot be watched at all (the failure is noted in *cause
+ * then, but a missing watch must not block a possibly working launch).
+ */
+bool watchActivatedProcess(qint64 pid, int timeoutMs, QString* cause);
+
 /* Opens a URL through its protocol handler (the "minecraft:" protocol of the registered game). */
 bool activateProtocol(const QString& protocolUrl, QString* error);
 

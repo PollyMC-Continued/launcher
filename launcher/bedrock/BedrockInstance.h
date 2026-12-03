@@ -94,4 +94,8 @@ class BedrockInstance : public BaseInstance {
     QStringList verboseDescription(AuthSessionPtr session, MinecraftTarget::Ptr targetToJoin) override;
 
     void updateRuntimeContext() override;
+
+   private:
+    /* One-line description of the skin/cape sync state for verbose logs. */
+    QString skinSyncDescription();
 };

@@ -100,6 +100,23 @@ void BedrockVersion::setFileName(const QString& fileName)
     }
 }
 
+QString BedrockVersion::legacyUwpBoundaryVersion()
+{
+    return QStringLiteral("1.21.120.20");
+}
+
+BedrockVersion::Packaging BedrockVersion::packagingForUnresolvedVersion(const QString& versionId)
+{
+    /*
+     * See the header: the boundary is the documented and data-verified split
+     * (preview 1.21.120.20 is the last .appx package, 1.21.120.21 the first
+     * .msixvc one), but releases right around it already switched over
+     * (release 1.21.120.4 is .msixvc) - so this number-based route is only
+     * for versions whose own sources say nothing about their packaging.
+     */
+    return isNewerThan(versionId, legacyUwpBoundaryVersion()) ? Packaging::Msixvc : Packaging::Appx;
+}
+
 void BedrockVersion::addUpdateId(const QString& updateId)
 {
     if (!updateId.isEmpty() && !m_updateIds.contains(updateId)) {

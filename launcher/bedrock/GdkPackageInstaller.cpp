@@ -520,6 +520,97 @@ bool activateProtocol(const QString& protocolUrl, QString* error)
     return true;
 }
 
+/* The likely causes behind an exit code of a game process that died at startup. */
+static QString likelyCauseForExitCode(DWORD exitCode)
+{
+    switch (exitCode) {
+        case 0xC0000135:  /* STATUS_DLL_NOT_FOUND */
+            return QObject::tr("a required DLL was not found - missing or broken Gaming Services / runtime components "
+                               "(repair \"Gaming Services\" in Windows' Apps settings, or reinstall it from the "
+                               "Microsoft Store)");
+        case 0xC0000142:  /* STATUS_DLL_INIT_FAILED */
+            return QObject::tr("a DLL failed to initialize - often Gaming Services or the Microsoft Store runtime "
+                               "needing a repair, or a machine restart after a game update");
+        case 0xC0000005:  /* STATUS_ACCESS_VIOLATION */
+            return QObject::tr("the game crashed with an access violation - a graphics driver issue is the usual "
+                               "cause (update the GPU driver, or force a clean reinstall of the game package)");
+        case 0xC0000409:  /* STATUS_STACK_BUFFER_OVERRUN */
+            return QObject::tr("the game aborted with a stack buffer overrun - usually a game bug or a broken "
+                               "runtime; reinstalling the game package is the usual fix");
+        case 0x80070005:  /* E_ACCESSDENIED */
+            return QObject::tr("access was denied - the installed package or its data folder is not accessible for "
+                               "this user");
+        case 0x00000000:
+            return QObject::tr("the process exited cleanly but far too early to be a game session - the bootstrapper "
+                               "most likely handed off to a store update; retry the launch once the store is done");
+        default:
+            return QObject::tr("likely a broken install (Gaming Services), a failing entitlement for the signed-in "
+                               "account, or a graphics driver crash");
+    }
+}
+
+bool watchActivatedProcess(qint64 pid, int timeoutMs, QString* cause)
+{
+    if (pid <= 0) {
+        if (cause) {
+            *cause = QObject::tr("no process was activated to watch.");
+        }
+        return false;
+    }
+    /*
+     * OpenProcess on the activated PID: SYNCHRONIZE to wait on it,
+     * PROCESS_QUERY_LIMITED_INFORMATION to read its exit code. The PID comes
+     * from ActivateApplication in the same user session, so opening it needs
+     * no extra rights.
+     */
+    const HANDLE process = OpenProcess(SYNCHRONIZE | PROCESS_QUERY_LIMITED_INFORMATION, FALSE, static_cast<DWORD>(pid));
+    if (!process) {
+        /*
+         * The process already exited before it could be opened (or belongs to
+         * someone else): that is a start failure for a freshly activated game,
+         * but a watch that cannot be made must not block the launch - report
+         * the situation and let the user judge.
+         */
+        if (cause) {
+            *cause = QObject::tr("the activated process could not be watched (it may already have exited; if the "
+                                "game did not open, try launching it again).");
+        }
+        return true;
+    }
+    const DWORD waitResult = WaitForSingleObject(process, static_cast<DWORD>(timeoutMs));
+    if (waitResult == WAIT_TIMEOUT) {
+        /* Still running after the watch window: the normal case. */
+        CloseHandle(process);
+        if (cause) {
+            cause->clear();
+        }
+        return true;
+    }
+    if (waitResult != WAIT_OBJECT_0) {
+        CloseHandle(process);
+        if (cause) {
+            *cause = QObject::tr("watching the activated process failed (wait error %1).").arg(QString::number(waitResult));
+        }
+        return true;
+    }
+    /* The process died inside the watch window: a failed start. */
+    DWORD exitCode = 0;
+    const bool haveExitCode = GetExitCodeProcess(process, &exitCode);
+    CloseHandle(process);
+    if (!haveExitCode) {
+        if (cause) {
+            *cause = QObject::tr("the game process exited during startup, and its exit code could not be read.");
+        }
+        return false;
+    }
+    if (cause) {
+        *cause = QObject::tr("the game process exited during startup with exit code 0x%1 (%2) - %3")
+                     .arg(QString::number(exitCode, 16).toUpper(), QString::number(static_cast<ulong>(exitCode)),
+                          likelyCauseForExitCode(exitCode));
+    }
+    return false;
+}
+
 }  // namespace GdkPackageInstaller
 
 #else  // !Q_OS_WIN
@@ -581,6 +672,17 @@ qint64 activateAumid(const QString& aumid, const QString& arguments, QString* er
         *error = QObject::tr("Windows application activation is only available on Windows.");
     }
     return -1;
+}
+
+bool watchActivatedProcess(qint64 pid, int timeoutMs, QString* cause)
+{
+    Q_UNUSED(pid)
+    Q_UNUSED(timeoutMs)
+    /* Nothing is ever activated off Windows, so there is nothing to watch. */
+    if (cause) {
+        *cause = QObject::tr("The game process watch is only available on Windows.");
+    }
+    return true;
 }
 
 bool activateProtocol(const QString& protocolUrl, QString* error)

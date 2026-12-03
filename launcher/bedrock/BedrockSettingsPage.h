@@ -40,6 +40,7 @@
 #include "ui/pages/BasePage.h"
 
 class QCheckBox;
+class QComboBox;
 class QLabel;
 class QLineEdit;
 
@@ -78,4 +79,10 @@ class BedrockSettingsPage : public QWidget, public BasePage {
     QLineEdit* m_launchCommand = nullptr;
     QLineEdit* m_msaRefreshToken = nullptr;
 #endif
+    /* The launcher-chosen look (skin/cape sync; effective on the Windows and
+     * Linux backends). */
+    QLineEdit* m_skinPath = nullptr;
+    QComboBox* m_skinArmModel = nullptr;
+    QLineEdit* m_capePath = nullptr;
+    QCheckBox* m_syncSkinPack = nullptr;
 };

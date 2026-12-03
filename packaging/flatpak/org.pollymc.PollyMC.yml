@@ -1,0 +1,132 @@
+# Flatpak manifest for PollyMC-Continued (app id org.pollymc.PollyMC).
+#
+# Build from the project root (the manifest is self-contained; no extra
+# module files needed):
+#
+#   flatpak-builder --user --install --force-clean \
+#       --repo=flatpak-repo build-dir packaging/flatpak/org.pollymc.PollyMC.yml
+#   # or, with the flathub tooling:
+#   flatpak run --command=flatpak-builder org.flatpak.Builder --user --install \
+#       --force-clean build-dir packaging/flatpak/org.pollymc.PollyMC.yml
+#
+# Runtime: the KDE platform (the Qt 6 runtime). Runtime branch 6.10 is the
+# one the family's official flathub manifest uses; verify with
+# `flatpak remote-ls --runtime flathub | grep org.kde.Platform` if the build
+# cannot resolve it.
+#
+# The launcher source is taken from the working tree (type: dir), so building
+# picks up local modifications; the libnbtplusplus submodule comes from its
+# upstream repository. cmark/tomlplusplus pins are the same ones the family's
+# official flathub manifest uses.
+#
+# onnxruntime is fetched exactly the way CI does it (scripts/fetch-onnxruntime.sh):
+# the PyPI manylinux wheel for the shared library plus the NuGet package for
+# the C++ headers, assembled into an onnxruntime_ROOT tree under /app/ort.
+id: org.pollymc.PollyMC
+runtime: org.kde.Platform
+runtime-version: '6.10'
+sdk: org.kde.Sdk
+command: pollymc
+
+finish-args:
+  # GUI (X11/Wayland) and sound
+  - --share=ipc
+  - --socket=x11
+  - --socket=wayland
+  - --device=all
+  # The launcher downloads game files, and the Bedrock backends need network
+  - --share=network
+  - --socket=pulseaudio
+  # Instance import via drag&drop from the browser/downloads
+  - --filesystem=xdg-download:ro
+
+modules:
+  # --- build-only dependencies the KDE runtime does not ship ---
+
+  - name: cmark
+    buildsystem: cmake-ninja
+    builddir: true
+    config-opts:
+      - -DCMAKE_TESTS=OFF
+    sources:
+      - type: archive
+        url: https://github.com/commonmark/cmark/archive/0.31.2.tar.gz
+        sha256: f9bc5ca38bcb0b727f0056100fac4d743e768872e3bacec7746de28f5700d697
+    cleanup:
+      - /include
+      - /lib/cmake
+      - /lib/pkgconfig
+
+  - name: tomlplusplus
+    buildsystem: cmake-ninja
+    sources:
+      - type: archive
+        url: https://github.com/marzer/tomlplusplus/archive/v3.4.0.tar.gz
+        sha256: 8517f65938a4faae9ccf8ebb36631a38c1cadfb5efa85d9a72e15b9e97d25155
+    cleanup:
+      - /include
+      - /lib/cmake
+
+  # The launcher's CMake hard-requires gamemode on Linux (pkg-config gamemode)
+  - name: gamemode
+    buildsystem: meson
+    config-opts:
+      - -Dwith-examples=false
+      - -Dwith-sd-bus-provider=no
+      - -Dwith-util=false
+    sources:
+      - type: archive
+        url: https://github.com/FeralInteractive/gamemode/releases/download/1.8.2/gamemode-1.8.2.tar.xz
+        sha256: 98cd1bcf6101c92fe87f974c7776af23c7e18f29ce6ecfe572b1c39dcde5c181
+    cleanup:
+      - /include
+      - /lib/pkgconfig
+
+  - name: onnxruntime
+    buildsystem: simple
+    build-commands:
+      # Assemble the onnxruntime_ROOT tree: headers from the NuGet package
+      # (build/native/include inside the nupkg), the shared library from the
+      # manylinux wheel. The wheel's .so also goes to /app/lib, which the
+      # flatpak runtime has on its default loader path, so the launcher finds
+      # it without any RPATH games.
+      - mkdir -p /app/ort/include /app/ort/lib /app/lib
+      - cp -r nupkg/build/native/include/. /app/ort/include/
+      - cp -d wheel/lib/libonnxruntime.so* /app/ort/lib/
+      - cp -d wheel/lib/libonnxruntime.so* /app/lib/
+      - chmod 644 /app/ort/lib/libonnxruntime.so /app/lib/libonnxruntime.so
+    sources:
+      - type: archive
+        url: https://api.nuget.org/v3-flatcontainer/microsoft.ml.onnxruntime/1.22.0/microsoft.ml.onnxruntime.1.22.0.nupkg
+        sha256: d571e63a2329baacb713f441e65ad75284de354db6e1ac435fe4bebbb417986a
+        dest: nupkg
+      - type: archive
+        url: https://files.pythonhosted.org/packages/8c/60/16d219b8868cc8e8e51a68519873bdb9f5f24af080b62e917a13fff9989b/onnxruntime-1.22.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+        sha256: 6964a975731afc19dc3418fad8d4e08c48920144ff590149429a5ebe0d15fb3c
+        dest: wheel
+
+  # --- the launcher itself ---
+
+  - name: pollymc
+    buildsystem: cmake-ninja
+    builddir: true
+    config-opts:
+      - -DCMAKE_BUILD_TYPE=RelWithDebInfo
+      - -DLauncher_BUILD_PLATFORM=flatpak
+      - -Donnxruntime_ROOT=/app/ort
+    build-options:
+      env:
+        PKG_CONFIG_PATH: /app/lib/pkgconfig:/usr/lib/pkgconfig
+    sources:
+      # The working tree (build local modifications directly)
+      - type: dir
+        path: ../..
+        skip:
+          - .git
+          - build
+          - flatpak-repo
+          - build-dir
+      # The libnbtplusplus submodule (not part of the dir copy)
+      - type: git
+        url: https://github.com/PrismLauncher/libnbtplusplus.git
+        dest: libraries/libnbtplusplus

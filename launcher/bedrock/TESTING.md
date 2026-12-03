@@ -7,6 +7,9 @@ verification report proved the surrounding design, but the exact behavior could 
 checked from the development environment. Verify before shipping; if an item fails, the
 launcher must surface a clear error (never a wrong download or a silent wrong behavior).
 
+> Re-applied crash fix + the three 2026-12 features (every version, every distro,
+> skin/cape sync). Verification states below were re-checked live on 2026-12-03/04.
+
 ## 0. Build
 
 - [ ] Windows: builds with MSVC (C++/WinRT headers, `winrt/Windows.Management.Deployment.h`).
@@ -60,6 +63,25 @@ Game Pass), Windows Gaming Services installed.
 - [ ] AUMID activation: the launch log shows the package full name, the AUMID
       (`<family>!<appId>` read from the installed AppxManifest.xml) and the activated PID;
       the game opens.
+- [ ] **Crash fix (GUI-thread dialog)**: launch an instance whose first data redirection
+      adopts existing game data - the "Move the Bedrock game data into this instance?"
+      dialog must appear and the launcher must not crash. The dialog runs inside
+      `BedrockWindowsLaunchStep::launchBlocking()` on a QtConcurrent worker thread, so
+      `redirectGameData()` asks through `askYesNoOnGuiThread()` (a direct
+      `QMessageBox::question()` there crashed the launcher). Also answer with No: the
+      launch continues with shared data, logged, no crash. **[U]** the BlockingQueuedConnection
+      marshal (Qt 6 functor overload of `QMetaObject::invokeMethod`) on every Windows
+      build; a deadlock would show as the launch hanging while the dialog is up.
+- [ ] **Startup watch**: with Gaming Services broken (or the package sabotaged for the
+      test), activation "succeeds" but the game dies within seconds - the launch must FAIL
+      with "The activated Bedrock game did not survive the startup watch" plus the exit code
+      (hex + decimal) and a likely cause (`GdkPackageInstaller::watchActivatedProcess`, a
+      ~10 s watch). A healthy launch must NOT be failed by the watch (a game still loading
+      after 10 s is normal). **[U]** exit-code → cause table vs. real failures.
+- [ ] Entitlement error text: with a non-owning (or offline/local Windows) account, the
+      install fails with "Windows refused to install ... The GDK install is an entitled
+      deployment ..." - the message must state that ownership + one online sign-in is
+      required and that nothing is bypassed.
 - [ ] **[U]** Data redirection: with "Keep this instance's game data separate" on:
       `%APPDATA%\Minecraft Bedrock` becomes a junction to the instance's `gamedata`
       folder; worlds/packs written by the game land in the instance; a second instance
@@ -80,6 +102,12 @@ Game Pass), Windows Gaming Services installed.
 
 Prerequisites: developer mode enabled (Settings → For developers).
 
+Boundary (re-verified against the Metadata database on 2026-12-03): preview 1.21.120.20 is
+the last `.Appx` package, 1.21.120.21 the first `.msixvc` one; release 1.21.120.4 was already
+`.msixvc`. The boundary constant (`BedrockVersion::legacyUwpBoundaryVersion()`) is only a
+FALLBACK for versions whose sources provide no file name/URL - extension-based
+classification always wins.
+
 - [ ] Pick an old version: the fe3 SOAP chain runs (GetConfig → GetCookie → SyncUpdates →
       GetExtendedUpdateInfo2); the download URL resolves and downloads; the SHA-256 from
       the Metadata database is verified.
@@ -87,6 +115,11 @@ Prerequisites: developer mode enabled (Settings → For developers).
       byte-compared with BedrockLauncher's StoreNetwork.cs — compare them once against
       the GPL-3 source (the parsing is lenient on namespaces; a drift must show up as a
       clear error, not a wrong download).
+- [ ] **[U]** Versions that only the Rayth mirror knows (no Metadata file name, no GdkLinks
+      URL) get the boundary-based packaging fallback in the load task (≤ 1.21.120.20 →
+      .appx, newer → .msixvc): pick such a version and verify it appears in the list, is
+      selectable and routes to the right pipeline instead of failing with "packaging
+      unknown". A source-provided extension must always win over the fallback.
 - [ ] The package extracts into `<instance>/game`, `AppxSignature.p7x` is deleted, the
       folder registers in developer mode at **launch** time (manifest at its final
       location), the game activates through the `minecraft:` protocol.
@@ -107,10 +140,22 @@ account that owns the game, `tar` and `vulkaninfo` available.
       DLLs, the CA bundle, the OpenSSL XCurl set, the Xodus client. All land under
       `<dataRoot>/bedrock/`. A mismatched hash aborts with "refused to install" and
       nothing unverified stays.
-- [ ] **[U]** The SHA-256 pins (umu 1.4.3 zipapp + umu_run, engine archive, DLLs, OpenSSL
-      set, Xodus p11 build) were re-verified when this step was written; re-verify the
-      current upstream release still matches them, or update the pins deliberately
-      (BedrockArtifacts.h).
+- [ ] **[U]** The SHA-256 pins were **re-verified live on 2026-12-03** and all still match
+      upstream; keep re-verifying them on every release review (BedrockArtifacts.h):
+        - umu 1.4.3 zipapp `3f8fdc03...a33bb` and its `umu-run` entry point
+          `577181db...870e`: downloaded and hashed.
+        - GDK dependency DLLs `libHttpClient.GDK.dll` `718f0c68...b9e24` and `XCurl.dll`
+          `28443194...f7161f`: downloaded and hashed.
+        - OpenSSL XCurl set rev `504bb166e4e7` (`504bb166...9523f`): downloaded and hashed.
+        - Xodus rev `64d39eb87a56-p11` (`adb23afb...d853a`): downloaded and hashed.
+        - BedrockLauncher 2026.10.19.270 helper zip (`d23a5e77...66097`): downloaded,
+          hashed, and the inner `native/gamelaunchhelper/gamelaunchhelper.dll` confirmed.
+        - WineGDK engine rev `wow64-archs-native22` (`46927aa8...cb3ed`): verified against
+          BOTH the upstream published `.sha256` sidecar and the BedrockOnLinux master
+          `bol/config.py` pin (the 862 MB archive itself was not re-downloaded). Both
+          sources agree; the pinned release tag still exists upstream.
+      The resolution walks every GitHub releases page (`BedrockArtifactTask`), which matters:
+      the pinned engine/xodus releases now sit several pages below the newest ones.
 - [ ] The licensing client needs a one-time login outside the launcher (its own HOME is
       `<dataRoot>/bedrock/xodus-home`): run `xodus-cli login` there once; the game data
       (`{xodus} run {game_dir}`) then extracts/decrypts into the instance's `game` folder.
@@ -122,9 +167,13 @@ account that owns the game, `tar` and `vulkaninfo` available.
       Windows App Runtime bootstrap overrides (MICROSOFT_WINDOWSAPPRUNTIME_BOOTSTRAP_*)
       and DLL overrides whose exact values were not pinned in Phase 0 — add them here if
       the game fails to start.
-- [ ] **[U]** WineGDK token registry value name ("RefreshToken" under
-      `Software\Wine\WineGDK`): BedrockOnLinux documents the key, not the value name;
-      verify against their code before relying on the in-game sign-in token.
+- [x] WineGDK token registry: **RESOLVED 2026-12-03** against BedrockOnLinux master
+      `bol/auth.py` (`wine_reg_set_refresh_token`): the engine reads
+      `HKLM\Software\Wine\WineGDK` value `RefreshToken` (REG_SZ), written to the
+      **machine** hive. The launcher previously wrote `HKCU\` (wrong hive, never seen by
+      the game); it now writes `HKLM\` via `umu-run reg add`. **[U]** only the runtime
+      behavior (that `reg add HKLM` succeeds in the per-instance prefix without elevated
+      rights) remains device-verified.
 - [ ] Vulkan check: on a machine with llvmpipe only, the launch must fail with the
       RADV/NVIDIA recommendation; a missing `vulkaninfo` is a warning, not a stop.
 - [ ] Aborting a launch kills the game process; closing the console window while the
@@ -145,3 +194,96 @@ account that owns the game, `tar` and `vulkaninfo` available.
       path / custom launch command / MSA token (Linux) persist and round-trip.
 - [ ] The game log page shows the launch log lines for every step (install, redirect,
       activation); the pre-flight lines describe the real pipeline being used.
+
+## 6. Every version (2026-12: list coverage + routing)
+
+- [ ] With all sources reachable the list carries the full merged set (593 versions on
+      2026-12-03: Metadata's history back to 0.12.0.1, GdkLinks' current URLs, Rayth's
+      update ids): releases AND previews AND the "Old versions (legacy UWP)" filter all
+      show entries. The dead Beta channel of the Rayth list stays hidden by design.
+- [ ] The shipped emergency snapshot (regenerated 2026-12-03) now carries legacy versions
+      too (newest 15 current + 15 legacy releases, 15 current + 10 legacy previews
+      including 1.21.120.20, with updateIds): with the network cut off and the cache
+      cleared, the snapshot fallback must list both current and old versions, and a
+      legacy snapshot entry must resolve its download through the fe3 chain.
+- [ ] Selecting a current version routes to the GDK pipeline on Windows and the
+      GDK-Proton backend on Linux; selecting a legacy (≤ 1.21.120.20 / .appx) version
+      routes to the UWP developer-mode pipeline on Windows and fails the Linux
+      pre-flight with the explicit "Legacy UWP packages ... are Windows-only" message
+      before anything downloads.
+- [ ] **[U]** A version whose packaging is derived from the number fallback (no known
+      file name/URL) routes exactly like an extension-classified one of the same era -
+      in particular the 1.21.120.4 case (a .msixvc release *below* the boundary number)
+      must never be routed to the legacy pipeline through the fallback: it has a known
+      file name, so the fallback must not touch it.
+
+## 7. Launcher-chosen skin and cape (2026-12: skin/cape sync)
+
+Per-instance settings: skin PNG (64x64; legacy 64x32 accepted), arm model
+classic (geometry.humanoid.custom) / slim (geometry.humanoid.customSlim), optional cape
+PNG, and the sync toggle (on by default). The `BedrockSkinSyncStep` runs between the
+ensure-game and platform steps on Windows and Linux and writes a personal skin pack
+under `games/com.mojang/skin_packs/launcher_personal/`.
+
+- [ ] Settings round-trip: skin path, arm model, cape path and the sync checkbox
+      persist (instance.cfg) and survive a launcher restart; verbose description shows
+      the sync state.
+- [ ] With a skin set: launching writes `launcher_personal/skins.json`,
+      `launcher_skin.png`, `texts/en_US.lang`, `texts/languages.json` (and
+      `launcher_cape.png` with a cape set) into the game's ACTIVE data folder - with
+      separate-data on that is the instance's `gamedata` (the junction created right
+      after in the same launch points the game at it), with separate-data off the game's
+      own default folder. Re-launching after changing the PNG updates the pack's bytes.
+- [ ] Validation: a non-PNG, a wrong-size skin (e.g. 128x128) or a missing file fails
+      the launch with the clear message instead of silently shipping a broken skin;
+      a cape without a skin fails with the "capes ride on a skin entry" message.
+- [ ] In-game: the dressing room lists the pack ("Launcher skin"); equipping it once
+      makes the game launch with the launcher-chosen skin and cape afterwards.
+      **[U] The in-game persistence key**: the game keys the player's selected skin by
+      the pack's serialize/localization names (fixed here as
+      `launcher_personal`/`launcher_skin` for exactly this reason). Verify on-device
+      that (a) the selection persists across restarts with the same ids, (b) a texture
+      re-sync with unchanged ids updates the worn skin without re-picking, and (c)
+      renaming nothing breaks: if the game shows a NEW pack after a re-sync instead of
+      updating the selected one, the persistence key format differs from what the code
+      assumes - capture it from a real dressing-room selection then.
+- [ ] **[U]** skins.json shape: top-level fields follow Microsoft's skin pack JSON
+      reference (serialize_name/localization_name/skins[].{localization_name, geometry,
+      texture, type:"free"}); the `cape` field per skin entry is the community-documented
+      way to attach a cape texture (not in Microsoft's reference, but the basis of every
+      custom-cape pack builder). Verify the pack loads (and the cape shows) on the
+      oldest and newest supported game versions.
+- [ ] **[U]** Linux backend data path: the pack is written into the per-instance prefix
+      at `<prefix>/drive_c/users/steamuser/AppData/Roaming/Minecraft
+      Bedrock/games/com.mojang/skin_packs/launcher_personal/` (the WineGDK game is a
+      Windows GDK title; steamuser is umu's Wine user). Verify the game actually reads
+      skin packs from there.
+
+## 8. Packaging — every distro (2026-12)
+
+- [ ] `packaging/flatpak/org.pollymc.PollyMC.yml` builds with flatpak-builder from the
+      working tree on a clean machine; the resulting sandbox launches (GUI, network),
+      lists Bedrock versions, and the Linux GDK-Proton backend reaches its setup task.
+      **[U]** built only statically here: KDE runtime branch 6.10 (the branch the
+      family's official flathub manifest uses), the gamemode meson options, the
+      wheel/nupkg onnxruntime assembly into `/app/ort` (+ the `/app/lib` copy on the
+      flatpak loader path), and the dir-source + libnbtplusplus git-source combination.
+- [ ] `packaging/appimage/build-appimage.sh` produces a runnable .AppImage on a clean
+      Qt6 machine. **[U]** linuxdeploy pinned tags (linuxdeploy `1-alpha-20251107-1`,
+      plugin-qt `1-alpha-20250213-1`, both verified to exist; the plugin version differs
+      from linuxdeploy's, which is fine), the qt plugin's bundling of Qt 6 on newer
+      distros, and `$ORIGIN` resolution of the bundled libonnxruntime.
+- [ ] `packaging/linux/build-anywhere.sh`: on Debian/Ubuntu, Fedora, Arch, openSUSE,
+      Alpine, Void, Gentoo install the matrix and build; on NixOS `--nix` builds through
+      the flake. **[U]** every package name matrix was written from the distros'
+      December 2026 repositories but not executed on each distro here; the per-package
+      retry must surface a renamed package, and the cmake configure step must then name
+      anything genuinely missing. **[U]** the plain fallback (no package manager at all)
+      only checks cmake/ninja/qmake6/pkg-config(gamemode) and leaves Qt to the system.
+- [ ] `download/bedrock-offline-linux-setup.sh` (the offline single-player route): on
+      each supported distro it installs Flatpak, adds Flathub and installs
+      `io.mrarm.mcpelauncher`; the first start must show the Google ownership check
+      (the game's own - never bypassed), and skipping the in-game Microsoft/Xbox
+      sign-in must yield the local offline profile. **[U]** the per-distro Flatpak
+      package names (incl. `app-containers/flatpak` on Gentoo, the NixOS module note)
+      and the distrobox fallback path were not executed on every distro here.

@@ -50,6 +50,9 @@
  *    (running the install pipeline when it is not), registers legacy UWP
  *    packages once their folder is at its final location, and deploys the
  *    optional Windows launch helper that pins the exact GDK version.
+ *  - BedrockSkinSyncStep: syncs the instance's launcher-chosen skin and cape
+ *    (per-instance settings) into the game's data folder as a personal skin
+ *    pack under games/com.mojang/skin_packs/, before every start.
  *  - BedrockWindowsLaunchStep: activates the installed game (GDK packages
  *    through their AppUserModelID, legacy UWP packages through the
  *    minecraft: protocol).
@@ -121,4 +124,29 @@ class BedrockLinuxLaunchStep : public LaunchStep {
     Task::Ptr m_setupTask;
     LoggedProcess m_gameProcess;
     bool m_aborted = false;
+};
+
+/*
+ * Syncs the instance's launcher-chosen skin and cape (per-instance settings:
+ * skin PNG + classic/slim arm model, cape PNG) into the game's data folder as
+ * a personal skin pack under games/com.mojang/skin_packs/, before every
+ * start, so the game launches with the launcher-chosen look. A no-op (and
+ * silent) when no skin is configured; a broken configured file fails the
+ * launch with a clear message instead of silently shipping a wrong skin.
+ */
+class BedrockSkinSyncStep : public LaunchStep {
+    Q_OBJECT
+   public:
+    explicit BedrockSkinSyncStep(LaunchTask* parent, BedrockInstance* instance);
+    void executeTask() override;
+
+   private:
+    /* The game's active data folder + games/com.mojang/skin_packs/<pack id>; empty when it cannot be determined. */
+    QString packDestinationDir();
+    /* Copies source over destination (the pack is rewritten on every start). */
+    static bool copyIfDifferent(const QString& source, const QString& destination);
+    /* Writes the pack's skins.json and texts/ files. */
+    bool writeSkinPackJson(const QString& packDir, bool withCape);
+
+    BedrockInstance* m_bedrockInstance = nullptr;
 };

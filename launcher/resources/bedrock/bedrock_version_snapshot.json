@@ -1,128 +1,498 @@
 {
-  "_comment": "Emergency snapshot of Minecraft Bedrock for Windows version data. Generated 2026-11-21 from MinecraftBedrockArchiver/GdkLinks (urls) and MinecraftBedrockArchiver/Metadata (file names and SHA-256 hashes), both MIT-licensed. Only the newest entries are kept; the complete list loads from the network at runtime.",
-  "generated": "2026-11-21",
+  "_comment": "Emergency snapshot of Minecraft Bedrock for Windows version data. Generated 2026-12-03 from MinecraftBedrockArchiver/GdkLinks (urls) and MinecraftBedrockArchiver/Metadata (file names, SHA-256 hashes, update ids), both MIT-licensed. The newest current and the newest legacy UWP-era versions are kept, so the offline fallback lists and selects both pipelines; the complete list loads from the network at runtime. Legacy entries carry updateIds (their download resolves through the Microsoft delivery service) instead of direct URLs.",
+  "generated": "2026-12-03",
   "release": {
-    "1.26.42.1": {
-      "fileName": "Microsoft.MinecraftUWP_1.26.4201.0_x64__8wekyb3d8bbwe.msixvc",
-      "sha256": "e6b6b7b56939afa64b9fe8fef5988daa2f12707b56231b9dde890ae5b7557155",
+    "1.26.65.1": {
+      "fileName": "Microsoft.MinecraftUWP_1.26.6501.0_x64__8wekyb3d8bbwe.msixvc",
+      "sha256": "5dacc4b2bfe44d105c8f89ff4372312f6ffc15673b364fd74b9a8595eb749a8a",
+      "updateIds": [
+        "1.26.6501.0.17dca53d-4e11-46d5-a3b1-36747fe82c9f"
+      ],
       "urls": [
-        "http://assets1.xboxlive.com/13/c385ae75-5cc0-4140-9b1f-7c24b8ec799b/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.4201.0.4c345687-4f56-4eb5-b66f-4460f2f0fa62/Microsoft.MinecraftUWP_1.26.4201.0_x64__8wekyb3d8bbwe.msixvc",
-        "http://assets2.xboxlive.com/13/c385ae75-5cc0-4140-9b1f-7c24b8ec799b/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.4201.0.4c345687-4f56-4eb5-b66f-4460f2f0fa62/Microsoft.MinecraftUWP_1.26.4201.0_x64__8wekyb3d8bbwe.msixvc"
-      ]
-    },
-    "1.26.44.3": {
-      "fileName": "Microsoft.MinecraftUWP_1.26.4403.0_x64__8wekyb3d8bbwe.msixvc",
-      "sha256": "1ef3cff81fdd2cb1ed23df553dd22e747969075b4ddce2d0ffafccf6a3ae71e8",
-      "urls": [
-        "http://assets1.xboxlive.com/Z/343b46e3-cf8d-4d07-b95d-97578788d4ff/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.4403.0.c576ef1b-0106-4b07-82d9-441f5b2eb985/Microsoft.MinecraftUWP_1.26.4403.0_x64__8wekyb3d8bbwe.msixvc",
-        "http://assets2.xboxlive.com/Z/343b46e3-cf8d-4d07-b95d-97578788d4ff/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.4403.0.c576ef1b-0106-4b07-82d9-441f5b2eb985/Microsoft.MinecraftUWP_1.26.4403.0_x64__8wekyb3d8bbwe.msixvc"
-      ]
-    },
-    "1.26.45.1": {
-      "fileName": "Microsoft.MinecraftUWP_1.26.4501.0_x64__8wekyb3d8bbwe.msixvc",
-      "sha256": "a8909cb3e90735c7395129785949048d008b18e1ba617a335a84fbfcb0c2b202",
-      "urls": [
-        "http://assets1.xboxlive.com/Z/8a3dfbab-b161-470f-8b42-c94f0b4f8f6f/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.4501.0.8f39f343-cd87-4b76-8994-dc8310fc2f06/Microsoft.MinecraftUWP_1.26.4501.0_x64__8wekyb3d8bbwe.msixvc",
-        "http://assets2.xboxlive.com/Z/8a3dfbab-b161-470f-8b42-c94f0b4f8f6f/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.4501.0.8f39f343-cd87-4b76-8994-dc8310fc2f06/Microsoft.MinecraftUWP_1.26.4501.0_x64__8wekyb3d8bbwe.msixvc"
-      ]
-    },
-    "1.26.50.4": {
-      "fileName": "Microsoft.MinecraftUWP_1.26.5004.0_x64__8wekyb3d8bbwe.msixvc",
-      "sha256": "1a90cdd598ae9ae813eacc171f7ad4a84bd84e932ef34b79b89f838bd94e56a8",
-      "urls": [
-        "http://assets1.xboxlive.com/15/889f0637-a9a1-481d-a019-789cfa3c8350/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.5004.0.4df08a0f-ae5b-4ad1-8260-c6e0294856ab/Microsoft.MinecraftUWP_1.26.5004.0_x64__8wekyb3d8bbwe.msixvc",
-        "http://assets2.xboxlive.com/15/889f0637-a9a1-481d-a019-789cfa3c8350/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.5004.0.4df08a0f-ae5b-4ad1-8260-c6e0294856ab/Microsoft.MinecraftUWP_1.26.5004.0_x64__8wekyb3d8bbwe.msixvc"
-      ]
-    },
-    "1.26.51.1": {
-      "fileName": "Microsoft.MinecraftUWP_1.26.5101.0_x64__8wekyb3d8bbwe.msixvc",
-      "sha256": "d7766a9e48704edacf385def584fe2ad436082a07fdd6d0fdd6568da45e3df85",
-      "urls": [
-        "http://assets1.xboxlive.com/10/5e9a91e8-88d2-4e34-8751-0180989ce008/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.5101.0.20150e80-9196-49cc-af90-b8cf9902a48a/Microsoft.MinecraftUWP_1.26.5101.0_x64__8wekyb3d8bbwe.msixvc",
-        "http://assets2.xboxlive.com/10/5e9a91e8-88d2-4e34-8751-0180989ce008/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.5101.0.20150e80-9196-49cc-af90-b8cf9902a48a/Microsoft.MinecraftUWP_1.26.5101.0_x64__8wekyb3d8bbwe.msixvc"
-      ]
-    },
-    "1.26.52.3": {
-      "fileName": "Microsoft.MinecraftUWP_1.26.5203.0_x64__8wekyb3d8bbwe.msixvc",
-      "sha256": "af5a72dab1a6e72fb63f931f5d80961b85090142994b93d60d8cd7a3d5a5f6c4",
-      "urls": [
-        "http://assets1.xboxlive.com/Z/80c6fe1f-3d12-47fe-ace0-1406ce1bc3c6/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.5203.0.8faf62df-3520-469d-9462-64acfbabde93/Microsoft.MinecraftUWP_1.26.5203.0_x64__8wekyb3d8bbwe.msixvc",
-        "http://assets2.xboxlive.com/Z/80c6fe1f-3d12-47fe-ace0-1406ce1bc3c6/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.5203.0.8faf62df-3520-469d-9462-64acfbabde93/Microsoft.MinecraftUWP_1.26.5203.0_x64__8wekyb3d8bbwe.msixvc"
-      ]
-    },
-    "1.26.60.5": {
-      "fileName": "Microsoft.MinecraftUWP_1.26.6005.0_x64__8wekyb3d8bbwe.msixvc",
-      "sha256": "b1ba49b12e4200205bb616d6b3a74d9bf2ea3fc28274cb82c98fac098699c389",
-      "urls": [
-        "http://assets1.xboxlive.com/11/8f916a0e-7e5e-4021-86fd-166f7bc57ac3/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.6005.0.6ae66bfb-f89b-4f8e-98a8-86212fe627f5/Microsoft.MinecraftUWP_1.26.6005.0_x64__8wekyb3d8bbwe.msixvc",
-        "http://assets2.xboxlive.com/11/8f916a0e-7e5e-4021-86fd-166f7bc57ac3/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.6005.0.6ae66bfb-f89b-4f8e-98a8-86212fe627f5/Microsoft.MinecraftUWP_1.26.6005.0_x64__8wekyb3d8bbwe.msixvc"
-      ]
-    },
-    "1.26.62.1": {
-      "fileName": "Microsoft.MinecraftUWP_1.26.6201.0_x64__8wekyb3d8bbwe.msixvc",
-      "sha256": "801580fe9ab61e6e6d0e37c39ee52aac817cabfa2a7e13f3b327d2343cfd067e",
-      "urls": [
-        "http://assets1.xboxlive.com/10/90cabc1f-237a-477d-8c9d-38a76810a793/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.6201.0.805550f5-bc84-493d-8f34-c57cadd9eccf/Microsoft.MinecraftUWP_1.26.6201.0_x64__8wekyb3d8bbwe.msixvc",
-        "http://assets2.xboxlive.com/10/90cabc1f-237a-477d-8c9d-38a76810a793/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.6201.0.805550f5-bc84-493d-8f34-c57cadd9eccf/Microsoft.MinecraftUWP_1.26.6201.0_x64__8wekyb3d8bbwe.msixvc"
+        "http://assets1.xboxlive.com/8/19ef2a46-d048-420e-93f1-1d386d81c65d/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.6501.0.2e8f9d04-0703-4a00-a3fd-2af9560248db/Microsoft.MinecraftUWP_1.26.6501.0_x64__8wekyb3d8bbwe.msixvc",
+        "http://assets2.xboxlive.com/8/19ef2a46-d048-420e-93f1-1d386d81c65d/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.6501.0.2e8f9d04-0703-4a00-a3fd-2af9560248db/Microsoft.MinecraftUWP_1.26.6501.0_x64__8wekyb3d8bbwe.msixvc"
       ]
     },
     "1.26.63.1": {
       "fileName": "Microsoft.MinecraftUWP_1.26.6301.0_x64__8wekyb3d8bbwe.msixvc",
       "sha256": "7ed90587094daeb944132b15e7f153c3d831a279e60151cbb992f5948070da7e",
+      "updateIds": [
+        "1.26.6301.0.6564cd0c-e7b4-4a07-81ca-d1811a540b1e"
+      ],
       "urls": [
         "http://assets1.xboxlive.com/3/dd09c79d-d421-4818-b01b-c9d6024e775d/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.6301.0.8a81fbd1-766e-4975-92ad-ca1c81548fa1/Microsoft.MinecraftUWP_1.26.6301.0_x64__8wekyb3d8bbwe.msixvc",
         "http://assets2.xboxlive.com/3/dd09c79d-d421-4818-b01b-c9d6024e775d/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.6301.0.8a81fbd1-766e-4975-92ad-ca1c81548fa1/Microsoft.MinecraftUWP_1.26.6301.0_x64__8wekyb3d8bbwe.msixvc"
       ]
     },
-    "1.26.65.1": {
-      "fileName": "Microsoft.MinecraftUWP_1.26.6501.0_x64__8wekyb3d8bbwe.msixvc",
-      "sha256": "5dacc4b2bfe44d105c8f89ff4372312f6ffc15673b364fd74b9a8595eb749a8a",
+    "1.26.62.1": {
+      "fileName": "Microsoft.MinecraftUWP_1.26.6201.0_x64__8wekyb3d8bbwe.msixvc",
+      "sha256": "801580fe9ab61e6e6d0e37c39ee52aac817cabfa2a7e13f3b327d2343cfd067e",
+      "updateIds": [
+        "1.26.6201.0.dec96530-f8fb-485e-a78f-1af87769f3c3"
+      ],
       "urls": [
-        "http://assets1.xboxlive.com/8/19ef2a46-d048-420e-93f1-1d386d81c65d/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.6501.0.2e8f9d04-0703-4a00-a3fd-2af9560248db/Microsoft.MinecraftUWP_1.26.6501.0_x64__8wekyb3d8bbwe.msixvc",
-        "http://assets2.xboxlive.com/8/19ef2a46-d048-420e-93f1-1d386d81c65d/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.6501.0.2e8f9d04-0703-4a00-a3fd-2af9560248db/Microsoft.MinecraftUWP_1.26.6501.0_x64__8wekyb3d8bbwe.msixvc"
+        "http://assets1.xboxlive.com/10/90cabc1f-237a-477d-8c9d-38a76810a793/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.6201.0.805550f5-bc84-493d-8f34-c57cadd9eccf/Microsoft.MinecraftUWP_1.26.6201.0_x64__8wekyb3d8bbwe.msixvc",
+        "http://assets2.xboxlive.com/10/90cabc1f-237a-477d-8c9d-38a76810a793/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.6201.0.805550f5-bc84-493d-8f34-c57cadd9eccf/Microsoft.MinecraftUWP_1.26.6201.0_x64__8wekyb3d8bbwe.msixvc"
+      ]
+    },
+    "1.26.60.5": {
+      "fileName": "Microsoft.MinecraftUWP_1.26.6005.0_x64__8wekyb3d8bbwe.msixvc",
+      "sha256": "b1ba49b12e4200205bb616d6b3a74d9bf2ea3fc28274cb82c98fac098699c389",
+      "updateIds": [
+        "1.26.6005.0.ea989132-19db-44c9-98a4-949e064552c7"
+      ],
+      "urls": [
+        "http://assets1.xboxlive.com/11/8f916a0e-7e5e-4021-86fd-166f7bc57ac3/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.6005.0.6ae66bfb-f89b-4f8e-98a8-86212fe627f5/Microsoft.MinecraftUWP_1.26.6005.0_x64__8wekyb3d8bbwe.msixvc",
+        "http://assets2.xboxlive.com/11/8f916a0e-7e5e-4021-86fd-166f7bc57ac3/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.6005.0.6ae66bfb-f89b-4f8e-98a8-86212fe627f5/Microsoft.MinecraftUWP_1.26.6005.0_x64__8wekyb3d8bbwe.msixvc"
+      ]
+    },
+    "1.26.52.3": {
+      "fileName": "Microsoft.MinecraftUWP_1.26.5203.0_x64__8wekyb3d8bbwe.msixvc",
+      "sha256": "af5a72dab1a6e72fb63f931f5d80961b85090142994b93d60d8cd7a3d5a5f6c4",
+      "updateIds": [
+        "1.26.5203.0.4650c7c5-9163-48e9-9e89-6a5584d9833f"
+      ],
+      "urls": [
+        "http://assets1.xboxlive.com/Z/80c6fe1f-3d12-47fe-ace0-1406ce1bc3c6/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.5203.0.8faf62df-3520-469d-9462-64acfbabde93/Microsoft.MinecraftUWP_1.26.5203.0_x64__8wekyb3d8bbwe.msixvc",
+        "http://assets2.xboxlive.com/Z/80c6fe1f-3d12-47fe-ace0-1406ce1bc3c6/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.5203.0.8faf62df-3520-469d-9462-64acfbabde93/Microsoft.MinecraftUWP_1.26.5203.0_x64__8wekyb3d8bbwe.msixvc"
+      ]
+    },
+    "1.26.51.1": {
+      "fileName": "Microsoft.MinecraftUWP_1.26.5101.0_x64__8wekyb3d8bbwe.msixvc",
+      "sha256": "d7766a9e48704edacf385def584fe2ad436082a07fdd6d0fdd6568da45e3df85",
+      "updateIds": [
+        "1.26.5101.0.d8c5d0b8-98a0-4965-9be6-8650afed6611"
+      ],
+      "urls": [
+        "http://assets1.xboxlive.com/10/5e9a91e8-88d2-4e34-8751-0180989ce008/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.5101.0.20150e80-9196-49cc-af90-b8cf9902a48a/Microsoft.MinecraftUWP_1.26.5101.0_x64__8wekyb3d8bbwe.msixvc",
+        "http://assets2.xboxlive.com/10/5e9a91e8-88d2-4e34-8751-0180989ce008/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.5101.0.20150e80-9196-49cc-af90-b8cf9902a48a/Microsoft.MinecraftUWP_1.26.5101.0_x64__8wekyb3d8bbwe.msixvc"
+      ]
+    },
+    "1.26.50.4": {
+      "fileName": "Microsoft.MinecraftUWP_1.26.5004.0_x64__8wekyb3d8bbwe.msixvc",
+      "sha256": "1a90cdd598ae9ae813eacc171f7ad4a84bd84e932ef34b79b89f838bd94e56a8",
+      "updateIds": [
+        "1.26.5004.0.9cde09fa-c600-4b9e-8855-2e806042cb87"
+      ],
+      "urls": [
+        "http://assets1.xboxlive.com/15/889f0637-a9a1-481d-a019-789cfa3c8350/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.5004.0.4df08a0f-ae5b-4ad1-8260-c6e0294856ab/Microsoft.MinecraftUWP_1.26.5004.0_x64__8wekyb3d8bbwe.msixvc",
+        "http://assets2.xboxlive.com/15/889f0637-a9a1-481d-a019-789cfa3c8350/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.5004.0.4df08a0f-ae5b-4ad1-8260-c6e0294856ab/Microsoft.MinecraftUWP_1.26.5004.0_x64__8wekyb3d8bbwe.msixvc"
+      ]
+    },
+    "1.26.45.1": {
+      "fileName": "Microsoft.MinecraftUWP_1.26.4501.0_x64__8wekyb3d8bbwe.msixvc",
+      "sha256": "a8909cb3e90735c7395129785949048d008b18e1ba617a335a84fbfcb0c2b202",
+      "updateIds": [
+        "1.26.4501.0.c72f931f-e1ff-4980-a091-2ffa58152ecf"
+      ],
+      "urls": [
+        "http://assets1.xboxlive.com/Z/8a3dfbab-b161-470f-8b42-c94f0b4f8f6f/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.4501.0.8f39f343-cd87-4b76-8994-dc8310fc2f06/Microsoft.MinecraftUWP_1.26.4501.0_x64__8wekyb3d8bbwe.msixvc",
+        "http://assets2.xboxlive.com/Z/8a3dfbab-b161-470f-8b42-c94f0b4f8f6f/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.4501.0.8f39f343-cd87-4b76-8994-dc8310fc2f06/Microsoft.MinecraftUWP_1.26.4501.0_x64__8wekyb3d8bbwe.msixvc"
+      ]
+    },
+    "1.26.44.3": {
+      "fileName": "Microsoft.MinecraftUWP_1.26.4403.0_x64__8wekyb3d8bbwe.msixvc",
+      "sha256": "1ef3cff81fdd2cb1ed23df553dd22e747969075b4ddce2d0ffafccf6a3ae71e8",
+      "updateIds": [
+        "1.26.4403.0.df29cac4-590c-43cb-af59-0f605c581c64"
+      ],
+      "urls": [
+        "http://assets1.xboxlive.com/Z/343b46e3-cf8d-4d07-b95d-97578788d4ff/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.4403.0.c576ef1b-0106-4b07-82d9-441f5b2eb985/Microsoft.MinecraftUWP_1.26.4403.0_x64__8wekyb3d8bbwe.msixvc",
+        "http://assets2.xboxlive.com/Z/343b46e3-cf8d-4d07-b95d-97578788d4ff/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.4403.0.c576ef1b-0106-4b07-82d9-441f5b2eb985/Microsoft.MinecraftUWP_1.26.4403.0_x64__8wekyb3d8bbwe.msixvc"
+      ]
+    },
+    "1.26.42.1": {
+      "fileName": "Microsoft.MinecraftUWP_1.26.4201.0_x64__8wekyb3d8bbwe.msixvc",
+      "sha256": "e6b6b7b56939afa64b9fe8fef5988daa2f12707b56231b9dde890ae5b7557155",
+      "updateIds": [
+        "1.26.4201.0.4f921154-8a2b-4389-a280-5edeb8dd85fd"
+      ],
+      "urls": [
+        "http://assets1.xboxlive.com/13/c385ae75-5cc0-4140-9b1f-7c24b8ec799b/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.4201.0.4c345687-4f56-4eb5-b66f-4460f2f0fa62/Microsoft.MinecraftUWP_1.26.4201.0_x64__8wekyb3d8bbwe.msixvc",
+        "http://assets2.xboxlive.com/13/c385ae75-5cc0-4140-9b1f-7c24b8ec799b/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.4201.0.4c345687-4f56-4eb5-b66f-4460f2f0fa62/Microsoft.MinecraftUWP_1.26.4201.0_x64__8wekyb3d8bbwe.msixvc"
+      ]
+    },
+    "1.26.40.5": {
+      "fileName": "Microsoft.MinecraftUWP_1.26.4005.0_x64__8wekyb3d8bbwe.msixvc",
+      "sha256": "80618a768ee1d7030a6e24e526da74360365e006903387caa8ed46d01823708f",
+      "updateIds": [
+        "1.26.4005.0.83783483-13d7-40ad-9b03-3e88d66c2fb0"
+      ],
+      "urls": [
+        "http://assets1.xboxlive.com/4/126a2a46-2f8e-407b-80f2-8560a63ce023/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.4005.0.4c2b83a6-6147-4006-aa1b-1f494f17e026/Microsoft.MinecraftUWP_1.26.4005.0_x64__8wekyb3d8bbwe.msixvc",
+        "http://assets2.xboxlive.com/4/126a2a46-2f8e-407b-80f2-8560a63ce023/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.4005.0.4c2b83a6-6147-4006-aa1b-1f494f17e026/Microsoft.MinecraftUWP_1.26.4005.0_x64__8wekyb3d8bbwe.msixvc"
+      ]
+    },
+    "1.26.33.1": {
+      "fileName": "Microsoft.MinecraftUWP_1.26.3301.0_x64__8wekyb3d8bbwe.msixvc",
+      "sha256": "da77d733fc4bcdf4663933cf066425d1d8388fe649a11e646b1918deacf0a8fe",
+      "updateIds": [
+        "1.26.3301.0.657f39f1-dcd0-491b-9bb7-c799d208f75e"
+      ],
+      "urls": [
+        "http://assets1.xboxlive.com/10/1e7d62c3-960f-4386-81b1-1789edc683d1/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.3301.0.2a4af946-1668-404e-8cc0-cb081f69103a/Microsoft.MinecraftUWP_1.26.3301.0_x64__8wekyb3d8bbwe.msixvc",
+        "http://assets2.xboxlive.com/10/1e7d62c3-960f-4386-81b1-1789edc683d1/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.3301.0.2a4af946-1668-404e-8cc0-cb081f69103a/Microsoft.MinecraftUWP_1.26.3301.0_x64__8wekyb3d8bbwe.msixvc"
+      ]
+    },
+    "1.26.32.2": {
+      "fileName": "Microsoft.MinecraftUWP_1.26.3202.0_x64__8wekyb3d8bbwe.msixvc",
+      "sha256": "5071f6704cf46819e82daa1b4f62118f2a0660c5af72ff5b6646750ba5d93de6",
+      "updateIds": [
+        "1.26.3202.0.072fbfdd-74a3-4722-8eb0-2fa5d9707f38"
+      ],
+      "urls": [
+        "http://assets1.xboxlive.com/9/db5d4795-9b25-4cd1-989e-7024300cbe18/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.3202.0.ec30be1b-5dc1-4b43-85a8-c717dcf363d9/Microsoft.MinecraftUWP_1.26.3202.0_x64__8wekyb3d8bbwe.msixvc",
+        "http://assets2.xboxlive.com/9/db5d4795-9b25-4cd1-989e-7024300cbe18/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.3202.0.ec30be1b-5dc1-4b43-85a8-c717dcf363d9/Microsoft.MinecraftUWP_1.26.3202.0_x64__8wekyb3d8bbwe.msixvc"
+      ]
+    },
+    "1.26.31.1": {
+      "fileName": "Microsoft.MinecraftUWP_1.26.3101.0_x64__8wekyb3d8bbwe.msixvc",
+      "sha256": "9dc4a5f3c0aa9788ee038caef2af16f99aab5a048bd7e858bc09b0d80640240f",
+      "updateIds": [
+        "1.26.3101.0.dd1f50b9-84cc-484c-ac77-36c3d8402ffe"
+      ],
+      "urls": [
+        "http://assets1.xboxlive.com/6/d449f74e-9ff0-4ea6-82e5-21fc53f8d40d/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.3101.0.12b6a1df-e792-4168-b7ed-4ee580f26c7d/Microsoft.MinecraftUWP_1.26.3101.0_x64__8wekyb3d8bbwe.msixvc",
+        "http://assets2.xboxlive.com/6/d449f74e-9ff0-4ea6-82e5-21fc53f8d40d/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.3101.0.12b6a1df-e792-4168-b7ed-4ee580f26c7d/Microsoft.MinecraftUWP_1.26.3101.0_x64__8wekyb3d8bbwe.msixvc"
+      ]
+    },
+    "1.26.30.5": {
+      "fileName": "Microsoft.MinecraftUWP_1.26.3005.0_x64__8wekyb3d8bbwe.msixvc",
+      "sha256": "a9eedd3b8b47e69ff3ee2e9e08f8615c3a4e34bfad207bc0dcc72bf42306bacd",
+      "updateIds": [
+        "1.26.3005.0.a91e4ff2-d97f-4ec8-a504-ce19d1006318"
+      ],
+      "urls": [
+        "http://assets1.xboxlive.com/12/480484ea-7b1c-4443-b152-411e07e1329d/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.3005.0.48bff00d-cff7-4432-8d1e-662d92be1b14/Microsoft.MinecraftUWP_1.26.3005.0_x64__8wekyb3d8bbwe.msixvc",
+        "http://assets2.xboxlive.com/12/480484ea-7b1c-4443-b152-411e07e1329d/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.3005.0.48bff00d-cff7-4432-8d1e-662d92be1b14/Microsoft.MinecraftUWP_1.26.3005.0_x64__8wekyb3d8bbwe.msixvc"
+      ]
+    },
+    "1.21.114.1": {
+      "fileName": "Microsoft.MinecraftUWP_1.21.11401.0_x64__8wekyb3d8bbwe.Appx",
+      "sha256": "20c1c8d2f5f6a15116e8e1fc7eda19bb922dbae49738fd8049486631591b715e",
+      "updateIds": [
+        "abc5d8cd-f9de-4e4b-b4ff-5df1df74c40b",
+        "3738c248-0603-4560-abf4-fdd66e7cd852"
+      ]
+    },
+    "1.21.113.1": {
+      "fileName": "Microsoft.MinecraftUWP_1.21.11301.0_x64__8wekyb3d8bbwe.Appx",
+      "sha256": "079c02e8f58ee61555871c909470487970e9d23136902f4b48aba9759aebf55a",
+      "updateIds": [
+        "346dba67-b58d-4244-9f4e-d250a5ee52ac"
+      ]
+    },
+    "1.21.111.1": {
+      "fileName": "Microsoft.MinecraftUWP_1.21.11101.0_x64__8wekyb3d8bbwe.Appx",
+      "sha256": "12f7f389e489daca50d81cadf31f337c533821334c2012d5eb07006cc92b705b",
+      "updateIds": [
+        "3cfa627e-2dab-447b-8e4b-6f57b16b19a5",
+        "85aed8c1-14a5-4f3f-8a66-66e86c29e588"
+      ]
+    },
+    "1.21.101.1": {
+      "fileName": "Microsoft.MinecraftUWP_1.21.10101.0_x64__8wekyb3d8bbwe.Appx",
+      "sha256": "62ff9dbb1046409232444fcfacb4c698167a9586c1a749b9800eef243cc1f68f",
+      "updateIds": [
+        "50d3d01a-2146-49cf-a06e-f2343a1fc666",
+        "c7aae640-b274-4264-a439-babce37f2b99",
+        "14d05069-3d90-457b-a8e9-9381a5055705"
+      ]
+    },
+    "1.21.100.6": {
+      "fileName": "Microsoft.MinecraftUWP_1.21.10006.0_x64__8wekyb3d8bbwe.Appx",
+      "sha256": "84bf9e7740f080bd5fe0eb626103b338d0272d608e9c156fa53e3d0babba9a69",
+      "updateIds": [
+        "213d6b06-68c5-499f-b92d-780d6df543ba"
+      ]
+    },
+    "1.21.94.1": {
+      "fileName": "Microsoft.MinecraftUWP_1.21.9401.0_x64__8wekyb3d8bbwe.Appx",
+      "sha256": "1cfa6fe8df7452bcff9e160320545b977de4057c3bc912a2d676219b7ad8cdeb",
+      "updateIds": [
+        "fcc1d727-bc59-40d1-b4e8-1591817179ff"
+      ]
+    },
+    "1.21.93.1": {
+      "fileName": "Microsoft.MinecraftUWP_1.21.9301.0_x64__8wekyb3d8bbwe.Appx",
+      "sha256": "e4445e750776d0ab9e5fd728f7a1965ed725278041c5267119a6319e8dff9be7",
+      "updateIds": [
+        "9a1e10b3-e8e1-4d01-a2c0-c3ecac48fd13"
+      ]
+    },
+    "1.21.92.1": {
+      "fileName": "Microsoft.MinecraftUWP_1.21.9201.0_x64__8wekyb3d8bbwe.Appx",
+      "sha256": "7f8f7ac175650ae50c40cb338b903968953d06323f2c92904a5a610d494205ae",
+      "updateIds": [
+        "abdc27a2-e92d-4c6a-bce3-f017af6bbc3f",
+        "c2733c65-2999-4766-8092-aa8e825fa508",
+        "7dbec947-eef4-427a-b027-541833090f6f",
+        "bfbf3d60-d075-4e37-a0be-bb103495b1b7",
+        "7bf0df19-ef26-4be1-bd5f-cf072d7d0b5e",
+        "dc64b3e1-d003-4bf8-b4d7-6599be79ba72"
+      ]
+    },
+    "1.21.90.3": {
+      "fileName": "Microsoft.MinecraftUWP_1.21.9003.0_x64__8wekyb3d8bbwe.Appx",
+      "sha256": "0d1e7d3efd1db98be4058af1c1bc1b8a31a9c2336c55b9e3d2035765ef68c8ae",
+      "updateIds": [
+        "ccb572fb-8c43-4ee9-8bba-ec16bcc78615"
+      ]
+    },
+    "1.21.82.1": {
+      "fileName": "Microsoft.MinecraftUWP_1.21.8201.0_x64__8wekyb3d8bbwe.Appx",
+      "sha256": "438bc017ec4e4cf5988ed90895bfeb3f1ecbc5a2ffc416825e9b9b5ab9e68e2d",
+      "updateIds": [
+        "64c54d2a-b736-43d0-bf76-fe7b2299eea3",
+        "df1b9cfb-bf8b-417c-89e8-158d907df6a5",
+        "fa36217a-0da7-4a6d-b854-3b4d5e4d3bd9"
+      ]
+    },
+    "1.21.81.2": {
+      "fileName": "Microsoft.MinecraftUWP_1.21.8102.0_x64__8wekyb3d8bbwe.Appx",
+      "sha256": "2c43e1618185c6102affda4ad5b769702791aa24840adeb62fbd1f649729c2db",
+      "updateIds": [
+        "0389b5a3-28fa-45e0-9c86-246cdb089a43"
+      ]
+    },
+    "1.21.80.3": {
+      "fileName": "Microsoft.MinecraftUWP_1.21.8003.0_x64__8wekyb3d8bbwe.Appx",
+      "sha256": "d7bd5934a1190731b267e45e2a89a75137b6eec4301c0d1bb37312dd6e2e7e3a",
+      "updateIds": [
+        "afc8f48e-9e81-4fb2-8c46-b17ab1f17762"
+      ]
+    },
+    "1.21.73.1": {
+      "fileName": "Microsoft.MinecraftUWP_1.21.7301.0_x64__8wekyb3d8bbwe.Appx",
+      "sha256": "24279909d224bd5003bf4073bab5b890a8a0ecafc5da93d895308e10345a9f1b",
+      "updateIds": [
+        "ae6fcf00-bc10-4f1a-b9af-ece5238870e1"
+      ]
+    },
+    "1.21.72.1": {
+      "fileName": "Microsoft.MinecraftUWP_1.21.7201.0_x64__8wekyb3d8bbwe.Appx",
+      "sha256": "3603618810a2a9fa49b4dca67e6fcdbfe39866dc45eb8697c2dc4204a031be71",
+      "updateIds": [
+        "618f3ac5-5baf-4101-9056-3d35cc357f4b"
+      ]
+    },
+    "1.21.71.1": {
+      "fileName": "Microsoft.MinecraftUWP_1.21.7101.0_x64__8wekyb3d8bbwe.Appx",
+      "sha256": "f60e0ce5db4f70d68823ee8652975ac129bafe6f9455e9a934ec4668b894b27e",
+      "updateIds": [
+        "12f34740-3d6f-4774-8a87-f0a3ec8f34b8",
+        "ef201305-1f6e-45e9-847b-f388c7c714f0"
       ]
     }
   },
   "preview": {
-    "1.26.70.21": {
-      "fileName": "Microsoft.MinecraftWindowsBeta_1.26.7021.0_x64__8wekyb3d8bbwe.msixvc",
-      "sha256": "8f570bcf97d03806e46ddfcb21c5ce54343ccf0b150cf7cc05854915e99bd6c6",
+    "1.27.0.20": {
+      "fileName": "Microsoft.MinecraftWindowsBeta_1.27.20.0_x64__8wekyb3d8bbwe.msixvc",
+      "sha256": "191df2f59609025bdd66dbacf361432bc44110c5f5b02014e7c54b4815163356",
+      "updateIds": [
+        "1.27.20.0.97cdee30-02ac-4150-8ec8-d881415949a1"
+      ],
       "urls": [
-        "http://assets1.xboxlive.com/4/2ec63a1c-595c-4b79-acec-8d13f783d395/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.7021.0.d5dbdada-38e9-474e-8f33-f2bb9d37aff8/Microsoft.MinecraftWindowsBeta_1.26.7021.0_x64__8wekyb3d8bbwe.msixvc",
-        "http://assets2.xboxlive.com/4/2ec63a1c-595c-4b79-acec-8d13f783d395/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.7021.0.d5dbdada-38e9-474e-8f33-f2bb9d37aff8/Microsoft.MinecraftWindowsBeta_1.26.7021.0_x64__8wekyb3d8bbwe.msixvc"
-      ]
-    },
-    "1.26.70.22": {
-      "fileName": "Microsoft.MinecraftWindowsBeta_1.26.7022.0_x64__8wekyb3d8bbwe.msixvc",
-      "sha256": "ac6446922638d3efaff79de6dbf91ad240316a3f79de3ab5244595072e16f019",
-      "urls": [
-        "http://assets1.xboxlive.com/4/2aa7cf93-d493-4063-b917-ae0196d761db/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.7022.0.a8a83989-0f53-4285-a47f-ded4412cfdec/Microsoft.MinecraftWindowsBeta_1.26.7022.0_x64__8wekyb3d8bbwe.msixvc",
-        "http://assets2.xboxlive.com/4/2aa7cf93-d493-4063-b917-ae0196d761db/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.7022.0.a8a83989-0f53-4285-a47f-ded4412cfdec/Microsoft.MinecraftWindowsBeta_1.26.7022.0_x64__8wekyb3d8bbwe.msixvc"
-      ]
-    },
-    "1.26.70.23": {
-      "fileName": "Microsoft.MinecraftWindowsBeta_1.26.7023.0_x64__8wekyb3d8bbwe.msixvc",
-      "sha256": "48906017e428faae3a4d518751b6e5312902c7ff7dd47d24a408c417c9c9cd2a",
-      "urls": [
-        "http://assets1.xboxlive.com/9/f7e7600e-4b5b-48d7-935d-36364dec951e/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.7023.0.821075aa-91ef-4241-b25b-85356a91a942/Microsoft.MinecraftWindowsBeta_1.26.7023.0_x64__8wekyb3d8bbwe.msixvc",
-        "http://assets2.xboxlive.com/9/f7e7600e-4b5b-48d7-935d-36364dec951e/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.7023.0.821075aa-91ef-4241-b25b-85356a91a942/Microsoft.MinecraftWindowsBeta_1.26.7023.0_x64__8wekyb3d8bbwe.msixvc"
-      ]
-    },
-    "1.26.70.24": {
-      "fileName": "Microsoft.MinecraftWindowsBeta_1.26.7024.0_x64__8wekyb3d8bbwe.msixvc",
-      "sha256": "1e84b4c93fcf4435c9a93329e165b6d031a1b15bc16851e3f72ac9c219868219",
-      "urls": [
-        "http://assets1.xboxlive.com/4/8e0356d5-dceb-4f23-8939-a9807ee9f6a8/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.7024.0.40f5ab23-15b2-454f-baec-df5ad272589c/Microsoft.MinecraftWindowsBeta_1.26.7024.0_x64__8wekyb3d8bbwe.msixvc",
-        "http://assets2.xboxlive.com/4/8e0356d5-dceb-4f23-8939-a9807ee9f6a8/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.7024.0.40f5ab23-15b2-454f-baec-df5ad272589c/Microsoft.MinecraftWindowsBeta_1.26.7024.0_x64__8wekyb3d8bbwe.msixvc"
+        "http://assets1.xboxlive.com/9/cfa29851-e28a-47d2-a208-8faeee7bf583/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.27.20.0.8b4108bb-d509-4581-bc76-dc5b348af82a/Microsoft.MinecraftWindowsBeta_1.27.20.0_x64__8wekyb3d8bbwe.msixvc",
+        "http://assets2.xboxlive.com/9/cfa29851-e28a-47d2-a208-8faeee7bf583/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.27.20.0.8b4108bb-d509-4581-bc76-dc5b348af82a/Microsoft.MinecraftWindowsBeta_1.27.20.0_x64__8wekyb3d8bbwe.msixvc"
       ]
     },
     "1.26.70.26": {
       "fileName": "Microsoft.MinecraftWindowsBeta_1.26.7026.0_x64__8wekyb3d8bbwe.msixvc",
       "sha256": "5b5674eeeb9ee48e9ebfbab64513a00d0c206f0dc85bbde628a4c672f377015b",
+      "updateIds": [
+        "1.26.7026.0.3006d31b-5add-4522-998f-a517b1578301"
+      ],
       "urls": [
         "http://assets1.xboxlive.com/10/ca26f21f-7034-4e3d-a533-137b4197077f/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.7026.0.676d6ece-a253-44b3-acf6-a9f75bb7fb16/Microsoft.MinecraftWindowsBeta_1.26.7026.0_x64__8wekyb3d8bbwe.msixvc",
         "http://assets2.xboxlive.com/10/ca26f21f-7034-4e3d-a533-137b4197077f/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.7026.0.676d6ece-a253-44b3-acf6-a9f75bb7fb16/Microsoft.MinecraftWindowsBeta_1.26.7026.0_x64__8wekyb3d8bbwe.msixvc"
       ]
+    },
+    "1.26.70.24": {
+      "fileName": "Microsoft.MinecraftWindowsBeta_1.26.7024.0_x64__8wekyb3d8bbwe.msixvc",
+      "sha256": "1e84b4c93fcf4435c9a93329e165b6d031a1b15bc16851e3f72ac9c219868219",
+      "updateIds": [
+        "1.26.7024.0.ed3a3671-fdc6-41dc-a46c-c0b2782bdfd6"
+      ],
+      "urls": [
+        "http://assets1.xboxlive.com/4/8e0356d5-dceb-4f23-8939-a9807ee9f6a8/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.7024.0.40f5ab23-15b2-454f-baec-df5ad272589c/Microsoft.MinecraftWindowsBeta_1.26.7024.0_x64__8wekyb3d8bbwe.msixvc",
+        "http://assets2.xboxlive.com/4/8e0356d5-dceb-4f23-8939-a9807ee9f6a8/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.7024.0.40f5ab23-15b2-454f-baec-df5ad272589c/Microsoft.MinecraftWindowsBeta_1.26.7024.0_x64__8wekyb3d8bbwe.msixvc"
+      ]
+    },
+    "1.26.70.23": {
+      "fileName": "Microsoft.MinecraftWindowsBeta_1.26.7023.0_x64__8wekyb3d8bbwe.msixvc",
+      "sha256": "48906017e428faae3a4d518751b6e5312902c7ff7dd47d24a408c417c9c9cd2a",
+      "updateIds": [
+        "1.26.7023.0.c15a314d-c0f8-4c58-ae80-910e675a39c8"
+      ],
+      "urls": [
+        "http://assets1.xboxlive.com/9/f7e7600e-4b5b-48d7-935d-36364dec951e/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.7023.0.821075aa-91ef-4241-b25b-85356a91a942/Microsoft.MinecraftWindowsBeta_1.26.7023.0_x64__8wekyb3d8bbwe.msixvc",
+        "http://assets2.xboxlive.com/9/f7e7600e-4b5b-48d7-935d-36364dec951e/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.7023.0.821075aa-91ef-4241-b25b-85356a91a942/Microsoft.MinecraftWindowsBeta_1.26.7023.0_x64__8wekyb3d8bbwe.msixvc"
+      ]
+    },
+    "1.26.70.22": {
+      "fileName": "Microsoft.MinecraftWindowsBeta_1.26.7022.0_x64__8wekyb3d8bbwe.msixvc",
+      "sha256": "ac6446922638d3efaff79de6dbf91ad240316a3f79de3ab5244595072e16f019",
+      "updateIds": [
+        "1.26.7022.0.a46a8d79-fcf2-4bab-97ef-50eb6205a3ff"
+      ],
+      "urls": [
+        "http://assets1.xboxlive.com/4/2aa7cf93-d493-4063-b917-ae0196d761db/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.7022.0.a8a83989-0f53-4285-a47f-ded4412cfdec/Microsoft.MinecraftWindowsBeta_1.26.7022.0_x64__8wekyb3d8bbwe.msixvc",
+        "http://assets2.xboxlive.com/4/2aa7cf93-d493-4063-b917-ae0196d761db/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.7022.0.a8a83989-0f53-4285-a47f-ded4412cfdec/Microsoft.MinecraftWindowsBeta_1.26.7022.0_x64__8wekyb3d8bbwe.msixvc"
+      ]
+    },
+    "1.26.70.21": {
+      "fileName": "Microsoft.MinecraftWindowsBeta_1.26.7021.0_x64__8wekyb3d8bbwe.msixvc",
+      "sha256": "8f570bcf97d03806e46ddfcb21c5ce54343ccf0b150cf7cc05854915e99bd6c6",
+      "updateIds": [
+        "1.26.7021.0.34e43fba-3de0-4afb-9ee7-356593aeda04"
+      ],
+      "urls": [
+        "http://assets1.xboxlive.com/4/2ec63a1c-595c-4b79-acec-8d13f783d395/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.7021.0.d5dbdada-38e9-474e-8f33-f2bb9d37aff8/Microsoft.MinecraftWindowsBeta_1.26.7021.0_x64__8wekyb3d8bbwe.msixvc",
+        "http://assets2.xboxlive.com/4/2ec63a1c-595c-4b79-acec-8d13f783d395/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.7021.0.d5dbdada-38e9-474e-8f33-f2bb9d37aff8/Microsoft.MinecraftWindowsBeta_1.26.7021.0_x64__8wekyb3d8bbwe.msixvc"
+      ]
+    },
+    "1.26.70.20": {
+      "fileName": "Microsoft.MinecraftWindowsBeta_1.26.7020.0_x64__8wekyb3d8bbwe.msixvc",
+      "sha256": "2ec0af4887be3690b9388189246a187af7b84b5d4360946f11680c1167153fe8",
+      "updateIds": [
+        "1.26.7020.0.85eb0663-01d8-400a-9d36-d822ad60e404"
+      ],
+      "urls": [
+        "http://assets1.xboxlive.com/1/2bffe360-a2f7-4fd4-ab62-cdb0cc85c535/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.7020.0.0a6991c3-7935-48eb-a853-04178fbac6e9/Microsoft.MinecraftWindowsBeta_1.26.7020.0_x64__8wekyb3d8bbwe.msixvc",
+        "http://assets2.xboxlive.com/1/2bffe360-a2f7-4fd4-ab62-cdb0cc85c535/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.7020.0.0a6991c3-7935-48eb-a853-04178fbac6e9/Microsoft.MinecraftWindowsBeta_1.26.7020.0_x64__8wekyb3d8bbwe.msixvc"
+      ]
+    },
+    "1.26.60.30": {
+      "fileName": "Microsoft.MinecraftWindowsBeta_1.26.6030.0_x64__8wekyb3d8bbwe.msixvc",
+      "sha256": "0c7808ce32a1298cc89a05877e729b2ebdffdee1806aa1691b4519ff476fe1b2",
+      "updateIds": [
+        "1.26.6030.0.e2d14bce-316d-46f8-b433-4a31be2d848e"
+      ],
+      "urls": [
+        "http://assets1.xboxlive.com/8/ed0240a7-6a36-4676-a49c-ecaf4a80f982/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.6030.0.b2297db8-27de-4a6d-91bf-8d751cdf17c2/Microsoft.MinecraftWindowsBeta_1.26.6030.0_x64__8wekyb3d8bbwe.msixvc",
+        "http://assets2.xboxlive.com/8/ed0240a7-6a36-4676-a49c-ecaf4a80f982/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.6030.0.b2297db8-27de-4a6d-91bf-8d751cdf17c2/Microsoft.MinecraftWindowsBeta_1.26.6030.0_x64__8wekyb3d8bbwe.msixvc"
+      ]
+    },
+    "1.26.60.29": {
+      "fileName": "Microsoft.MinecraftWindowsBeta_1.26.6029.0_x64__8wekyb3d8bbwe.msixvc",
+      "sha256": "2264a8383745971825d377863c15a9e539e62357989f19b5d232f29f11de9504",
+      "updateIds": [
+        "1.26.6029.0.a1e2d2df-5db2-4509-9f16-adeb81b01ec9"
+      ],
+      "urls": [
+        "http://assets1.xboxlive.com/3/b8193333-7971-4a88-97a4-1427a7409238/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.6029.0.5844aa77-d936-4fca-be4d-eebcb663f4fd/Microsoft.MinecraftWindowsBeta_1.26.6029.0_x64__8wekyb3d8bbwe.msixvc",
+        "http://assets2.xboxlive.com/3/b8193333-7971-4a88-97a4-1427a7409238/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.6029.0.5844aa77-d936-4fca-be4d-eebcb663f4fd/Microsoft.MinecraftWindowsBeta_1.26.6029.0_x64__8wekyb3d8bbwe.msixvc"
+      ]
+    },
+    "1.26.60.28": {
+      "fileName": "Microsoft.MinecraftWindowsBeta_1.26.6028.0_x64__8wekyb3d8bbwe.msixvc",
+      "sha256": "4fb30dfbb65f301407313e96b35a065c046a51d0b17d99d808ab47dd32d12ea9",
+      "updateIds": [
+        "1.26.6028.0.02784e77-ff3f-4e46-9351-91c3636c06ba"
+      ],
+      "urls": [
+        "http://assets1.xboxlive.com/2/f19a5cb5-d3aa-44d0-bed0-1ae2225fe1c5/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.6028.0.4e2edfd9-aa74-4022-b39e-ec5877b72aa4/Microsoft.MinecraftWindowsBeta_1.26.6028.0_x64__8wekyb3d8bbwe.msixvc",
+        "http://assets2.xboxlive.com/2/f19a5cb5-d3aa-44d0-bed0-1ae2225fe1c5/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.6028.0.4e2edfd9-aa74-4022-b39e-ec5877b72aa4/Microsoft.MinecraftWindowsBeta_1.26.6028.0_x64__8wekyb3d8bbwe.msixvc"
+      ]
+    },
+    "1.26.60.24": {
+      "fileName": "Microsoft.MinecraftWindowsBeta_1.26.6024.0_x64__8wekyb3d8bbwe.msixvc",
+      "sha256": "52821f25a5fdd49722cb193d0e82d57a64378b290a85ce0dfe5a1f20ddb10c6a",
+      "updateIds": [
+        "1.26.6024.0.7605ac3a-8b8a-46d2-a40a-127c18020896"
+      ],
+      "urls": [
+        "http://assets1.xboxlive.com/2/f0110d2e-8abe-4f4f-8d6b-cd629bcbe8b6/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.6024.0.e0aceea1-5f55-4010-a1d8-d08a2a68411f/Microsoft.MinecraftWindowsBeta_1.26.6024.0_x64__8wekyb3d8bbwe.msixvc",
+        "http://assets2.xboxlive.com/2/f0110d2e-8abe-4f4f-8d6b-cd629bcbe8b6/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.6024.0.e0aceea1-5f55-4010-a1d8-d08a2a68411f/Microsoft.MinecraftWindowsBeta_1.26.6024.0_x64__8wekyb3d8bbwe.msixvc"
+      ]
+    },
+    "1.26.60.22": {
+      "fileName": "Microsoft.MinecraftWindowsBeta_1.26.6022.0_x64__8wekyb3d8bbwe.msixvc",
+      "sha256": "14f86cede2894c115110b9539e7740cf30ace6cefa1968504411b941d70f644a",
+      "updateIds": [
+        "1.26.6022.0.a32f5150-bcc2-42c5-9100-b6e7fddf4a95"
+      ],
+      "urls": [
+        "http://assets1.xboxlive.com/7/ee270b73-26e1-41f3-8715-997b4c460dc2/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.6022.0.1a5c8da3-b363-4887-95ff-38da3add0837/Microsoft.MinecraftWindowsBeta_1.26.6022.0_x64__8wekyb3d8bbwe.msixvc",
+        "http://assets2.xboxlive.com/7/ee270b73-26e1-41f3-8715-997b4c460dc2/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.6022.0.1a5c8da3-b363-4887-95ff-38da3add0837/Microsoft.MinecraftWindowsBeta_1.26.6022.0_x64__8wekyb3d8bbwe.msixvc"
+      ]
+    },
+    "1.26.60.21": {
+      "fileName": "Microsoft.MinecraftWindowsBeta_1.26.6021.0_x64__8wekyb3d8bbwe.msixvc",
+      "sha256": "e9f86fc8a3a0a42dd11bc8d7c4df90aad91c9b244f7a8e7a3761ff7ae5c506ed",
+      "updateIds": [
+        "1.26.6021.0.c1adc489-51ef-4486-bffe-87e95b9404da"
+      ],
+      "urls": [
+        "http://assets1.xboxlive.com/Z/847dd1ec-63c3-4d62-bc52-9869a94c6e8a/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.6021.0.33e14b09-4990-4484-8726-cde80dad7aeb/Microsoft.MinecraftWindowsBeta_1.26.6021.0_x64__8wekyb3d8bbwe.msixvc",
+        "http://assets2.xboxlive.com/Z/847dd1ec-63c3-4d62-bc52-9869a94c6e8a/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.6021.0.33e14b09-4990-4484-8726-cde80dad7aeb/Microsoft.MinecraftWindowsBeta_1.26.6021.0_x64__8wekyb3d8bbwe.msixvc"
+      ]
+    },
+    "1.26.50.27": {
+      "fileName": "Microsoft.MinecraftWindowsBeta_1.26.5027.0_x64__8wekyb3d8bbwe.msixvc",
+      "sha256": "884ddd34d28968aa745f9f47f7e1b38988480cefe5c377791336973d7c928bab",
+      "updateIds": [
+        "1.26.5027.0.159313ec-af23-4bbe-aff0-7b625033cf48"
+      ],
+      "urls": [
+        "http://assets1.xboxlive.com/Z/2d958585-77c7-411c-bac3-dac3e1d6bae4/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.5027.0.17615f0c-b7ed-42fa-b24e-1d9339eee1f4/Microsoft.MinecraftWindowsBeta_1.26.5027.0_x64__8wekyb3d8bbwe.msixvc",
+        "http://assets2.xboxlive.com/Z/2d958585-77c7-411c-bac3-dac3e1d6bae4/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.5027.0.17615f0c-b7ed-42fa-b24e-1d9339eee1f4/Microsoft.MinecraftWindowsBeta_1.26.5027.0_x64__8wekyb3d8bbwe.msixvc"
+      ]
+    },
+    "1.26.50.26": {
+      "fileName": "Microsoft.MinecraftWindowsBeta_1.26.5026.0_x64__8wekyb3d8bbwe.msixvc",
+      "sha256": "6e5fd326b8c25feb1e74b3af7054a17846ebadb5223900bd73764f6a4f0f1437",
+      "updateIds": [
+        "1.26.5026.0.03f98592-9028-4387-a10f-1bed882ac5c1"
+      ],
+      "urls": [
+        "http://assets1.xboxlive.com/1/a925bd0b-2b43-4ee5-8627-6b01424db621/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.5026.0.db9f683a-2750-420f-9f4a-671779cf8e16/Microsoft.MinecraftWindowsBeta_1.26.5026.0_x64__8wekyb3d8bbwe.msixvc",
+        "http://assets2.xboxlive.com/1/a925bd0b-2b43-4ee5-8627-6b01424db621/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.26.5026.0.db9f683a-2750-420f-9f4a-671779cf8e16/Microsoft.MinecraftWindowsBeta_1.26.5026.0_x64__8wekyb3d8bbwe.msixvc"
+      ]
+    },
+    "1.21.120.20": {
+      "fileName": "Microsoft.MinecraftWindowsBeta_1.21.12020.0_x64__8wekyb3d8bbwe.Appx",
+      "sha256": "15c76504a0279728c254b634b3d1a95d272e8652d8474c525149dc54cc996cae",
+      "updateIds": [
+        "c1872dc3-ddf8-4a91-844b-8dca1b681324"
+      ]
+    },
+    "1.21.110.26": {
+      "fileName": "Microsoft.MinecraftWindowsBeta_1.21.11026.0_x64__8wekyb3d8bbwe.Appx",
+      "sha256": "9514c6291b937e7b5c793dd83bf14c9044bcaeb5e35c998cd9262e1464ef545d"
+    },
+    "1.21.110.25": {
+      "fileName": "Microsoft.MinecraftWindowsBeta_1.21.11025.0_x64__8wekyb3d8bbwe.Appx",
+      "sha256": "3375038b02031671036723ab8666c98e149af51ebbe274e9e3dad097fc1f4c9d"
+    },
+    "1.21.110.24": {
+      "fileName": "Microsoft.MinecraftWindowsBeta_1.21.11024.0_x64__8wekyb3d8bbwe.Appx",
+      "sha256": "deb8efc3c7c80d2da3c24500dc180fc8cdd07e3f51c7da285a2c6d4639f673b1"
+    },
+    "1.21.110.23": {
+      "fileName": "Microsoft.MinecraftWindowsBeta_1.21.11023.0_x64__8wekyb3d8bbwe.Appx",
+      "sha256": "a5d2b21b7365ad4a5e0b42382cd9bc33fd25ca76830cde9b5d9d1f8b2594e073"
+    },
+    "1.21.110.22": {
+      "fileName": "Microsoft.MinecraftWindowsBeta_1.21.11022.0_x64__8wekyb3d8bbwe.Appx",
+      "sha256": "afa0da87c4b4a738edba50eddf1e1c08506adc51508240be63286a22c313de9b"
+    },
+    "1.21.110.20": {
+      "fileName": "Microsoft.MinecraftWindowsBeta_1.21.11020.0_x64__8wekyb3d8bbwe.Appx",
+      "sha256": "376db28c65ca497f9475783f50130f0b7477a8e2ab07b9074ef8776efff86e65"
+    },
+    "1.21.100.24": {
+      "fileName": "Microsoft.MinecraftWindowsBeta_1.21.10024.0_x64__8wekyb3d8bbwe.Appx",
+      "sha256": "73d1ff9a6b59ecadb223203d4dc6f48eed9bd9b525dc50855d3bacfffd00b419"
+    },
+    "1.21.100.23": {
+      "fileName": "Microsoft.MinecraftWindowsBeta_1.21.10023.0_x64__8wekyb3d8bbwe.Appx",
+      "sha256": "3b26abb63c5119b3ed8b7f4d6193d097c5b75f4c2c87b6293290a4a4707e5218"
+    },
+    "1.21.100.22": {
+      "fileName": "Microsoft.MinecraftWindowsBeta_1.21.10022.0_x64__8wekyb3d8bbwe.Appx",
+      "sha256": "9c7e7883522955e66054c74b41460cbf37c1822e4a3274decbf97dc14c7e5ee2"
     }
   }
 }

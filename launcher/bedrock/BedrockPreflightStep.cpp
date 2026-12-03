@@ -95,12 +95,17 @@ void BedrockPreflightStep::runChecks()
     }
     if (version) {
         if (version->isLegacyUwp()) {
-            lines << tr("  Windows pipeline: legacy UWP package (.appx) - download, hash check, extract, developer-mode "
-                        "registration, protocol launch.");
+            lines << tr("  Windows pipeline: legacy UWP package (.appx, versions up to 1.21.120.20) - download, hash check, "
+                        "extract, developer-mode registration, protocol launch.");
+            lines << tr("  Legacy UWP packages need Windows developer mode (Settings - For developers) enabled.");
         } else {
             lines << tr("  Windows pipeline: GDK package (.msixvc) - download, hash check, entitled install through "
                         "Windows, AppUserModelID launch.");
         }
+        lines << tr("  The entitled install needs the Windows account to own the game: signed in to the Microsoft Store "
+                    "with Minecraft for Windows owned (or Game Pass) and Gaming Services installed. An offline or local "
+                    "Windows account cannot pass it - the game requires one online sign-in on the machine; afterwards "
+                    "offline single-player works.");
         lines << tr("  The installed game is shared between Bedrock instances; this instance's game data folder is linked "
                     "to it on launch.");
     }
@@ -109,7 +114,9 @@ void BedrockPreflightStep::runChecks()
 #elif defined(Q_OS_LINUX)
     if (version && version->packaging() == BedrockVersion::Packaging::Appx) {
         emit logLines(lines, MessageLevel::Error);
-        emitFailed(tr("Legacy UWP packages (.appx) are Windows-only. Pick a current GDK-era version instead."));
+        emitFailed(tr("Legacy UWP packages (.appx, versions up to 1.21.120.20) are Windows-only: they need Windows "
+                      "developer-mode registration, which does not exist on Linux. Pick a current GDK-era version "
+                      "instead - or run the instance on Windows for a legacy version."));
         return;
     }
     lines << tr("  Linux pipeline: GDK-Proton backend (experimental) - the engine, umu and the licensing client are "

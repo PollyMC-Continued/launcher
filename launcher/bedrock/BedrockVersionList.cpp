@@ -207,6 +207,21 @@ void BedrockVersionListLoadTask::downloadFinished()
     std::sort(versions.begin(), versions.end(),
               [](const BedrockVersion::Ptr& a, const BedrockVersion::Ptr& b) { return BedrockVersion::isNewerThan(a->versionId(), b->versionId()); });
 
+    /*
+     * Every version selectable, none refused for an unclassifiable package:
+     * the sources above classify a version by the file name or URL extension
+     * they know for it; the versions only a mirror knows (no file name, no
+     * URL) would otherwise stay Packaging::Unknown and the install pipeline
+     * would later refuse them with "packaging unknown". Those get the
+     * boundary-based fallback (<= 1.21.120.20 -> legacy UWP .appx, newer ->
+     * GDK .msixvc); any source-provided classification always wins over it.
+     */
+    for (const BedrockVersion::Ptr& version : versions) {
+        if (version->packaging() == BedrockVersion::Packaging::Unknown) {
+            version->setPackaging(BedrockVersion::packagingForUnresolvedVersion(version->versionId()));
+        }
+    }
+
     m_list->m_fromSnapshot = fromSnapshot;
     m_list->m_lastRefreshed = QDateTime::currentDateTime();
     m_list->m_statusDescription = bedrockListTr("%1 versions loaded from %2 (%3)")
@@ -453,6 +468,11 @@ void BedrockVersionListLoadTask::parseShippedSnapshot(QMap<QString, BedrockVersi
                 version->setFileName(fileName);
             }
             version->setSha256(entry.value(QStringLiteral("sha256")).toString());
+            /* Legacy entries carry the update ids their download resolves through. */
+            const QJsonArray updateIds = entry.value(QStringLiteral("updateIds")).toArray();
+            for (const QJsonValue& value : updateIds) {
+                version->addUpdateId(value.toString());
+            }
             QStringList urls;
             const QJsonArray urlArray = entry.value(QStringLiteral("urls")).toArray();
             for (const QJsonValue& value : urlArray) {

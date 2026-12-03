@@ -36,13 +36,19 @@
 
 #include <utility>
 
+#include <QCoreApplication>
 #include <QDir>
 #include <QFile>
 #include <QFileInfo>
+#include <QImageReader>
+#include <QJsonArray>
+#include <QJsonDocument>
+#include <QJsonObject>
 #include <QMessageBox>
 #include <QProcess>
 #include <QProcessEnvironment>
 #include <QRegularExpression>
+#include <QThread>
 
 #include "Application.h"
 #include "BedrockArtifacts.h"
@@ -59,6 +65,34 @@
 
 #if defined(Q_OS_WIN)
 namespace {
+
+/*
+ * Asks a yes/no question from any thread. QMessageBox may only run on the
+ * GUI thread (Windows in particular refuses to show a native message box
+ * from a worker thread, and Qt warns about it), while the launch pipeline
+ * runs parts of itself on QtConcurrent worker threads - so when this is
+ * called from one of those, the dialog is marshalled to the GUI thread and
+ * the worker blocks (a bounded, user-driven wait) until the answer is back.
+ */
+bool askYesNoOnGuiThread(const QString& title, const QString& text)
+{
+    if (QThread::currentThread() == QCoreApplication::instance()->thread()) {
+        return QMessageBox::question(nullptr, title, text, QMessageBox::Yes | QMessageBox::No, QMessageBox::No) == QMessageBox::Yes;
+    }
+    bool answer = false;
+    const bool invoked = QMetaObject::invokeMethod(
+        QCoreApplication::instance(),
+        [&answer, title, text]() {
+            answer = QMessageBox::question(nullptr, title, text, QMessageBox::Yes | QMessageBox::No, QMessageBox::No) == QMessageBox::Yes;
+        },
+        Qt::BlockingQueuedConnection);
+    return invoked && answer;
+}
+
+/* How long the activated game process is watched at startup (see
+ * watchActivatedProcess): long enough for a broken start to die, short enough
+ * not to hold the launch for a game that is simply still loading. */
+constexpr int kActivationWatchMs = 10 * 1000;
 
 /*
  * The GDK-era game data folder: %APPDATA%\Minecraft Bedrock (the Phase 0
@@ -360,6 +394,17 @@ QString BedrockWindowsLaunchStep::launchBlocking(const BedrockVersion::Ptr& vers
         return tr("Could not activate the installed Bedrock game: %1").arg(error);
     }
     emit logLine(tr("Activated the installed Bedrock game (PID %1).").arg(pid), MessageLevel::Launcher);
+    /*
+     * The activated PID is watched briefly: a game that dies within the first
+     * seconds failed to start (missing Gaming Services, a broken entitlement,
+     * a driver crash), and an activation that "succeeded" but produced no
+     * running game must be reported as a failed start - not as a launch.
+     */
+    QString watchCause;
+    if (!GdkPackageInstaller::watchActivatedProcess(pid, kActivationWatchMs, &watchCause)) {
+        return tr("The activated Bedrock game did not survive the startup watch: %1").arg(watchCause);
+    }
+    emit logLine(tr("The activated game is still running: the launch is on track."), MessageLevel::Launcher);
     return QString();
 #else
     Q_UNUSED(version)
@@ -403,19 +448,20 @@ void BedrockWindowsLaunchStep::redirectGameData(const BedrockVersion::Ptr& versi
             /*
              * First redirection while the game already has data: adopt it into
              * this instance (one move on the same drive, the usual case), after
-             * an explicit confirmation.
+             * an explicit confirmation. This runs on the QtConcurrent worker
+             * thread (see launchBlocking), so the dialog goes through
+             * askYesNoOnGuiThread: a direct QMessageBox::question() here
+             * crashed the launcher on Windows.
              */
-            const auto answer = QMessageBox::question(nullptr,
-                                                      tr("Move the Bedrock game data into this instance?"),
-                                                      tr("The game currently keeps its data (worlds, resource packs, "
-                                                         "settings) in:\n%1\n\nMove it into this instance and link the game "
-                                                         "to the instance's data folder from now on?\n\nEach Bedrock "
-                                                         "instance then keeps its own data; the instance launched last is "
-                                                         "the active one while several run.")
-                                                          .arg(QDir::toNativeSeparators(dataFolder)),
-                                                      QMessageBox::Yes | QMessageBox::No,
-                                                      QMessageBox::No);
-            if (answer != QMessageBox::Yes) {
+            const bool moveIt = askYesNoOnGuiThread(
+                tr("Move the Bedrock game data into this instance?"),
+                tr("The game currently keeps its data (worlds, resource packs, "
+                   "settings) in:\n%1\n\nMove it into this instance and link the game "
+                   "to the instance's data folder from now on?\n\nEach Bedrock "
+                   "instance then keeps its own data; the instance launched last is "
+                   "the active one while several run.")
+                    .arg(QDir::toNativeSeparators(dataFolder)));
+            if (!moveIt) {
                 emit logLine(tr("Game data: kept in the game's default folder (the instance shares it)."), MessageLevel::Launcher);
                 return;
             }
@@ -600,9 +646,12 @@ void BedrockLinuxLaunchStep::writeRegistryToken()
 {
     /*
      * Advanced: the in-game Xbox sign-in under WineGDK reads a Microsoft
-     * account refresh token from the prefix registry. When the instance has
-     * one configured, best-effort write it into the per-instance prefix; a
-     * failure is logged, never fatal (see TESTING.md for verification).
+     * account refresh token from the prefix registry - HKLM\Software\Wine\WineGDK,
+     * value "RefreshToken" (verified against BedrockOnLinux's bol/auth.py: it
+     * writes the machine hive, not the current user's - the earlier HKCU
+     * write never reached the game). When the instance has one configured,
+     * best-effort write it into the per-instance prefix; a failure is logged,
+     * never fatal (see TESTING.md).
      */
     const QString token = m_bedrockInstance->settings()->get("BedrockMsaRefreshToken").toString();
     if (token.isEmpty()) {
@@ -617,7 +666,7 @@ void BedrockLinuxLaunchStep::writeRegistryToken()
     reg.setProgram(umuRun);
     reg.setArguments({ QStringLiteral("reg"),
                        QStringLiteral("add"),
-                       QStringLiteral("HKCU\\") + BedrockArtifacts::winegdkTokenRegistryKey(),
+                       QStringLiteral("HKLM\\") + BedrockArtifacts::winegdkTokenRegistryKey(),
                        QStringLiteral("/v"),
                        BedrockArtifacts::winegdkTokenRegistryValue(),
                        QStringLiteral("/t"),
@@ -726,4 +775,247 @@ void BedrockLinuxLaunchStep::gameProcessStateChanged(LoggedProcess::State state)
         default:
             break;
     }
+}
+
+////// BedrockSkinSyncStep //////
+
+#if defined(Q_OS_WIN) || defined(Q_OS_LINUX)
+namespace {
+
+/*
+ * The fixed identifiers of the generated personal skin pack. The game keys the
+ * player's selected skin by these (the pack's serialize name plus the skin's
+ * localization name), so they must stay stable: a pack re-synced with new
+ * texture bytes then updates the selected skin without re-picking it in the
+ * dressing room. The exact persistence-key format is flagged for on-device
+ * verification in TESTING.md.
+ */
+const QString kSkinPackSerializeName = QStringLiteral("launcher_personal");
+const QString kSkinPackSkinName = QStringLiteral("launcher_skin");
+const QString kSkinTextureFileName = QStringLiteral("launcher_skin.png");
+const QString kCapeTextureFileName = QStringLiteral("launcher_cape.png");
+
+/* True when the file exists and decodes as a PNG image. */
+bool isReadablePng(const QString& path, QSize* size)
+{
+    QImageReader reader(path);
+    if (!reader.canRead()) {
+        return false;
+    }
+    const QSize decoded = reader.size();
+    if (size) {
+        *size = decoded;
+    }
+    return !decoded.isEmpty();
+}
+
+}  // namespace
+#endif  // Q_OS_WIN || Q_OS_LINUX
+
+BedrockSkinSyncStep::BedrockSkinSyncStep(LaunchTask* parent, BedrockInstance* instance)
+    : LaunchStep(parent), m_bedrockInstance(instance)
+{}
+
+void BedrockSkinSyncStep::executeTask()
+{
+#if defined(Q_OS_WIN) || defined(Q_OS_LINUX)
+    const QString skinPath = m_bedrockInstance->settings()->get("BedrockSkinPath").toString();
+    const QString capePath = m_bedrockInstance->settings()->get("BedrockCapePath").toString();
+
+    /* Nothing configured: the step stays quiet and the game uses whatever it has. */
+    if (skinPath.isEmpty() && capePath.isEmpty()) {
+        emitSucceeded();
+        return;
+    }
+    if (!m_bedrockInstance->settings()->get("BedrockSyncSkinPack").toBool()) {
+        emit logLine(tr("Skin pack sync: disabled in this instance's settings, the launcher-chosen skin was not synced."),
+                     MessageLevel::Launcher);
+        emitSucceeded();
+        return;
+    }
+    if (skinPath.isEmpty()) {
+        emitFailed(tr("A cape is configured for this instance but no skin is: a Bedrock cape rides on a skin entry, "
+                      "so set the skin PNG too (or clear the cape)."));
+        return;
+    }
+
+    setStatus(tr("Syncing this instance's skin"));
+
+    QSize skinSize;
+    if (!isReadablePng(skinPath, &skinSize)) {
+        emitFailed(tr("The configured skin file is not a readable PNG image:\n%1").arg(skinPath));
+        return;
+    }
+    /*
+     * Classic skins are 64x64 (legacy: 64x32). Anything else is most likely a
+     * mistake (screenshots, the wrong PNG), so the sync refuses it instead of
+     * shipping a texture the game would show as garbage.
+     */
+    if (skinSize != QSize(64, 64) && skinSize != QSize(64, 32)) {
+        emitFailed(tr("The configured skin is %1x%2 pixels; a Bedrock skin must be 64x64 (or the legacy 64x32).")
+                       .arg(skinSize.width())
+                       .arg(skinSize.height()));
+        return;
+    }
+    if (!capePath.isEmpty() && !isReadablePng(capePath, nullptr)) {
+        emitFailed(tr("The configured cape file is not a readable PNG image:\n%1").arg(capePath));
+        return;
+    }
+
+    const QString packDir = packDestinationDir();
+    if (packDir.isEmpty()) {
+        emitFailed(tr("The skin pack could not be synced: the game's data folder could not be determined. "
+                      "Launch the game once first, then try again."));
+        return;
+    }
+    if (!FS::ensureFolderPathExists(packDir)) {
+        emitFailed(tr("The skin pack folder could not be created:\n%1").arg(packDir));
+        return;
+    }
+
+    /* The pack files are rewritten on every start, so launcher-side changes always reach the game. */
+    const bool copiedSkin = copyIfDifferent(skinPath, FS::PathCombine(packDir, kSkinTextureFileName));
+    if (!copiedSkin) {
+        emitFailed(tr("The skin texture could not be copied into the game data folder."));
+        return;
+    }
+    if (!capePath.isEmpty() && !copyIfDifferent(capePath, FS::PathCombine(packDir, kCapeTextureFileName))) {
+        emitFailed(tr("The cape texture could not be copied into the game data folder."));
+        return;
+    }
+    if (!writeSkinPackJson(packDir, !capePath.isEmpty())) {
+        emitFailed(tr("The skin pack's skins.json could not be written into the game data folder."));
+        return;
+    }
+
+    const QString armModel = m_bedrockInstance->settings()->get("BedrockSkinArmModel").toString();
+    emit logLine(tr("Skin pack synced: %1 arms (%2 model)%3.")
+                     .arg(armModel == QStringLiteral("slim") ? tr("slim") : tr("classic"),
+                          armModel == QStringLiteral("slim") ? QStringLiteral("customSlim") : QStringLiteral("custom"))
+                     .arg(capePath.isEmpty() ? QString() : tr(" with the launcher-chosen cape")),
+                 MessageLevel::Launcher);
+    emit logLine(tr("Select it once in the game's dressing room; the pack keeps the same identity, so later syncs update it."),
+                 MessageLevel::Launcher);
+    emitSucceeded();
+#else
+    emitSucceeded();
+#endif
+}
+
+QString BedrockSkinSyncStep::packDestinationDir()
+{
+#if defined(Q_OS_WIN)
+    /*
+     * The pack must land in the game's active data folder:
+     *  - per-instance data on: the instance's gamedata folder (the junction
+     *    the platform step creates right after this points the game at it);
+     *  - per-instance data off: the game's own default folder (GDK era:
+     *    %APPDATA%\Minecraft Bedrock; legacy UWP era: the package's
+     *    LocalState, resolved through the installed package).
+     */
+    const bool separateData = m_bedrockInstance->settings()->get("BedrockSeparateGameData").toBool();
+    QString dataFolder;
+    if (separateData) {
+        dataFolder = BedrockPaths::instanceGameDataDir(m_bedrockInstance);
+    } else {
+        const BedrockVersion::Ptr version = BedrockVersionList::get()->findBedrockVersion(m_bedrockInstance->bedrockVersion());
+        const QString installed = GdkPackageInstaller::installedMinecraftPackageFullName();
+        dataFolder = (version && version->isLegacyUwp()) ? uwpEraDataFolder(installed) : gdkEraDataFolder();
+    }
+    if (dataFolder.isEmpty()) {
+        return QString();
+    }
+    return FS::PathCombine(FS::PathCombine(FS::PathCombine(dataFolder, QStringLiteral("games"),
+                                                           QStringLiteral("com.mojang")),
+                                          QStringLiteral("skin_packs")),
+                           kSkinPackSerializeName);
+#elif defined(Q_OS_LINUX)
+    /*
+     * The Linux backend's game data lives inside the per-instance Wine prefix
+     * (the WineGDK game is a Windows GDK title): the game's data folder
+     * mirrors under AppData\Roaming\Minecraft Bedrock. [U] in TESTING.md.
+     */
+    const QString prefix = BedrockPaths::instancePrefixDir(m_bedrockInstance);
+    if (prefix.isEmpty()) {
+        return QString();
+    }
+    const QString dataFolder = FS::PathCombine(FS::PathCombine(FS::PathCombine(FS::PathCombine(prefix, QStringLiteral("drive_c")),
+                                                                             QStringLiteral("users")),
+                                                             QStringLiteral("steamuser")),
+                                              QStringLiteral("AppData/Roaming/Minecraft Bedrock"));
+    return FS::PathCombine(FS::PathCombine(FS::PathCombine(dataFolder, QStringLiteral("games"),
+                                                           QStringLiteral("com.mojang")),
+                                          QStringLiteral("skin_packs")),
+                           kSkinPackSerializeName);
+#else
+    return QString();
+#endif
+}
+
+bool BedrockSkinSyncStep::copyIfDifferent(const QString& source, const QString& destination)
+{
+    if (QFile::exists(destination)) {
+        QFile::remove(destination);
+    }
+    return QFile::copy(source, destination);
+}
+
+bool BedrockSkinSyncStep::writeSkinPackJson(const QString& packDir, bool withCape)
+{
+    /*
+     * The skins.json shape follows Microsoft's skin pack reference
+     * (serialize_name / localization_name / skins[] with localization_name,
+     * geometry, texture, type); the "cape" field is the community-documented
+     * way a cape texture rides on a skin entry (see TESTING.md). The geometry
+     * picks the arm model: geometry.humanoid.custom is the classic (Steve,
+     * 4-pixel) model, geometry.humanoid.customSlim the slim (Alex, 3-pixel)
+     * one.
+     */
+    const QString armModel = m_bedrockInstance->settings()->get("BedrockSkinArmModel").toString();
+    const bool slim = armModel.compare(QStringLiteral("slim"), Qt::CaseInsensitive) == 0;
+    const QString geometry = slim ? QStringLiteral("geometry.humanoid.customSlim") : QStringLiteral("geometry.humanoid.custom");
+
+    QJsonObject skin;
+    skin.insert(QStringLiteral("localization_name"), kSkinPackSkinName);
+    skin.insert(QStringLiteral("geometry"), geometry);
+    skin.insert(QStringLiteral("texture"), kSkinTextureFileName);
+    if (withCape) {
+        skin.insert(QStringLiteral("cape"), kCapeTextureFileName);
+    }
+    skin.insert(QStringLiteral("type"), QStringLiteral("free"));
+
+    QJsonObject root;
+    root.insert(QStringLiteral("serialize_name"), kSkinPackSerializeName);
+    root.insert(QStringLiteral("localization_name"), kSkinPackSerializeName);
+    root.insert(QStringLiteral("skins"), QJsonArray{ skin });
+
+    const QString jsonPath = FS::PathCombine(packDir, QStringLiteral("skins.json"));
+    QFile jsonFile(jsonPath);
+    if (!jsonFile.open(QIODevice::WriteOnly | QIODevice::Truncate)) {
+        return false;
+    }
+    jsonFile.write(QJsonDocument(root).toJson(QJsonDocument::Indented));
+    jsonFile.close();
+
+    /* The pack's texts: the dressing room shows these names. */
+    const QString textsDir = FS::PathCombine(packDir, QStringLiteral("texts"));
+    if (!FS::ensureFolderPathExists(textsDir)) {
+        return false;
+    }
+    QFile langFile(FS::PathCombine(textsDir, QStringLiteral("en_US.lang")));
+    if (!langFile.open(QIODevice::WriteOnly | QIODevice::Truncate)) {
+        return false;
+    }
+    langFile.write(QStringLiteral("skinpack.%1=Launcher skin\nskin.%1.%2=Launcher skin\n")
+                       .arg(kSkinPackSerializeName, kSkinPackSkinName)
+                       .toUtf8());
+    langFile.close();
+
+    QFile languagesFile(FS::PathCombine(textsDir, QStringLiteral("languages.json")));
+    if (!languagesFile.open(QIODevice::WriteOnly | QIODevice::Truncate)) {
+        return false;
+    }
+    languagesFile.write(QJsonDocument(QJsonArray{ QStringLiteral("en_US") }).toJson(QJsonDocument::Compact));
+    languagesFile.close();
+    return true;
 }

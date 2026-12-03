@@ -264,7 +264,8 @@ void BedrockInstallTask::tryFe3Resolution()
         if (!m_fe3Error.isEmpty()) {
             detail = QStringLiteral(" (") + m_fe3Error + QStringLiteral(")");
         }
-        emitFailed(tr("No download location could be resolved for Bedrock %1. Every mirror of the version databases failed%2.")
+        emitFailed(tr("No download location could be resolved for Bedrock %1. Every mirror of the version databases failed%2. "
+                      "Legacy UWP versions resolve through the Microsoft delivery service, which needs internet access.")
                        .arg(m_version->versionId(), detail));
         return;
     }
@@ -405,7 +406,12 @@ void BedrockInstallTask::continueWindowsInstall(const QString& installed)
         },
         [this](QString error) {
             if (!error.isEmpty()) {
-                emitFailed(tr("Windows refused to install the Bedrock %1 package: %2").arg(m_version->versionId(), error));
+                emitFailed(tr("Windows refused to install the Bedrock %1 package: %2\n\n"
+                              "The GDK install is an entitled deployment: the Windows account must be signed in to the "
+                              "Microsoft Store and own Minecraft for Windows (or have it through Game Pass), and Windows "
+                              "Gaming Services must be installed and healthy. An offline or local Windows account cannot "
+                              "pass it - the game requires one online sign-in on this machine.")
+                               .arg(m_version->versionId(), error));
                 return;
             }
             finishInstall(false);

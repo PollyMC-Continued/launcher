@@ -82,12 +82,25 @@ void BedrockInstance::loadSpecificSettings()
      *  - BedrockLinuxLaunchCommand: advanced; the full launch command of the
      *    experimental Linux backend (placeholders {umu_run} {engine} {prefix}
      *    {xodus} {game_dir}).
+     *
+     * Launcher-chosen look (the skin/cape sync step):
+     *  - BedrockSkinPath: a 64x64 skin PNG synced into the game data as a
+     *    personal skin pack before every start.
+     *  - BedrockSkinArmModel: "classic" (Steve, 4-pixel arms) or "slim"
+     *    (Alex, 3-pixel arms).
+     *  - BedrockCapePath: an optional cape PNG riding on the skin entry.
+     *  - BedrockSyncSkinPack (default on): the sync itself, so the look can
+     *    be kept configured but inactive.
      */
     m_settings->registerSetting("BedrockSeparateGameData", true);
     m_settings->registerSetting("BedrockXodusPath", "");
     m_settings->registerSetting("BedrockGdkLaunchHelperPath", "");
     m_settings->registerSetting("BedrockMsaRefreshToken", "");
     m_settings->registerSetting("BedrockLinuxLaunchCommand", "");
+    m_settings->registerSetting("BedrockSkinPath", "");
+    m_settings->registerSetting("BedrockSkinArmModel", "classic");
+    m_settings->registerSetting("BedrockCapePath", "");
+    m_settings->registerSetting("BedrockSyncSkinPack", true);
 
     setSpecificSettingsLoaded(true);
 }
@@ -159,12 +172,16 @@ LaunchTask* BedrockInstance::createLaunchTask(AuthSessionPtr account, MinecraftT
     /*
      * The pipeline: the pre-flight check prints what the launcher knows about
      * the instance's Bedrock version (and fails when none is selected), the
-     * ensure step installs the game when it is missing, and the platform step
-     * launches it (Windows: activation of the installed package; Linux: the
-     * experimental GDK-Proton backend).
+     * ensure step installs the game when it is missing, the skin/cape step
+     * syncs the instance's launcher-chosen look into the game data, and the
+     * platform step launches it (Windows: activation of the installed
+     * package; Linux: the experimental GDK-Proton backend).
      */
     process->appendStep(makeShared<BedrockPreflightStep>(process.get(), this));
     process->appendStep(makeShared<BedrockEnsureGameStep>(process.get(), this));
+#if defined(Q_OS_WIN) || defined(Q_OS_LINUX)
+    process->appendStep(makeShared<BedrockSkinSyncStep>(process.get(), this));
+#endif
 #if defined(Q_OS_WIN)
     process->appendStep(makeShared<BedrockWindowsLaunchStep>(process.get(), this));
 #elif defined(Q_OS_LINUX)
@@ -236,12 +253,31 @@ QStringList BedrockInstance::verboseDescription(AuthSessionPtr session, Minecraf
            "extract-and-register; launch through the package's AppUserModelID";
     out << "  game data: " + (settings()->get("BedrockSeparateGameData").toBool() ? QStringLiteral("per-instance (linked on launch)")
                                                                                     : QStringLiteral("shared with the game's default folder"));
+    out << "  skin sync: " + skinSyncDescription();
 #elif defined(Q_OS_LINUX)
     out << "  backend: Linux - GDK-Proton (experimental), per-instance prefix, Xodus licensing client, umu-run";
+    out << "  skin sync: " + skinSyncDescription();
 #else
     out << "  backend: none (this platform has no Bedrock backend)";
 #endif
     return out;
+}
+
+QString BedrockInstance::skinSyncDescription()
+{
+    const QString skinPath = settings()->get("BedrockSkinPath").toString();
+    if (skinPath.isEmpty()) {
+        return QStringLiteral("off (no skin configured)");
+    }
+    const bool active = settings()->get("BedrockSyncSkinPack").toBool();
+    const QString arms = settings()->get("BedrockSkinArmModel").toString() == QStringLiteral("slim")
+        ? QStringLiteral("slim")
+        : QStringLiteral("classic");
+    const bool cape = !settings()->get("BedrockCapePath").toString().isEmpty();
+    return QStringLiteral("%1 (%2 arms%3)")
+        .arg(active ? QStringLiteral("on") : QStringLiteral("configured but disabled"),
+             arms,
+             cape ? QStringLiteral(", with a cape") : QString());
 }
 
 void BedrockInstance::updateRuntimeContext()

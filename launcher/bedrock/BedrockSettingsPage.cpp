@@ -35,6 +35,7 @@
 #include "BedrockSettingsPage.h"
 
 #include <QCheckBox>
+#include <QComboBox>
 #include <QFileDialog>
 #include <QFormLayout>
 #include <QHBoxLayout>
@@ -46,7 +47,7 @@
 namespace {
 
 /* A path editor with a Browse button, as one form row widget. */
-QWidget* pathRow(QLineEdit* editor, QWidget* parent)
+QWidget* pathRow(QLineEdit* editor, QWidget* parent, const QString& nameFilter = QString())
 {
     auto row = new QWidget(parent);
     auto layout = new QHBoxLayout(row);
@@ -55,8 +56,8 @@ QWidget* pathRow(QLineEdit* editor, QWidget* parent)
     layout->addWidget(editor, 1);
     auto browse = new QPushButton(QObject::tr("Browse..."), parent);
     layout->addWidget(browse);
-    QObject::connect(browse, &QPushButton::clicked, parent, [editor, parent]() {
-        const QString path = QFileDialog::getOpenFileName(parent, QObject::tr("Pick the file"), editor->text());
+    QObject::connect(browse, &QPushButton::clicked, parent, [editor, parent, nameFilter]() {
+        const QString path = QFileDialog::getOpenFileName(parent, QObject::tr("Pick the file"), editor->text(), nameFilter);
         if (!path.isEmpty()) {
             editor->setText(path);
         }
@@ -114,6 +115,38 @@ BedrockSettingsPage::BedrockSettingsPage(BedrockInstance* instance, QWidget* par
     form->addRow(tr("Microsoft account refresh token"), m_msaRefreshToken);
 #endif
 
+    /*
+     * The launcher-chosen look (Windows and Linux backends): the skin/cape
+     * sync step writes these into the game's data folder as a personal skin
+     * pack before every start.
+     */
+    m_skinPath = new QLineEdit(this);
+    m_skinPath->setText(m_instance->settings()->get("BedrockSkinPath").toString());
+    m_skinPath->setToolTip(tr("A 64x64 skin PNG synced into the game data as a personal skin pack before every "
+                             "start, so the game launches with the launcher-chosen skin. Pick it once in the "
+                             "game's dressing room; the pack keeps its identity across syncs."));
+    form->addRow(tr("Skin PNG"), pathRow(m_skinPath, this, tr("PNG images (*.png)")));
+
+    m_skinArmModel = new QComboBox(this);
+    // The item order matches the stored values.
+    m_skinArmModel->addItem(tr("Classic (4-pixel arms)"));
+    m_skinArmModel->addItem(tr("Slim (3-pixel arms)"));
+    m_skinArmModel->setCurrentIndex(
+        m_instance->settings()->get("BedrockSkinArmModel").toString() == QStringLiteral("slim") ? 1 : 0);
+    m_skinArmModel->setToolTip(tr("The arm model the synced skin is worn with: classic is the Steve model "
+                                 "(geometry.humanoid.custom), slim the Alex model (geometry.humanoid.customSlim)."));
+    form->addRow(tr("Skin arm model"), m_skinArmModel);
+
+    m_capePath = new QLineEdit(this);
+    m_capePath->setText(m_instance->settings()->get("BedrockCapePath").toString());
+    m_capePath->setToolTip(tr("An optional cape PNG (64x32) that rides on the synced skin entry. Needs a skin to "
+                             "be set."));
+    form->addRow(tr("Cape PNG"), pathRow(m_capePath, this, tr("PNG images (*.png)")));
+
+    m_syncSkinPack = new QCheckBox(tr("Sync the launcher-chosen skin and cape into the game data on every start"), this);
+    m_syncSkinPack->setChecked(m_instance->settings()->get("BedrockSyncSkinPack").toBool());
+    form->addRow(QString(), m_syncSkinPack);
+
     layout->addLayout(form);
     layout->addStretch(1);
 
@@ -133,11 +166,19 @@ bool BedrockSettingsPage::apply()
     m_instance->settings()->set("BedrockLinuxLaunchCommand", m_launchCommand->text().trimmed());
     m_instance->settings()->set("BedrockMsaRefreshToken", m_msaRefreshToken->text().trimmed());
 #endif
+    m_instance->settings()->set("BedrockSkinPath", m_skinPath->text().trimmed());
+    m_instance->settings()->set("BedrockSkinArmModel", m_skinArmModel->currentIndex() == 1 ? "slim" : "classic");
+    m_instance->settings()->set("BedrockCapePath", m_capePath->text().trimmed());
+    m_instance->settings()->set("BedrockSyncSkinPack", m_syncSkinPack->isChecked());
     return true;
 }
 
 void BedrockSettingsPage::retranslate()
 {
+    /* The arm model combo's item order must match the stored values. */
+    m_skinArmModel->setItemText(0, tr("Classic (4-pixel arms)"));
+    m_skinArmModel->setItemText(1, tr("Slim (3-pixel arms)"));
+    m_syncSkinPack->setText(tr("Sync the launcher-chosen skin and cape into the game data on every start"));
 #if defined(Q_OS_WIN)
     m_infoLabel->setText(tr(
         "A Bedrock instance is a data profile around the installed game: the game itself is installed once per version "
