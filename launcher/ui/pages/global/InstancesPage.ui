@@ -41,7 +41,7 @@
       <property name="geometry">
        <rect>
         <x>0</x>
-        <y>-149</y>
+        <y>0</y>
         <width>746</width>
         <height>1222</height>
        </rect>
@@ -53,34 +53,169 @@
           <string>Sort instances by</string>
          </property>
          <layout class="QVBoxLayout" name="sortBoxLayout">
+          <property name="leftMargin">
+           <number>0</number>
+          </property>
+          <property name="topMargin">
+           <number>0</number>
+          </property>
+          <property name="rightMargin">
+           <number>0</number>
+          </property>
+          <property name="bottomMargin">
+           <number>0</number>
+          </property>
+          <property name="spacing">
+           <number>0</number>
+          </property>
           <item>
-           <widget class="QRadioButton" name="sortByNameBtn">
-            <property name="text">
-             <string>By &amp;name</string>
+           <widget class="QWidget" name="sortByNameRow" native="true">
+            <property name="settingsRow" stdset="0">
+             <bool>true</bool>
             </property>
-            <attribute name="buttonGroup">
-             <string notr="true">sortingModeGroup</string>
-            </attribute>
+            <layout class="QVBoxLayout" name="sortByNameRowLayout">
+             <property name="leftMargin">
+              <number>0</number>
+             </property>
+             <property name="topMargin">
+              <number>0</number>
+             </property>
+             <property name="rightMargin">
+              <number>0</number>
+             </property>
+             <property name="bottomMargin">
+              <number>0</number>
+             </property>
+             <property name="spacing">
+              <number>0</number>
+             </property>
+             <item>
+              <widget class="QRadioButton" name="sortByNameBtn">
+               <property name="text">
+                <string>By &amp;name</string>
+               </property>
+               <attribute name="buttonGroup">
+                <string notr="true">sortingModeGroup</string>
+               </attribute>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="sortByNameDescription">
+               <property name="text">
+                <string>From A to Z.</string>
+               </property>
+               <property name="wordWrap">
+                <bool>true</bool>
+               </property>
+               <property name="settingDescriptionIndent" stdset="0">
+                <bool>true</bool>
+               </property>
+               <property name="settingDescription" stdset="0">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+            </layout>
            </widget>
           </item>
           <item>
-           <widget class="QRadioButton" name="sortLastLaunchedBtn">
-            <property name="text">
-             <string>&amp;By last launched</string>
+           <widget class="QWidget" name="sortLastLaunchedRow" native="true">
+            <property name="settingsRow" stdset="0">
+             <bool>true</bool>
             </property>
-            <attribute name="buttonGroup">
-             <string notr="true">sortingModeGroup</string>
-            </attribute>
+            <layout class="QVBoxLayout" name="sortLastLaunchedRowLayout">
+             <property name="leftMargin">
+              <number>0</number>
+             </property>
+             <property name="topMargin">
+              <number>0</number>
+             </property>
+             <property name="rightMargin">
+              <number>0</number>
+             </property>
+             <property name="bottomMargin">
+              <number>0</number>
+             </property>
+             <property name="spacing">
+              <number>0</number>
+             </property>
+             <item>
+              <widget class="QRadioButton" name="sortLastLaunchedBtn">
+               <property name="text">
+                <string>&amp;By last launched</string>
+               </property>
+               <attribute name="buttonGroup">
+                <string notr="true">sortingModeGroup</string>
+               </attribute>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="sortLastLaunchedDescription">
+               <property name="text">
+                <string>The one you played most recently comes first.</string>
+               </property>
+               <property name="wordWrap">
+                <bool>true</bool>
+               </property>
+               <property name="settingDescriptionIndent" stdset="0">
+                <bool>true</bool>
+               </property>
+               <property name="settingDescription" stdset="0">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+            </layout>
            </widget>
           </item>
           <item>
-           <widget class="QRadioButton" name="sortByTimePlayedBtn">
-            <property name="text">
-             <string>By &amp;time played</string>
+           <widget class="QWidget" name="sortByTimePlayedRow" native="true">
+            <property name="settingsRow" stdset="0">
+             <bool>true</bool>
             </property>
-            <attribute name="buttonGroup">
-             <string notr="true">sortingModeGroup</string>
-            </attribute>
+            <layout class="QVBoxLayout" name="sortByTimePlayedRowLayout">
+             <property name="leftMargin">
+              <number>0</number>
+             </property>
+             <property name="topMargin">
+              <number>0</number>
+             </property>
+             <property name="rightMargin">
+              <number>0</number>
+             </property>
+             <property name="bottomMargin">
+              <number>0</number>
+             </property>
+             <property name="spacing">
+              <number>0</number>
+             </property>
+             <item>
+              <widget class="QRadioButton" name="sortByTimePlayedBtn">
+               <property name="text">
+                <string>By &amp;time played</string>
+               </property>
+               <attribute name="buttonGroup">
+                <string notr="true">sortingModeGroup</string>
+               </attribute>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="sortByTimePlayedDescription">
+               <property name="text">
+                <string>The one with the most hours played comes first.</string>
+               </property>
+               <property name="wordWrap">
+                <bool>true</bool>
+               </property>
+               <property name="settingDescriptionIndent" stdset="0">
+                <bool>true</bool>
+               </property>
+               <property name="settingDescription" stdset="0">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+            </layout>
            </widget>
           </item>
          </layout>
@@ -92,82 +227,169 @@
           <string>When you rename an instance</string>
          </property>
          <layout class="QVBoxLayout" name="renameBoxLayout">
+          <property name="leftMargin">
+           <number>0</number>
+          </property>
+          <property name="topMargin">
+           <number>0</number>
+          </property>
+          <property name="rightMargin">
+           <number>0</number>
+          </property>
+          <property name="bottomMargin">
+           <number>0</number>
+          </property>
+          <property name="spacing">
+           <number>0</number>
+          </property>
           <item>
-           <widget class="QRadioButton" name="askToRenameDirBtn">
-            <property name="text">
-             <string>Ask what to do</string>
+           <widget class="QWidget" name="askToRenameDirRow" native="true">
+            <property name="settingsRow" stdset="0">
+             <bool>true</bool>
             </property>
-            <attribute name="buttonGroup">
-             <string notr="true">renamingBehaviorGroup</string>
-            </attribute>
+            <layout class="QVBoxLayout" name="askToRenameDirRowLayout">
+             <property name="leftMargin">
+              <number>0</number>
+             </property>
+             <property name="topMargin">
+              <number>0</number>
+             </property>
+             <property name="rightMargin">
+              <number>0</number>
+             </property>
+             <property name="bottomMargin">
+              <number>0</number>
+             </property>
+             <property name="spacing">
+              <number>0</number>
+             </property>
+             <item>
+              <widget class="QRadioButton" name="askToRenameDirBtn">
+               <property name="text">
+                <string>Ask what to do</string>
+               </property>
+               <attribute name="buttonGroup">
+                <string notr="true">renamingBehaviorGroup</string>
+               </attribute>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="askToRenameDirDescription">
+               <property name="text">
+                <string>Choose each time whether the folder is renamed too.</string>
+               </property>
+               <property name="wordWrap">
+                <bool>true</bool>
+               </property>
+               <property name="settingDescriptionIndent" stdset="0">
+                <bool>true</bool>
+               </property>
+               <property name="settingDescription" stdset="0">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+            </layout>
            </widget>
           </item>
           <item>
-           <widget class="QLabel" name="askToRenameDirDescription">
-            <property name="text">
-             <string>Choose each time whether the folder is renamed too.</string>
-            </property>
-            <property name="wordWrap">
+           <widget class="QWidget" name="alwaysRenameDirRow" native="true">
+            <property name="settingsRow" stdset="0">
              <bool>true</bool>
             </property>
-            <property name="settingDescriptionIndent" stdset="0">
-      <bool>true</bool>
-     </property>
-     <property name="settingDescription" stdset="0">
-             <bool>true</bool>
-            </property>
+            <layout class="QVBoxLayout" name="alwaysRenameDirRowLayout">
+             <property name="leftMargin">
+              <number>0</number>
+             </property>
+             <property name="topMargin">
+              <number>0</number>
+             </property>
+             <property name="rightMargin">
+              <number>0</number>
+             </property>
+             <property name="bottomMargin">
+              <number>0</number>
+             </property>
+             <property name="spacing">
+              <number>0</number>
+             </property>
+             <item>
+              <widget class="QRadioButton" name="alwaysRenameDirBtn">
+               <property name="text">
+                <string>Always rename the folder</string>
+               </property>
+               <attribute name="buttonGroup">
+                <string notr="true">renamingBehaviorGroup</string>
+               </attribute>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="alwaysRenameDirDescription">
+               <property name="text">
+                <string>The instance's folder on disk follows its new name.</string>
+               </property>
+               <property name="wordWrap">
+                <bool>true</bool>
+               </property>
+               <property name="settingDescriptionIndent" stdset="0">
+                <bool>true</bool>
+               </property>
+               <property name="settingDescription" stdset="0">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+            </layout>
            </widget>
           </item>
           <item>
-           <widget class="QRadioButton" name="alwaysRenameDirBtn">
-            <property name="text">
-             <string>Always rename the folder</string>
-            </property>
-            <attribute name="buttonGroup">
-             <string notr="true">renamingBehaviorGroup</string>
-            </attribute>
-           </widget>
-          </item>
-          <item>
-           <widget class="QLabel" name="alwaysRenameDirDescription">
-            <property name="text">
-             <string>The instance's folder on disk follows its new name.</string>
-            </property>
-            <property name="wordWrap">
+           <widget class="QWidget" name="neverRenameDirRow" native="true">
+            <property name="settingsRow" stdset="0">
              <bool>true</bool>
             </property>
-            <property name="settingDescriptionIndent" stdset="0">
-      <bool>true</bool>
-     </property>
-     <property name="settingDescription" stdset="0">
-             <bool>true</bool>
-            </property>
-           </widget>
-          </item>
-          <item>
-           <widget class="QRadioButton" name="neverRenameDirBtn">
-            <property name="text">
-             <string>Never rename the folder</string>
-            </property>
-            <attribute name="buttonGroup">
-             <string notr="true">renamingBehaviorGroup</string>
-            </attribute>
-           </widget>
-          </item>
-          <item>
-           <widget class="QLabel" name="neverRenameDirDescription">
-            <property name="text">
-             <string>Only the display name changes. The folder keeps its name.</string>
-            </property>
-            <property name="wordWrap">
-             <bool>true</bool>
-            </property>
-            <property name="settingDescriptionIndent" stdset="0">
-      <bool>true</bool>
-     </property>
-     <property name="settingDescription" stdset="0">
-             <bool>true</bool>
-            </property>
+            <layout class="QVBoxLayout" name="neverRenameDirRowLayout">
+             <property name="leftMargin">
+              <number>0</number>
+             </property>
+             <property name="topMargin">
+              <number>0</number>
+             </property>
+             <property name="rightMargin">
+              <number>0</number>
+             </property>
+             <property name="bottomMargin">
+              <number>0</number>
+             </property>
+             <property name="spacing">
+              <number>0</number>
+             </property>
+             <item>
+              <widget class="QRadioButton" name="neverRenameDirBtn">
+               <property name="text">
+                <string>Never rename the folder</string>
+               </property>
+               <attribute name="buttonGroup">
+                <string notr="true">renamingBehaviorGroup</string>
+               </attribute>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="neverRenameDirDescription">
+               <property name="text">
+                <string>Only the display name changes. The folder keeps its name.</string>
+               </property>
+               <property name="wordWrap">
+                <bool>true</bool>
+               </property>
+               <property name="settingDescriptionIndent" stdset="0">
+                <bool>true</bool>
+               </property>
+               <property name="settingDescription" stdset="0">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+            </layout>
            </widget>
           </item>
          </layout>

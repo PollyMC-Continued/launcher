@@ -54,6 +54,9 @@
 
 #include "ui_JavaSettingsWidget.h"
 
+#include "ui/pages/global/SettingDescription.h"
+#include "ui/pages/global/SettingRows.h"
+
 JavaSettingsWidget::JavaSettingsWidget(BaseInstance* instance, QWidget* parent)
     : QWidget(parent), m_instance(instance), m_ui(new Ui::JavaSettingsWidget)
 {
@@ -104,6 +107,10 @@ JavaSettingsWidget::JavaSettingsWidget(BaseInstance* instance, QWidget* parent)
 
     connect(m_ui->maxMemSpinBox, &QSpinBox::valueChanged, this, &JavaSettingsWidget::updateThresholds);
     connect(m_ui->minMemSpinBox, &QSpinBox::valueChanged, this, &JavaSettingsWidget::updateThresholds);
+
+    // after the rows hidden above (Java downloader, wizard prompts) so their hairlines are right
+    styleSettingDescriptions(this);
+    styleSettingRows(this);
 
     loadSettings();
     updateThresholds();

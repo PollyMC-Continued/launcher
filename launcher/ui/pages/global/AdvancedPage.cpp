@@ -41,10 +41,14 @@
 
 #include "Application.h"
 #include "settings/SettingsObject.h"
+#include "ui/pages/global/SettingDescription.h"
+#include "ui/pages/global/SettingRows.h"
 
 AdvancedPage::AdvancedPage(QWidget* parent) : QWidget(parent), ui(new Ui::AdvancedPage)
 {
     ui->setupUi(this);
+    styleSettingDescriptions(this);
+    styleSettingRows(this);
     loadSettings();
 }
 

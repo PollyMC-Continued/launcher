@@ -1031,6 +1031,7 @@ SET(LAUNCHER_SOURCES
     ui/pages/global/ModsPage.cpp
     ui/pages/global/ModsPage.h
     ui/pages/global/SettingDescription.h
+    ui/pages/global/SettingRows.h
     ui/pages/global/ExternalToolsPage.cpp
     ui/pages/global/ExternalToolsPage.h
     ui/pages/global/DeveloperPage.cpp
