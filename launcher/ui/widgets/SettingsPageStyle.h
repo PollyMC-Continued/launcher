@@ -39,10 +39,15 @@ inline QString settingsPageStyleSheet(const QPalette& pal)
         // rows inside a card are separated by a 1px hairline
         "QWidget[rowDivider='true'] { border-bottom: 1px solid %1; }"
 
-        // cards: 10px radius, no border; the Fusion group box outline never shows
+        // cards: 10px radius, no border; the Fusion group box outline never shows. A card that is
+        // disabled as a whole (e.g. the proxy address while "None" is selected) dims instead of
+        // staying at full colour: its background becomes half-transparent over the page, its
+        // heading fades, and the widgets inside grey out through the palette's disabled colours.
         "QGroupBox { background-color: %2; border: none; border-radius: 10px; margin-top: 26px; padding: 4px 14px 4px 14px; }"
+        "QGroupBox:disabled { background-color: %19; }"
         "QGroupBox::title { subcontrol-origin: margin; subcontrol-position: top left; left: 14px; top: 6px; padding: 0; color: %3;"
         " font-weight: 500; }"
+        "QGroupBox::title:disabled { color: %20; }"
         // the override checkbox of a checkable card sits next to its heading
         "QGroupBox::indicator { subcontrol-origin: margin; width: 16px; height: 16px; border-radius: 5px;"
         " border: 1px solid %4; background: %5; }"
@@ -83,6 +88,26 @@ inline QString settingsPageStyleSheet(const QPalette& pal)
         "QPushButton:hover { background-color: %12; }"
         "QPushButton:pressed { background-color: %13; }"
 
+        // tool buttons bound to a QAction (the accounts page's action bar): a soft filled button by default,
+        // a filled green pill when the dynamic property "settingsPrimary" is set on the button
+        "QToolButton { background-color: %11; border: none; border-radius: 8px; padding: 7px 16px; color: %7; }"
+        "QToolButton:hover { background-color: %12; }"
+        "QToolButton:pressed { background-color: %13; }"
+        "QToolButton:disabled { color: %21; }"
+        "QToolButton[settingsPrimary='true'] { background-color: %6; color: %8; font-weight: 600; }"
+        "QToolButton[settingsPrimary='true']:hover { background-color: %22; }"
+        "QToolButton[settingsPrimary='true']:pressed { background-color: %23; }"
+        "QToolButton[settingsPrimary='true']:disabled { background-color: %24; color: %25; }"
+
+        // the accounts list: a rounded well in the input colour, roomy rows, a quiet header with a hairline under it
+        "QTreeView#listView { background-color: %5; border: none; border-radius: 8px; outline: 0; alternate-background-color: transparent; }"
+        "QTreeView#listView::item { padding: 7px 6px; border: none; }"
+        "QTreeView#listView::item:hover:!selected { background-color: %11; }"
+        "QTreeView#listView::item:selected { background-color: %6; color: %8; }"
+        "QTreeView#listView QHeaderView::section { background-color: transparent; border: none; border-bottom: 1px solid %1;"
+        " padding: 8px 10px; color: %3; font-weight: 500; }"
+        "QTreeView#listView QHeaderView { background-color: transparent; }"
+
         // radio / check indicators: round, green when on
         "QRadioButton::indicator { width: 16px; height: 16px; border-radius: 8px; border: 1px solid %4; background: %5; }"
         "QRadioButton::indicator:hover { border-color: %6; }"
@@ -107,7 +132,13 @@ inline QString settingsPageStyleSheet(const QPalette& pal)
         "QScrollBar::handle:horizontal:hover { background: %15; }"
         "QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal { width: 0px; background: none; border: none; }"
         "QScrollBar::add-page:horizontal, QScrollBar::sub-page:horizontal { background: none; }")
-                      .arg(rgba(divider), rgba(card), tinted(text, dark ? 0.62 : 0.68), tinted(text, 0.28), rgba(input), rgba(accent), rgba(text), rgba(accentText),
-                           tinted(text, 0.08), tinted(text, 0.15), tinted(text, 0.07), tinted(text, 0.12), tinted(text, 0.18),
-                           rgba(scrollHandle), rgba(scrollHandleHover), arrowDown, arrowUp, tinted(text, 0.12));
+        .arg(rgba(divider), rgba(card), tinted(text, dark ? 0.62 : 0.68), tinted(text, 0.28), rgba(input), rgba(accent), rgba(text), rgba(accentText),
+             tinted(text, 0.08), tinted(text, 0.15), tinted(text, 0.07), tinted(text, 0.12), tinted(text, 0.18), rgba(scrollHandle),
+             rgba(scrollHandleHover), arrowDown, arrowUp, tinted(text, 0.12),
+             // 19: a disabled card shows half of its colour over the page background; 20: its heading fades
+             tinted(card, 0.5), tinted(text, 0.38),
+             // 21: ghost tool button text when its action is disabled
+             tinted(text, 0.35),
+             // 22-25: the filled green pill of a "settingsPrimary" tool button
+             rgba(accent.lighter(112)), rgba(accent.darker(115)), tinted(accent, 0.35), tinted(accentText, 0.55));
 }

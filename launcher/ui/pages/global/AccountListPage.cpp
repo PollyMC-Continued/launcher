@@ -41,6 +41,7 @@
 #include <QItemSelectionModel>
 #include <QMenu>
 #include <QPushButton>
+#include <QToolButton>
 
 #include <QDebug>
 
@@ -51,9 +52,26 @@
 
 #include "Application.h"
 
-AccountListPage::AccountListPage(QWidget* parent) : QMainWindow(parent), ui(new Ui::AccountListPage)
+AccountListPage::AccountListPage(QWidget* parent) : QWidget(parent), ui(new Ui::AccountListPage)
 {
     ui->setupUi(this);
+
+    // The visible buttons drive the same QActions the old toolbar used: their text, tooltip and
+    // enabled state follow the action, and clicking them triggers it (so the on_actionX_triggered
+    // slots, the enable/disable logic and the list's context menu all keep working unchanged).
+    struct {
+        QToolButton* button;
+        QAction* action;
+    } const buttons[] = {
+        { ui->addMicrosoftButton, ui->actionAddMicrosoft },         { ui->addOfflineButton, ui->actionAddOffline },
+        { ui->addAuthlibInjectorButton, ui->actionAddAuthlibInjector }, { ui->refreshButton, ui->actionRefresh },
+        { ui->editUsernameButton, ui->actionEditUsername },         { ui->removeButton, ui->actionRemove },
+        { ui->setDefaultButton, ui->actionSetDefault },             { ui->moveUpButton, ui->actionMoveUp },
+        { ui->moveDownButton, ui->actionMoveDown },                 { ui->manageSkinsButton, ui->actionManageSkins },
+    };
+    for (const auto& entry : buttons)
+        entry.button->setDefaultAction(entry.action);
+
     ui->listView->setEmptyString(
         tr("Welcome!\n"
            "You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get started."));
@@ -89,6 +107,10 @@ AccountListPage::AccountListPage(QWidget* parent) : QMainWindow(parent), ui(new 
         ui->actionAddMicrosoft->setVisible(false);
         ui->actionAddMicrosoft->setToolTip(tr("No Microsoft Authentication client ID was set."));
     }
+    // QToolButton does not follow its action's visibility, only text, tooltip and enabled state
+    ui->addMicrosoftButton->setHidden(!ui->actionAddMicrosoft->isVisible());
+    connect(ui->actionAddMicrosoft, &QAction::changed, this,
+            [this] { ui->addMicrosoftButton->setHidden(!ui->actionAddMicrosoft->isVisible()); });
 }
 
 AccountListPage::~AccountListPage()
@@ -113,14 +135,7 @@ void AccountListPage::changeEvent(QEvent* event)
     if (event->type() == QEvent::LanguageChange) {
         ui->retranslateUi(this);
     }
-    QMainWindow::changeEvent(event);
-}
-
-QMenu* AccountListPage::createPopupMenu()
-{
-    QMenu* filteredMenu = QMainWindow::createPopupMenu();
-    filteredMenu->removeAction(ui->toolBar->toggleViewAction());
-    return filteredMenu;
+    QWidget::changeEvent(event);
 }
 
 void AccountListPage::listChanged()

@@ -46,10 +46,14 @@
 #include "Application.h"
 #include "settings/SettingsObject.h"
 #include "tools/BaseProfiler.h"
+#include "ui/pages/global/SettingDescription.h"
+#include "ui/pages/global/SettingRows.h"
 
 ExternalToolsPage::ExternalToolsPage(QWidget* parent) : QWidget(parent), ui(new Ui::ExternalToolsPage)
 {
     ui->setupUi(this);
+    styleSettingDescriptions(this);
+    styleSettingRows(this);
 
     ui->jsonEditorTextBox->setClearButtonEnabled(true);
 

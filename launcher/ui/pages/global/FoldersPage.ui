@@ -41,7 +41,7 @@
       <property name="geometry">
        <rect>
         <x>0</x>
-        <y>-149</y>
+        <y>0</y>
         <width>746</width>
         <height>1222</height>
        </rect>
@@ -52,128 +52,539 @@
          <property name="title">
           <string>Locations</string>
          </property>
-         <layout class="QGridLayout" name="gridLayout">
-          <item row="4" column="1">
-           <widget class="QLineEdit" name="skinsDirTextBox" />
-          </item>
-          <item row="4" column="2">
-           <widget class="QPushButton" name="skinsDirBrowseBtn">
-            <property name="text">
-             <string>Browse</string>
+         <layout class="QVBoxLayout" name="gridLayout">
+          <property name="leftMargin">
+           <number>0</number>
+          </property>
+          <property name="topMargin">
+           <number>0</number>
+          </property>
+          <property name="rightMargin">
+           <number>0</number>
+          </property>
+          <property name="bottomMargin">
+           <number>0</number>
+          </property>
+          <property name="spacing">
+           <number>0</number>
+          </property>
+          <item>
+           <widget class="QWidget" name="instDirRow" native="true">
+            <property name="settingsRow" stdset="0">
+             <bool>true</bool>
             </property>
+            <layout class="QHBoxLayout" name="instDirRowLayout">
+             <property name="leftMargin">
+              <number>0</number>
+             </property>
+             <property name="topMargin">
+              <number>0</number>
+             </property>
+             <property name="rightMargin">
+              <number>0</number>
+             </property>
+             <property name="bottomMargin">
+              <number>0</number>
+             </property>
+             <property name="spacing">
+              <number>8</number>
+             </property>
+             <item>
+              <layout class="QVBoxLayout" name="instDirRowLabels">
+               <property name="leftMargin">
+                <number>0</number>
+               </property>
+               <property name="topMargin">
+                <number>2</number>
+               </property>
+               <property name="rightMargin">
+                <number>0</number>
+               </property>
+               <property name="bottomMargin">
+                <number>2</number>
+               </property>
+               <property name="spacing">
+                <number>2</number>
+               </property>
+               <item>
+                <widget class="QLabel" name="labelInstDir">
+                 <property name="text">
+                  <string>I&amp;nstances:</string>
+                 </property>
+                 <property name="buddy">
+                  <cstring>instDirTextBox</cstring>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QLabel" name="instDirDescription">
+                  <property name="minimumSize">
+                 <size>
+                  <width>260</width>
+                  <height>0</height>
+                 </size>
+                </property>
+                 <property name="text">
+                  <string>Every instance gets its own folder in here.</string>
+                 </property>
+                 <property name="settingDescription" stdset="0">
+                  <bool>true</bool>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+             <item>
+              <widget class="QLineEdit" name="instDirTextBox">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+                 <horstretch>1</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="instDirBrowseBtn">
+               <property name="text">
+                <string>Browse</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
            </widget>
           </item>
-          <item row="3" column="0">
-           <widget class="QLabel" name="labelJavaDir">
-            <property name="text">
-             <string>&amp;Auto Java Download:</string>
+          <item>
+           <widget class="QWidget" name="modsDirRow" native="true">
+            <property name="settingsRow" stdset="0">
+             <bool>true</bool>
             </property>
-            <property name="toolTip">
-             <string>Folder where PollyMC-Continued stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</string>
-            </property>
-            <property name="buddy">
-             <cstring>javaDirTextBox</cstring>
-            </property>
+            <layout class="QHBoxLayout" name="modsDirRowLayout">
+             <property name="leftMargin">
+              <number>0</number>
+             </property>
+             <property name="topMargin">
+              <number>0</number>
+             </property>
+             <property name="rightMargin">
+              <number>0</number>
+             </property>
+             <property name="bottomMargin">
+              <number>0</number>
+             </property>
+             <property name="spacing">
+              <number>8</number>
+             </property>
+             <item>
+              <layout class="QVBoxLayout" name="modsDirRowLabels">
+               <property name="leftMargin">
+                <number>0</number>
+               </property>
+               <property name="topMargin">
+                <number>2</number>
+               </property>
+               <property name="rightMargin">
+                <number>0</number>
+               </property>
+               <property name="bottomMargin">
+                <number>2</number>
+               </property>
+               <property name="spacing">
+                <number>2</number>
+               </property>
+               <item>
+                <widget class="QLabel" name="labelModsDir">
+                 <property name="text">
+                  <string>&amp;Mods:</string>
+                 </property>
+                 <property name="buddy">
+                  <cstring>modsDirTextBox</cstring>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QLabel" name="modsDirDescription">
+                 <property name="minimumSize">
+                 <size>
+                  <width>260</width>
+                  <height>0</height>
+                 </size>
+                </property>
+                 <property name="text">
+                  <string>The mods folder new instances start with.</string>
+                 </property>
+                 <property name="settingDescription" stdset="0">
+                  <bool>true</bool>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+             <item>
+              <widget class="QLineEdit" name="modsDirTextBox">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+                 <horstretch>1</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="modsDirBrowseBtn">
+               <property name="text">
+                <string>Browse</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
            </widget>
           </item>
-          <item row="2" column="2">
-           <widget class="QPushButton" name="iconsDirBrowseBtn">
-            <property name="text">
-             <string>Browse</string>
+          <item>
+           <widget class="QWidget" name="downloadsDirRow" native="true">
+            <property name="settingsRow" stdset="0">
+             <bool>true</bool>
             </property>
+            <layout class="QHBoxLayout" name="downloadsDirRowLayout">
+             <property name="leftMargin">
+              <number>0</number>
+             </property>
+             <property name="topMargin">
+              <number>0</number>
+             </property>
+             <property name="rightMargin">
+              <number>0</number>
+             </property>
+             <property name="bottomMargin">
+              <number>0</number>
+             </property>
+             <property name="spacing">
+              <number>8</number>
+             </property>
+             <item>
+              <layout class="QVBoxLayout" name="downloadsDirRowLabels">
+               <property name="leftMargin">
+                <number>0</number>
+               </property>
+               <property name="topMargin">
+                <number>2</number>
+               </property>
+               <property name="rightMargin">
+                <number>0</number>
+               </property>
+               <property name="bottomMargin">
+                <number>2</number>
+               </property>
+               <property name="spacing">
+                <number>2</number>
+               </property>
+               <item>
+                <widget class="QLabel" name="labelDownloadsDir">
+                 <property name="text">
+                  <string>&amp;Downloads:</string>
+                 </property>
+                 <property name="buddy">
+                  <cstring>downloadsDirTextBox</cstring>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QLabel" name="downloadsDirDescription">
+                 <property name="minimumSize">
+                 <size>
+                  <width>260</width>
+                  <height>0</height>
+                 </size>
+                </property>
+                 <property name="text">
+                  <string>Where downloaded files are collected.</string>
+                 </property>
+                 <property name="settingDescription" stdset="0">
+                  <bool>true</bool>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+             <item>
+              <widget class="QLineEdit" name="downloadsDirTextBox">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+                 <horstretch>1</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="downloadsDirBrowseBtn">
+               <property name="text">
+                <string>Browse</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
            </widget>
           </item>
-          <item row="4" column="0">
-           <widget class="QLabel" name="labelSkinsDir">
-            <property name="text">
-             <string>&amp;Skins:</string>
+          <item>
+           <widget class="QWidget" name="javaDirRow" native="true">
+            <property name="settingsRow" stdset="0">
+             <bool>true</bool>
             </property>
-            <property name="buddy">
-             <cstring>skinsDirTextBox</cstring>
-            </property>
+            <layout class="QHBoxLayout" name="javaDirRowLayout">
+             <property name="leftMargin">
+              <number>0</number>
+             </property>
+             <property name="topMargin">
+              <number>0</number>
+             </property>
+             <property name="rightMargin">
+              <number>0</number>
+             </property>
+             <property name="bottomMargin">
+              <number>0</number>
+             </property>
+             <property name="spacing">
+              <number>8</number>
+             </property>
+             <item>
+              <layout class="QVBoxLayout" name="javaDirRowLabels">
+               <property name="leftMargin">
+                <number>0</number>
+               </property>
+               <property name="topMargin">
+                <number>2</number>
+               </property>
+               <property name="rightMargin">
+                <number>0</number>
+               </property>
+               <property name="bottomMargin">
+                <number>2</number>
+               </property>
+               <property name="spacing">
+                <number>2</number>
+               </property>
+               <item>
+                <widget class="QLabel" name="labelJavaDir">
+                 <property name="text">
+                  <string>&amp;Auto Java Download:</string>
+                 </property>
+                 <property name="toolTip">
+                  <string>Folder where PollyMC-Continued stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</string>
+                 </property>
+                 <property name="buddy">
+                  <cstring>javaDirTextBox</cstring>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QLabel" name="javaDirDescription">
+                 <property name="minimumSize">
+                 <size>
+                  <width>260</width>
+                  <height>0</height>
+                 </size>
+                </property>
+                 <property name="text">
+                  <string>Where auto-downloaded Java versions go.</string>
+                 </property>
+                 <property name="settingDescription" stdset="0">
+                  <bool>true</bool>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+             <item>
+              <widget class="QLineEdit" name="javaDirTextBox">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+                 <horstretch>1</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="javaDirBrowseBtn">
+               <property name="text">
+                <string>Browse</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
            </widget>
           </item>
-          <item row="1" column="0">
-           <widget class="QLabel" name="labelModsDir">
-            <property name="text">
-             <string>&amp;Mods:</string>
+          <item>
+           <widget class="QWidget" name="iconsDirRow" native="true">
+            <property name="settingsRow" stdset="0">
+             <bool>true</bool>
             </property>
-            <property name="buddy">
-             <cstring>modsDirTextBox</cstring>
-            </property>
+            <layout class="QHBoxLayout" name="iconsDirRowLayout">
+             <property name="leftMargin">
+              <number>0</number>
+             </property>
+             <property name="topMargin">
+              <number>0</number>
+             </property>
+             <property name="rightMargin">
+              <number>0</number>
+             </property>
+             <property name="bottomMargin">
+              <number>0</number>
+             </property>
+             <property name="spacing">
+              <number>8</number>
+             </property>
+             <item>
+              <layout class="QVBoxLayout" name="iconsDirRowLabels">
+               <property name="leftMargin">
+                <number>0</number>
+               </property>
+               <property name="topMargin">
+                <number>2</number>
+               </property>
+               <property name="rightMargin">
+                <number>0</number>
+               </property>
+               <property name="bottomMargin">
+                <number>2</number>
+               </property>
+               <property name="spacing">
+                <number>2</number>
+               </property>
+               <item>
+                <widget class="QLabel" name="labelIconsDir">
+                 <property name="text">
+                  <string>&amp;Icons:</string>
+                 </property>
+                 <property name="buddy">
+                  <cstring>iconsDirTextBox</cstring>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QLabel" name="iconsDirDescription">
+                 <property name="minimumSize">
+                 <size>
+                  <width>260</width>
+                  <height>0</height>
+                 </size>
+                </property>
+                 <property name="text">
+                  <string>Custom icons shown in the instance list.</string>
+                 </property>
+                 <property name="settingDescription" stdset="0">
+                  <bool>true</bool>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+             <item>
+              <widget class="QLineEdit" name="iconsDirTextBox">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+                 <horstretch>1</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="iconsDirBrowseBtn">
+               <property name="text">
+                <string>Browse</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
            </widget>
           </item>
-          <item row="3" column="2">
-           <widget class="QPushButton" name="javaDirBrowseBtn">
-            <property name="text">
-             <string>Browse</string>
+          <item>
+           <widget class="QWidget" name="skinsDirRow" native="true">
+            <property name="settingsRow" stdset="0">
+             <bool>true</bool>
             </property>
-           </widget>
-          </item>
-          <item row="5" column="0">
-           <widget class="QLabel" name="labelDownloadsDir">
-            <property name="text">
-             <string>&amp;Downloads:</string>
-            </property>
-            <property name="buddy">
-             <cstring>downloadsDirTextBox</cstring>
-            </property>
-           </widget>
-          </item>
-          <item row="5" column="1">
-           <widget class="QLineEdit" name="downloadsDirTextBox" />
-          </item>
-          <item row="1" column="1">
-           <widget class="QLineEdit" name="modsDirTextBox" />
-          </item>
-          <item row="0" column="0">
-           <widget class="QLabel" name="labelInstDir">
-            <property name="text">
-             <string>I&amp;nstances:</string>
-            </property>
-            <property name="buddy">
-             <cstring>instDirTextBox</cstring>
-            </property>
-           </widget>
-          </item>
-          <item row="0" column="2">
-           <widget class="QPushButton" name="instDirBrowseBtn">
-            <property name="text">
-             <string>Browse</string>
-            </property>
-           </widget>
-          </item>
-          <item row="5" column="2">
-           <widget class="QPushButton" name="downloadsDirBrowseBtn">
-            <property name="text">
-             <string>Browse</string>
-            </property>
-           </widget>
-          </item>
-          <item row="0" column="1">
-           <widget class="QLineEdit" name="instDirTextBox" />
-          </item>
-          <item row="1" column="2">
-           <widget class="QPushButton" name="modsDirBrowseBtn">
-            <property name="text">
-             <string>Browse</string>
-            </property>
-           </widget>
-          </item>
-          <item row="3" column="1">
-           <widget class="QLineEdit" name="javaDirTextBox" />
-          </item>
-          <item row="2" column="1">
-           <widget class="QLineEdit" name="iconsDirTextBox" />
-          </item>
-          <item row="2" column="0">
-           <widget class="QLabel" name="labelIconsDir">
-            <property name="text">
-             <string>&amp;Icons:</string>
-            </property>
-            <property name="buddy">
-             <cstring>iconsDirTextBox</cstring>
-            </property>
+            <layout class="QHBoxLayout" name="skinsDirRowLayout">
+             <property name="leftMargin">
+              <number>0</number>
+             </property>
+             <property name="topMargin">
+              <number>0</number>
+             </property>
+             <property name="rightMargin">
+              <number>0</number>
+             </property>
+             <property name="bottomMargin">
+              <number>0</number>
+             </property>
+             <property name="spacing">
+              <number>8</number>
+             </property>
+             <item>
+              <layout class="QVBoxLayout" name="skinsDirRowLabels">
+               <property name="leftMargin">
+                <number>0</number>
+               </property>
+               <property name="topMargin">
+                <number>2</number>
+               </property>
+               <property name="rightMargin">
+                <number>0</number>
+               </property>
+               <property name="bottomMargin">
+                <number>2</number>
+               </property>
+               <property name="spacing">
+                <number>2</number>
+               </property>
+               <item>
+                <widget class="QLabel" name="labelSkinsDir">
+                 <property name="text">
+                  <string>&amp;Skins:</string>
+                 </property>
+                 <property name="buddy">
+                  <cstring>skinsDirTextBox</cstring>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QLabel" name="skinsDirDescription">
+                 <property name="minimumSize">
+                 <size>
+                  <width>260</width>
+                  <height>0</height>
+                 </size>
+                </property>
+                 <property name="text">
+                  <string>Where downloaded account skins are cached.</string>
+                 </property>
+                 <property name="settingDescription" stdset="0">
+                  <bool>true</bool>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+             <item>
+              <widget class="QLineEdit" name="skinsDirTextBox">
+               <property name="sizePolicy">
+                <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+                 <horstretch>1</horstretch>
+                 <verstretch>0</verstretch>
+                </sizepolicy>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="skinsDirBrowseBtn">
+               <property name="text">
+                <string>Browse</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
            </widget>
           </item>
          </layout>
@@ -185,50 +596,113 @@
           <string>Downloads folder behavior</string>
          </property>
          <layout class="QVBoxLayout" name="blockedModsBoxLayout">
+          <property name="leftMargin">
+           <number>0</number>
+          </property>
+          <property name="topMargin">
+           <number>0</number>
+          </property>
+          <property name="rightMargin">
+           <number>0</number>
+          </property>
+          <property name="bottomMargin">
+           <number>0</number>
+          </property>
+          <property name="spacing">
+           <number>0</number>
+          </property>
           <item>
-           <widget class="ToggleSwitch" name="downloadsDirWatchRecursiveCheckBox">
-            <property name="toolTip">
-             <string>When enabled, in addition to the downloads folder, its sub folders will also be searched when looking for resources (e.g. when looking for blocked mods on CurseForge).</string>
+           <widget class="QWidget" name="downloadsDirWatchRecursiveRow" native="true">
+            <property name="settingsRow" stdset="0">
+             <bool>true</bool>
             </property>
-            <property name="text">
-             <string>Check &amp;subfolders for blocked mods</string>
-            </property>
+            <layout class="QVBoxLayout" name="downloadsDirWatchRecursiveRowLayout">
+             <property name="leftMargin">
+              <number>0</number>
+             </property>
+             <property name="topMargin">
+              <number>0</number>
+             </property>
+             <property name="rightMargin">
+              <number>0</number>
+             </property>
+             <property name="bottomMargin">
+              <number>4</number>
+             </property>
+             <property name="spacing">
+              <number>0</number>
+             </property>
+             <item>
+              <widget class="ToggleSwitch" name="downloadsDirWatchRecursiveCheckBox">
+               <property name="toolTip">
+                <string>When enabled, in addition to the downloads folder, its sub folders will also be searched when looking for resources (e.g. when looking for blocked mods on CurseForge).</string>
+               </property>
+               <property name="text">
+                <string>Check &amp;subfolders for blocked mods</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="downloadsDirWatchRecursiveDescription">
+               <property name="text">
+                <string>Also searches subfolders of the downloads folder when looking for blocked mods.</string>
+               </property>
+               <property name="wordWrap">
+                <bool>true</bool>
+               </property>
+               <property name="settingDescription" stdset="0">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+            </layout>
            </widget>
           </item>
           <item>
-           <widget class="QLabel" name="downloadsDirWatchRecursiveDescription">
-            <property name="text">
-             <string>Also searches subfolders of the downloads folder when looking for blocked mods.</string>
-            </property>
-            <property name="wordWrap">
+           <widget class="QWidget" name="downloadsDirMoveRow" native="true">
+            <property name="settingsRow" stdset="0">
              <bool>true</bool>
             </property>
-            <property name="settingDescription" stdset="0">
-             <bool>true</bool>
-            </property>
-           </widget>
-          </item>
-          <item>
-           <widget class="ToggleSwitch" name="downloadsDirMoveCheckBox">
-            <property name="toolTip">
-             <string>When enabled, it will move blocked resources instead of copying them.</string>
-            </property>
-            <property name="text">
-             <string>Move blocked mods instead of copying them</string>
-            </property>
-           </widget>
-          </item>
-          <item>
-           <widget class="QLabel" name="downloadsDirMoveDescription">
-            <property name="text">
-             <string>Moves blocked mods out of the downloads folder instead of copying them.</string>
-            </property>
-            <property name="wordWrap">
-             <bool>true</bool>
-            </property>
-            <property name="settingDescription" stdset="0">
-             <bool>true</bool>
-            </property>
+            <layout class="QVBoxLayout" name="downloadsDirMoveRowLayout">
+             <property name="leftMargin">
+              <number>0</number>
+             </property>
+             <property name="topMargin">
+              <number>0</number>
+             </property>
+             <property name="rightMargin">
+              <number>0</number>
+             </property>
+             <property name="bottomMargin">
+              <number>4</number>
+             </property>
+             <property name="spacing">
+              <number>0</number>
+             </property>
+             <item>
+              <widget class="ToggleSwitch" name="downloadsDirMoveCheckBox">
+               <property name="toolTip">
+                <string>When enabled, it will move blocked resources instead of copying them.</string>
+               </property>
+               <property name="text">
+                <string>Move blocked mods instead of copying them</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="downloadsDirMoveDescription">
+               <property name="text">
+                <string>Moves blocked mods out of the downloads folder instead of copying them.</string>
+               </property>
+               <property name="wordWrap">
+                <bool>true</bool>
+               </property>
+               <property name="settingDescription" stdset="0">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+            </layout>
            </widget>
           </item>
          </layout>

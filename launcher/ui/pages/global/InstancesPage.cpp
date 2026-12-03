@@ -41,6 +41,7 @@
 
 #include "Application.h"
 #include "SettingDescription.h"
+#include "SettingRows.h"
 #include "settings/SettingsObject.h"
 
 // FIXME: possibly move elsewhere
@@ -62,6 +63,7 @@ InstancesPage::InstancesPage(QWidget* parent) : QWidget(parent), ui(new Ui::Inst
     ui->sortingModeGroup->setId(ui->sortByTimePlayedBtn, Sort_TimePlayed);
 
     styleSettingDescriptions(this);
+    styleSettingRows(this);
     loadSettings();
 }
 

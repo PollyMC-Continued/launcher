@@ -36,7 +36,7 @@
 
 #pragma once
 
-#include <QMainWindow>
+#include <QWidget>
 #include <memory>
 
 #include "ui/pages/BasePage.h"
@@ -49,7 +49,7 @@ class AccountListPage;
 
 class AuthenticateTask;
 
-class AccountListPage : public QMainWindow, public BasePage {
+class AccountListPage : public QWidget, public BasePage {
     Q_OBJECT
    public:
     explicit AccountListPage(QWidget* parent = 0);
@@ -92,7 +92,6 @@ class AccountListPage : public QMainWindow, public BasePage {
 
    private:
     void changeEvent(QEvent* event) override;
-    QMenu* createPopupMenu() override;
     AccountList* m_accounts;
     Ui::AccountListPage* ui;
 };

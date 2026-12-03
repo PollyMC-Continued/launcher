@@ -39,6 +39,8 @@
 
 #include <DesktopServices.h>
 #include "BuildConfig.h"
+#include "ui/pages/global/SettingDescription.h"
+#include "ui/pages/global/SettingRows.h"
 #include "ui/themes/ITheme.h"
 #include "ui/themes/SystemTheme.h"
 #include "ui/themes/ThemeManager.h"
@@ -50,6 +52,9 @@ AppearanceWidget::AppearanceWidget(bool themesOnly, QWidget* parent)
     : QWidget(parent), m_ui(new Ui::AppearanceWidget), m_themesOnly(themesOnly)
 {
     m_ui->setupUi(this);
+
+    styleSettingDescriptions(this);
+    styleSettingRows(this);
 
     m_defaultFormat = QTextCharFormat(m_ui->consolePreview->currentCharFormat());
 

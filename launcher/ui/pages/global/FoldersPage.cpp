@@ -48,12 +48,14 @@
 #include "BuildConfig.h"
 #include "DesktopServices.h"
 #include "SettingDescription.h"
+#include "SettingRows.h"
 #include "settings/SettingsObject.h"
 
 FoldersPage::FoldersPage(QWidget* parent) : QWidget(parent), ui(new Ui::FoldersPage)
 {
     ui->setupUi(this);
     styleSettingDescriptions(this);
+    styleSettingRows(this);
     loadSettings();
 }
 
