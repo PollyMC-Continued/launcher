@@ -81,7 +81,7 @@ void BedrockInstance::loadSpecificSettings()
      *    of the instance prefix for the in-game Xbox sign-in.
      *  - BedrockLinuxLaunchCommand: advanced; the full launch command of the
      *    experimental Linux backend (placeholders {umu_run} {engine} {prefix}
-     *    {xodus} {game_dir}).
+     *    {xodus} {game_dir} {wrapper}).
      *
      * Launcher-chosen look (the skin/cape sync step):
      *  - BedrockSkinPath: a 64x64 skin PNG synced into the game data as a

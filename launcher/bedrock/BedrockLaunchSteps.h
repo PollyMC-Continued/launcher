@@ -179,6 +179,12 @@ class BedrockLinuxLaunchStep : public LaunchStep {
    private:
     void runSetup();
     void startGameProcess();
+    /*
+     * Writes the wrapper "xodus-cli run" execs to run the decrypted game (its
+     * <WINE> argument) and returns its path; empty (with the reason filled in)
+     * on failure.
+     */
+    QString writeLaunchWrapper(QString* reason);
     bool checkVulkan();
     void writeRegistryToken();
     /* Fails the step with a likely cause when the game process dies right after starting (e.g. loader error 127). */

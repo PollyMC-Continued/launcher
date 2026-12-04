@@ -102,9 +102,9 @@ BedrockSettingsPage::BedrockSettingsPage(BedrockInstance* instance, QWidget* par
 
     m_launchCommand = new QLineEdit(this);
     m_launchCommand->setText(m_instance->settings()->get("BedrockLinuxLaunchCommand").toString());
-    m_launchCommand->setPlaceholderText(QStringLiteral("{xodus} run {game_dir}"));
+    m_launchCommand->setPlaceholderText(QStringLiteral("{xodus} run {game_dir} {wrapper}"));
     m_launchCommand->setToolTip(tr("The full launch command of the experimental backend. Placeholders: {umu_run}, "
-                                    "{engine}, {prefix}, {xodus}, {game_dir}."));
+                                    "{engine}, {prefix}, {xodus}, {game_dir}, {wrapper}."));
     form->addRow(tr("Custom launch command"), m_launchCommand);
 
     m_msaRefreshToken = new QLineEdit(this);

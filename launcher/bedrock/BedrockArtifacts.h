@@ -52,6 +52,7 @@ class BedrockInstance;
  *     gdkdeps/                     OSS GDK dependency DLLs + CA bundle (Linux)
  *     xodus/                       licensing client binary (Linux)
  *     xodus-home/                  isolated HOME for the licensing client
+ *     run/                         the launch wrapper the licensing client execs (Linux)
  *     openssl-xcurl/               online-login payload for the engine (Linux)
  *     helper/                      Windows launch helper (gamelaunchhelper.dll)
  *
@@ -68,6 +69,8 @@ QString umuDir();
 QString gdkDepsDir();
 QString xodusDir();
 QString xodusHomeDir();
+/* <dataRoot>/bedrock/run - the launch wrapper the licensing client execs (Linux). */
+QString runDir();
 QString opensslXcurlDir();
 QString windowsHelperDir();
 

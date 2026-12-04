@@ -181,15 +181,16 @@ account that owns the game, `tar` and `vulkaninfo` available.
       the pinned engine/xodus releases now sit several pages below the newest ones.
 - [ ] The licensing client needs a one-time login outside the launcher (its own HOME is
       `<dataRoot>/bedrock/xodus-home`): run `xodus-cli login` there once; the game data
-      (`{xodus} run {game_dir}`) then extracts/decrypts into the instance's `game` folder.
+      (`{xodus} run {game_dir} {wrapper}`) then extracts/decrypts into the instance's `game` folder.
 - [ ] The per-instance prefix `proton-prefix` is created; the game runs through umu-run
       with PROTONPATH/WINEPREFIX set; the console shows the game's own output (LoggedProcess).
 - [ ] **[U]** The umu environment as implemented sets PROTONPATH, WINEPREFIX,
       PROTON_VERB=run, GAMEID=0, STORE=none, UMU_FOLDERS_PATH and HOME (xodus-home).
-      Compare once with BedrockOnLinux's `bol/launch.py`: the upstream recipe also sets
-      Windows App Runtime bootstrap overrides (MICROSOFT_WINDOWSAPPRUNTIME_BOOTSTRAP_*)
-      and DLL overrides whose exact values were not pinned in Phase 0 — add them here if
-      the game fails to start.
+      Compare once with BedrockOnLinux's `bol/prefix.py` (`proton_umu_cmd`: upstream also
+      sets `PROTON_USE_WOW64=1` for the wow64 WineGDK engine) and `bol/launch.py`: the
+      upstream recipe also sets Windows App Runtime bootstrap overrides
+      (MICROSOFT_WINDOWSAPPRUNTIME_BOOTSTRAP_*) and DLL overrides whose exact values
+      were not pinned in Phase 0 — add them here if the game fails to start.
 - [x] WineGDK token registry: **RESOLVED 2026-12-03** against BedrockOnLinux master
       `bol/auth.py` (`wine_reg_set_refresh_token`): the engine reads
       `HKLM\Software\Wine\WineGDK` value `RefreshToken` (REG_SZ), written to the
@@ -261,6 +262,34 @@ account that owns the game, `tar` and `vulkaninfo` available.
       and the `xodus-cli login` state; a zero exit, or a longer play session ending
       in any code, still ends normally ("finished"). Verify both directions on a real
       machine: missing library → failure; quit after playing → success.
+- [x] Missing `<WINE>` argument of the licensing client's `run`, fixed **2026-12-04**
+      (field report, 10.2.0, release 1.26.65.1): the game process died before it started
+      with `error: the following required arguments were not provided: <WINE>` /
+      `Usage: xodus-cli run <SOURCE> <WINE>` (exit code 2). Root cause: the default
+      launch command was `{xodus} run {game_dir}`, but the pinned `xodus-cli run` takes
+      TWO positional arguments — the game directory (the encrypted package) and the
+      command it execs the decrypted game through. That second argument is a small
+      wrapper (the launcher's was never written), mirroring BedrockOnLinux's
+      `bol/xodus.py: wrap_encrypted_launch`: `xodus-cli` decrypts the game executable
+      into anonymous memory, publishes it through `WINE_DLL_FILE_MAP` (descriptor
+      numbers, which mean nothing inside the Steam Linux Runtime container — Wine there
+      died with "sendmsg: Bad file descriptor") and execs the wrapper with the NT name
+      of the decrypted executable. `BedrockLinuxLaunchStep::writeLaunchWrapper()` now
+      writes `xodus-launch-wrapper.sh` (POSIX sh, rewritten on every launch, under
+      `<dataRoot>/bedrock/run/`): it copies every mapped descriptor into a RAM-backed
+      file the container can open (staging dir `/dev/shm`, or `$XDG_RUNTIME_DIR/PollyMC`
+      under Flatpak, where app instances each get their own `/dev/shm`) and rewrites
+      `WINE_DLL_FILE_MAP` to those paths, picks the executable's NT name out of the map
+      by name (falling back to the argument `xodus-cli` passes), restores the user's
+      HOME (the licensing client itself ran with the isolated one for its keyring) and
+      execs umu-run with the NT name; the default command is now
+      `{xodus} run {game_dir} {wrapper}` with a new `{wrapper}` placeholder (a custom
+      command that does not use `{wrapper}` is not failed over it — the wrapper is only
+      written when the command references it). The sandbox verification of the wrapper
+      (fake map, fake umu-run) staged both entries, rewrote the map, restored HOME and
+      execed umu-run with the picked NT name. **[U]** on a real machine: the game
+      starts (the umu environment item's wow64/app-runtime follow-up is the next
+      suspect if it dies after this fix).
 
 ## 5. Cross-cutting
 

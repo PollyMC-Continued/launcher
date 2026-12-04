@@ -107,6 +107,11 @@ QString xodusHomeDir()
     return FS::PathCombine(bedrockDataDir(), QStringLiteral("xodus-home"));
 }
 
+QString runDir()
+{
+    return FS::PathCombine(bedrockDataDir(), QStringLiteral("run"));
+}
+
 QString opensslXcurlDir()
 {
     return FS::PathCombine(bedrockDataDir(), QStringLiteral("openssl-xcurl"));
