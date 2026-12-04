@@ -117,6 +117,7 @@ void PageDialog::applyPageStyle()
         if (!root)
             continue;
         root->setStyleSheet(sheet);
+        polishComboPopups(root);
     }
 }
 
