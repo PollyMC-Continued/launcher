@@ -1,8 +1,12 @@
 # Changelog
 
-## Unreleased
+## 10.2.0
 
 **A tidier settings window: the long General page is now split into short pages, grouped under headings in the sidebar.**
+
+**Added:**
+
+- **Pirate language** — A new **Pirate** entry in the language list. Ye can now read the launcher in proper pirate speak, arrr. Texts that haven't been pirated yet stay in English.
 
 **Changed:**
 

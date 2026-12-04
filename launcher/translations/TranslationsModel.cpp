@@ -88,6 +88,8 @@ struct Language {
             result = u8"New Zealand English";  // No idea why qt translates this to just english and not to New Zealand English
         } else if (key == "tok") {
             result = u8"toki pona";
+        } else if (key == "pirate") {
+            result = u8"Pirate";  // not a real locale, so Qt has no name for it
         } else if (key == "nan") {
             result = u8"閩南語";  // Using traditional Chinese script. Not sure if we should use simplified instead?
         } else {
