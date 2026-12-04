@@ -1,16 +1,11 @@
 <!DOCTYPE RCC>
 <RCC version="1.0">
-    <!-- small chevrons for the rounded QComboBox / QSpinBox arrows; -light/-dark is the ink colour, picked per theme
-         by the palette-derived stylesheets. PNG on purpose: an SVG image needs the Qt SVG image plugin, which not
-         every build ships, and then the arrows silently disappear. The @2x files are picked on high-DPI screens. -->
+    <!-- small chevrons for the rounded QComboBox / QSpinBox arrows; -light/-dark is the ink
+         colour, picked per theme by the palette-derived stylesheets -->
     <qresource prefix="/icons/arrows">
-        <file>down-light.png</file>
-        <file>down-light@2x.png</file>
-        <file>down-dark.png</file>
-        <file>down-dark@2x.png</file>
-        <file>up-light.png</file>
-        <file>up-light@2x.png</file>
-        <file>up-dark.png</file>
-        <file>up-dark@2x.png</file>
+        <file>down-light.svg</file>
+        <file>down-dark.svg</file>
+        <file>up-light.svg</file>
+        <file>up-dark.svg</file>
     </qresource>
 </RCC>

@@ -511,6 +511,36 @@ void BedrockWindowsLaunchStep::redirectGameData(const BedrockVersion::Ptr& versi
 
 ////// BedrockLinuxLaunchStep //////
 
+/*
+ * A startup failure is a non-zero game exit within this window (a play session
+ * cannot end that fast); mirrors the Windows side's ~10 s activation watch.
+ */
+static const int kGameEarlyExitWatchMs = 10 * 1000;
+
+/*
+ * The libraries the dynamic loader cannot resolve for a native binary (the
+ * "not found" lines of ldd). Empty when ldd is unavailable or everything
+ * resolves: a missing ldd must never block the launch - the early-exit
+ * diagnosis in gameProcessStateChanged is the backstop.
+ */
+static QStringList missingSharedLibraries(const QString& binary)
+{
+    QProcess ldd;
+    ldd.start(QStringLiteral("ldd"), { binary });
+    if (!ldd.waitForStarted(5000) || !ldd.waitForFinished(10 * 1000) || ldd.exitCode() != 0) {
+        return {};
+    }
+    QStringList missing;
+    const QString output = QString::fromLocal8Bit(ldd.readAllStandardOutput());
+    for (const QString& line : output.split('\n')) {
+        const int arrow = line.indexOf(QStringLiteral("=>"));
+        if (line.contains(QStringLiteral("not found"), Qt::CaseInsensitive) && arrow > 0) {
+            missing.append(line.left(arrow).trimmed());
+        }
+    }
+    return missing;
+}
+
 BedrockLinuxLaunchStep::BedrockLinuxLaunchStep(LaunchTask* parent, BedrockInstance* instance)
     : LaunchStep(parent), m_bedrockInstance(instance)
 {}
@@ -733,6 +763,28 @@ void BedrockLinuxLaunchStep::startGameProcess()
         return;
     }
 
+    /*
+     * The licensing client is a native binary: verify that every library its
+     * dynamic loader needs resolves before starting it, so a missing system
+     * dependency (classically webkit2gtk 4.1) fails here with the exact
+     * libraries and the distribution package names instead of a bare
+     * "exit code 127" after start (the 2026-12-04 field report).
+     */
+    if (command.contains(xodusBinary)) {
+        const QStringList missing = missingSharedLibraries(xodusBinary);
+        if (!missing.isEmpty()) {
+            emitFailed(tr("The Bedrock game process could not start: these system libraries of the licensing client "
+                          "do not resolve: %1.\n"
+                          "Install them with the distribution's webkit2gtk 4.1 package - Debian/Ubuntu: sudo apt "
+                          "install libwebkit2gtk-4.1-0, Fedora: sudo dnf install webkit2gtk4.1, Arch: sudo pacman -S "
+                          "webkit2gtk-4.1, openSUSE: sudo zypper in libwebkit2gtk-4_1-0, Alpine: sudo apk add "
+                          "webkit2gtk-4.1, Void: sudo xbps-install webkit2gtk, Gentoo: emerge net-libs/webkit-gtk; "
+                          "on NixOS prebuilt binaries need nix-ld or an FHS environment. Then start the game again.")
+                           .arg(missing.join(QStringLiteral(", "))));
+            return;
+        }
+    }
+
     emit logLine(tr("Launch command: %1").arg(pieces.join(QStringLiteral(" "))), MessageLevel::Launcher);
 
     m_gameProcess.setProcessEnvironment(environment);
@@ -740,6 +792,8 @@ void BedrockLinuxLaunchStep::startGameProcess()
     m_gameProcess.setArguments(pieces.mid(1));
     connect(&m_gameProcess, &LoggedProcess::log, this, &BedrockLinuxLaunchStep::gameLogLines);
     connect(&m_gameProcess, &LoggedProcess::stateChanged, this, &BedrockLinuxLaunchStep::gameProcessStateChanged);
+    m_lastLoaderError.clear();
+    m_gameElapsed.start();
     m_gameProcess.start();
 
     setStatus(tr("Bedrock is running (experimental)"));
@@ -747,9 +801,17 @@ void BedrockLinuxLaunchStep::startGameProcess()
 
 void BedrockLinuxLaunchStep::gameLogLines(const QStringList& lines, MessageLevel level)
 {
-    if (!lines.isEmpty()) {
-        emit logLines(lines, level);
+    if (lines.isEmpty()) {
+        return;
     }
+    /* Remember the most recent dynamic-loader error for the early-exit diagnosis. */
+    for (const QString& line : lines) {
+        if (line.contains(QStringLiteral("error while loading shared libraries")) ||
+            line.contains(QStringLiteral("cannot open shared object file"))) {
+            m_lastLoaderError = line.trimmed();
+        }
+    }
+    emit logLines(lines, level);
 }
 
 void BedrockLinuxLaunchStep::gameProcessStateChanged(LoggedProcess::State state)
@@ -763,10 +825,22 @@ void BedrockLinuxLaunchStep::gameProcessStateChanged(LoggedProcess::State state)
                           "client's login state (run \"%1 login\" once).")
                            .arg(m_gameProcess.program()));
             break;
-        case LoggedProcess::Finished:
-            emit logLine(tr("The game process finished (exit code %1).").arg(m_gameProcess.exitCode()), MessageLevel::Launcher);
+        case LoggedProcess::Finished: {
+            /*
+             * A non-zero exit within the watch window is a startup failure
+             * (a play session cannot end that fast), not a success: the
+             * classic case is the loader's exit 127 when a system library is
+             * missing. Zero exits, or a longer session, end normally.
+             */
+            const int exitCode = m_gameProcess.exitCode();
+            if (exitCode != 0 && m_gameElapsed.isValid() && m_gameElapsed.elapsed() < kGameEarlyExitWatchMs) {
+                diagnoseEarlyGameExit(exitCode);
+                break;
+            }
+            emit logLine(tr("The game process finished (exit code %1).").arg(exitCode), MessageLevel::Launcher);
             emitSucceeded();
             break;
+        }
         case LoggedProcess::Crashed:
             emitFailed(tr("The game process crashed (exit code %1).").arg(m_gameProcess.exitCode()));
             break;
@@ -775,6 +849,40 @@ void BedrockLinuxLaunchStep::gameProcessStateChanged(LoggedProcess::State state)
         default:
             break;
     }
+}
+
+void BedrockLinuxLaunchStep::diagnoseEarlyGameExit(int exitCode)
+{
+    /*
+     * The game died right after starting. Diagnose the loader/exec error
+     * codes; the loader's own message line (captured in gameLogLines) is the
+     * most precise evidence, so quote it when there is one.
+     */
+    QString detail;
+    if (!m_lastLoaderError.isEmpty()) {
+        detail = tr("\nThe game's last output line was: %1").arg(m_lastLoaderError);
+    }
+    if (exitCode == 127) {
+        emitFailed(tr("The game process exited with code 127 right after starting: a shared library or interpreter of "
+                      "the licensing client or the engine does not resolve on this system.%1\n"
+                      "Install the distribution's webkit2gtk 4.1 package (Debian/Ubuntu: libwebkit2gtk-4.1-0, Fedora: "
+                      "webkit2gtk4.1, Arch: webkit2gtk-4.1, openSUSE: libwebkit2gtk-4_1-0, Alpine: webkit2gtk-4.1, "
+                      "Void: webkit2gtk, Gentoo: net-libs/webkit-gtk; on NixOS prebuilt binaries need nix-ld or an FHS "
+                      "environment) and start the game again.")
+                       .arg(detail));
+        return;
+    }
+    if (exitCode == 126) {
+        emitFailed(tr("The game process exited with code 126 right after starting: a binary is present but cannot be "
+                      "executed (permissions or a missing interpreter).%1")
+                       .arg(detail));
+        return;
+    }
+    emitFailed(tr("The game process exited with code %1 right after starting; it never reached a playable state.%2\n"
+                  "Check the game's log lines above and the licensing client's login state (run \"%3 login\" once).")
+                   .arg(QString::number(exitCode))
+                   .arg(detail)
+                   .arg(m_gameProcess.program()));
 }
 
 ////// BedrockSkinSyncStep //////

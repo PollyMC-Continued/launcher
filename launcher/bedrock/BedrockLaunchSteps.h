@@ -34,6 +34,7 @@
 
 #pragma once
 
+#include <QElapsedTimer>
 #include <QStringList>
 
 #include "BedrockInstance.h"
@@ -119,10 +120,16 @@ class BedrockLinuxLaunchStep : public LaunchStep {
     void startGameProcess();
     bool checkVulkan();
     void writeRegistryToken();
+    /* Fails the step with a likely cause when the game process dies right after starting (e.g. loader error 127). */
+    void diagnoseEarlyGameExit(int exitCode);
 
     BedrockInstance* m_bedrockInstance = nullptr;
     Task::Ptr m_setupTask;
     LoggedProcess m_gameProcess;
+    /* Started together with the game process: a non-zero exit within kGameEarlyExitWatchMs is a startup failure. */
+    QElapsedTimer m_gameElapsed;
+    /* The most recent dynamic-loader error line from the game's output, for the early-exit diagnosis. */
+    QString m_lastLoaderError;
     bool m_aborted = false;
 };
 

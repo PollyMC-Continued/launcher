@@ -122,6 +122,17 @@ void BedrockPreflightStep::runChecks()
     lines << tr("  Linux pipeline: GDK-Proton backend (experimental) - the engine, umu and the licensing client are "
                 "fetched on first use (hash-pinned), then the game runs through them.");
     lines << tr("  Requires a Vulkan 1.3-class driver and internet at every game start; achievements do not unlock.");
+    /*
+     * The licensing client is a native binary whose web UI stack needs the
+     * system webkit2gtk 4.1 library; without it the game exits with code 127
+     * right after starting (verified in the field, 2026-12-04). Informational
+     * here, before the engine download; the hard check (ldd on the licensing
+     * client) happens in BedrockLinuxLaunchStep::startGameProcess.
+     */
+    lines << tr("  The licensing client needs the system webkit2gtk 4.1 library; a missing one fails the launch with the "
+                "exact library names. Packages: Debian/Ubuntu libwebkit2gtk-4.1-0, Fedora webkit2gtk4.1, Arch "
+                "webkit2gtk-4.1, openSUSE libwebkit2gtk-4_1-0, Alpine webkit2gtk-4.1, Void webkit2gtk, Gentoo "
+                "net-libs/webkit-gtk, NixOS nix-ld or an FHS environment for prebuilt binaries.");
     emit logLines(lines, MessageLevel::Launcher);
     emitSucceeded();
 #else

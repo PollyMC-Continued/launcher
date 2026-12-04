@@ -12,7 +12,7 @@
   </property>
   <layout class="QVBoxLayout" name="verticalLayout">
    <property name="spacing">
-    <number>12</number>
+    <number>8</number>
    </property>
    <item>
     <layout class="QHBoxLayout" name="actionBarLayout">
@@ -59,7 +59,25 @@
     </layout>
    </item>
    <item>
-    <widget class="VersionListView" name="listView">
+    <widget class="QGroupBox" name="accountsBox">
+     <property name="title">
+      <string>Accounts</string>
+     </property>
+     <layout class="QVBoxLayout" name="accountsBoxLayout">
+      <property name="leftMargin">
+       <number>0</number>
+      </property>
+      <property name="topMargin">
+       <number>0</number>
+      </property>
+      <property name="rightMargin">
+       <number>0</number>
+      </property>
+      <property name="bottomMargin">
+       <number>0</number>
+      </property>
+      <item>
+       <widget class="VersionListView" name="listView">
         <property name="alternatingRowColors">
          <bool>true</bool>
         </property>
@@ -76,6 +94,9 @@
          <bool>false</bool>
         </attribute>
        </widget>
+      </item>
+     </layout>
+    </widget>
    </item>
    <item>
     <layout class="QHBoxLayout" name="secondaryActionsLayout">

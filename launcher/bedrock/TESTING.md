@@ -187,6 +187,34 @@ account that owns the game, `tar` and `vulkaninfo` available.
 - [ ] Legacy UWP versions must fail pre-flight ("Windows-only") before anything downloads.
 - [ ] Restart after everything is installed: no network is used for the engine/prefix
       (the game itself still needs internet per start — state as known limit).
+- [x] **Field report 2026-12-04 (PollyMC-Continued 10.2.0, release 1.26.65.1)**: the
+      licensing client `xodus-cli` died with `error while loading shared libraries:
+      libwebkit2gtk-4.1.so.0: cannot open shared object file`, exit code 127 — the
+      machine lacks the webkit2gtk 4.1 system library. Confirmed the game output
+      lines reach the launcher log through LoggedProcess. Design bug found and fixed:
+      exit 127 was reported as "finished (exit code 127)" and the step SUCCEEDED;
+      nothing bypassed or downloaded anything wrong — the failure was only mislabeled.
+- [ ] **[U]** webkit2gtk dependency handling (2026-12-04 fix): the Linux pre-flight now
+      prints an informational line (the licensing client needs the system webkit2gtk
+      4.1 library; Debian/Ubuntu `libwebkit2gtk-4.1-0`, Fedora `webkit2gtk4.1`, Arch
+      `webkit2gtk-4.1`, openSUSE `libwebkit2gtk-4_1-0`, Alpine `webkit2gtk-4.1`, Void
+      `webkit2gtk`, Gentoo `net-libs/webkit-gtk`, NixOS nix-ld/FHS) before the engine
+      download. Verify the line appears in the pre-flight block on each distro and
+      that the package names still match the distros' repos (verified live 2026-12-04
+      against Debian/Fedora/Arch/openSUSE/Alpine package pages).
+- [ ] **[U]** The ldd pre-check in `BedrockLinuxLaunchStep::startGameProcess()`: on a
+      machine without webkit2gtk 4.1 the launch must fail BEFORE the game process
+      starts, listing the exact unresolved libraries (e.g. `libwebkit2gtk-4.1.so.0,
+      libjavascriptcoregtk-4.1.so.0`) and the per-distro install commands; on a
+      machine with everything installed, `ldd` resolves and the launch proceeds. A
+      missing `ldd` (rare) must silently skip the check, not block the launch.
+- [ ] **[U]** Early-exit failure handling: a game process that exits non-zero within
+      ~10 s of starting now fails the step with a diagnosis — 127 names the loader
+      error and quotes the game's last output line (captured from LoggedProcess),
+      126 names permissions/interpreter problems, other codes point at the log lines
+      and the `xodus-cli login` state; a zero exit, or a longer play session ending
+      in any code, still ends normally ("finished"). Verify both directions on a real
+      machine: missing library → failure; quit after playing → success.
 
 ## 5. Cross-cutting
 

@@ -1,13 +1,9 @@
 // SPDX-License-Identifier: GPL-3.0-only
 #pragma once
 
-#include <QAbstractItemView>
 #include <QColor>
-#include <QComboBox>
-#include <QFrame>
 #include <QPalette>
 #include <QString>
-#include <QWidget>
 
 // The card look shared by every settings page (global settings dialog and the instance settings): group boxes are
 // flat rounded cards without Fusion's near-black outline, scroll areas and item views have no frame, inputs are
@@ -25,8 +21,8 @@ inline QString settingsPageStyleSheet(const QPalette& pal)
     // hairline between rows: light on dark cards, dark on light cards
     const QColor divider(dark ? 255 : 0, dark ? 255 : 0, dark ? 255 : 0, dark ? 15 : 22);
     // chevrons for the rounded inputs: light ink on the dark theme, dark ink on the light theme
-    const QString arrowDown = dark ? QStringLiteral(":/icons/arrows/down-light.png") : QStringLiteral(":/icons/arrows/down-dark.png");
-    const QString arrowUp = dark ? QStringLiteral(":/icons/arrows/up-light.png") : QStringLiteral(":/icons/arrows/up-dark.png");
+    const QString arrowDown = dark ? QStringLiteral(":/icons/arrows/down-light.svg") : QStringLiteral(":/icons/arrows/down-dark.svg");
+    const QString arrowUp = dark ? QStringLiteral(":/icons/arrows/up-light.svg") : QStringLiteral(":/icons/arrows/up-dark.svg");
     // fixed like the settings sidebar scroll bar
     const QColor scrollHandle(0x45, 0x45, 0x45);
     const QColor scrollHandleHover(0x5a, 0x5a, 0x5a);
@@ -70,17 +66,13 @@ inline QString settingsPageStyleSheet(const QPalette& pal)
         "QLineEdit { background-color: %5; border: 1px solid %18; border-radius: 8px; padding: 5px 10px;"
         " selection-background-color: %6; selection-color: %8; }"
         "QLineEdit:focus { border: 1px solid %6; }"
-        // "combobox-popup: 0" = a plain list under the box, painted by these rules. Without it Fusion shows the
-        // popup as a menu (black text, focus frame, items drawn over the box) and ignores everything below.
-        "QComboBox { background-color: %5; border: 1px solid %18; border-radius: 8px; padding: 4px 10px; combobox-popup: 0; }"
+        "QComboBox { background-color: %5; border: 1px solid %18; border-radius: 8px; padding: 4px 10px; }"
         "QComboBox:focus { border: 1px solid %6; }"
         "QComboBox:hover { border: 1px solid %10; }"
         "QComboBox::drop-down { border: none; width: 24px; }"
         "QComboBox::down-arrow { width: 12px; height: 8px; image: url(%16); }"
-        "QComboBox QAbstractItemView { background-color: %5; color: %7; border: 1px solid %10; border-radius: 0px;"
-        " padding: 4px; selection-background-color: %6; selection-color: %8; outline: 0; }"
-        "QComboBox QAbstractItemView::item { min-height: 26px; padding: 2px 8px; border: none; border-radius: 6px; }"
-        "QComboBox QAbstractItemView::item:selected { background-color: %6; color: %8; }"
+        "QComboBox QAbstractItemView { background-color: %5; border: 1px solid %10; padding: 4px;"
+        " selection-background-color: %6; selection-color: %8; outline: 0; }"
         "QSpinBox { background-color: %5; border: 1px solid %18; border-radius: 8px; padding: 3px 8px; }"
         "QSpinBox:focus { border: 1px solid %6; }"
         "QSpinBox::up-button { subcontrol-origin: border; subcontrol-position: top right; width: 18px; border: none;"
@@ -149,16 +141,4 @@ inline QString settingsPageStyleSheet(const QPalette& pal)
              tinted(text, 0.35),
              // 22-25: the filled green pill of a "settingsPrimary" tool button
              rgba(accent.lighter(112)), rgba(accent.darker(115)), tinted(accent, 0.35), tinted(accentText, 0.55));
-}
-
-// The popup of a QComboBox is a separate top-level frame with its own bevel. Flatten it, so the list in it is the
-// only thing that is drawn (one border, the item highlight inside it). Safe to call again after a theme change.
-inline void polishComboPopups(QWidget* root)
-{
-    const auto combos = root->findChildren<QComboBox*>();
-    for (auto* combo : combos) {
-        if (auto* popup = qobject_cast<QFrame*>(combo->view()->window()))
-            popup->setFrameShape(QFrame::NoFrame);
-        combo->setMaxVisibleItems(12);
-    }
 }
