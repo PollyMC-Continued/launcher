@@ -180,7 +180,12 @@ void BedrockArtifactTask::startDownload(const QString& url)
     });
     connect(m_job.get(), &Task::progress, this, &Task::setProgress);
     connect(m_job.get(), &Task::stepProgress, this, &BedrockArtifactTask::propagateStepProgress);
-    connect(m_job.get(), &Task::status, this, &Task::setStatus);
+    /*
+     * The job's own status is NOT forwarded: a one-action NetJob would
+     * immediately overwrite the "Downloading %1" stage with its generic
+     * "Executing 1 task(s) (0 out of 1 are done)", and that stage text is what
+     * the launch log shows while the bytes move.
+     */
     m_job->start();
 }
 
@@ -215,6 +220,9 @@ void BedrockArtifactTask::downloadFinished()
 
 void BedrockArtifactTask::extractArchive()
 {
+    /* Both archive families report the same stage; it can take a while for the engine. */
+    setStatus(tr("Unpacking %1").arg(m_options.artifact.name));
+
     if (m_options.artifact.fileName.endsWith(QStringLiteral(".zip"), Qt::CaseInsensitive)) {
         const auto extracted = MMCZip::extractDir(m_archivePath, m_options.destinationDir);
         if (!extracted.has_value()) {
@@ -226,7 +234,6 @@ void BedrockArtifactTask::extractArchive()
     }
 
     /* tar handles the .tar / .tar.gz family the upstream builds ship as. */
-    setStatus(tr("Unpacking %1").arg(m_options.artifact.name));
     m_extractProcess = new QProcess(this);
     m_extractProcess->setProgram(QStringLiteral("tar"));
     m_extractProcess->setArguments({ QStringLiteral("-xf"), m_archivePath, QStringLiteral("-C"), m_options.destinationDir });

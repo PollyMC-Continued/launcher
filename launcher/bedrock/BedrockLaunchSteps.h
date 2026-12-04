@@ -35,6 +35,7 @@
 #pragma once
 
 #include <QElapsedTimer>
+#include <QHash>
 #include <QStringList>
 
 #include "BedrockInstance.h"
@@ -42,6 +43,57 @@
 #include "LoggedProcess.h"
 #include "launch/LaunchStep.h"
 #include "tasks/Task.h"
+
+/*
+ * Flattens a task tree's status/progress stream into readable launch-log lines,
+ * so what happens behind a container task's "Executing task 1 out of 2" is
+ * visible while the first launch downloads the backend (about 1 GB in total):
+ *
+ *  - every status text of the watched task is logged as it changes
+ *    ("Downloading the GDK-Proton engine (WineGDK)", "Unpacking ...");
+ *  - byte-level progress becomes at most one
+ *    "<label>: 34% (120.4 of 354.6 MiB)" line per 2 seconds;
+ *  - nested steps (the individual artifact tasks) are followed the same way
+ *    through their stepProgress entries, and each step that moved bytes is
+ *    confirmed with a "<stage>: done" line.
+ *
+ * Generic container counters ("Executing task 1 of 6", task counts) never
+ * carry a stage of their own and stay off the log: real file sizes are what
+ * separates them from byte progress, and a step's own status text is what
+ * labels it. The logger is parented to the launch step and dies with it.
+ */
+class BedrockTaskProgressLogger : public QObject {
+    Q_OBJECT
+   public:
+    explicit BedrockTaskProgressLogger(QObject* parent = nullptr);
+
+    /* Starts following the task's statuses, byte progress and step progress. */
+    void watch(const Task::Ptr& task);
+
+   signals:
+    void logLine(QString line, MessageLevel level);
+
+   private slots:
+    void taskStatus(const QString& status);
+    void taskProgress(qint64 current, qint64 total);
+    void taskStepProgress(TaskStepProgress const& step);
+
+   private:
+    static QString byteSize(qint64 bytes);
+    static QString byteLine(const QString& label, qint64 current, qint64 total);
+
+    /* Byte totals below this are task counters ("1 of 6"), not file sizes. */
+    static constexpr qint64 kMinByteProgress = 1024;
+    /* At most one byte-progress line per this many milliseconds. */
+    static constexpr int kProgressLineIntervalMs = 2000;
+
+    /* Per-step state: uid -> the stage text that step itself reported. */
+    QHash<QUuid, QString> m_stepStages;
+    /* The watched task's most recent status text (labels its byte progress). */
+    QString m_taskStatus;
+    /* Shared clock that throttles the byte-progress lines. */
+    QElapsedTimer m_sinceLastLine;
+};
 
 /*
  * The launch pipeline steps of Bedrock support, appended by

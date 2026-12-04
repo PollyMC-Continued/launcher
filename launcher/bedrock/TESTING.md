@@ -27,6 +27,12 @@ launcher must surface a clear error (never a wrong download or a silent wrong be
       compile-only stub on macOS, and every bedrock source now passes a per-platform
       (Win/Linux/mac) preprocessor scenario check (brace balance, guarded-symbol use,
       Windows-only tokens off Windows). Re-run the CI to confirm.
+      2026-12-04 fix #2: the second CI round (Arch + macOS, Qt 6.11) failed on
+      `BedrockLaunchSteps.cpp` line 288 — `qBound<qint64>(0, value, 100)` mixes int
+      literals with a qint64 value and Qt 6.11's new mixed-type qBound overloads make
+      that ambiguous. All three arguments are qint64 now (exact match for the primary
+      overload on every Qt; verified against both the Qt 6.11 four-overload set and
+      the legacy single-overload set). Re-run the CI to confirm.
 
 ## 1. Java regression (rule 5: shared-code changes need explicit verification)
 
@@ -180,8 +186,37 @@ account that owns the game, `tar` and `vulkaninfo` available.
       the game); it now writes `HKLM\` via `umu-run reg add`. **[U]** only the runtime
       behavior (that `reg add HKLM` succeeds in the per-instance prefix without elevated
       rights) remains device-verified.
-- [ ] Vulkan check: on a machine with llvmpipe only, the launch must fail with the
-      RADV/NVIDIA recommendation; a missing `vulkaninfo` is a warning, not a stop.
+- [x] Vulkan check parsing bug, fixed **2026-12-04** (field report, 10.2.0, release
+      1.26.65.1): a machine with a working Vulkan 1.3 driver still logged "vulkaninfo
+      did not report a usable Vulkan API version; the game may fail to start.". Root
+      cause: `vulkaninfo --summary` prints the device line as `apiVersion        = 1.3.290`
+      and the pattern `apiVersion[\s:]*([0-9]+)\.([0-9]+)` skipped everything but `=`,
+      so it could never match (the check read like a failure on every driver). Now
+      both the `=`-separated plain form and the old packed SDK form
+      (`apiVersion = 4202742 (1.2.189)`) parse; if vulkaninfo exits non-zero with
+      nothing parsed, it is retried once without `--summary` (old builds don't know
+      it) and the warning quotes the stderr reason / exit code; the "Vulkan Instance
+      Version" line is deliberately not read — the *device* is what must be 1.3-class.
+      **[U]** on a 1.3 machine the line must read "Vulkan 1.3.x found: the D3D12
+      renderer can run."; on llvmpipe-only the launch must still fail with the
+      RADV/NVIDIA recommendation; a missing `vulkaninfo` stays a warning, not a stop.
+- [x] Backend download progress in the launch log, fixed **2026-12-04** (same field
+      report: "Executing task 1 out of 2" was the only line while ~1 GB downloaded
+      silently). Root cause, twofold: the setup's nested layers (the engine sequence
+      with six artifact tasks, each with its own NetJob) never reached the log — only
+      the top container's status was connected — and NetJob's own
+      "Executing 1 task(s) (0 out of 1 are done)" even overwrote each artifact's
+      "Downloading ..." status text (`BedrockArtifactTask`/`BedrockInstallTask` no
+      longer forward it). `BedrockTaskProgressLogger` now flattens the stream into
+      the launch log: every status text, at most one
+      "<label>: 34% (120.4 of 354.6 MiB)" byte line per 2 s, one
+      "<stage>: done" line per finished step; container counters ("Executing task
+      1 of 6") and unlabeled net-action duplicates stay off the log; the same fix
+      covers the game-package download ("Downloading the Bedrock X game package:
+      ..."). **[U]** the log shows umu zipapp, WineGDK engine, both GDK DLLs, the CA
+      bundle, the OpenSSL XCurl set and the Xodus client each with download progress
+      and "Unpacking ...: done" on first launch, and a relaunch with the backend
+      already present logs none of them (no spam from cached artifacts).
 - [ ] Aborting a launch kills the game process; closing the console window while the
       game runs asks (same as Java behavior through the shared LaunchController path).
 - [ ] Legacy UWP versions must fail pre-flight ("Windows-only") before anything downloads.

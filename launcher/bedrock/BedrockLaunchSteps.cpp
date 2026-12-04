@@ -155,6 +155,146 @@ bool createJunction(const QString& linkPath, const QString& targetPath)
 }  // namespace
 #endif  // Q_OS_WIN
 
+namespace {
+
+/*
+ * What checkVulkan() reads out of vulkaninfo's output: whether any device
+ * reported an apiVersion at all, and whether any of them was 1.3-class.
+ */
+struct VulkanVersion {
+    bool found = false;
+    bool usable = false;
+    int major = 0;
+    int minor = 0;
+};
+
+VulkanVersion parseVulkanVersions(const QString& output)
+{
+    /*
+     * vulkaninfo reports the device API version as "apiVersion        = 1.3.290"
+     * (the "=" was missing from the earlier pattern, so every working driver
+     * came out as "did not report a usable Vulkan API version"). Older SDK
+     * builds print the packed form "apiVersion = 4202742 (1.2.189)" with the
+     * readable version in parentheses; both are accepted. The "Vulkan
+     * Instance Version" line is deliberately not read: the device is what has
+     * to be 1.3-class for the D3D12 renderer.
+     */
+    const QList<QRegularExpression> patterns = {
+        QRegularExpression(QStringLiteral("apiVersion\\s*[=:]\\s*([0-9]+)\\.([0-9]+)")),
+        QRegularExpression(QStringLiteral("apiVersion\\s*[=:]\\s*[0-9]+\\s*\\(([0-9]+)\\.([0-9]+)[0-9.]*\\)")),
+    };
+    VulkanVersion result;
+    for (const QRegularExpression& pattern : patterns) {
+        QRegularExpressionMatchIterator matches = pattern.globalMatch(output);
+        while (matches.hasNext()) {
+            const QRegularExpressionMatch match = matches.next();
+            result.found = true;
+            result.major = match.captured(1).toInt();
+            result.minor = match.captured(2).toInt();
+            if (result.major > 1 || (result.major == 1 && result.minor >= 3)) {
+                result.usable = true;
+                return result;
+            }
+        }
+    }
+    return result;
+}
+
+}  // namespace
+
+////// BedrockTaskProgressLogger //////
+
+BedrockTaskProgressLogger::BedrockTaskProgressLogger(QObject* parent) : QObject(parent) {}
+
+void BedrockTaskProgressLogger::watch(const Task::Ptr& task)
+{
+    connect(task.get(), &Task::status, this, &BedrockTaskProgressLogger::taskStatus);
+    connect(task.get(), &Task::progress, this, &BedrockTaskProgressLogger::taskProgress);
+    connect(task.get(), &Task::stepProgress, this, &BedrockTaskProgressLogger::taskStepProgress);
+    m_sinceLastLine.start();
+}
+
+void BedrockTaskProgressLogger::taskStatus(const QString& status)
+{
+    m_taskStatus = status;
+    if (status.isEmpty()) {
+        return;
+    }
+    emit logLine(status, MessageLevel::Launcher);
+    m_sinceLastLine.start();
+}
+
+void BedrockTaskProgressLogger::taskProgress(qint64 current, qint64 total)
+{
+    /*
+     * Byte progress of the watched task itself (a bare task wrapping a
+     * NetJob reports its single transfer here). Container tasks report step
+     * counts on this signal, which kMinByteProgress sorts out.
+     */
+    if (total < kMinByteProgress || m_taskStatus.isEmpty() || m_sinceLastLine.elapsed() < kProgressLineIntervalMs) {
+        return;
+    }
+    emit logLine(byteLine(m_taskStatus, current, total), MessageLevel::Launcher);
+    m_sinceLastLine.start();
+}
+
+void BedrockTaskProgressLogger::taskStepProgress(TaskStepProgress const& step)
+{
+    if (step.isDone()) {
+        /* Confirm finished steps that moved bytes; failures speak through the step's failure reason. */
+        const QString stage = m_stepStages.take(step.uid);
+        if (!stage.isEmpty() && step.state == TaskStepState::Succeeded) {
+            emit logLine(tr("%1: done").arg(stage), MessageLevel::Launcher);
+            m_sinceLastLine.start();
+        }
+        return;
+    }
+    const bool isBytes = step.total >= kMinByteProgress;
+    if (!isBytes && !m_stepStages.contains(step.uid)) {
+        /* Container counters ("Executing task 1 of 6") and unlabeled duplicates. */
+        return;
+    }
+    const QString status = step.status.trimmed();
+    if (!status.isEmpty() && status != m_stepStages.value(step.uid)) {
+        /* A new stage of a step that moves bytes: "Downloading ..." -> "Unpacking ...". */
+        m_stepStages.insert(step.uid, status);
+        emit logLine(tr("%1...").arg(status), MessageLevel::Launcher);
+        m_sinceLastLine.start();
+        return;
+    }
+    const QString stage = m_stepStages.value(step.uid);
+    if (isBytes && !stage.isEmpty() && m_sinceLastLine.elapsed() >= kProgressLineIntervalMs) {
+        emit logLine(byteLine(stage, step.current, step.total), MessageLevel::Launcher);
+        m_sinceLastLine.start();
+    }
+}
+
+QString BedrockTaskProgressLogger::byteSize(qint64 bytes)
+{
+    if (bytes >= 1024 * 1024 * 1024) {
+        return tr("%1 GiB").arg(QString::number(bytes / (1024.0 * 1024 * 1024), 'f', 2));
+    }
+    if (bytes >= 1024 * 1024) {
+        return tr("%1 MiB").arg(QString::number(bytes / (1024.0 * 1024), 'f', 1));
+    }
+    return tr("%1 KiB").arg(QString::number(bytes / 1024.0, 'f', 0));
+}
+
+QString BedrockTaskProgressLogger::byteLine(const QString& label, qint64 current, qint64 total)
+{
+    if (total <= 0) {
+        return tr("%1: %2").arg(label, byteSize(current));
+    }
+    /*
+     * All three arguments must be qint64: Qt 6.11 added mixed-type qBound
+     * overloads, and a mix of int literals (0, 100) with a qint64 value is
+     * ambiguous against them (it broke the Arch and macOS CI builds). The
+     * primary same-type overload is the only exact match now, on every Qt.
+     */
+    const int percent = int(qBound<qint64>(qint64(0), current * 100 / total, qint64(100)));
+    return tr("%1: %2% (%3 of %4)").arg(label, QString::number(percent), byteSize(current), byteSize(total));
+}
+
 ////// BedrockEnsureGameStep //////
 
 BedrockEnsureGameStep::BedrockEnsureGameStep(LaunchTask* parent, BedrockInstance* instance) : LaunchStep(parent), m_bedrockInstance(instance)
@@ -230,7 +370,14 @@ void BedrockEnsureGameStep::runInstall()
     m_installTask = BedrockInstallTask::create(m_bedrockInstance);
     connect(m_installTask.get(), &Task::succeeded, this, [this]() { installSucceeded(); });
     connect(m_installTask.get(), &Task::failed, this, [this](const QString& reason) { installFailed(reason); });
-    connect(m_installTask.get(), &Task::status, this, [this](const QString& status) { emit logLine(status, MessageLevel::Launcher); });
+    /*
+     * The install's own statuses and its download progress go to the launch
+     * log: "Downloading the Bedrock X game package: 34% (120.4 of 354.6 MiB)"
+     * instead of silence while the package bytes move.
+     */
+    auto* progressLog = new BedrockTaskProgressLogger(this);
+    connect(progressLog, &BedrockTaskProgressLogger::logLine, this, &LaunchStep::logLine);
+    progressLog->watch(m_installTask);
     m_installTask->start();
 }
 
@@ -596,7 +743,15 @@ void BedrockLinuxLaunchStep::runSetup()
     m_setupTask = setup;
     connect(m_setupTask.get(), &Task::succeeded, this, &BedrockLinuxLaunchStep::setupFinished);
     connect(m_setupTask.get(), &Task::failed, this, &BedrockLinuxLaunchStep::setupFailed);
-    connect(m_setupTask.get(), &Task::status, this, [this](const QString& status) { emit logLine(status, MessageLevel::Launcher); });
+    /*
+     * The backend setup hides two or three task layers behind "Executing task
+     * 1 out of 2" (the engine sequence with its six artifacts, the licensing
+     * client). The logger flattens those into the launch log: what is being
+     * downloaded, how far along it is, and what unpacking finished.
+     */
+    auto* progressLog = new BedrockTaskProgressLogger(this);
+    connect(progressLog, &BedrockTaskProgressLogger::logLine, this, &LaunchStep::logLine);
+    progressLog->watch(m_setupTask);
     m_setupTask->start();
 }
 
@@ -643,27 +798,46 @@ bool BedrockLinuxLaunchStep::checkVulkan()
     QProcess vulkaninfo;
     vulkaninfo.start(QStringLiteral("vulkaninfo"), { QStringLiteral("--summary") });
     if (!vulkaninfo.waitForStarted(5000) || !vulkaninfo.waitForFinished(15000)) {
+        vulkaninfo.kill();
+        vulkaninfo.waitForFinished(3000);
         emit logLine(tr("vulkaninfo is not available on this system; skipping the Vulkan driver check (the game needs a "
                         "Vulkan 1.3-class driver)."),
                      MessageLevel::Warning);
         return true;
     }
-    const QString output = QString::fromUtf8(vulkaninfo.readAllStandardOutput());
-    const QRegularExpression pattern(QStringLiteral("apiVersion[\\s:]*([0-9]+)\\.([0-9]+)"));
-    bool foundApiVersion = false;
-    QRegularExpressionMatchIterator matches = pattern.globalMatch(output);
-    while (matches.hasNext()) {
-        const QRegularExpressionMatch match = matches.next();
-        foundApiVersion = true;
-        const int major = match.captured(1).toInt();
-        const int minor = match.captured(2).toInt();
-        if (major > 1 || (major == 1 && minor >= 3)) {
-            emit logLine(tr("Vulkan %1.%2 found: the D3D12 renderer can run.").arg(major).arg(minor), MessageLevel::Launcher);
-            return true;
+    QString output = QString::fromUtf8(vulkaninfo.readAllStandardOutput());
+    VulkanVersion version = parseVulkanVersions(output);
+    /*
+     * vulkaninfo builds older than the --summary option (and some erroring
+     * runs) exit non-zero; the plain output carries the same apiVersion
+     * lines, so give it one more chance before warning.
+     */
+    if (!version.found && vulkaninfo.exitCode() != 0) {
+        vulkaninfo.start(QStringLiteral("vulkaninfo"), {});
+        if (vulkaninfo.waitForStarted(5000) && vulkaninfo.waitForFinished(15000)) {
+            output = QString::fromUtf8(vulkaninfo.readAllStandardOutput());
+            version = parseVulkanVersions(output);
         }
     }
-    if (!foundApiVersion) {
-        emit logLine(tr("vulkaninfo did not report a usable Vulkan API version; the game may fail to start."), MessageLevel::Warning);
+    if (version.usable) {
+        emit logLine(tr("Vulkan %1.%2 found: the D3D12 renderer can run.").arg(version.major).arg(version.minor), MessageLevel::Launcher);
+        return true;
+    }
+    if (!version.found) {
+        /*
+         * Still a warning, not a stop - but say what the tool reported (a
+         * broken loader prints its reason to stderr) instead of a bare
+         * "may fail".
+         */
+        const QString errorText = QString::fromUtf8(vulkaninfo.readAllStandardError()).simplified();
+        QString detail;
+        if (!errorText.isEmpty()) {
+            detail = QStringLiteral(" (") + tr("vulkaninfo said: \"%1\"").arg(errorText.left(200)) + QStringLiteral(")");
+        } else if (vulkaninfo.exitCode() != 0) {
+            detail = QStringLiteral(" (") + tr("vulkaninfo exited with code %1").arg(vulkaninfo.exitCode()) + QStringLiteral(")");
+        }
+        emit logLine(tr("vulkaninfo did not report a usable Vulkan API version; the game may fail to start.%1").arg(detail),
+                     MessageLevel::Warning);
         return true;
     }
     emitFailed(tr("No usable Vulkan 1.3 adapter was found. Minecraft Bedrock renders through D3D12 (vkd3d-proton), which needs a "

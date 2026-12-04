@@ -242,7 +242,12 @@ void BedrockInstallTask::beginPackageDownload()
     connect(m_netJob.get(), &Task::failed, this, [this](const QString& reason) { rotateMirror(reason); });
     connect(m_netJob.get(), &Task::progress, this, &Task::setProgress);
     connect(m_netJob.get(), &Task::stepProgress, this, &BedrockInstallTask::propagateStepProgress);
-    connect(m_netJob.get(), &Task::status, this, &Task::setStatus);
+    /*
+     * The job's own status is NOT forwarded: a one-action NetJob would
+     * immediately overwrite "Downloading the Bedrock %1 game package" with its
+     * generic "Executing 1 task(s) (0 out of 1 are done)", and that stage text
+     * is what the launch log follows while the bytes move.
+     */
     m_netJob->start();
 }
 
