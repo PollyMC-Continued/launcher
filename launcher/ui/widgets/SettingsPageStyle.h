@@ -4,8 +4,11 @@
 #include <QAbstractItemView>
 #include <QColor>
 #include <QComboBox>
+#include <QEvent>
 #include <QFrame>
+#include <QObject>
 #include <QPalette>
+#include <QPoint>
 #include <QString>
 #include <QWidget>
 
@@ -151,6 +154,34 @@ inline QString settingsPageStyleSheet(const QPalette& pal)
              rgba(accent.lighter(112)), rgba(accent.darker(115)), tinted(accent, 0.35), tinted(accentText, 0.55));
 }
 
+// The popup of a QComboBox is a separate top-level window that QComboBox positions itself on every show; QSS
+// cannot move it, and padding on the QAbstractItemView only insets the list inside the popup. This filter shifts
+// the whole window by `inset`: down if Qt placed it below the box, up if it flipped it above (near the screen
+// bottom), so the gap always stays between the box and the popup rather than opening on the wrong side.
+class ComboPopupInsetFilter final : public QObject
+{
+public:
+    ComboPopupInsetFilter(QComboBox* combo, int inset)
+        : QObject(combo), m_combo(combo), m_inset(inset) {}
+
+protected:
+    bool eventFilter(QObject* watched, QEvent* event) override
+    {
+        if (event->type() == QEvent::Show) {
+            if (auto* popup = qobject_cast<QWidget*>(watched)) {
+                const QPoint boxBottom = m_combo->mapToGlobal(QPoint(0, m_combo->height()));
+                const bool above = popup->y() + popup->height() < boxBottom.y();
+                popup->move(popup->x(), popup->y() + (above ? -m_inset : m_inset));
+            }
+        }
+        return QObject::eventFilter(watched, event);
+    }
+
+private:
+    QComboBox* m_combo;
+    int m_inset;
+};
+
 // The popup of a QComboBox is a separate top-level frame with its own bevel. Flatten it, so the list in it is the
 // only thing that is drawn (one border, the item highlight inside it). Safe to call again after a theme change.
 inline void polishComboPopups(QWidget* root)
@@ -166,6 +197,13 @@ inline void polishComboPopups(QWidget* root)
             popup->setAttribute(Qt::WA_TranslucentBackground, true);
             popup->setObjectName(QStringLiteral("comboPopupFrame"));
             popup->setStyleSheet(QStringLiteral("QFrame#comboPopupFrame { background: transparent; border: none; }"));
+
+            // 10px gap between the combo box and its dropdown; the property guard stops a second polishComboPopups()
+            // pass after a theme change stacking another filter on the same popup.
+            if (!popup->property("comboPopupInset").toBool()) {
+                popup->installEventFilter(new ComboPopupInsetFilter(combo, 10));
+                popup->setProperty("comboPopupInset", true);
+            }
         }
         combo->setMaxVisibleItems(12);
     }
