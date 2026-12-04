@@ -60,6 +60,7 @@ class FlamePage : public QWidget, public ModpackProviderBasePage {
     explicit FlamePage(NewInstanceDialog* dialog, QWidget* parent = 0);
     virtual ~FlamePage();
     virtual QString displayName() const override { return "CurseForge"; }
+    QString sectionName() const override { return tr("Modpack platforms"); }
     virtual QIcon icon() const override { return QIcon::fromTheme("flame"); }
     virtual QString id() const override { return "flame"; }
     virtual QString helpPage() const override { return "Flame-platform"; }

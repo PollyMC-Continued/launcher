@@ -60,6 +60,7 @@ class TechnicPage : public QWidget, public ModpackProviderBasePage {
     explicit TechnicPage(NewInstanceDialog* dialog, QWidget* parent = 0);
     virtual ~TechnicPage();
     virtual QString displayName() const override { return "Technic"; }
+    QString sectionName() const override { return tr("Modpack platforms"); }
     virtual QIcon icon() const override { return QIcon::fromTheme("technic"); }
     virtual QString id() const override { return "technic"; }
     virtual QString helpPage() const override { return "Technic-platform"; }

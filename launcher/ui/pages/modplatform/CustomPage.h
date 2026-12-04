@@ -54,6 +54,7 @@ class CustomPage : public QWidget, public BasePage {
     explicit CustomPage(NewInstanceDialog* dialog, QWidget* parent = 0);
     virtual ~CustomPage();
     virtual QString displayName() const override { return tr("Custom"); }
+    QString sectionName() const override { return tr("Create"); }
     virtual QIcon icon() const override { return QIcon::fromTheme("minecraft"); }
     virtual QString id() const override { return "vanilla"; }
     virtual QString helpPage() const override { return "Vanilla-platform"; }

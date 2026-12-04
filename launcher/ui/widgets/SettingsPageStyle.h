@@ -77,8 +77,8 @@ inline QString settingsPageStyleSheet(const QPalette& pal)
         "QComboBox:hover { border: 1px solid %10; }"
         "QComboBox::drop-down { border: none; width: 24px; }"
         "QComboBox::down-arrow { width: 12px; height: 8px; image: url(%16); }"
-        "QComboBox QAbstractItemView { background-color: %5; color: %7; border: 1px solid %10; border-radius: 0px;"
-        " padding: 4px; selection-background-color: %6; selection-color: %8; outline: 0; }"
+        "QComboBox QAbstractItemView { background-color: %5; color: %7; border: 1px solid %10; border-radius: 10px;"
+        " padding: 8px 4px 4px 4px; selection-background-color: %6; selection-color: %8; outline: 0; }"
         "QComboBox QAbstractItemView::item { min-height: 26px; padding: 2px 8px; border: none; border-radius: 6px; }"
         "QComboBox QAbstractItemView::item:selected { background-color: %6; color: %8; }"
         "QSpinBox { background-color: %5; border: 1px solid %18; border-radius: 8px; padding: 3px 8px; }"
@@ -157,8 +157,16 @@ inline void polishComboPopups(QWidget* root)
 {
     const auto combos = root->findChildren<QComboBox*>();
     for (auto* combo : combos) {
-        if (auto* popup = qobject_cast<QFrame*>(combo->view()->window()))
+        if (auto* popup = qobject_cast<QFrame*>(combo->view()->window())) {
             popup->setFrameShape(QFrame::NoFrame);
+            // The popup is its own top-level window, so the list's border-radius only shows if the window itself is
+            // transparent around it; otherwise square window corners poke out behind the rounded list.
+            popup->setWindowFlag(Qt::FramelessWindowHint, true);
+            popup->setWindowFlag(Qt::NoDropShadowWindowHint, true);
+            popup->setAttribute(Qt::WA_TranslucentBackground, true);
+            popup->setObjectName(QStringLiteral("comboPopupFrame"));
+            popup->setStyleSheet(QStringLiteral("QFrame#comboPopupFrame { background: transparent; border: none; }"));
+        }
         combo->setMaxVisibleItems(12);
     }
 }
