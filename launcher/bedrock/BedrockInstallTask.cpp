@@ -147,11 +147,22 @@ Task::Ptr BedrockInstallTask::create(BedrockInstance* instance)
     if (instance && !instance->bedrockVersion().isEmpty()) {
         version = BedrockVersionList::get()->findBedrockVersion(instance->bedrockVersion());
     }
-    return makeShared<BedrockInstallTask>(instance ? instance->instanceRoot() : QString(), version);
+    /*
+     * The instance's "Xodus executable" setting rides along, so the Linux
+     * extraction uses a locally built licensing client exactly like the
+     * launch step does - without it a configured override was ignored at
+     * install time and the package stayed staged no matter what the message
+     * suggested.
+     */
+    QString xodusOverride;
+    if (instance) {
+        xodusOverride = instance->settings()->get("BedrockXodusPath").toString();
+    }
+    return makeShared<BedrockInstallTask>(instance ? instance->instanceRoot() : QString(), version, xodusOverride);
 }
 
-BedrockInstallTask::BedrockInstallTask(const QString& destinationDir, BedrockVersion::Ptr version)
-    : Task(), m_version(std::move(version)), m_destinationDir(destinationDir)
+BedrockInstallTask::BedrockInstallTask(const QString& destinationDir, BedrockVersion::Ptr version, const QString& xodusOverride)
+    : Task(), m_version(std::move(version)), m_destinationDir(destinationDir), m_xodusOverride(xodusOverride)
 {}
 
 BedrockInstallTask::~BedrockInstallTask() = default;
@@ -434,14 +445,21 @@ void BedrockInstallTask::continueWindowsInstall(const QString& installed)
 void BedrockInstallTask::runLinuxExtraction()
 {
     /*
-     * The encrypted GDK package needs the licensing client's key to extract;
-     * when the client is not set up yet, the staged package is still useful
-     * and the first launch picks the extraction up from here.
+     * The encrypted GDK package needs the licensing client's key to extract.
+     * When the client is not available yet, staging the verified package is
+     * still the right thing to do: the launch pipeline sets the licensing
+     * client up and picks the extraction up from here.
      */
     QString reason;
-    const QString binary = XodusLicensingClient::get()->resolveBinary(QString(), &reason);
+    const QString binary = XodusLicensingClient::get()->resolveBinary(m_xodusOverride, &reason);
     if (binary.isEmpty()) {
-        qWarning() << "Bedrock install: the licensing client is not available yet, the package stays staged:" << reason;
+        /*
+         * Informational, not a warning: staging is a designed state, and the
+         * first launch that needs the licensing client downloads it
+         * (hash-pinned) and extracts the package in the same run.
+         */
+        qInfo() << "Bedrock install: the encrypted package of" << m_version->versionId()
+                << "stays staged for the first launch that sets the licensing client up:" << reason;
         setDetails(reason);
         finishInstall(false);
         return;

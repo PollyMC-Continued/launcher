@@ -1,5 +1,19 @@
 # Changelog
 
+## Unreleased
+
+**Fixed the "the package stays staged" loop of the Bedrock Linux backend, and a headless CI test for the whole pipeline.**
+
+**Added:**
+
+- **A headless self-test of the Bedrock Linux backend** — `pollymc --bedrock-selftest` (with `--bedrock-version`, `--bedrock-skip-package` and `--bedrock-timeout`) runs the real pipelines with no GUI and exits with a code CI can fail on: the version list loads and a Release `.msixvc` version resolves, the pinned Xodus licensing client downloads, hash-verifies, unpacks, passes the `ldd` library check and executes, the pinned GDK-Proton engine stack (umu, engine, GDK DLLs, CA bundle, online-login payload) downloads, verifies and unpacks, and the game package downloads, hash-verifies and stages into a throwaway instance. The game itself never starts — a runner has no display, no Vulkan 1.3 driver and no Xbox account — so a staged (not extracted) package is the expected pass on CI. A new workflow, `.github/workflows/bedrock-test.yml`, builds the launcher on `ubuntu-24.04` and runs the self-test on the offscreen Qt platform (also triggerable by hand with the version, the package skip and the timeout as inputs); it uploads the launcher log when it fails.
+
+**Fixed:**
+
+- **The first Bedrock launch no longer runs against an unextracted game** — the launch pipeline's ensure-game step ran before the step that downloads the licensing client, so the very first launch staged the encrypted package again (the `the package stays staged` line), downloaded the licensing client only afterwards, and then started the game against a never-extracted game folder; the extraction only happened on the *second* launch. The ensure step now fetches the licensing client first (an immediate no-op once the verified managed copy exists), so the same launch that sets it up also extracts the game.
+- **The instance's "Xodus executable" setting is honored by install and update too** — the install task ignored it (it only ever used the managed copy), so a locally built `xodus-cli` configured on the instance's Settings page — exactly what the "stays staged" message suggested — still left the package staged on every install, update and launch. The setting now rides along with the install task; the console line for staging is also informational now instead of a warning, since staging is a designed state.
+- **GitHub release asset resolution skips `.sha256` sidecar files** — upstream releases carry hundred-byte checksum sidecars next to the real assets, and the listing order is not guaranteed; a loose pattern could pick a sidecar as the download and fail the pinned-hash check. The pinned Xodus pattern also matches the `xodus-cli` build asset exactly now, not the `xodus-src` source tarball beside it.
+
 ## v10.2.0
 
 **Bedrock Edition support: a new "Bedrock" instance type beside the Java instances, creatable from the New Instance dialog's Minecraft Edition switch with a live version list — and, behind one pipeline, the real backends: the Windows GDK install with SHA-256-verified packages and the entitled install through Windows, the legacy UWP extract-and-register path for old versions, per-instance game data, and the experimental Linux GDK-Proton backend. The long General settings page is now split into short pages, grouped under headings in the sidebar.**

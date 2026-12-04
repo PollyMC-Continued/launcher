@@ -359,6 +359,17 @@ class Application : public QApplication {
     QList<QUrl> m_urlsToImport;
     QString m_instanceIdToShowWindowOf;
     bool m_showMainWindow = false;
+
+    /*
+     * Bedrock headless self-test (--bedrock-selftest): run the Bedrock Linux
+     * backend pipelines without any GUI and exit with the result code. Used
+     * by CI (GitHub Actions, offscreen platform); see launcher/bedrock/BedrockSelfTest.h
+     * and .github/workflows/bedrock-test.yml.
+     */
+    bool m_bedrockSelfTest = false;
+    QString m_bedrockSelfTestVersion;
+    bool m_bedrockSelfTestSkipPackage = false;
+    int m_bedrockSelfTestTimeoutSeconds = 1800;
     std::unique_ptr<QFile> logFile;
     std::unique_ptr<LogModel> logModel;
 

@@ -240,7 +240,12 @@ inline Artifact xodusClient()
     Artifact artifact{};
     artifact.name = QStringLiteral("Xodus licensing client");
     artifact.repo = QStringLiteral("Wyze3306/BedrockOnLinux");
-    artifact.assetPattern = QStringLiteral("64d39eb87a56-p11");
+    /*
+     * "xodus-cli-64d39eb87a56-p11" matches exactly the build asset - not the
+     * "xodus-src-..." source tarball the same release carries, and not its
+     * ".sha256" sidecar (the artifact resolver skips sidecars anyway).
+     */
+    artifact.assetPattern = QStringLiteral("xodus-cli-64d39eb87a56-p11");
     artifact.fileName = QStringLiteral("xodus-64d39eb87a56-p11.tar");
     artifact.sha256 = QStringLiteral("adb23afbcf6315b4278ec01e06ee9d512a3ea705d0ed182c26d9a1a5952d853a");
     artifact.license = QStringLiteral("GPL-3 (xodus-gaming/xodus)");

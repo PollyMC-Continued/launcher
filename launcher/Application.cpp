@@ -125,6 +125,8 @@
 #include "InstanceList.h"
 #include "MTPixmapCache.h"
 
+#include "bedrock/BedrockSelfTest.h"
+
 #include <minecraft/auth/AccountList.h>
 #include "icons/IconList.h"
 #include "net/HttpMetaCache.h"
@@ -385,6 +387,10 @@ Application::Application(int& argc, char** argv) : QApplication(argc, argv)
           { { "o", "offline" }, "Launch offline, with given player name (only valid in combination with --launch)", "offline" },
           { "alive", "Write a small '" + liveCheckFile + "' file after the launcher starts" },
           { "show-window", "Show the main launcher window (useful in combination with --launch)" },
+          { "bedrock-selftest", "Run the Bedrock Linux backend headless self-test and exit with its result code (no GUI; CI)" },
+          { "bedrock-version", "Bedrock version id for --bedrock-selftest (default: newest Release GDK package)", "version" },
+          { "bedrock-skip-package", "Skip the game package staging step of --bedrock-selftest" },
+          { "bedrock-timeout", "Overall timeout in seconds for --bedrock-selftest (default: 1800, minimum: 60)", "seconds" },
           { { "I", "import" }, "Import instance or resource from specified local path or URL", "url" },
           { "show", "Opens the window for the specified instance (by instance ID)", "show" } });
     // Has to be positional for some OS to handle that properly
@@ -404,6 +410,21 @@ Application::Application(int& argc, char** argv) : QApplication(argc, argv)
         m_offlineName = parser.value("offline");
     }
     m_liveCheck = parser.isSet("alive");
+
+    /*
+     * The Bedrock headless self-test options; the run itself starts at the
+     * end of the constructor (see the m_bedrockSelfTest branch there).
+     */
+    m_bedrockSelfTest = parser.isSet("bedrock-selftest");
+    m_bedrockSelfTestVersion = parser.value("bedrock-version");
+    m_bedrockSelfTestSkipPackage = parser.isSet("bedrock-skip-package");
+    if (m_bedrockSelfTest && parser.isSet("bedrock-timeout")) {
+        bool timeoutOk = false;
+        const int seconds = parser.value("bedrock-timeout").toInt(&timeoutOk);
+        if (timeoutOk && seconds > 0) {
+            m_bedrockSelfTestTimeoutSeconds = qMax(60, seconds);
+        }
+    }
 
     m_instanceIdToShowWindowOf = parser.value("show");
     m_showMainWindow = parser.isSet("show-window");
@@ -1390,6 +1411,24 @@ Application::Application(int& argc, char** argv) : QApplication(argc, argv)
 
     if (qgetenv("XDG_CURRENT_DESKTOP") == "gamescope") {
         installEventFilter(new ToolTipFilter);
+    }
+
+    /*
+     * Headless Bedrock self-test (--bedrock-selftest): run the Bedrock Linux
+     * backend pipelines - version list, licensing client, engine stack, game
+     * package staging - without any GUI and exit with the result code. CI
+     * (GitHub Actions, offscreen platform) uses it as an end-to-end test; see
+     * launcher/bedrock/BedrockSelfTest.h and .github/workflows/bedrock-test.yml.
+     */
+    if (m_bedrockSelfTest) {
+        closeSplashScreen();
+        m_status = Application::Initialized;
+        BedrockSelfTest::Options options{};
+        options.versionId = m_bedrockSelfTestVersion;
+        options.skipPackage = m_bedrockSelfTestSkipPackage;
+        options.timeoutSeconds = m_bedrockSelfTestTimeoutSeconds;
+        BedrockSelfTest::get()->start(options);
+        return;
     }
 
     // Crash recovery: a marker that survives everything except a clean shutdown.

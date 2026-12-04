@@ -78,9 +78,12 @@ class BedrockInstallTask : public Task {
     /*
      * Install the given version into destinationDir (an instance root or the
      * creation dialog's staging folder); the game data lands in
-     * destinationDir/game. The returned task is not started.
+     * destinationDir/game. xodusOverride is the instance's "Xodus executable"
+     * setting (empty when there is none): on Linux the extraction honors a
+     * locally built licensing client exactly like the launch step does. The
+     * returned task is not started.
      */
-    explicit BedrockInstallTask(const QString& destinationDir, BedrockVersion::Ptr version);
+    explicit BedrockInstallTask(const QString& destinationDir, BedrockVersion::Ptr version, const QString& xodusOverride = QString());
 
     ~BedrockInstallTask() override;
 
@@ -116,6 +119,8 @@ class BedrockInstallTask : public Task {
 
     BedrockVersion::Ptr m_version;
     QString m_destinationDir;
+    /* The instance's "Xodus executable" override (see the constructor); empty = managed copy only. */
+    QString m_xodusOverride;
     NetJob::Ptr m_netJob;
     QProcess* m_extractProcess = nullptr;
     QString m_tempPackagePath;

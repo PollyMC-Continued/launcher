@@ -45,6 +45,34 @@ launcher must surface a clear error (never a wrong download or a silent wrong be
       game-package and engine downloads show friendly labeled lines at a readable
       cadence and no line ever carries a raw URL; a stalled download stays silent.
 
+## 0.5. Headless self-test (CI)
+
+- [x] **`pollymc --bedrock-selftest` runs the whole Bedrock Linux backend pipeline without a
+      GUI and exits with a code** — 0 (every step passed), 1 (a step failed) or 2 (the overall
+      timeout hit). It loads the version list, ensures the pinned licensing client (download,
+      SHA-256 check, unpack, `ldd` library check, `--version`/`--help` probe), ensures the
+      pinned GDK-Proton engine stack (umu, engine, GDK DLLs, CA bundle, online-login payload)
+      and - unless `--bedrock-skip-package` - stages the game package of the newest Release
+      `.msixvc` version (or `--bedrock-version <id>`) into a throwaway instance and
+      hash-verifies it. A staged (not extracted) package is the *expected* outcome on a
+      runner without an Xbox account: extraction needs the licensing client's signed-in
+      account. The game itself never starts (no display, no Vulkan 1.3 driver on a runner).
+- [x] `.github/workflows/bedrock-test.yml` runs it on `ubuntu-24.04` with
+      `QT_QPA_PLATFORM=offscreen` (build, then `./build/pollymc --bedrock-selftest
+      --dir "$RUNNER_TEMP/pollymc-data"`); on failures the launcher's log file is uploaded.
+      Re-run it on any change under `launcher/bedrock/`; it is also triggerable by hand
+      (workflow_dispatch) with the version, the package skip and the timeout as inputs.
+- [ ] Verify the "stays staged" console line is **informational now** (`I:`, not `W:`), and
+      that the first launch on a fresh data dir: sets the licensing client up, stages the
+      package, extracts it in the **same** launch (marker `extracted=true`), and then starts
+      the game - the earlier behavior (staged again on every launch until the *second*
+      launch, with the licensing client downloaded only after the ensure step) is what the
+      `BedrockEnsureGameStep::runInstall` sequencing fix removed.
+- [ ] Verify an instance with a configured **"Xodus executable"** (instance Settings page,
+      `BedrockXodusPath`) extracts with that binary on install/update too (the install task
+      now carries the override; before, the override was ignored outside the launch step and
+      the package stayed staged forever even with a valid local `xodus-cli`).
+
 ## 1. Java regression (rule 5: shared-code changes need explicit verification)
 
 - [ ] Create, launch, update, copy, export, group, shortcut a **Java** instance; the shared

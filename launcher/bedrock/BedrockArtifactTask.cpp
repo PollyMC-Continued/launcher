@@ -143,7 +143,19 @@ void BedrockArtifactTask::releasesListed()
         const QJsonObject release = releaseValue.toObject();
         for (const QJsonValue& assetValue : release.value(QStringLiteral("assets")).toArray()) {
             const QJsonObject asset = assetValue.toObject();
-            if (asset.value(QStringLiteral("name")).toString().contains(m_options.artifact.assetPattern)) {
+            const QString assetName = asset.value(QStringLiteral("name")).toString();
+            /*
+             * Upstream releases carry ".sha256" sidecar checksum files next to
+             * the real assets, and the listing order is not guaranteed: a loose
+             * pattern must never pick a sidecar (a hundred-byte text file) as
+             * the download. The pinned SHA-256 check would refuse it either
+             * way, but skipping it here turns a broken install into a working
+             * one when the real asset sits lower in the list.
+             */
+            if (assetName.endsWith(QStringLiteral(".sha256"), Qt::CaseInsensitive)) {
+                continue;
+            }
+            if (assetName.contains(m_options.artifact.assetPattern)) {
                 resolvedUrl = asset.value(QStringLiteral("browser_download_url")).toString();
                 break;
             }

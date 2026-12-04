@@ -427,6 +427,8 @@ set(BEDROCK_SOURCES
     bedrock/BedrockLaunchTask.cpp
     bedrock/BedrockPreflightStep.h
     bedrock/BedrockPreflightStep.cpp
+    bedrock/BedrockSelfTest.h
+    bedrock/BedrockSelfTest.cpp
     bedrock/BedrockSettingsPage.h
     bedrock/BedrockSettingsPage.cpp
     bedrock/BedrockVersion.h

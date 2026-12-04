@@ -398,7 +398,31 @@ bool BedrockEnsureGameStep::abort()
 void BedrockEnsureGameStep::runInstall()
 {
     emit logLine(tr("Installing the Bedrock %1 game files...").arg(m_bedrockInstance->bedrockVersion()), MessageLevel::Launcher);
-    m_installTask = BedrockInstallTask::create(m_bedrockInstance);
+    auto install = BedrockInstallTask::create(m_bedrockInstance);
+#if defined(Q_OS_LINUX)
+    /*
+     * The Linux extraction inside the install needs the licensing client, and
+     * until one exists nothing else downloads it. Without this the very first
+     * launch staged the package again (the "stays staged" line), downloaded
+     * the licensing client only in the backend step afterwards, and then ran
+     * the game against a never-extracted game folder - the extraction only
+     * happened on the *second* launch. Fetch the licensing client first (an
+     * immediate no-op success once the verified managed copy is in place), so
+     * the same launch that sets it up also extracts the game.
+     */
+    const QString xodusOverride = m_bedrockInstance->settings()->get("BedrockXodusPath").toString();
+    QString xodusReason;
+    if (XodusLicensingClient::get()->resolveBinary(xodusOverride, &xodusReason).isEmpty()) {
+        auto sequence = makeShared<SequentialTask>(tr("Bedrock install (with the licensing client setup)"));
+        sequence->addTask(XodusLicensingClient::get()->ensureManagedCopy());
+        sequence->addTask(install);
+        m_installTask = sequence;
+    } else {
+        m_installTask = install;
+    }
+#else
+    m_installTask = install;
+#endif
     connect(m_installTask.get(), &Task::succeeded, this, [this]() { installSucceeded(); });
     connect(m_installTask.get(), &Task::failed, this, [this](const QString& reason) { installFailed(reason); });
     /*
