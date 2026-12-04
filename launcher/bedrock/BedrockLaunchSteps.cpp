@@ -202,6 +202,25 @@ VulkanVersion parseVulkanVersions(const QString& output)
 
 }  // namespace
 
+namespace {
+
+/*
+ * A net action's own status is "Requesting <url>" (NetRequest::executeTask).
+ * ConcurrentTask copies it into every per-chunk TaskStepProgress of that
+ * action, so it would otherwise become the label of every byte-progress line
+ * and flood the log with a full URL on slow downloads (a 1.94 GiB game package
+ * made ~450 of them). Such statuses are never adopted: the step stays
+ * unlabeled and silent, and the enclosing task's status ("Downloading the
+ * Bedrock 1.26.65.1 game package", "Downloading the GDK-Proton engine") labels
+ * the byte lines instead.
+ */
+bool isNetActionStatus(const QString& status)
+{
+    return status.startsWith(QStringLiteral("Requesting ")) || status.contains(QStringLiteral("://"));
+}
+
+}  // namespace
+
 ////// BedrockTaskProgressLogger //////
 
 BedrockTaskProgressLogger::BedrockTaskProgressLogger(QObject* parent) : QObject(parent) {}
@@ -217,9 +236,10 @@ void BedrockTaskProgressLogger::watch(const Task::Ptr& task)
 void BedrockTaskProgressLogger::taskStatus(const QString& status)
 {
     m_taskStatus = status;
-    if (status.isEmpty()) {
+    if (status.isEmpty() || status == m_lastStatusLine) {
         return;
     }
+    m_lastStatusLine = status;
     emit logLine(status, MessageLevel::Launcher);
     m_sinceLastLine.start();
 }
@@ -234,7 +254,12 @@ void BedrockTaskProgressLogger::taskProgress(qint64 current, qint64 total)
     if (total < kMinByteProgress || m_taskStatus.isEmpty() || m_sinceLastLine.elapsed() < kProgressLineIntervalMs) {
         return;
     }
-    emit logLine(byteLine(m_taskStatus, current, total), MessageLevel::Launcher);
+    const QString line = byteLine(m_taskStatus, current, total);
+    if (line == m_lastProgressLine) {
+        return;
+    }
+    m_lastProgressLine = line;
+    emit logLine(line, MessageLevel::Launcher);
     m_sinceLastLine.start();
 }
 
@@ -255,7 +280,7 @@ void BedrockTaskProgressLogger::taskStepProgress(TaskStepProgress const& step)
         return;
     }
     const QString status = step.status.trimmed();
-    if (!status.isEmpty() && status != m_stepStages.value(step.uid)) {
+    if (!status.isEmpty() && !isNetActionStatus(status) && status != m_stepStages.value(step.uid)) {
         /* A new stage of a step that moves bytes: "Downloading ..." -> "Unpacking ...". */
         m_stepStages.insert(step.uid, status);
         emit logLine(tr("%1...").arg(status), MessageLevel::Launcher);
@@ -264,7 +289,13 @@ void BedrockTaskProgressLogger::taskStepProgress(TaskStepProgress const& step)
     }
     const QString stage = m_stepStages.value(step.uid);
     if (isBytes && !stage.isEmpty() && m_sinceLastLine.elapsed() >= kProgressLineIntervalMs) {
-        emit logLine(byteLine(stage, step.current, step.total), MessageLevel::Launcher);
+        const QString line = byteLine(stage, step.current, step.total);
+        /* A stalled transfer must not repeat the same line every interval. */
+        if (line == m_lastProgressLine) {
+            return;
+        }
+        m_lastProgressLine = line;
+        emit logLine(line, MessageLevel::Launcher);
         m_sinceLastLine.start();
     }
 }

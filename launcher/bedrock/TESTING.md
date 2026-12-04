@@ -33,6 +33,17 @@ launcher must surface a clear error (never a wrong download or a silent wrong be
       that ambiguous. All three arguments are qint64 now (exact match for the primary
       overload on every Qt; verified against both the Qt 6.11 four-overload set and
       the legacy single-overload set). Re-run the CI to confirm.
+      2026-12-04 fix #3: the first live run showed the progress fix flooding the log
+      with `Requesting http://assets1.xboxlive.com/.../MinecraftUWP...msixvc: 0% (4.5 MiB
+      of 1.94 GiB)` — one full-URL line per 2 s, ~450 lines for one game package.
+      NetRequest's own status ("Requesting <url>") is copied by ConcurrentTask into every
+      per-chunk TaskStepProgress and was being adopted as the byte-line label; it is
+      never adopted now (`isNetActionStatus()`), so the enclosing task's status labels
+      the line ("Downloading the Bedrock 1.26.65.1 game package: 34% (660 of 1930 MiB)"),
+      byte lines are limited to one per 5 s (was 2 s), and identical consecutive lines
+      (a stalled transfer) and identical repeated statuses are dropped. **[U]** the
+      game-package and engine downloads show friendly labeled lines at a readable
+      cadence and no line ever carries a raw URL; a stalled download stays silent.
 
 ## 1. Java regression (rule 5: shared-code changes need explicit verification)
 

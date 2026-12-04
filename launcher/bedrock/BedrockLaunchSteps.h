@@ -52,7 +52,8 @@
  *  - every status text of the watched task is logged as it changes
  *    ("Downloading the GDK-Proton engine (WineGDK)", "Unpacking ...");
  *  - byte-level progress becomes at most one
- *    "<label>: 34% (120.4 of 354.6 MiB)" line per 2 seconds;
+ *    "<label>: 34% (120.4 of 354.6 MiB)" line per 5 seconds, and never the
+ *    same line twice in a row;
  *  - nested steps (the individual artifact tasks) are followed the same way
  *    through their stepProgress entries, and each step that moved bytes is
  *    confirmed with a "<stage>: done" line.
@@ -60,7 +61,11 @@
  * Generic container counters ("Executing task 1 of 6", task counts) never
  * carry a stage of their own and stay off the log: real file sizes are what
  * separates them from byte progress, and a step's own status text is what
- * labels it. The logger is parented to the launch step and dies with it.
+ * labels it. Net actions' own statuses ("Requesting <url>") are deliberately
+ * never adopted as labels: a full URL repeated on every byte line flooded
+ * the log on slow downloads; the enclosing task's status ("Downloading the
+ * Bedrock 1.26.65.1 game package") labels those lines instead. The logger is
+ * parented to the launch step and dies with it.
  */
 class BedrockTaskProgressLogger : public QObject {
     Q_OBJECT
@@ -85,12 +90,16 @@ class BedrockTaskProgressLogger : public QObject {
     /* Byte totals below this are task counters ("1 of 6"), not file sizes. */
     static constexpr qint64 kMinByteProgress = 1024;
     /* At most one byte-progress line per this many milliseconds. */
-    static constexpr int kProgressLineIntervalMs = 2000;
+    static constexpr int kProgressLineIntervalMs = 5000;
 
     /* Per-step state: uid -> the stage text that step itself reported. */
     QHash<QUuid, QString> m_stepStages;
     /* The watched task's most recent status text (labels its byte progress). */
     QString m_taskStatus;
+    /* The last status line logged (identical repeats are dropped). */
+    QString m_lastStatusLine;
+    /* The last byte-progress line logged (identical repeats are dropped). */
+    QString m_lastProgressLine;
     /* Shared clock that throttles the byte-progress lines. */
     QElapsedTimer m_sinceLastLine;
 };
