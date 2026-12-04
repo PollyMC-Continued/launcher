@@ -658,6 +658,7 @@ void MinecraftSettingsWidget::changeEvent(QEvent* event)
 void MinecraftSettingsWidget::applyTheme()
 {
     setStyleSheet(settingsPageStyleSheet(palette()));
+    polishComboPopups(this);
 }
 
 // Sets "a divider below every visible row except the last one" on each card. Rows are the toggle
