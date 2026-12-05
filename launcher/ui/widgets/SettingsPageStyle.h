@@ -9,7 +9,9 @@
 #include <QObject>
 #include <QPalette>
 #include <QPoint>
+#include <QScreen>
 #include <QString>
+#include <QTimer>
 #include <QWidget>
 
 // The card look shared by every settings page (global settings dialog and the instance settings): group boxes are
@@ -155,31 +157,65 @@ inline QString settingsPageStyleSheet(const QPalette& pal)
 }
 
 // The popup of a QComboBox is a separate top-level window that QComboBox positions itself on every show; QSS
-// cannot move it, and padding on the QAbstractItemView only insets the list inside the popup. This filter shifts
-// the whole window by `inset`: down if Qt placed it below the box, up if it flipped it above (near the screen
-// bottom), so the gap always stays between the box and the popup rather than opening on the wrong side.
+// cannot move it, and padding on the QAbstractItemView only insets the list inside the popup. This filter places the
+// window at an absolute spot: exactly `gap` below the box, or exactly `gap` above it if there is no room below (or Qt
+// already flipped it). It is absolute rather than "Qt's position + gap" on purpose: Qt, the style or the window
+// system can still shift the popup after it is shown, which used to leave only part of the gap. So the position is
+// applied on Show, once more right after the event loop settles, and again whenever something moves the popup.
 class ComboPopupInsetFilter final : public QObject
 {
 public:
-    ComboPopupInsetFilter(QComboBox* combo, int inset)
-        : QObject(combo), m_combo(combo), m_inset(inset) {}
+    ComboPopupInsetFilter(QComboBox* combo, int gap)
+        : QObject(combo), m_combo(combo), m_gap(gap) {}
 
 protected:
     bool eventFilter(QObject* watched, QEvent* event) override
     {
-        if (event->type() == QEvent::Show) {
-            if (auto* popup = qobject_cast<QWidget*>(watched)) {
-                const QPoint boxBottom = m_combo->mapToGlobal(QPoint(0, m_combo->height()));
-                const bool above = popup->y() + popup->height() < boxBottom.y();
-                popup->move(popup->x(), popup->y() + (above ? -m_inset : m_inset));
+        auto* popup = qobject_cast<QWidget*>(watched);
+        if (popup) {
+            if (event->type() == QEvent::Show) {
+                place(popup);
+                // Qt may still reposition the popup once it is visible; settle it after that
+                QTimer::singleShot(0, popup, [this, popup] { place(popup); });
+            } else if (event->type() == QEvent::Move && popup->isVisible()) {
+                place(popup);
             }
         }
         return QObject::eventFilter(watched, event);
     }
 
 private:
+    void place(QWidget* popup)
+    {
+        if (m_placing || !popup->isVisible())
+            return;
+        m_placing = true;
+
+        const QPoint boxTop = m_combo->mapToGlobal(QPoint(0, 0));
+        const int boxBottom = boxTop.y() + m_combo->height();
+        const int height = popup->height();
+
+        // did Qt put the popup above the box? (its centre is above the box centre)
+        bool above = popup->y() + height / 2 < boxTop.y() + m_combo->height() / 2;
+
+        // no room below with the gap included: flip above, as Qt does when it runs out of screen
+        if (!above) {
+            if (const QScreen* screen = m_combo->screen()) {
+                if (boxBottom + m_gap + height > screen->availableGeometry().bottom() + 1)
+                    above = true;
+            }
+        }
+
+        const int y = above ? boxTop.y() - m_gap - height : boxBottom + m_gap;
+        if (popup->y() != y)
+            popup->move(popup->x(), y);
+
+        m_placing = false;
+    }
+
     QComboBox* m_combo;
-    int m_inset;
+    int m_gap;
+    bool m_placing = false;
 };
 
 // The popup of a QComboBox is a separate top-level frame with its own bevel. Flatten it, so the list in it is the
