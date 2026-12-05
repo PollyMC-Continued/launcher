@@ -68,6 +68,7 @@
 #include <QStyledItemDelegate>
 #include <QTabWidget>
 #include <QTextDocument>
+#include <QTextOption>
 #include <QTimer>
 #include <QToolButton>
 #include <QUrl>
@@ -176,14 +177,16 @@ void revealWidget(QWidget* target, const QWidget* stopAt)
     }
 }
 
-// Two-line result: the setting name with the typed words in bold, and "Page › Section" underneath.
+// Two-line result: the setting name with the typed words in bold, and "Page › Section" underneath. The selected row
+// is a rounded pill (same radius as the inputs), hovered rows get a soft tint, and both lines are elided with "…"
+// instead of being cut off at the panel edge.
 class SearchResultDelegate : public QStyledItemDelegate {
    public:
     SearchResultDelegate(const QStringList* tokens, QObject* parent) : QStyledItemDelegate(parent), m_tokens(tokens) {}
 
     QSize sizeHint(const QStyleOptionViewItem& option, const QModelIndex&) const override
     {
-        return QSize(0, QFontMetrics(option.font).height() * 2 + 10);
+        return QSize(0, QFontMetrics(option.font).height() + QFontMetrics(subFont(option.font)).height() + 20);
     }
 
     void paint(QPainter* painter, const QStyleOptionViewItem& option, const QModelIndex& index) const override
@@ -192,38 +195,81 @@ class SearchResultDelegate : public QStyledItemDelegate {
         initStyleOption(&opt, index);
         const QString primary = opt.text;
         const QString secondary = index.data(SecondaryRole).toString();
-        opt.text.clear();
-        const QWidget* widget = opt.widget;
-        (widget ? widget->style() : QApplication::style())->drawControl(QStyle::CE_ItemViewItem, &opt, painter, widget);
 
         const bool selected = opt.state & QStyle::State_Selected;
-        const QColor mainColor = opt.palette.color(selected ? QPalette::HighlightedText : QPalette::Text);
+        const bool hovered = opt.state & QStyle::State_MouseOver;
+        const QColor baseText = opt.palette.color(QPalette::Active, QPalette::Text);
+        const QColor mainColor = opt.palette.color(QPalette::Active, selected ? QPalette::HighlightedText : QPalette::Text);
         QColor subColor = mainColor;
-        subColor.setAlphaF(selected ? 0.85 : 0.6);
-
-        const QFontMetrics fm(opt.font);
-        const QRect area = opt.rect.adjusted(8, 4, -8, -4);
+        subColor.setAlphaF(selected ? 0.78 : 0.55);
 
         painter->save();
-        painter->setClipRect(area);
+        painter->setRenderHint(QPainter::Antialiasing, true);
 
+        // row background: a rounded pill, inset so neighbouring rows never touch
+        const QRectF pill = QRectF(opt.rect).adjusted(2, 1, -2, -1);
+        if (selected || hovered) {
+            QColor fill = selected ? opt.palette.color(QPalette::Active, QPalette::Highlight) : baseText;
+            if (!selected)
+                fill.setAlphaF(0.07);
+            painter->setPen(Qt::NoPen);
+            painter->setBrush(fill);
+            painter->drawRoundedRect(pill, 8, 8);
+        }
+
+        const QFont subF = subFont(opt.font);
+        const QFontMetrics fm(opt.font);
+        const QFontMetrics subFm(subF);
+        const int lineGap = 2;
+        const int blockHeight = fm.height() + lineGap + subFm.height();
+        const QRect area(opt.rect.left() + 14, opt.rect.top() + (opt.rect.height() - blockHeight) / 2, opt.rect.width() - 28, blockHeight);
+
+        painter->setClipRect(pill.adjusted(4, 0, -4, 0));
+
+        // first line: name with the typed words in bold; shrink it until the bold parts fit too
         QTextDocument doc;
         doc.setDefaultFont(opt.font);
         doc.setDocumentMargin(0);
-        doc.setHtml(QStringLiteral("<span style=\"color:%1\">%2</span>").arg(mainColor.name(), highlighted(primary)));
+        QTextOption textOption;
+        textOption.setWrapMode(QTextOption::NoWrap);
+        doc.setDefaultTextOption(textOption);
+        const auto setLine = [&](const QString& text) {
+            doc.setHtml(QStringLiteral("<span style=\"color:%1\">%2</span>").arg(mainColor.name(), highlighted(text)));
+        };
+        setLine(primary);
+        if (doc.idealWidth() > area.width()) {
+            int width = area.width();
+            QString shown = fm.elidedText(primary, Qt::ElideRight, width);
+            setLine(shown);
+            while (doc.idealWidth() > area.width() && width > 16) {
+                width -= 4;
+                shown = fm.elidedText(primary, Qt::ElideRight, width);
+                setLine(shown);
+            }
+        }
         painter->translate(area.topLeft());
-        doc.drawContents(painter, QRectF(0, 0, area.width(), fm.height() + 2));
+        doc.drawContents(painter, QRectF(0, 0, area.width(), fm.height()));
         painter->translate(-area.topLeft());
 
+        // second line: where the setting lives
         if (!secondary.isEmpty()) {
+            painter->setFont(subF);
             painter->setPen(subColor);
-            const QRect subRect(area.left(), area.top() + fm.height() + 2, area.width(), fm.height());
-            painter->drawText(subRect, Qt::AlignLeft | Qt::AlignVCenter, fm.elidedText(secondary, Qt::ElideRight, subRect.width()));
+            const QRect subRect(area.left(), area.top() + fm.height() + lineGap, area.width(), subFm.height());
+            painter->drawText(subRect, Qt::AlignLeft | Qt::AlignVCenter, subFm.elidedText(secondary, Qt::ElideRight, subRect.width()));
         }
         painter->restore();
     }
 
    private:
+    // the "Page › Section" line is a touch smaller than the name
+    static QFont subFont(QFont font)
+    {
+        if (font.pointSizeF() > 0)
+            font.setPointSizeF(font.pointSizeF() * 0.9);
+        return font;
+    }
+
     QString highlighted(const QString& text) const
     {
         QVector<bool> mask(text.size(), false);
@@ -426,6 +472,7 @@ void PageContainer::createUI()
     m_searchResults->setModel(m_searchResultsModel);
     m_searchResults->setEditTriggers(QAbstractItemView::NoEditTriggers);
     m_searchResults->setUniformItemSizes(true);
+    m_searchResults->setMouseTracking(true);  // hover tint on rows
     m_searchResults->setItemDelegate(new SearchResultDelegate(&m_queryTokens, m_searchResults));
     m_searchResults->setVerticalScrollMode(QAbstractItemView::ScrollPerPixel);
     m_searchResults->hide();
