@@ -17,6 +17,22 @@
 - **Rounder sidebar** — Settings pages in the sidebar are rounded buttons with some padding, and only the button is highlighted, not the whole row. The search box is bigger and has more room around it.
 - **Blocked mod options moved** — *Check subfolders for blocked mods* and *Move blocked mods instead of copying them* now sit with the downloads folder, on the **Folders** page.
 
+- **A more useful language picker** — The language list now shows each language's native name, its English name when different, and how much of the launcher has been translated. Search works with either name or the language code, and filters let you show complete translations or languages that still need work.
+- **A new Line icon theme** — A new **Line** option joins the built-in icon themes, with matching outline icons for the launcher pages.
+
+**Fixed:**
+
+- **Launching with a nearly full drive** — Before downloading Minecraft's assets and libraries, the launcher now checks the free space on both the data drive and the instance drive. With less than 300 MiB free it stops with a message naming the drive and the available space; below 1.5 GiB it records a warning in the log.
+- **Downloads failing because the drive is full** — When downloaded files cannot be written because there is almost no space left, the error now names the affected drive and available space. If most of a download job's failures are caused by a full disk, the launcher shows one clear explanation and steps to free space instead of a wall of file errors, and hides the bug-report button.
+- **More useful answers in My Reports** — Bug reports can now be closed with six additional outcomes: a network problem, not enough disk space, an update already available, antivirus or folder permissions, a secure-connection problem, or a server outage. Each answer explains what to check or do next.
+
+**Changed:**
+
+- **Settings pages get a consistent, cleaner layout** — Settings now use spaced cards, clearer row separators, aligned controls and short descriptions beneath options. The styling follows the selected light or dark palette, including the controls and scrollbars.
+- **A redesigned language selection window** — The language picker has a search field, completeness filters, clearer selection states and translation-progress indicators. It also adapts to the current theme.
+- **A clearer New Instance sidebar** — Modpack sources are grouped under **Modpack platforms**, while creation and import pages are grouped under **Create**.
+- **Apply changes without closing the page dialog** — Dialogs with pages now offer **Apply** after you change an option. Applying saves the pages and keeps the dialog open; **OK** applies and closes it.
+
 ## v10.1.3
 
 **Fixes the skin error on Ely.by accounts and makes failed downloads easier to understand.**
