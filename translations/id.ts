@@ -4,98 +4,108 @@
 <context>
     <name>APIPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+233"/>
+        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+545"/>
         <source>&amp;Microsoft Authentication</source>
         <translation>Autentikasi &amp;Microsoft</translation>
     </message>
     <message>
-        <location line="-66"/>
+        <location line="-186"/>
         <source>Legacy FML Libraries Server</source>
         <translation>Server Library FML Versi Lama</translation>
     </message>
     <message>
-        <location line="+208"/>
+        <location line="+343"/>
         <source>Note: you probably don&apos;t need to set this if CurseForge already works.</source>
         <translation>Catatan: Anda mungkin tidak perlu mengatur ini jika CurseForge sudah berfungsi.</translation>
     </message>
     <message>
-        <location line="-331"/>
+        <location line="-658"/>
         <source>&amp;Pastebin Service</source>
         <translation>Layanan &amp;Pastebin</translation>
     </message>
     <message>
-        <location line="+215"/>
+        <location line="+520"/>
         <source>Note: you probably don&apos;t need to set this if logging in via Microsoft Authentication already works.</source>
         <translation>Catatan: Anda mungkin tidak perlu mengatur ini jika masuk melalui Autentikasi Microsoft sudah berfungsi.</translation>
     </message>
     <message>
-        <location line="-58"/>
+        <location line="-129"/>
         <source>User Agent</source>
         <translation>Agen User</translation>
     </message>
     <message>
-        <location line="+184"/>
+        <location line="+368"/>
         <source>Enable fallback to Modrinth for blocked mods</source>
         <translation>Aktifkan pengalihan ke Modrinth untuk mods yang diblokir</translation>
     </message>
     <message>
-        <location line="-158"/>
+        <location line="-300"/>
         <source>&amp;API Keys</source>
         <translation>Kunci &amp;API</translation>
     </message>
     <message>
-        <location line="-124"/>
+        <location line="-292"/>
         <source>Meta&amp;data Server</source>
         <translation>Server Meta&amp;data</translation>
     </message>
     <message>
-        <location line="+185"/>
+        <location line="+403"/>
         <source>Mod&amp;rinth</source>
         <translation>Mod&amp;rinth</translation>
     </message>
     <message>
-        <location line="-238"/>
+        <location line="-511"/>
         <source>Paste Service &amp;Type</source>
         <translation>Jenis Layanan &amp;Tempel</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+79"/>
         <source>Note: you probably want to change or clear the Base URL after changing the paste service type.</source>
         <translation>Catatan: Anda mungkin sebaiknya mengubah atau menghapus tautan dasar setelah mengubah jenis layanan tempel.</translation>
     </message>
     <message>
-        <location line="-20"/>
+        <location line="-10"/>
         <source>Base &amp;URL</source>
         <translation>Ta&amp;utan Dasar</translation>
     </message>
     <message>
-        <location line="+240"/>
+        <location line="-59"/>
+        <source>Where &quot;Upload Log&quot; sends the game log.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+539"/>
         <source>Use None</source>
         <translation>Tidak Digunakan</translation>
     </message>
     <message>
-        <location line="+36"/>
+        <location line="+31"/>
         <source>&amp;CurseForge</source>
         <translation>&amp;CurseForge</translation>
     </message>
     <message>
-        <location line="+79"/>
+        <location line="+76"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: you only need to set this to access private data.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Catatan: Anda hanya harus mengatur ini untuk mengakses data pribadi.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-17"/>
+        <location line="+51"/>
+        <source>Downloads blocked CurseForge mods from Modrinth instead.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-61"/>
         <source>&amp;Technic</source>
         <translation>&amp;Technic</translation>
     </message>
     <message>
-        <location line="-328"/>
-        <location line="+45"/>
-        <location line="+32"/>
-        <location line="+50"/>
-        <location line="+45"/>
-        <location line="+116"/>
-        <location line="+50"/>
+        <location line="-554"/>
+        <location line="+77"/>
+        <location line="+74"/>
+        <location line="+144"/>
+        <location line="+93"/>
+        <location line="+135"/>
+        <location line="+54"/>
         <source>Use Default</source>
         <translation>Gunakan Bawaan</translation>
     </message>
@@ -104,7 +114,7 @@
         <translation type="vanished">Segarkan saat dijalankan</translation>
     </message>
     <message>
-        <location line="-309"/>
+        <location line="-519"/>
         <source>You can set this to a third-party metadata server to use patched libraries or other hacks.</source>
         <translation>Anda dapat mengatur ini ke server metadata pihak ketiga untuk menggunakan pustaka yang ditambal atau peretasan lainnya.</translation>
     </message>
@@ -114,27 +124,32 @@
         <translation>Layanan-layanan</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+32"/>
+        <location line="+3"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+74"/>
         <source>You can set this to another server if you have problems with downloading assets.</source>
         <translation>Anda bisa mengubah ke server lainnya jika ada masalah dalam pengunduhan aset.</translation>
     </message>
     <message>
-        <location line="-6"/>
+        <location line="-42"/>
         <source>Assets Server</source>
         <translation>Aset-aset Server</translation>
     </message>
     <message>
-        <location line="+79"/>
+        <location line="+192"/>
         <source>Enter a custom User Agent here. The special string $LAUNCHER_VER will be replaced with the version of the launcher.</source>
         <translation>Masukkan Agen User kustom di sini. String khusus $LAUNCHER_VER akan digantikan dengan versi peluncur.</translation>
     </message>
     <message>
-        <location line="+103"/>
+        <location line="+156"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: you only need to set this to access private data. Read the &lt;a href=&quot;https://docs.modrinth.com/api/#authentication&quot;&gt;documentation&lt;/a&gt; for more information.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Catatan: Anda hanya perlu mengatur ini untuk mengakses data pribadi. Baca &lt;a href=&quot;https://docs.modrinth.com/api/#authentication&quot;&gt;dokumentasi&lt;/a&gt; untuk informasi lebih lanjut.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-144"/>
+        <location line="-232"/>
         <source>You can set this to another server if you have problems with downloading legacy FML libraries (Minecraft 1.5.2 and earlier).</source>
         <translation>Anda dapat mengatur ini ke server lain jika Anda mengalami masalah saat mengunduh perpustakaan FML versi lama (Minecraft 1.5.2 dan sebelumnya).</translation>
     </message>
@@ -454,7 +469,7 @@
         <translation type="vanished">Kesalahan</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+96"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+203"/>
         <source>Add &amp;Offline</source>
         <translation>Tambahkan Luring (&amp;O)</translation>
     </message>
@@ -524,12 +539,17 @@ Jika Anda pertama kali di sini, Anda dapat klik tombol &quot;Tambahkan Microsoft
         <translation>Akun</translation>
     </message>
     <message>
+        <location line="+10"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="-44"/>
         <source>&amp;No Default</source>
         <translation>Kosongkan Bawaa&amp;n</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+106"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+128"/>
         <source>Context menu</source>
         <translation>Menu konteks</translation>
     </message>
@@ -544,7 +564,7 @@ Jika Anda pertama kali di sini, Anda dapat klik tombol &quot;Tambahkan Microsoft
         <translation>T&amp;ambahkan Microsoft</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+65"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+58"/>
         <source>Do you really want to delete this account?</source>
         <translation>Apakah Anda ingin menghapus akun ini?</translation>
     </message>
@@ -554,7 +574,7 @@ Jika Anda pertama kali di sini, Anda dapat klik tombol &quot;Tambahkan Microsoft
         <translation>Masukkan nama pengguna yang diinginkan untuk menambahkan akun offline Anda.</translation>
     </message>
     <message>
-        <location line="-86"/>
+        <location line="-83"/>
         <source>Welcome!
 You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get started.</source>
         <translation>Selamat datang!
@@ -566,7 +586,7 @@ Anda dapat menambahkan akun Microsoft, offline, atau Yggdrasil (authlib-injector
         <translation>Tidak ada ID klien Autentikasi Microsoft yang diatur.</translation>
     </message>
     <message>
-        <location line="+81"/>
+        <location line="+78"/>
         <source>Remove account?</source>
         <translation>Hapus akun?</translation>
     </message>
@@ -608,6 +628,104 @@ The account UUID stays the same, so your singleplayer progress and your selected
     </message>
 </context>
 <context>
+    <name>AdvancedPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/AdvancedPage.ui" line="+53"/>
+        <source>Tasks</source>
+        <translation type="unfinished">Tugas</translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>Concurrent &amp;Task Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How many background tasks may run at the same time.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>Concurrent &amp;Download Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How many files may download at the same time.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>&amp;Retry Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How often a failed task is tried again before it gives up.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>Seconds to wait until the requests are terminated</source>
+        <translation type="unfinished">Seberapa lama hingga permintaan dibatalkan</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>HTTP &amp;Timeout:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Seconds to wait until a network request is terminated.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+49"/>
+        <source>s</source>
+        <translation type="unfinished">detik</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Console</source>
+        <translation type="unfinished">Konsol</translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>Log History &amp;Limit:</source>
+        <translation type="unfinished">Riwayat &amp;Limit:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Lines kept before the oldest ones are dropped.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+49"/>
+        <source> lines</source>
+        <translation type="unfinished"> baris</translation>
+    </message>
+    <message>
+        <location line="+43"/>
+        <source>&amp;Stop logging when log overflows</source>
+        <translation type="unfinished">Berhenti membuat log &amp;saat log melewati batas</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Old lines are not dropped; no new ones are written.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/AdvancedPage.h" line="+53"/>
+        <source>Tasks and console</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>AllVersionProxyModel</name>
     <message>
         <location filename="../launcher/ui/widgets/ModFilterWidget.cpp" line="+90"/>
@@ -621,6 +739,11 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <location filename="../launcher/ui/pages/global/AppearancePage.h" line="+54"/>
         <source>Appearance</source>
         <translation>Tampilan</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -638,8 +761,8 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Lihat folder cat packs.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+60"/>
-        <location line="+10"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+237"/>
+        <location line="+105"/>
         <source>Open Folder</source>
         <translation>Buka Folder</translation>
     </message>
@@ -648,24 +771,17 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Tidak transparan</translation>
     </message>
     <message>
-        <location line="-23"/>
-        <source>Appearance:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+62"/>
+        <location line="+50"/>
         <source>Reload All</source>
         <translation>Muat ulang semua</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Theme:</source>
-        <translation>Tema:</translation>
+        <translation type="vanished">Tema:</translation>
     </message>
     <message>
-        <location line="+33"/>
         <source>Launcher Font:</source>
-        <translation>Font peluncur:</translation>
+        <translation type="vanished">Font peluncur:</translation>
     </message>
     <message>
         <source>Cat Opacity</source>
@@ -676,12 +792,12 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">&amp;Cat Pack:</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+264"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+269"/>
         <source>[INFO] A harmless message...</source>
         <translation>[INFO] Pesan tak berguna...</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+125"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+301"/>
         <source>Preview</source>
         <translation>Pratinjau</translation>
     </message>
@@ -691,14 +807,75 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation>[EROR] Sebuah error mengerikan!</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-217"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-670"/>
+        <source>Look</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+62"/>
+        <source>&amp;Appearance:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Light, dark, or whatever the operating system uses.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+85"/>
+        <source>&amp;Theme:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The colours and shapes of the whole launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
         <source>View widget themes folder.</source>
         <translation>Lihat folder tema widget.</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+61"/>
+        <source>The icon set used for buttons and lists.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
         <source>View icon themes folder.</source>
         <translation>Lihat folder tema ikon.</translation>
+    </message>
+    <message>
+        <location line="+66"/>
+        <source>Fonts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>&amp;Launcher Font:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The font used everywhere in the launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+65"/>
+        <location line="+132"/>
+        <source> pt</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-75"/>
+        <source>Console Fo&amp;nt:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The font used in the game console.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Cat Scaling</source>
@@ -718,7 +895,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Lebarkan</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+59"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-321"/>
         <source>&amp;Icons:</source>
         <translation>&amp;Ikon-ikon:</translation>
     </message>
@@ -728,12 +905,11 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation>[DEBUG] Pesan debug rahasia...</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+85"/>
         <source>Console Font:</source>
-        <translation>Font konsol:</translation>
+        <translation type="vanished">Font konsol:</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="-97"/>
+        <location line="-97"/>
         <source>Windows-native themes follow your Windows appearance setting. To change light/dark, use Settings &gt; Personalization &gt; Colors in Windows.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -770,7 +946,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Pembaruan Berhasil</translation>
     </message>
     <message>
-        <location filename="../launcher/Application.cpp" line="+1365"/>
+        <location filename="../launcher/Application.cpp" line="+1379"/>
         <source>Incompatible system configuration</source>
         <translation>Konfigurasi sistem tidak kompatibel</translation>
     </message>
@@ -810,12 +986,12 @@ Periksa log pembaru Prism Launcher di:
 untuk detail mengenai pembaruan terakhir.</translation>
     </message>
     <message>
-        <location line="-1721"/>
+        <location line="-1731"/>
         <source>Cannot display this log since the log length surpassed %1 lines.</source>
         <translation>Tidak bisa menampilkan log ini karena panjangnya melebihi %1 baris.</translation>
     </message>
     <message>
-        <location line="+1543"/>
+        <location line="+1553"/>
         <source>It looks like you used %1 on %2 before. Do you want to migrate your data to the new location of %3?</source>
         <translation>Sepertinya Anda sudah menggunakan %1 dengan %2 sebelumnya. Apakah anda ingin memigrasikan data ke lokasi baru %3?</translation>
     </message>
@@ -883,7 +1059,7 @@ Periksa log pembaruan PollyMC-Continued di:
 untuk detail.</translation>
     </message>
     <message>
-        <location line="-1841"/>
+        <location line="-1851"/>
         <source>Could not create data folder</source>
         <translation type="unfinished"></translation>
     </message>
@@ -919,7 +1095,7 @@ Check that you have write permission for the data folder at %2. The launcher can
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+531"/>
+        <location line="+541"/>
         <source>Loading icons…</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1041,7 +1217,7 @@ Salin ke folder portabel ini? Akun, pengaturan, dan daftar instansimu akan dipin
         <translation type="vanished">Pembaruan Sedang Berlangsung</translation>
     </message>
     <message>
-        <location line="-1440"/>
+        <location line="-1450"/>
         <source>Settings</source>
         <translation>Pengaturan</translation>
     </message>
@@ -1072,7 +1248,7 @@ Untuk detail mengenai pembaruan terakhir.
 Untuk menghapus lock ini dan melanjutkan pilih &quot;Abaikan&quot; di bawah.</translation>
     </message>
     <message>
-        <location line="+1284"/>
+        <location line="+1294"/>
         <source>Old data from %1 was found, but you already have existing data for %2. Sadly you will need to migrate yourself. Do you want to be reminded of the pending data migration next time you start %2?</source>
         <translation>Data lama dari %1 telah ditemukan, tetapi Anda memiliki data yang sudah ada untuk %2. Sayangnya Anda harus memigrasikan secara manual. Apakah Anda ingin diingatkan tentang ini saat Anda membuka ulang %2?</translation>
     </message>
@@ -1209,6 +1385,11 @@ Untuk menghapus lock ini dan melanjutkan pilih &quot;Abaikan&quot; di bawah.</tr
         <location line="+13"/>
         <source>Search and filter...</source>
         <translation>Cari dan saring...</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/atlauncher/AtlPage.h" line="+59"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -3281,6 +3462,11 @@ Instances skipped: %5</source>
         <translation>Kustom</translation>
     </message>
     <message>
+        <location line="+1"/>
+        <source>Create</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/modplatform/CustomPage.ui" line="+114"/>
         <source>Fabric</source>
         <translation>Fabric</translation>
@@ -3822,6 +4008,25 @@ Apakah kamu yakin?</translation>
     <message>
         <location filename="../launcher/ui/pages/global/DeveloperPage.h" line="+11"/>
         <source>Developer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>DiskSpaceTask</name>
+    <message>
+        <location filename="../launcher/minecraft/update/DiskSpaceTask.cpp" line="+16"/>
+        <source>Checking free disk space...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>Not enough disk space on %1: only %2 MiB are free, but the game needs more than that to download its files.
+Free up some space on that drive (or move the launcher data folder to a bigger one) and launch again.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -4533,21 +4738,21 @@ Apakah Anda yakin?</translation>
 <context>
     <name>ExternalToolsPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.cpp" line="+121"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.cpp" line="+125"/>
         <location line="+29"/>
         <location line="+33"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="+150"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="+247"/>
         <source>Profilers are accessible through the Launch dropdown menu.</source>
         <translation>Profiler tersedia di menu Peluncuran.</translation>
     </message>
     <message>
-        <location line="-23"/>
-        <location line="+79"/>
-        <location line="+60"/>
+        <location line="-56"/>
+        <location line="+137"/>
+        <location line="+84"/>
         <source>Check</source>
         <translation>Cek</translation>
     </message>
@@ -4567,12 +4772,17 @@ Apakah Anda yakin?</translation>
         <translation>Alat-alat</translation>
     </message>
     <message>
+        <location line="+10"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/global/ExternalToolsPage.cpp" line="+26"/>
         <source>Invalid</source>
         <translation>Tidak sah</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-30"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-20"/>
         <source>&amp;VisualVM</source>
         <translation>&amp;VisualVM</translation>
     </message>
@@ -4582,10 +4792,10 @@ Apakah Anda yakin?</translation>
         <translation>Folder JProfiler</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-171"/>
-        <location line="+47"/>
-        <location line="+79"/>
-        <location line="+60"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-275"/>
+        <location line="+81"/>
+        <location line="+137"/>
+        <location line="+84"/>
         <source>Browse</source>
         <translation>Telusuri</translation>
     </message>
@@ -4595,7 +4805,7 @@ Apakah Anda yakin?</translation>
         <translation>Editor Teks</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-107"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-193"/>
         <source>&amp;Profilers</source>
         <translation>&amp;Profiler</translation>
     </message>
@@ -4605,7 +4815,7 @@ Apakah Anda yakin?</translation>
         <translation>Folder MCEdit</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-94"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-129"/>
         <source>&amp;Text Editor</source>
         <translation>&amp;Editor Teks</translation>
     </message>
@@ -4618,12 +4828,12 @@ Apakah Anda yakin?</translation>
 %1</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="+126"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="+211"/>
         <source>J&amp;Profiler</source>
         <translation>J&amp;Profiler</translation>
     </message>
     <message>
-        <location line="-102"/>
+        <location line="-182"/>
         <source>Used to edit component JSON files.</source>
         <translation>Digunakan untuk mengubah file JSON.</translation>
     </message>
@@ -4641,7 +4851,7 @@ Apakah Anda yakin?</translation>
         <translation>Pengaturan JProfiler tampak baik</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="+23"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="+45"/>
         <source>&amp;MCEdit</source>
         <translation>&amp;MCEdit</translation>
     </message>
@@ -4654,7 +4864,7 @@ Apakah Anda yakin?</translation>
 %1</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-53"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-127"/>
         <source>&amp;Editors</source>
         <translation>&amp;Editor</translation>
     </message>
@@ -4790,6 +5000,11 @@ Apakah Anda yakin?</translation>
         <location filename="../launcher/ui/pages/modplatform/import_ftb/ImportFTBPage.h" line="+43"/>
         <source>FTB App Import</source>
         <translation>Impor Aplikasi FTB</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/modplatform/import_ftb/ImportFTBPage.ui" line="-10"/>
@@ -5219,6 +5434,195 @@ Do you want to continue anyway?</source>
         <source>Sort by Last Updated</source>
         <translation>Urutkan Berdasarkan Terakhir Diperbarui</translation>
     </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/flame/FlamePage.h" line="+63"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>FoldersPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.ui" line="+53"/>
+        <source>Locations</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>I&amp;nstances:</source>
+        <translation type="unfinished">I&amp;nstansi-instansi:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Every instance gets its own folder in here.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
+        <location line="+86"/>
+        <location line="+86"/>
+        <location line="+89"/>
+        <location line="+86"/>
+        <location line="+86"/>
+        <source>Browse</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-385"/>
+        <source>&amp;Mods:</source>
+        <translation type="unfinished">&amp;Mod-mod:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>The mods folder new instances start with.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Downloads:</source>
+        <translation type="unfinished">Un&amp;duhan-unduhan:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where downloaded files are collected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Auto Java Download:</source>
+        <translation type="unfinished">Unduh Otom&amp;atis Java:</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Folder where PollyMC-Continued stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
+        <translation type="unfinished">Folder tempat PollyMC-Continued menyimpan versi Java yang diunduh secara otomatis. JANGAN atur ini ke instalasi Java sistem Anda.</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where auto-downloaded Java versions go.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Icons:</source>
+        <translation type="unfinished">&amp;Ikon-ikon:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Custom icons shown in the instance list.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Skins:</source>
+        <translation type="unfinished">&amp;Skin:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where downloaded account skins are cached.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+35"/>
+        <source>Downloads folder behavior</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>When enabled, in addition to the downloads folder, its sub folders will also be searched when looking for resources (e.g. when looking for blocked mods on CurseForge).</source>
+        <translation type="unfinished">Ketika dinyalakan, selain folder unduhan, subfolder-subfoldernya juga akan dicari ketika mencari sumber-sumber daya (contoh ketika mencari mod-mod terblokir di CurseForge).</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Check &amp;subfolders for blocked mods</source>
+        <translation type="unfinished">Cek &amp;subfolder untuk mod yang diblokir</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Also searches subfolders of the downloads folder when looking for blocked mods.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>When enabled, it will move blocked resources instead of copying them.</source>
+        <translation type="unfinished">Bila diaktifkan, ini akan memindahkan sumber daya yang diblokir, bukan menyalinnya.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Move blocked mods instead of copying them</source>
+        <translation type="unfinished">Pindah mod yang diblokir daripada menyalinnya</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Moves blocked mods out of the downloads folder instead of copying them.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.cpp" line="+75"/>
+        <source>Instance Folder</source>
+        <translation type="unfinished">Folder Instansi</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>You&apos;re trying to specify an instance folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
+        <translation type="unfinished">Anda mencoba menentukan folder instansi di mana alamatnya berisi setidaknya satu &apos;!&apos;. Java diketahui bermasalah dengan hal tersebut, instansi Anda (mungkin) tidak akan mulai!</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Do you really want to use this path? Selecting &quot;No&quot; will close this and not alter your instance path.</source>
+        <translation type="unfinished">Apakah Anda ingin menggunakan alamat ini? Memilih &quot;Tidak&quot; akan menutup ini dan tidak mengubah alamat instansi Anda.</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>You&apos;re trying to specify an instance folder which was granted temporarily via Flatpak.
+This is known to cause problems. After a restart the launcher might break, because it will no longer have access to that directory.
+
+Granting %1 access to it via Flatseal is recommended.</source>
+        <translation type="unfinished">Anda mencoba menentukan sebuah folder instansi yang diberikan sementara melalui Flatpak.
+Hal ini diketahui menyebabkan masalah-masalah. Setelah memulai ulang peluncur mungkin rusak, karena akan kehilangan akses ke direktori tersebut.
+
+Memberikan %1 akses kepadanya melalui Flatseal direkomendasikan.</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Do you want to proceed anyway?</source>
+        <translation type="unfinished">Apakah Anda tetap ingin melanjutkan?</translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Icons Folder</source>
+        <translation type="unfinished">Folder Ikon</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Mods Folder</source>
+        <translation type="unfinished">Folder Mod</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Downloads Folder</source>
+        <translation type="unfinished">Folder Unduhan</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Java Folder</source>
+        <translation type="unfinished">Folder Java</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Skins Folder</source>
+        <translation type="unfinished">Folder Skin</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.h" line="+53"/>
+        <source>Folders</source>
+        <translation type="unfinished">Folder-folder</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>FoldersTask</name>
@@ -5262,6 +5666,11 @@ Do you want to continue anyway?</source>
         <location line="+15"/>
         <source>Search and filter...</source>
         <translation>Cari dan saring...</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/ftb/FtbPage.h" line="+61"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -5513,6 +5922,11 @@ Do you want to continue anyway?</source>
         <location filename="../launcher/ui/pages/modplatform/ImportPage.h" line="+55"/>
         <source>Import</source>
         <translation>Impor</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Create</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>- Prism Launcher, PolyMC or MultiMC exported instances (ZIP)</source>
@@ -6173,6 +6587,89 @@ They may still work, but if the game crashes, update or remove them first.</sour
     </message>
 </context>
 <context>
+    <name>InstancesPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/InstancesPage.ui" line="+53"/>
+        <source>Sort instances by</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>By &amp;name</source>
+        <translation type="unfinished">Dengan &amp;nama</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>From A to Z.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>&amp;By last launched</source>
+        <translation type="unfinished">Dengan terakhir diluncurkan (&amp;B)</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The one you played most recently comes first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>By &amp;time played</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The one with the most hours played comes first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
+        <source>When you rename an instance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>Ask what to do</source>
+        <translation type="unfinished">Tanyakan yang perlu dilakukan</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Choose each time whether the folder is renamed too.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>Always rename the folder</source>
+        <translation type="unfinished">Selalu ganti nama folder</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The instance&apos;s folder on disk follows its new name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>Never rename the folder</source>
+        <translation type="unfinished">Jangan pernah menamai folder</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Only the display name changes. The folder keeps its name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/InstancesPage.h" line="+53"/>
+        <source>Instances</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>InstantiateTemplateTask</name>
     <message>
         <location filename="../launcher/InstanceTemplateTask.cpp" line="+271"/>
@@ -6356,6 +6853,11 @@ They may still work, but if the game crashes, update or remove them first.</sour
         <translation>Java</translation>
     </message>
     <message>
+        <location line="+3"/>
+        <source>Minecraft</source>
+        <translation type="unfinished">Minecraft</translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/global/JavaPage.ui" line="+80"/>
         <source>Installations</source>
         <translation>Instalasi</translation>
@@ -6406,63 +6908,98 @@ Apakah Anda yakin?</translation>
         <translation>Formulir</translation>
     </message>
     <message>
-        <location line="+61"/>
+        <location line="+342"/>
         <source>Test S&amp;ettings</source>
         <translation>Uji P&amp;engaturan</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.cpp" line="+279"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.cpp" line="+286"/>
         <source>Confirm Selection</source>
         <translation>Konfirmasi Pilihan</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="+164"/>
         <source>(-Xms)</source>
-        <translation>(-Xms)</translation>
+        <translation type="vanished">(-Xms)</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>(-Xmx)</source>
-        <translation>(-Xmx)</translation>
+        <translation type="vanished">(-Xmx)</translation>
     </message>
     <message>
-        <location line="-71"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="+98"/>
+        <location line="+46"/>
         <source>The amount of memory Minecraft is started with.</source>
         <translation>Jumlah memori yang digunakan untuk memulai Minecraft.</translation>
     </message>
     <message>
-        <location line="-18"/>
+        <location line="-56"/>
         <source>M&amp;inimum Memory Usage:</source>
         <translation>Penggunaan memori M&amp;inimum:</translation>
     </message>
     <message>
-        <location line="-14"/>
+        <location line="-65"/>
         <source>Memor&amp;y</source>
         <translation>&amp;Memori</translation>
     </message>
     <message>
-        <location line="+81"/>
+        <location line="+216"/>
+        <location line="+46"/>
         <source>The maximum amount of memory Minecraft is allowed to use.</source>
         <translation>Jumlah maksimum memori yang dapat digunakan oleh Minecraft.</translation>
     </message>
     <message>
-        <location line="-143"/>
+        <location line="-342"/>
         <source>Auto-download &amp;Mojang Java</source>
         <translation>Otomatis-unduh Java dari &amp;Mojang</translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location line="-201"/>
+        <source>The Java binary the game is started with.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>Starts the game even if the Java version does not match what the instance asks for.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+37"/>
         <source>If enabled, the launcher won&apos;t prompt you to choose a Java version if one is not found on startup.</source>
         <translation>Jika diaktifkan, peluncur tidak akan mengalihkanmu untuk memilih versi Java jika salah satunya tidak ditemukan saat memulai.</translation>
     </message>
     <message>
-        <location line="+144"/>
+        <location line="+10"/>
+        <source>Does not ask for a Java version when none is found yet.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
+        <source>Picks a fitting Java from the installed ones when needed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+47"/>
+        <source>Downloads the Java build recommended by Mojang when needed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+420"/>
         <source>&amp;PermGen Size:</source>
         <translation>Ukuran &amp;PermGen:</translation>
     </message>
     <message>
-        <location line="+51"/>
+        <location line="+124"/>
         <source>Warn when there is not enough free memory</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Compares your choices with the memory installed in this computer.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>Passed to the JVM of every instance, in addition to the memory settings above.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -6471,12 +7008,13 @@ Apakah Anda yakin?</translation>
         <translation>Cari berkas Java</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="+20"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="-27"/>
         <source>Java Argumen&amp;ts</source>
         <translation>&amp;Argumen Java</translation>
     </message>
     <message>
-        <location line="-53"/>
+        <location line="-153"/>
+        <location line="+46"/>
         <source>The amount of memory available to store loaded Java classes.</source>
         <translation>Jumlah memori yang tersedia untuk menyimpan kelas-kelas Java yang dimuat.</translation>
     </message>
@@ -6485,37 +7023,37 @@ Apakah Anda yakin?</translation>
         <translation type="vanished">Peringatkan saat memori tidak cukup</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+91"/>
         <source>Memory Notice</source>
         <translation>Peringatan Memori</translation>
     </message>
     <message>
-        <location line="-107"/>
+        <location line="-288"/>
         <source>Ma&amp;ximum Memory Usage:</source>
         <translation>Penggunaan memori Ma&amp;ximum:</translation>
     </message>
     <message>
-        <location line="-128"/>
+        <location line="-289"/>
         <source>Automatically downloads and selects the Java build recommended by Mojang.</source>
         <translation>Otomatis mengunduh dan memilih built Java yang direkomendasikan oleh Mojang.</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="-208"/>
         <source>Java &amp;Executable</source>
         <translation>&amp;Eksekutabel Java</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+70"/>
         <source>If enabled, the launcher will not check if an instance is compatible with the selected Java version.</source>
         <translation>Jika aktif, peluncur tidak akan memeriksa kecocokan sebuah instansi dengan versi Java terpilih.</translation>
     </message>
     <message>
-        <location line="-107"/>
+        <location line="-135"/>
         <source>Java Insta&amp;llation</source>
         <translation>&amp;Instalasi Java</translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+104"/>
         <source>&amp;Browse</source>
         <translation>&amp;Jelajah</translation>
     </message>
@@ -6530,17 +7068,16 @@ Apakah Anda yakin?</translation>
         <translation>Pilih versi Java</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="-9"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="+132"/>
         <source>Auto-&amp;detect Java version</source>
         <translation>&amp;Deteksi-Otomatis versi Java</translation>
     </message>
     <message>
-        <location line="+302"/>
         <source>(-XX:PermSize)</source>
-        <translation>(-XX:PermSize)</translation>
+        <translation type="vanished">(-XX:PermSize)</translation>
     </message>
     <message>
-        <location line="-255"/>
+        <location line="+111"/>
         <source>Open Java &amp;Downloader</source>
         <translation>&amp;Pengunduh Java Terbuka</translation>
     </message>
@@ -6554,7 +7091,7 @@ Instalasi ini tidak mendukung RAM lebih dari 2048MiB.
 Pastikan bahwa nilai memori maksimum lebih rendah.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="+74"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="-155"/>
         <source>Skip Java setup prompt on startup</source>
         <translation>Lewati menu pengaturan Java saat memulai program</translation>
     </message>
@@ -6569,7 +7106,7 @@ Pastikan bahwa nilai memori maksimum lebih rendah.</translation>
         <translation>Alokasi memori maksimum mendekati kapasitas memori sistemmu.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="-23"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="-47"/>
         <source>Skip Java compatibility checks</source>
         <translation>Lewati pemeriksaan kompatibilitas Java</translation>
     </message>
@@ -6726,20 +7263,69 @@ Anda nanti dapat mengubah versi Java di pengaturan.
         <source>Language</source>
         <translation>Bahasa</translation>
     </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>LanguageSelectionWidget</name>
     <message>
-        <location filename="../launcher/ui/widgets/LanguageSelectionWidget.cpp" line="+92"/>
         <source>Don&apos;t see your language or the quality is poor?&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;Help us with translations!&lt;/a&gt;</source>
-        <translation>Bahasa Anda tidak ada atau kualitas terjemahannya buruk?&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;Bantu kami dengan menerjemahkannya!&lt;/a&gt;</translation>
+        <translation type="vanished">Bahasa Anda tidak ada atau kualitas terjemahannya buruk?&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;Bantu kami dengan menerjemahkannya!&lt;/a&gt;</translation>
     </message>
     <message>
         <source>Use system locales</source>
         <translation type="vanished">Gunakan lokal sistem</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location filename="../launcher/ui/widgets/LanguageSelectionWidget.cpp" line="+411"/>
+        <source>Don&apos;t see your language or the quality is poor?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Help translate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Search languages...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>All</source>
+        <translation type="unfinished">Semua</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Complete</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Needs work</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Show every language</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Languages that are 95% translated or more</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Languages below 95% translated</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+85"/>
         <source>Language picked automatically from your region (%1). Not right? Choose another one above.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6749,7 +7335,7 @@ Anda nanti dapat mengubah versi Java di pengaturan.
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-22"/>
+        <location line="-101"/>
         <source>Use system regional standards</source>
         <translation>Gunakan standar regional sistem</translation>
     </message>
@@ -7061,33 +7647,28 @@ Anda mungkin harus memperbaiki mod-mod Anda karena permainan masih mengelog ke b
 <context>
     <name>LauncherPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+680"/>
         <source>s</source>
-        <translation>detik</translation>
+        <translation type="vanished">detik</translation>
     </message>
     <message>
         <source>Add</source>
         <translation type="vanished">Tambahkan</translation>
     </message>
     <message>
-        <location line="-126"/>
         <source>Suggest to update an existing instance during modpack installation</source>
-        <translation>Sarankan untuk memperbarui instansi yang sudah ada saat instalasi paket mod</translation>
+        <translation type="vanished">Sarankan untuk memperbarui instansi yang sudah ada saat instalasi paket mod</translation>
     </message>
     <message>
-        <location line="-20"/>
         <source>Install dependencies automatically</source>
-        <translation>Instal persyaratan secara otomatis</translation>
+        <translation type="vanished">Instal persyaratan secara otomatis</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+152"/>
         <source>Icons Folder</source>
-        <translation>Folder Ikon</translation>
+        <translation type="vanished">Folder Ikon</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+90"/>
         <source>Tasks</source>
-        <translation>Tugas</translation>
+        <translation type="vanished">Tugas</translation>
     </message>
     <message>
         <source>Instance Creation</source>
@@ -7098,109 +7679,88 @@ Anda mungkin harus memperbaiki mod-mod Anda karena permainan masih mengelog ke b
         <translation type="vanished">Folder Instance Tambahan</translation>
     </message>
     <message>
-        <location line="-123"/>
         <source>When enabled, it will move blocked resources instead of copying them.</source>
-        <translation>Bila diaktifkan, ini akan memindahkan sumber daya yang diblokir, bukan menyalinnya.</translation>
+        <translation type="vanished">Bila diaktifkan, ini akan memindahkan sumber daya yang diblokir, bukan menyalinnya.</translation>
     </message>
     <message>
-        <location line="+78"/>
         <source>Log History &amp;Limit:</source>
-        <translation>Riwayat &amp;Limit:</translation>
+        <translation type="vanished">Riwayat &amp;Limit:</translation>
     </message>
     <message>
-        <location line="+115"/>
         <source>Concurrent Download Limit:</source>
-        <translation>Batasan Unduhan Berulang:</translation>
+        <translation type="vanished">Batasan Unduhan Berulang:</translation>
     </message>
     <message>
         <source>Folder where Prism Launcher stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
         <translation type="vanished">Folder di mana Prism Launcher menyimpan versi Java yang diunduh secara otomatis. JANGAN atur sebagai instalasi Java sistem.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+42"/>
         <source>Skins Folder</source>
-        <translation>Folder Skin</translation>
+        <translation type="vanished">Folder Skin</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="-190"/>
         <source>Move blocked mods instead of copying them</source>
-        <translation>Pindah mod yang diblokir daripada menyalinnya</translation>
+        <translation type="vanished">Pindah mod yang diblokir daripada menyalinnya</translation>
     </message>
     <message>
-        <location line="-362"/>
         <source>Never rename the folder</source>
-        <translation>Jangan pernah menamai folder</translation>
+        <translation type="vanished">Jangan pernah menamai folder</translation>
     </message>
     <message>
         <source>This directory has already been added.</source>
         <translation type="vanished">Direktori ini sudah ditambahkan.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="-20"/>
         <source>Downloads Folder</source>
-        <translation>Folder Unduhan</translation>
+        <translation type="vanished">Folder Unduhan</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+131"/>
+        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+194"/>
         <source> hours</source>
         <translation> . jam</translation>
     </message>
     <message>
-        <location line="+322"/>
         <source> lines</source>
-        <translation> baris</translation>
+        <translation type="vanished"> baris</translation>
     </message>
     <message>
-        <location line="-54"/>
         <source>Currently this just shows mods which are not marked as compatible with the current Minecraft version.</source>
-        <translation>Saat ini, fitur hanya menampilkan mod-mod yang tidak ditandai sebagai kompatibel dengan versi Minecraft saat ini.</translation>
+        <translation type="vanished">Saat ini, fitur hanya menampilkan mod-mod yang tidak ditandai sebagai kompatibel dengan versi Minecraft saat ini.</translation>
     </message>
     <message>
-        <location line="+146"/>
         <source>Retry Limit:</source>
-        <translation>Batasan coba lagi:</translation>
+        <translation type="vanished">Batasan coba lagi:</translation>
     </message>
     <message>
-        <location line="-288"/>
         <source>&amp;Mods:</source>
-        <translation>&amp;Mod-mod:</translation>
+        <translation type="vanished">&amp;Mod-mod:</translation>
     </message>
     <message>
-        <location line="-343"/>
         <source>User Interface</source>
-        <translation>Antarmuka Pengguna</translation>
+        <translation type="vanished">Antarmuka Pengguna</translation>
     </message>
     <message>
         <source>Downloads required game files while creating the instance. Disable this to skip the initial download and fetch files when the instance is launched instead.</source>
         <translation type="vanished">Mengunduh file game yang diperlukan saat membuat instans. Nonaktifkan ini untuk melewati unduhan awal dan mengambil file saat instans dijalankan nanti.</translation>
     </message>
     <message>
-        <location line="+429"/>
         <source>Mods and Modpacks</source>
-        <translation>Mod dan Paket mod</translation>
+        <translation type="vanished">Mod dan Paket mod</translation>
     </message>
     <message>
-        <location line="+219"/>
         <source>HTTP Timeout:</source>
-        <translation>Waktu habis HTTP:</translation>
+        <translation type="vanished">Waktu habis HTTP:</translation>
     </message>
     <message>
-        <location line="-572"/>
         <source>Always rename the folder</source>
-        <translation>Selalu ganti nama folder</translation>
+        <translation type="vanished">Selalu ganti nama folder</translation>
     </message>
     <message>
-        <location line="-43"/>
-        <source>By &amp;time played</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+26"/>
         <source>Instance Renaming</source>
-        <translation>Ganti nama instansi</translation>
+        <translation type="vanished">Ganti nama instansi</translation>
     </message>
     <message>
-        <location line="+81"/>
+        <location line="-77"/>
         <source>Update behavior</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7245,17 +7805,47 @@ Anda mungkin harus memperbaiki mod-mod Anda karena permainan masih mengelog ke b
         <translation>Pembaruan belum tersedia untuk build macOS: mereka memerlukan aplikasi yang ditandatangani kode dan umpan pembaruan yang ditandatangani yang saat ini tidak disediakan oleh proyek.</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="-166"/>
         <source>Auto-launch last played instance on startup</source>
         <translation>Luncurkan instans terakhir yang dimainkan saat startup</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-6"/>
+        <source>Startup and closing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Opens your most recently played instance as soon as the launcher starts.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
         <source>Minimize to system tray instead of closing</source>
         <translation>Minimalkan ke sistem tray bukan menutup</translation>
     </message>
     <message>
         <location line="+7"/>
+        <source>Keeps the launcher running in the background when you close its window.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+155"/>
+        <source>Interface</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>The menubar is friendlier for keyboard-driven use.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Integrations</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>When enabled, the launcher shares the name of your running instance with Discord Rich Presence. Turning this off hides launcher activity from your Discord status.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7265,67 +7855,58 @@ Anda mungkin harus memperbaiki mod-mod Anda karena permainan masih mengelog ke b
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+29"/>
-        <source>Folder where PollyMC-Continued stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
-        <translation>Folder tempat PollyMC-Continued menyimpan versi Java yang diunduh secara otomatis. JANGAN atur ini ke instalasi Java sistem Anda.</translation>
-    </message>
-    <message>
-        <location line="+122"/>
-        <source>Check &amp;subfolders for blocked mods</source>
-        <translation>Cek &amp;subfolder untuk mod yang diblokir</translation>
-    </message>
-    <message>
-        <location line="-132"/>
-        <location line="+20"/>
-        <location line="+27"/>
-        <location line="+33"/>
         <location line="+7"/>
-        <location line="+10"/>
+        <source>Shares the name of your running instance as your Discord activity.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Folder where PollyMC-Continued stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
+        <translation type="vanished">Folder tempat PollyMC-Continued menyimpan versi Java yang diunduh secara otomatis. JANGAN atur ini ke instalasi Java sistem Anda.</translation>
+    </message>
+    <message>
+        <source>Check &amp;subfolders for blocked mods</source>
+        <translation type="vanished">Cek &amp;subfolder untuk mod yang diblokir</translation>
+    </message>
+    <message>
         <source>Browse</source>
-        <translation>Telusuri</translation>
+        <translation type="vanished">Telusuri</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="-11"/>
         <source>Mods Folder</source>
-        <translation>Folder Mod</translation>
+        <translation type="vanished">Folder Mod</translation>
     </message>
     <message>
-        <location line="+21"/>
         <source>Java Folder</source>
-        <translation>Folder Java</translation>
+        <translation type="vanished">Folder Java</translation>
     </message>
     <message>
-        <location line="+116"/>
+        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+133"/>
         <source>Updates are mandatory: the launcher checks at startup and every 30 minutes.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+32"/>
         <source>When enabled, in addition to the downloads folder, its sub folders will also be searched when looking for resources (e.g. when looking for blocked mods on CurseForge).</source>
-        <translation>Ketika dinyalakan, selain folder unduhan, subfolder-subfoldernya juga akan dicari ketika mencari sumber-sumber daya (contoh ketika mencari mod-mod terblokir di CurseForge).</translation>
+        <translation type="vanished">Ketika dinyalakan, selain folder unduhan, subfolder-subfoldernya juga akan dicari ketika mencari sumber-sumber daya (contoh ketika mencari mod-mod terblokir di CurseForge).</translation>
     </message>
     <message>
-        <location line="-215"/>
+        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="-92"/>
         <source>Every </source>
         <translation>Setiap. </translation>
     </message>
     <message>
-        <location line="-214"/>
         <source>Instance Sorting</source>
-        <translation>Sorting Instansi</translation>
+        <translation type="vanished">Sorting Instansi</translation>
     </message>
     <message>
-        <location line="+459"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Disabling mod metadata may also disable some QoL features, such as mod updating!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Peringatan&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Mematikan metadata mod dapat mematikan beberapa fitur QoL, seperti pembaruan mod!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Peringatan&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Mematikan metadata mod dapat mematikan beberapa fitur QoL, seperti pembaruan mod!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-105"/>
         <source>&amp;Downloads:</source>
-        <translation>Un&amp;duhan-unduhan:</translation>
+        <translation type="vanished">Un&amp;duhan-unduhan:</translation>
     </message>
     <message>
-        <location line="-146"/>
+        <location line="-6"/>
         <source>On Launch</source>
         <translation>Saat diluncurkan</translation>
     </message>
@@ -7339,171 +7920,153 @@ Anda mungkin harus memperbaiki mod-mod Anda karena permainan masih mengelog ke b
         <translation type="vanished">Hapus</translation>
     </message>
     <message>
-        <location line="+447"/>
         <source>Seconds to wait until the requests are terminated</source>
-        <translation>Seberapa lama hingga permintaan dibatalkan</translation>
+        <translation type="vanished">Seberapa lama hingga permintaan dibatalkan</translation>
     </message>
     <message>
-        <location line="-157"/>
         <source>Detect and show mod incompatibilities (experimental)</source>
-        <translation>Deteksi dan tampilkan ketidakcocokan mod (eksperimental)</translation>
+        <translation type="vanished">Deteksi dan tampilkan ketidakcocokan mod (eksperimental)</translation>
     </message>
     <message>
-        <location line="+70"/>
         <source>&amp;Stop logging when log overflows</source>
-        <translation>Berhenti membuat log &amp;saat log melewati batas</translation>
+        <translation type="vanished">Berhenti membuat log &amp;saat log melewati batas</translation>
     </message>
     <message>
         <source>Download game files during instance creation</source>
         <translation type="vanished">Unduh file game saat pembuatan instans</translation>
     </message>
     <message>
-        <location line="-347"/>
+        <location line="+13"/>
         <source>Set to 0 to only check on launch</source>
         <translation>Jadikan 0 hanya untuk mengecek saat diluncurkan</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="-162"/>
         <source>Do you want to proceed anyway?</source>
-        <translation>Apakah Anda tetap ingin melanjutkan?</translation>
+        <translation type="vanished">Apakah Anda tetap ingin melanjutkan?</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+247"/>
         <source>Keep track of mod metadata</source>
-        <translation>Catat metadata mod</translation>
+        <translation type="vanished">Catat metadata mod</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Automatically detect, install, and update mod dependencies.</source>
-        <translation>Deteksi otomatis, instal, dan perbarui persyaratan mod.</translation>
+        <translation type="vanished">Deteksi otomatis, instal, dan perbarui persyaratan mod.</translation>
     </message>
     <message>
-        <location line="-363"/>
+        <location line="+59"/>
         <source>The menubar is more friendly for keyboard-driven interaction.</source>
         <translation>Menubar lebih ramah untuk pengguna keyboard.</translation>
     </message>
     <message>
-        <location line="+562"/>
         <source>Concurrent Task Limit:</source>
-        <translation>Batasan Tugas Berulang:</translation>
+        <translation type="vanished">Batasan Tugas Berulang:</translation>
     </message>
     <message>
-        <location line="-651"/>
         <source>&amp;By last launched</source>
-        <translation>Dengan terakhir diluncurkan (&amp;B)</translation>
+        <translation type="vanished">Dengan terakhir diluncurkan (&amp;B)</translation>
     </message>
     <message>
-        <location line="+353"/>
         <source>I&amp;nstances:</source>
-        <translation>I&amp;nstansi-instansi:</translation>
+        <translation type="vanished">I&amp;nstansi-instansi:</translation>
     </message>
     <message>
-        <location line="+132"/>
         <source>Console</source>
-        <translation>Konsol</translation>
+        <translation type="vanished">Konsol</translation>
     </message>
     <message>
-        <location line="-13"/>
         <source>When creating a new modpack instance, suggest updating an existing instance instead.</source>
-        <translation>Sarankan untuk memperbarui instansi yang sudah ada daripada membuat instansi paket mod baru.</translation>
+        <translation type="vanished">Sarankan untuk memperbarui instansi yang sudah ada daripada membuat instansi paket mod baru.</translation>
     </message>
     <message>
         <source>This is already your primary instance directory.</source>
         <translation type="vanished">Ini sudah menjadi direktori instance utama Anda.</translation>
     </message>
     <message>
-        <location line="-79"/>
         <source>&amp;Icons:</source>
-        <translation>&amp;Ikon-ikon:</translation>
+        <translation type="vanished">&amp;Ikon-ikon:</translation>
     </message>
     <message>
-        <location line="-403"/>
         <source>By &amp;name</source>
-        <translation>Dengan &amp;nama</translation>
+        <translation type="vanished">Dengan &amp;nama</translation>
     </message>
     <message>
         <source>Additional instance directories</source>
         <translation type="vanished">Direktori instance tambahan</translation>
     </message>
     <message>
-        <location line="+320"/>
         <source>&amp;Skins:</source>
-        <translation>&amp;Skin:</translation>
+        <translation type="vanished">&amp;Skin:</translation>
     </message>
     <message>
         <source>Duplicate directory</source>
         <translation type="vanished">Direktori duplikat</translation>
     </message>
     <message>
-        <location line="-208"/>
+        <location line="-145"/>
         <source>Updater</source>
         <translation>Pembaharuan</translation>
     </message>
     <message>
-        <location line="-10"/>
+        <location line="+148"/>
         <source>&amp;Replace toolbar with menubar</source>
         <translation>&amp;Ganti toolbar dengan menubar</translation>
     </message>
     <message>
-        <location line="+182"/>
         <source>Folders</source>
-        <translation>Folder-folder</translation>
+        <translation type="vanished">Folder-folder</translation>
     </message>
     <message>
         <source>By total time &amp;played</source>
         <translation type="vanished">Berdasarkan total waktu main (&amp;p)</translation>
     </message>
     <message>
-        <location line="-33"/>
         <location filename="../launcher/ui/pages/global/LauncherPage.h" line="+59"/>
         <source>General</source>
         <translation>Umum</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="-16"/>
-        <source>Do you really want to use this path? Selecting &quot;No&quot; will close this and not alter your instance path.</source>
-        <translation>Apakah Anda ingin menggunakan alamat ini? Memilih &quot;Tidak&quot; akan menutup ini dan tidak mengubah alamat instansi Anda.</translation>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="-133"/>
+        <source>Do you really want to use this path? Selecting &quot;No&quot; will close this and not alter your instance path.</source>
+        <translation type="vanished">Apakah Anda ingin menggunakan alamat ini? Memilih &quot;Tidak&quot; akan menutup ini dan tidak mengubah alamat instansi Anda.</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="-142"/>
         <source>Check for updates automatically</source>
         <translation>Periksa pembaruan secara otomatis</translation>
     </message>
     <message>
-        <location line="+182"/>
         <source>&amp;Auto Java Download:</source>
-        <translation>Unduh Otom&amp;atis Java:</translation>
+        <translation type="vanished">Unduh Otom&amp;atis Java:</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+9"/>
         <source>You&apos;re trying to specify an instance folder which was granted temporarily via Flatpak.
 This is known to cause problems. After a restart the launcher might break, because it will no longer have access to that directory.
 
 Granting %1 access to it via Flatseal is recommended.</source>
-        <translation>Anda mencoba menentukan sebuah folder instansi yang diberikan sementara melalui Flatpak.
+        <translation type="vanished">Anda mencoba menentukan sebuah folder instansi yang diberikan sementara melalui Flatpak.
 Hal ini diketahui menyebabkan masalah-masalah. Setelah memulai ulang peluncur mungkin rusak, karena akan kehilangan akses ke direktori tersebut.
 
 Memberikan %1 akses kepadanya melalui Flatseal direkomendasikan.</translation>
     </message>
     <message>
-        <location line="-22"/>
         <source>Instance Folder</source>
-        <translation>Folder Instansi</translation>
+        <translation type="vanished">Folder Instansi</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>You&apos;re trying to specify an instance folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
-        <translation>Anda mencoba menentukan folder instansi di mana alamatnya berisi setidaknya satu &apos;!&apos;. Java diketahui bermasalah dengan hal tersebut, instansi Anda (mungkin) tidak akan mulai!</translation>
+        <translation type="vanished">Anda mencoba menentukan folder instansi di mana alamatnya berisi setidaknya satu &apos;!&apos;. Java diketahui bermasalah dengan hal tersebut, instansi Anda (mungkin) tidak akan mulai!</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+142"/>
         <source>Store version information provided by mod providers (like Modrinth or CurseForge) for mods.</source>
-        <translation>Simpan informasi versi yang diberikan penyedia mod (seperti Modrinth atau CurseForge) untuk semua mod.</translation>
+        <translation type="vanished">Simpan informasi versi yang diberikan penyedia mod (seperti Modrinth atau CurseForge) untuk semua mod.</translation>
     </message>
     <message>
-        <location line="-389"/>
         <source>Ask what to do</source>
-        <translation>Tanyakan yang perlu dilakukan</translation>
+        <translation type="vanished">Tanyakan yang perlu dilakukan</translation>
     </message>
 </context>
 <context>
@@ -7752,6 +8315,11 @@ Apakah sebaiknya dihapus sekarang?</translation>
         <location filename="../launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="+15"/>
         <source>Are you sure you want to remove pack %1?</source>
         <translation>Apakah Anda yakin ingin menghapus paket %1?</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/legacy_ftb/Page.h" line="+66"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -9507,7 +10075,7 @@ Pastikan Anda juga mempercayai URL tersebut.
 <context>
     <name>MinecraftInstance</name>
     <message>
-        <location filename="../launcher/minecraft/MinecraftInstance.cpp" line="+1070"/>
+        <location filename="../launcher/minecraft/MinecraftInstance.cpp" line="+1071"/>
         <source>&lt;ACCESS TOKEN&gt;</source>
         <translation>&lt;ACCESS TOKEN&gt;</translation>
     </message>
@@ -9586,6 +10154,7 @@ Pastikan Anda juga mempercayai URL tersebut.
     <name>MinecraftPage</name>
     <message>
         <location filename="../launcher/ui/pages/global/MinecraftPage.h" line="+54"/>
+        <location line="+3"/>
         <source>Minecraft</source>
         <translation>Minecraft</translation>
     </message>
@@ -9622,12 +10191,12 @@ Pastikan Anda juga mempercayai URL tersebut.
 <context>
     <name>MinecraftSettingsWidget</name>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+189"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+263"/>
         <source>×</source>
         <translation>×</translation>
     </message>
     <message>
-        <location line="+389"/>
+        <location line="+557"/>
         <source>Java</source>
         <translation>Java</translation>
     </message>
@@ -9647,32 +10216,32 @@ Pastikan Anda juga mempercayai URL tersebut.
         <translation>Quilt</translation>
     </message>
     <message>
-        <location line="-406"/>
+        <location line="-611"/>
         <source>Start Minecraft maximized</source>
         <translation>Mulai Minecraft dengan layar penuh</translation>
     </message>
     <message>
-        <location line="+724"/>
+        <location line="+1028"/>
         <source>Custom Commands</source>
         <translation>Perintah Kustom</translation>
     </message>
     <message>
-        <location line="-738"/>
+        <location line="-1018"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: The maximized option may not be fully supported on all Minecraft versions.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Perhatian&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Opsi layar maksimal mungkin tidak sepenuhnya didukung semua versi Minecraft.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+270"/>
+        <location line="+403"/>
         <source>Always show durations in &amp;hours</source>
         <translation>Selalu tunjukkan durasi dalam jam (&amp;H)</translation>
     </message>
     <message>
-        <location line="+403"/>
+        <location line="+541"/>
         <source>Enable MangoHud</source>
         <translation>Aktifkan MangoHud</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+60"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+80"/>
         <source>Custom</source>
         <translation>Kustom</translation>
     </message>
@@ -9682,17 +10251,17 @@ Pastikan Anda juga mempercayai URL tersebut.
         <translation>Preset resolusi cepat</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+25"/>
         <source>&amp;Record time playing this instance</source>
         <translation>&amp;Rekam waktu main instansi ini</translation>
     </message>
     <message>
-        <location line="+158"/>
+        <location line="+172"/>
         <source>Sets Windows&apos; GPU preference for this Java installation to High performance. Affects every app using the same javaw.exe.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="-582"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="-896"/>
         <source>&amp;Window Size:</source>
         <translation>&amp;Ukuran Jendela:</translation>
     </message>
@@ -9702,99 +10271,99 @@ Pastikan Anda juga mempercayai URL tersebut.
         <translation>Pilih Folder Global Data Pack</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+91"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+256"/>
         <source>Allows installing data packs across all worlds if an applicable mod is installed.
 It is most likely you will need to change the path - please refer to the mod&apos;s website.</source>
         <translation>Memungkinkan menginstal data pack di seluruh dunia jika mod yang berlaku dipasang.
 Kemungkinan besar kamu akan perlu mengubah path - silakan merujuk ke situs mod.</translation>
     </message>
     <message>
-        <location line="-161"/>
+        <location line="-142"/>
         <source>When the game window opens, hide the launcher</source>
         <translation>Saat jendela game dibuka, sembunyikan peluncur</translation>
     </message>
     <message>
-        <location line="+557"/>
+        <location line="+660"/>
         <source>&amp;GLFW library path:</source>
         <translation>Path &amp;GLFW library:</translation>
     </message>
     <message>
-        <location line="-224"/>
+        <location line="-302"/>
         <source>Server address:</source>
         <translation>Alamat server:</translation>
     </message>
     <message>
-        <location line="-220"/>
+        <location line="-294"/>
         <source>&amp;Console Window</source>
         <translation>&amp;Jendela Konsol</translation>
     </message>
     <message>
-        <location line="+191"/>
+        <location line="+250"/>
         <source>Enable Auto-&amp;join</source>
         <translation>Nyalakan Auto-&amp;join</translation>
     </message>
     <message>
-        <location line="+323"/>
+        <location line="+422"/>
         <source>&amp;Performance</source>
         <translation>&amp;Performa</translation>
     </message>
     <message>
-        <location line="-98"/>
+        <location line="-104"/>
         <source>Enable online fixes (experimental)</source>
         <translation>Aktifkan perbaikan online (eksperimental)</translation>
     </message>
     <message>
-        <location line="-606"/>
+        <location line="-908"/>
         <source>The settings here are overrides for global settings.</source>
         <translation>Pengaturan di sini adalah timpaan untuk pengaturan global.</translation>
     </message>
     <message>
-        <location line="+216"/>
+        <location line="+381"/>
         <source>When the game quits, hide the console window</source>
         <translation>Saat game ditutup, sembunyikan jendela konsol</translation>
     </message>
     <message>
-        <location line="+274"/>
+        <location line="+348"/>
         <source>Babric</source>
         <translation>Babric</translation>
     </message>
     <message>
-        <location line="-212"/>
+        <location line="-275"/>
         <source>Browse</source>
         <translation>Jelajahi</translation>
     </message>
     <message>
-        <location line="+191"/>
+        <location line="+254"/>
         <source>Fabric</source>
         <translation>Fabric</translation>
     </message>
     <message>
-        <location line="+277"/>
+        <location line="+373"/>
         <source>Use Zink, a Mesa OpenGL driver that implements OpenGL on top of Vulkan. Performance may vary depending on the situation. Note: If no suitable Vulkan driver is found, software rendering will be used.</source>
         <translation>Gunakan Zink, sebuah driver Mesa OpenGL yang mengimplementasikan OpenGL bersama Vulkan. Performa mungkin bervariasi tergantung situasi. Catatan: Jika tidak ada driver Vulkan yang ditemukan, software rendering akan digunakan.</translation>
     </message>
     <message>
-        <location line="-749"/>
+        <location line="-1084"/>
         <source>Open &amp;Global Settings</source>
         <translation>Buka Pengaturan &amp;Global</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="-501"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="-515"/>
         <source>&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: The maximized option is not fully supported on this Minecraft version.&lt;/span&gt;</source>
         <translation>&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Perhatian&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Opsi jendela dimaksimalkan tidak sepenuhnya didukung pada versi Minecraft ini.&lt;/span&gt;</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+573"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+827"/>
         <source>Tweaks</source>
         <translation>Penyesuaian</translation>
     </message>
     <message>
-        <location line="-344"/>
+        <location line="-433"/>
         <source>&amp;Global Data Packs</source>
         <translation>Data Pack &amp;Global</translation>
     </message>
     <message>
-        <location line="+278"/>
+        <location line="+352"/>
         <source>Legacy Fabric</source>
         <translation>Fabric Legacy</translation>
     </message>
@@ -9804,33 +10373,33 @@ Kemungkinan besar kamu akan perlu mengubah path - silakan merujuk ke situs mod.<
         <translation>Ornithe</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+135"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+149"/>
         <location line="+7"/>
         <source>Path to %1 library file</source>
         <translation>Path ke berkas library %1</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="-309"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="-383"/>
         <source>When the game is launched, show the console window</source>
         <translation>Saat game dibuka, tunjukkan jendela konsol</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="-75"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="-89"/>
         <source>MangoHud could not be found on your system.</source>
         <translation>MangoHud tidak dapat ditemukan dalam sistem Anda.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+389"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+508"/>
         <source>&amp;Legacy Tweaks</source>
         <translation>Penyesuaian Jenis &amp;Lama</translation>
     </message>
     <message>
-        <location line="+145"/>
+        <location line="+193"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Use the discrete GPU instead of the primary GPU.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Gunakan GPU terpisah ketimbang GPU utama.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-443"/>
+        <location line="-599"/>
         <source>Game &amp;Time</source>
         <translation>Wak&amp;tu Permainan</translation>
     </message>
@@ -9840,57 +10409,56 @@ Kemungkinan besar kamu akan perlu mengubah path - silakan merujuk ke situs mod.<
         <translation>Feral Interactive&apos;s GameMode tidak dapat ditemukan dalam sistem Anda.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="-129"/>
         <source>pixels</source>
-        <translation>piksel</translation>
+        <translation type="vanished">piksel</translation>
     </message>
     <message>
-        <location line="+172"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+58"/>
         <source>Override &amp;Default Account</source>
         <translation>Tindih akun &amp;Default</translation>
     </message>
     <message>
-        <location line="+390"/>
+        <location line="+528"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable MangoHud&apos;s advanced performance overlay.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Aktifkan timpaan performa lanjutan MangoHud.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-107"/>
+        <location line="-134"/>
         <source>&amp;Native Libraries</source>
         <translation>Perpustakaa&amp;n Asli</translation>
     </message>
     <message>
-        <location line="+130"/>
+        <location line="+163"/>
         <source>Use Zink</source>
         <translation>Gunakan Zink</translation>
     </message>
     <message>
-        <location line="-696"/>
+        <location line="-973"/>
         <source>The base game only supports resolution. In order to simulate the maximized behavior the current implementation approximates the maximum display size.</source>
         <translation>Permainan dasar hanya mendukung resolusi. Untuk mensimulasikan perilaku maksimum, implementasi saat ini mengirakan ukuran tampilan maksimum.</translation>
     </message>
     <message>
-        <location line="+295"/>
+        <location line="+443"/>
         <source>Account:</source>
         <translation>Akun:</translation>
     </message>
     <message>
-        <location line="+391"/>
+        <location line="+517"/>
         <source>Use discrete GPU</source>
         <translation>Gunakan GPU terpisah</translation>
     </message>
     <message>
-        <location line="-256"/>
+        <location line="-349"/>
         <source>LiteLoader</source>
         <translation>LiteLoader</translation>
     </message>
     <message>
-        <location line="-212"/>
+        <location line="-275"/>
         <source>datapacks</source>
         <translation>datapack</translation>
     </message>
     <message>
-        <location line="+445"/>
+        <location line="+595"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable Feral Interactive&apos;s GameMode, to potentially improve gaming performance.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Aktifkan Feral Interactive&apos;s GameMode, untuk dapat meningkatkan kinerja permainan.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -9899,12 +10467,12 @@ Kemungkinan besar kamu akan perlu mengubah path - silakan merujuk ke situs mod.<
         <translation type="vanished">&amp;Hitung waktu bermain instance ini ke total waktu bermain</translation>
     </message>
     <message>
-        <location line="-653"/>
+        <location line="-759"/>
         <source>When the game window closes, quit the launcher</source>
         <translation>Saat jendela game ditutup, tutup peluncur</translation>
     </message>
     <message>
-        <location line="+340"/>
+        <location line="+344"/>
         <source>Singleplayer world:</source>
         <translation>Dunia pemain tunggal:</translation>
     </message>
@@ -9914,77 +10482,97 @@ Kemungkinan besar kamu akan perlu mengubah path - silakan merujuk ke situs mod.<
         <translation>Tunjukkan waktu main &amp;pada instansi ini</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+94"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+109"/>
         <source>BTA (Babric)</source>
         <translation>BTA (Babric)</translation>
     </message>
     <message>
-        <location line="-235"/>
+        <location line="-304"/>
         <source>Folder Path</source>
         <translation>Path Folder</translation>
     </message>
     <message>
-        <location line="+193"/>
+        <location line="+262"/>
         <source>NeoForge</source>
         <translation>NeoForge</translation>
     </message>
     <message>
-        <location line="+264"/>
+        <location line="+351"/>
         <source>Enable Feral GameMode</source>
         <translation>Aktifkan Feral GameMode</translation>
     </message>
     <message>
-        <location line="-708"/>
+        <location line="-1031"/>
         <source>General</source>
         <translation>Umum</translation>
     </message>
     <message>
-        <location line="+198"/>
+        <location line="+360"/>
         <source>When the game crashes, show the console window</source>
         <translation>Saat game crash, tunjukkan jendela konsol</translation>
     </message>
     <message>
-        <location line="+475"/>
+        <location line="+618"/>
         <source>Use system installation of OpenAL</source>
         <translation>Gunakan instalasi OpenAL dari sistem</translation>
     </message>
     <message>
-        <location line="-241"/>
+        <location line="-325"/>
         <source>Override Mod Download &amp;Loaders</source>
         <translation>Tindih unduh &amp; muat Mod</translation>
     </message>
     <message>
-        <location line="+160"/>
+        <location line="+238"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Emulates usages of old online services which are no longer operating.&lt;/p&gt;&lt;p&gt;Current fixes include: skin and online mode support.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mengemulasikan kegunaan layanan daring lama yang tidak lagi beroperasi.&lt;/p&gt;&lt;p&gt;Perbaikan saat ini: skin dan dukungan mode daring.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+74"/>
+        <location line="+77"/>
         <source>Use system installation of GLFW</source>
         <translation>Gunakan instalasi GLFW dari sistem</translation>
     </message>
     <message>
-        <location line="-372"/>
+        <location line="-486"/>
         <source>Show time spent &amp;playing instances</source>
         <translation>Tampilkan waktu main instansi-instansi (&amp;P)</translation>
     </message>
     <message>
-        <location line="-264"/>
+        <location line="-422"/>
         <source>Game &amp;Window</source>
         <translation>Jendela Permainan (&amp;W)</translation>
     </message>
     <message>
-        <location line="+271"/>
+        <location line="+27"/>
+        <source>Start the game in a maximized window instead of the size below.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+71"/>
+        <source>Size of the game window, in pixels</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+94"/>
+        <source>px</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+45"/>
+        <source>Pre&amp;set</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+192"/>
         <source>&amp;Record time spent playing instances</source>
         <translation>&amp;Rekam waktu memainkan instansi-instansi</translation>
     </message>
     <message>
-        <location line="+348"/>
+        <location line="+459"/>
         <source>&amp;OpenAL library path:</source>
         <translation>Path &amp;OpenAL library:</translation>
     </message>
     <message>
-        <location line="+96"/>
+        <location line="+132"/>
         <source>Runs OpenGL on the CPU (Mesa llvmpipe). Use this only if Minecraft crashes at startup because your graphics hardware or driver is too old or missing. It works on almost any PC but is slow. The renderer (about 40 MB) is downloaded once on the first launch.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -10004,7 +10592,7 @@ Kemungkinan besar kamu akan perlu mengubah path - silakan merujuk ke situs mod.<
         <translation>Variabel-variabel Environment</translation>
     </message>
     <message>
-        <location line="-485"/>
+        <location line="-632"/>
         <source>Show the &amp;total time played across instances</source>
         <translation>Tampilkan waktu main &amp;total seluruh instansi</translation>
     </message>
@@ -10993,6 +11581,11 @@ Mohon perbarui %1!</translation>
         <translation>Modrinth</translation>
     </message>
     <message>
+        <location line="+1"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/modplatform/modrinth/ModrinthPage.ui" line="-60"/>
         <source>Filter options</source>
         <translation>Opsi-opsi saring</translation>
@@ -11029,6 +11622,89 @@ Mohon perbarui %1!</translation>
     </message>
 </context>
 <context>
+    <name>ModsPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/ModsPage.ui" line="+53"/>
+        <source>Mod management</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Store version information provided by mod providers (like Modrinth or CurseForge) for mods.</source>
+        <translation type="unfinished">Simpan informasi versi yang diberikan penyedia mod (seperti Modrinth atau CurseForge) untuk semua mod.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Keep track of mod metadata</source>
+        <translation type="unfinished">Catat metadata mod</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Stores version info from Modrinth and CurseForge, which mod updating relies on.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Disabling mod metadata may also disable some QoL features, such as mod updating!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Peringatan&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Mematikan metadata mod dapat mematikan beberapa fitur QoL, seperti pembaruan mod!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Automatically detect, install, and update mod dependencies.</source>
+        <translation type="unfinished">Deteksi otomatis, instal, dan perbarui persyaratan mod.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Install dependencies automatically</source>
+        <translation type="unfinished">Instal persyaratan secara otomatis</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Detects, installs and updates the mods that other mods need.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Currently this just shows mods which are not marked as compatible with the current Minecraft version.</source>
+        <translation type="unfinished">Saat ini, fitur hanya menampilkan mod-mod yang tidak ditandai sebagai kompatibel dengan versi Minecraft saat ini.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Detect and show mod incompatibilities (experimental)</source>
+        <translation type="unfinished">Deteksi dan tampilkan ketidakcocokan mod (eksperimental)</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Flags mods that aren&apos;t marked as compatible with the instance&apos;s Minecraft version.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>When creating a new modpack instance, suggest updating an existing instance instead.</source>
+        <translation type="unfinished">Sarankan untuk memperbarui instansi yang sudah ada daripada membuat instansi paket mod baru.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Suggest to update an existing instance during modpack installation</source>
+        <translation type="unfinished">Sarankan untuk memperbarui instansi yang sudah ada saat instalasi paket mod</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>When you install a modpack, offers to update an existing instance of it instead.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/ModsPage.h" line="+53"/>
+        <source>Mods and modpacks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Minecraft</source>
+        <translation type="unfinished">Minecraft</translation>
+    </message>
+</context>
+<context>
     <name>MultipleOptionsTask</name>
     <message>
         <location filename="../launcher/tasks/MultipleOptionsTask.cpp" line="+60"/>
@@ -11044,7 +11720,7 @@ Mohon perbarui %1!</translation>
 <context>
     <name>MyReportsDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+162"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+177"/>
         <location line="+4"/>
         <source>My Reports</source>
         <translation type="unfinished"></translation>
@@ -11260,7 +11936,7 @@ Mohon perbarui %1!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+75"/>
+        <location line="+83"/>
         <source>This looks like a connection problem on your side, not a launcher bug. Please don&apos;t report it unless it keeps happening on a working connection.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11270,7 +11946,17 @@ Mohon perbarui %1!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+64"/>
+        <location line="+21"/>
+        <source>This is a problem with free space on your drive, not a launcher bug. Free up some space, then press Retry.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>Show every file that failed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+61"/>
         <source>Network error: %1</source>
         <translation type="unfinished">Kesalahan jaringan: %1</translation>
     </message>
@@ -11329,7 +12015,7 @@ Mohon perbarui %1!</translation>
 <context>
     <name>NewInstanceDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="+117"/>
+        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="+116"/>
         <source>OK</source>
         <translation>OKE</translation>
     </message>
@@ -11345,7 +12031,7 @@ Mohon perbarui %1!</translation>
         <translation>Instansi Baru</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="-113"/>
+        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="-112"/>
         <source>No group</source>
         <translation>Tidak ada grup</translation>
     </message>
@@ -11355,7 +12041,7 @@ Mohon perbarui %1!</translation>
         <translation>&amp;Nama:</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="+28"/>
+        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="+27"/>
         <source>Cancel</source>
         <translation>Batalkan</translation>
     </message>
@@ -11899,19 +12585,19 @@ Apakah Anda yakin?</translation>
         <translation type="vanished">Akan diperbaiki nanti.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/PageContainer.cpp" line="+388"/>
-        <location line="+44"/>
-        <source>Search settings…</source>
+        <location filename="../launcher/ui/widgets/PageContainer.cpp" line="+450"/>
+        <location line="+165"/>
+        <source>Search Settings...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-43"/>
-        <location line="+44"/>
+        <location line="-164"/>
+        <location line="+165"/>
         <source>Search all settings (Ctrl+F). Several words narrow the results down.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+297"/>
+        <location line="+328"/>
         <source>No settings match &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11924,9 +12610,14 @@ Apakah Anda yakin?</translation>
 <context>
     <name>PageDialog</name>
     <message>
-        <location filename="../launcher/ui/pagedialog/PageDialog.cpp" line="+47"/>
+        <location filename="../launcher/ui/pagedialog/PageDialog.cpp" line="+106"/>
         <source>&amp;OK</source>
         <translation>&amp;OK</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>&amp;Apply</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+2"/>
@@ -13377,17 +14068,17 @@ Pilihlah nama Anda dengan hati-hati:</translation>
 <context>
     <name>ProxyPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+45"/>
+        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+66"/>
         <source>Type</source>
         <translation>Tipe</translation>
     </message>
     <message>
-        <location line="+39"/>
+        <location line="+195"/>
         <source>&amp;HTTP</source>
         <translation>&amp;HTTP</translation>
     </message>
     <message>
-        <location line="-20"/>
+        <location line="-100"/>
         <source>&amp;None</source>
         <translation>Koso&amp;ng</translation>
     </message>
@@ -13397,47 +14088,92 @@ Pilihlah nama Anda dengan hati-hati:</translation>
         <translation>Proksi</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+90"/>
+        <location line="+3"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+266"/>
         <source>Authentication</source>
         <translation>Autentikasi</translation>
     </message>
     <message>
-        <location line="-122"/>
+        <location line="-377"/>
         <source>This only applies to the launcher. Minecraft does not accept proxy settings.</source>
         <translation>Pengaturan ini hanya berlaku pada peluncur. Minecraft tidak menerima pengaturan proksi.</translation>
     </message>
     <message>
-        <location line="+141"/>
+        <location line="+522"/>
         <source>&amp;Password:</source>
         <translation>&amp;Password:</translation>
     </message>
     <message>
-        <location line="-122"/>
+        <location line="-464"/>
         <source>Uses your system&apos;s default proxy settings.</source>
         <translation>Gunakan pengaturan proxy bawaan sistem anda.</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+13"/>
+        <source>Reads the address and port from your operating system.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+50"/>
+        <source>Connects directly; no proxy is used.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
         <source>&amp;SOCKS5</source>
         <translation>&amp;SOCKS5</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+10"/>
+        <source>Routes the launcher&apos;s traffic through a SOCKS5 server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+50"/>
+        <source>Routes the launcher&apos;s traffic through an HTTP server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
         <source>&amp;Address and Port</source>
         <translation>&amp;Alamat dan Port</translation>
     </message>
     <message>
-        <location line="+63"/>
+        <location line="+59"/>
+        <source>Server &amp;address:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Host name or IP address and port of the proxy server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+124"/>
         <source>&amp;Username:</source>
         <translation>Nama pengg&amp;una:</translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location line="+10"/>
+        <source>Only needed if the proxy asks for a login.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+86"/>
+        <source>Sent to the proxy server only.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+41"/>
         <source>Note: Proxy username and password are stored in plain text inside the launcher&apos;s configuration file!</source>
         <translation>Catatan: Username dan sandi disimpan sebagai teks biasa dalam berkas pengaturan peluncur!</translation>
     </message>
     <message>
-        <location line="-136"/>
+        <location line="-512"/>
         <source>Use s&amp;ystem settings</source>
         <translation>Gunakan pengaturan &amp;Sistem</translation>
     </message>
@@ -14528,7 +15264,7 @@ Nama baru: %2</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+25"/>
         <source>Waiting for a dev to check it</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14559,7 +15295,7 @@ Nama baru: %2</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-199"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-211"/>
         <source>Fixed</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14570,7 +15306,7 @@ Nama baru: %2</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+8"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+20"/>
         <source>Won&apos;t be fixed</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14588,6 +15324,36 @@ Nama baru: %2</translation>
     <message>
         <location line="+2"/>
         <source>Not caused by the launcher - most likely a mod, Java or the game</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A connection problem on your side - check your internet, VPN, proxy or firewall, then try again</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Not enough free disk space - free up space on the drive the launcher uses, then try again</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Already fixed - please update the launcher to the latest version</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Blocked by antivirus software or folder permissions - add the launcher and its folder to your antivirus exclusions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A secure connection problem - check your computer&apos;s date and time, and turn off HTTPS scanning in your antivirus or proxy</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A server was down or overloaded (Mojang, Microsoft or a mod site) - please try again later</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -14627,7 +15393,7 @@ Nama baru: %2</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-23"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-35"/>
         <source>Waiting</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14653,6 +15419,36 @@ Nama baru: %2</translation>
     </message>
     <message>
         <location line="+4"/>
+        <source>Network</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Disk space</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Update needed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Antivirus</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Secure connection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Server down</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
         <source>Planned</source>
         <translation type="unfinished"></translation>
     </message>
@@ -17241,6 +18037,11 @@ inheritsFrom hilang</translation>
         <source>Search and filter...</source>
         <translation>Cari dan saring...</translation>
     </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/technic/TechnicPage.h" line="+63"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>TexturePackFolderModel</name>
@@ -17455,7 +18256,7 @@ Apakah Anda yakin untuk melanjutkan?</translation>
 <context>
     <name>TranslationsModel</name>
     <message>
-        <location filename="../launcher/translations/TranslationsModel.cpp" line="+414"/>
+        <location filename="../launcher/translations/TranslationsModel.cpp" line="+416"/>
         <source>The native language name.</source>
         <translation>Nama bahasa asli.</translation>
     </message>
