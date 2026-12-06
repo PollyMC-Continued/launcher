@@ -15,8 +15,8 @@
     </message>
     <message>
         <location line="+208"/>
-        <source>Note: you probably don't need to set this if CurseForge already works.</source>
-        <translation>Note: ye probably don't need to set this if CurseForge already works.</translation>
+        <source>Note: you probably don&apos;t need to set this if CurseForge already works.</source>
+        <translation>Note: ye probably don&apos;t be needin&apos; to set this if CurseForge already works.</translation>
     </message>
     <message>
         <location line="-331"/>
@@ -25,8 +25,8 @@
     </message>
     <message>
         <location line="+215"/>
-        <source>Note: you probably don't need to set this if logging in via Microsoft Authentication already works.</source>
-        <translation>Note: ye probably don't need to set this if loggin' in via Microsoft Authentication already works.</translation>
+        <source>Note: you probably don&apos;t need to set this if logging in via Microsoft Authentication already works.</source>
+        <translation>Note: ye probably don&apos;t be needin&apos; to set this if loggin&apos; in via Microsoft Authentication already works.</translation>
     </message>
     <message>
         <location line="-58"/>
@@ -61,7 +61,7 @@
     <message>
         <location line="+40"/>
         <source>Note: you probably want to change or clear the Base URL after changing the paste service type.</source>
-        <translation>Note: ye probably want to change or clear the Base URL after changin' the paste service type, me hearty.</translation>
+        <translation>Note: ye&apos;ll probably be wantin&apos; to change or clear the Base URL after changin&apos; the paste service type.</translation>
     </message>
     <message>
         <location line="-20"/>
@@ -81,7 +81,7 @@
     <message>
         <location line="+79"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: you only need to set this to access private data.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: ye only need to set this to access private data.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: ye only be needin&apos; to set this to access private booty.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-17"/>
@@ -112,7 +112,7 @@
     <message>
         <location filename="../launcher/ui/pages/global/APIPage.ui" line="+32"/>
         <source>You can set this to another server if you have problems with downloading assets.</source>
-        <translation>Ye can set this to another server if ye have problems wit' plunderin' assets.</translation>
+        <translation>Ye can set this to another server if ye have troubles downloadin&apos; assets.</translation>
     </message>
     <message>
         <location line="-6"/>
@@ -122,17 +122,17 @@
     <message>
         <location line="+79"/>
         <source>Enter a custom User Agent here. The special string $LAUNCHER_VER will be replaced with the version of the launcher.</source>
-        <translation>Enter a custom User Agent here. The special string $LAUNCHER_VER will be replaced wit' the version o' the launcher.</translation>
+        <translation>Enter a custom User Agent here. The special string $LAUNCHER_VER will be replaced with the version o&apos; the launcher.</translation>
     </message>
     <message>
         <location line="+103"/>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: you only need to set this to access private data. Read the &lt;a href="https://docs.modrinth.com/api/#authentication"&gt;documentation&lt;/a&gt; for more information.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: ye only need to set this to access private data. Read the &lt;a href="https://docs.modrinth.com/api/#authentication"&gt;documentation&lt;/a&gt; fer more information.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: you only need to set this to access private data. Read the &lt;a href=&quot;https://docs.modrinth.com/api/#authentication&quot;&gt;documentation&lt;/a&gt; for more information.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: ye only be needin&apos; to set this to access private booty. Read the &lt;a href=&quot;https://docs.modrinth.com/api/#authentication&quot;&gt;scrolls o&apos; documentation&lt;/a&gt; fer more info.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-144"/>
         <source>You can set this to another server if you have problems with downloading legacy FML libraries (Minecraft 1.5.2 and earlier).</source>
-        <translation>Ye can set this to another server if ye have problems wit' plunderin' legacy FML libraries (Minecraft 1.5.2 an' earlier), arrr.</translation>
+        <translation>Ye can set this to another server if ye have troubles downloadin&apos; legacy FML libraries (Minecraft 1.5.2 and earlier).</translation>
     </message>
 </context>
 <context>
@@ -141,18 +141,18 @@
         <location filename="../launcher/modplatform/atlauncher/ATLPackInstallTask.cpp" line="+134"/>
         <source>Could not understand pack manifest:
 </source>
-        <translation>Could not understand pack manifest:
+        <translation>Could not make heads or tails o&apos; pack manifest:
 </translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Unsupported installation mode</source>
-        <translation>Unsupported installation mode</translation>
+        <translation>Unsupported riggin&apos; mode</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>Deleting existing files...</source>
-        <translation>Deletin' existin' scrolls...</translation>
+        <translation>Scuttlin&apos; existing files...</translation>
     </message>
     <message>
         <location line="+151"/>
@@ -161,13 +161,13 @@
     </message>
     <message>
         <location line="-182"/>
-        <source>Could not get local metadata index for '%1' v%2</source>
-        <translation>Could not get local metadata index fer '%1' v%2</translation>
+        <source>Could not get local metadata index for &apos;%1&apos; v%2</source>
+        <translation>Could not fetch local metadata index fer &apos;%1&apos; v%2</translation>
     </message>
     <message>
         <location line="+194"/>
         <source>Could not get local metadata index for %1</source>
-        <translation>Could not get local metadata index fer %1</translation>
+        <translation>Could not fetch local metadata index fer %1</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -187,7 +187,7 @@
     <message>
         <location line="+115"/>
         <source>Downloading configs...</source>
-        <translation>Plunderin' configs...</translation>
+        <translation>Plunderin&apos; configs...</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -197,17 +197,17 @@
     <message>
         <location line="+41"/>
         <source>Extracting configs...</source>
-        <translation>Extractin' configs...</translation>
+        <translation>Unpackin&apos; configs...</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Selecting optional mods...</source>
-        <translation>Selectin' optional mods...</translation>
+        <translation>Pickin&apos; optional mods...</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Downloading mods...</source>
-        <translation>Plunderin' mods...</translation>
+        <translation>Plunderin&apos; mods...</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -223,37 +223,37 @@
     <message>
         <location line="-52"/>
         <source>Blocked mods found</source>
-        <translation>Blocked mods found</translation>
+        <translation>Blocked mods spotted</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The following files are not available for download in third party launchers.&lt;br/&gt;You will need to manually download them and add them to the instance.</source>
-        <translation>The followin' scrolls be not available fer plunder in third party launchers.&lt;br/&gt;Ye will need to manually plunder them an' add them to the ship.</translation>
+        <translation>These here files ain&apos;t available fer plunderin&apos; in third party launchers.&lt;br/&gt;Ye&apos;ll need to haul &apos;em aboard by hand and add &apos;em to the ship.</translation>
     </message>
     <message>
         <location line="+58"/>
         <source>%1 out of %2 complete</source>
-        <translation>%1 out o' %2 complete</translation>
+        <translation>%1 out o&apos; %2 complete</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Failed to extract mods...</source>
-        <translation>Failed to extract mods...</translation>
+        <translation>Failed to unpack mods...</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Extracting mods...</source>
-        <translation>Extractin' mods...</translation>
+        <translation>Unpackin&apos; mods...</translation>
     </message>
     <message>
         <location line="+81"/>
         <source>Installing modpack</source>
-        <translation>Installin' modpack</translation>
+        <translation>Riggin&apos; modpack</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Failed to create libraries component</source>
-        <translation>Failed to create libraries component</translation>
+        <translation>Failed to forge libraries component</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -263,7 +263,7 @@
     <message>
         <location line="+14"/>
         <source>Failed to create pack component</source>
-        <translation>Failed to create pack component</translation>
+        <translation>Failed to forge pack component</translation>
     </message>
 </context>
 <context>
@@ -271,7 +271,7 @@
     <message>
         <location filename="../launcher/ui/dialogs/AboutDialog.ui" line="+116"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A custom launcher that makes managing Minecraft easier by allowing you to have multiple instances of Minecraft at once.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A custom launcher that makes managin' Minecraft easier by allowin' ye to have multiple ships o' Minecraft at once.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A custom launcher that makes commandin&apos; Minecraft easier by lettin&apos; ye have multiple ships o&apos; Minecraft at once.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-9"/>
@@ -312,7 +312,7 @@
     <message>
         <location line="+0"/>
         <source>Developer mode enabled. Reopen Settings to access Developer tools.</source>
-        <translation>Developer mode enabled. Reopen Settings to access Developer tools.</translation>
+        <translation>Developer mode hoisted. Reopen Settings to access Developer tools.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/AboutDialog.ui" line="-76"/>
@@ -384,12 +384,12 @@
     <message>
         <location line="+12"/>
         <source>Type of the account (MSA, Offline, or Authlib-Injector)</source>
-        <translation>Type o' the account (MSA, Offline, or Authlib-Injector)</translation>
+        <translation>Type o&apos; the account (MSA, Offline, or Authlib-Injector)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Current status of the account.</source>
-        <translation>Current status o' the account.</translation>
+        <translation>Current status o&apos; the account.</translation>
     </message>
     <message>
         <location line="-12"/>
@@ -399,7 +399,7 @@
     <message>
         <location line="+8"/>
         <source>Minecraft username associated with the account.</source>
-        <translation>Minecraft username associated wit' the account, arrr.</translation>
+        <translation>Minecraft username tied to the account.</translation>
     </message>
     <message>
         <location line="-12"/>
@@ -457,7 +457,7 @@
     <message>
         <location line="+3"/>
         <source>Change the username of an offline account</source>
-        <translation>Change the username o' an offline account</translation>
+        <translation>Change the username o&apos; an offline account</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -492,19 +492,19 @@
     <message>
         <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+65"/>
         <source>Do you really want to delete this account?</source>
-        <translation>Do ye really want to delete this account?</translation>
+        <translation>Do ye truly want to scuttle this account?</translation>
     </message>
     <message>
         <location line="-27"/>
         <source>Please enter your desired username to add your offline account.</source>
-        <translation>Please enter yer desired username to add yer offline account, arrr.</translation>
+        <translation>Please enter yer desired username to add yer offline account.</translation>
     </message>
     <message>
         <location line="-86"/>
         <source>Welcome!
 You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get started.</source>
-        <translation>Welcome!
-Ye can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get started.</translation>
+        <translation>Ahoy!
+Ye can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to set sail.</translation>
     </message>
     <message>
         <location line="+32"/>
@@ -514,16 +514,16 @@ Ye can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get 
     <message>
         <location line="+81"/>
         <source>Remove account?</source>
-        <translation>Remove account?</translation>
+        <translation>Scuttle account?</translation>
     </message>
     <message>
         <location line="+36"/>
-        <source>Enter the new username for the offline account '%1'.
+        <source>Enter the new username for the offline account &apos;%1&apos;.
 
 The account UUID stays the same, so your singleplayer progress and your selected skin are kept.</source>
-        <translation>Enter the new username fer the offline account '%1'.
+        <translation>Enter the new username fer the offline account &apos;%1&apos;.
 
-The account UUID stays the same, so yer singleplayer progress an' yer selected skin be kept.</translation>
+The account UUID stays the same, so yer singleplayer progress and yer chosen skin be kept.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -533,12 +533,12 @@ The account UUID stays the same, so yer singleplayer progress an' yer selected s
     <message>
         <location line="+15"/>
         <source>Username already in use</source>
-        <translation>Username already in use</translation>
+        <translation>Username already claimed</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>Another offline account is already called '%1'.</source>
-        <translation>Another offline account be already called '%1', me hearty.</translation>
+        <source>Another offline account is already called &apos;%1&apos;.</source>
+        <translation>Another offline account already be called &apos;%1&apos;.</translation>
     </message>
     <message>
         <location line="+69"/>
@@ -547,8 +547,8 @@ The account UUID stays the same, so yer singleplayer progress an' yer selected s
     </message>
     <message>
         <location line="+1"/>
-        <source>Skins for this account are managed on your authentication provider's website (for example ely.by), not in the launcher.</source>
-        <translation>Skins fer this account be managed on yer authentication provider's website (fer example ely.by), not in the launcher, me hearty.</translation>
+        <source>Skins for this account are managed on your authentication provider&apos;s website (for example ely.by), not in the launcher.</source>
+        <translation>Skins fer this account be managed on yer authentication provider&apos;s website (fer example ely.by), not in the launcher.</translation>
     </message>
 </context>
 <context>
@@ -623,7 +623,7 @@ The account UUID stays the same, so yer singleplayer progress an' yer selected s
     <message>
         <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+5"/>
         <source>[FATAL] A terrifying fatal error!</source>
-        <translation>[FATAL] A terrifyin' fatal error!</translation>
+        <translation>[FATAL] A terrifyin&apos; fatal error!</translation>
     </message>
     <message>
         <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+59"/>
@@ -633,7 +633,7 @@ The account UUID stays the same, so yer singleplayer progress an' yer selected s
     <message>
         <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="-1"/>
         <source>[DEBUG] A secret debugging message...</source>
-        <translation>[DEBUG] A secret debuggin' message...</translation>
+        <translation>[DEBUG] A secret debuggin&apos; message...</translation>
     </message>
     <message>
         <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+85"/>
@@ -643,7 +643,7 @@ The account UUID stays the same, so yer singleplayer progress an' yer selected s
     <message>
         <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="-97"/>
         <source>Windows-native themes follow your Windows appearance setting. To change light/dark, use Settings &gt; Personalization &gt; Colors in Windows.</source>
-        <translation>Windows-native themes follow yer Windows appearance settin'. To change light/dark, use Settings &gt; Personalization &gt; Colors in Windows.</translation>
+        <translation>Windows-native themes follow yer Windows appearance settin&apos;. To change light/dark, use Settings &gt; Personalization &gt; Colors in Windows.</translation>
     </message>
     <message>
         <location line="+46"/>
@@ -668,7 +668,7 @@ The account UUID stays the same, so yer singleplayer progress an' yer selected s
     <message>
         <location line="+5"/>
         <source>[WARN] A not so spooky warning.</source>
-        <translation>[WARN] A not so spooky warnin'.</translation>
+        <translation>[WARN] A not so spooky warnin&apos;.</translation>
     </message>
 </context>
 <context>
@@ -688,17 +688,17 @@ The account UUID stays the same, so yer singleplayer progress an' yer selected s
     <message>
         <location line="-1721"/>
         <source>Cannot display this log since the log length surpassed %1 lines.</source>
-        <translation>Cannot display this log since the log length surpassed %1 lines.</translation>
+        <translation>Cannot display this logbook since the log length surpassed %1 lines.</translation>
     </message>
     <message>
         <location line="+1543"/>
         <source>It looks like you used %1 on %2 before. Do you want to migrate your data to the new location of %3?</source>
-        <translation>It looks like ye used %1 on %2 afore. Do ye want to migrate yer data to the new location o' %3?</translation>
+        <translation>It looks like ye used %1 on %2 before. Do ye want to migrate yer booty to the new location o&apos; %3?</translation>
     </message>
     <message>
         <location line="-6"/>
         <source>It looks like you used %1 before. Do you want to migrate your data to the new location of %2?</source>
-        <translation>It looks like ye used %1 afore. Do ye want to migrate yer data to the new location o' %2?</translation>
+        <translation>It looks like ye used %1 before. Do ye want to migrate yer booty to the new location o&apos; %2?</translation>
     </message>
     <message>
         <location line="-1841"/>
@@ -710,9 +710,9 @@ The account UUID stays the same, so yer singleplayer progress an' yer selected s
         <source>The launcher could not create its data folder at %1.
 
 Check that you have permission to create folders there. The launcher cannot start until this is fixed.</source>
-        <translation>The launcher could not create its data chest at %1.
+        <translation>The launcher could not create its data folder at %1.
 
-Check that ye have permission to create chests thar. The launcher cannot start until this be fixed.</translation>
+Check that ye have permission to create folders there. The launcher cannot set sail until this be fixed.</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -724,52 +724,52 @@ Check that ye have permission to create chests thar. The launcher cannot start u
         <source>The launcher could not open its data folder at %1.
 
 Check that you have permission to open it. The launcher cannot start until this is fixed.</source>
-        <translation>The launcher could not open its data chest at %1.
+        <translation>The launcher could not open its data folder at %1.
 
-Check that ye have permission to open it. The launcher cannot start until this be fixed.</translation>
+Check that ye have permission to open it. The launcher cannot set sail until this be fixed.</translation>
     </message>
     <message>
         <location line="+81"/>
         <source>Data folder is not writable</source>
-        <translation>Data chest be not writable</translation>
+        <translation>Data folder be not writable</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The launcher could not create a log file: %1.
 
 Check that you have write permission for the data folder at %2. The launcher cannot start until this is fixed.</source>
-        <translation>The launcher could not create a log scroll: %1.
+        <translation>The launcher could not create a logbook file: %1.
 
-Check that ye have write permission fer the data chest at %2. The launcher cannot start until this be fixed.</translation>
+Check that ye have write permission fer the data folder at %2. The launcher cannot set sail until this be fixed.</translation>
     </message>
     <message>
         <location line="+531"/>
         <source>Loading icons…</source>
-        <translation>Loadin' icons…</translation>
+        <translation>Loadin&apos; icons…</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Loading instances…</source>
-        <translation>Loadin' ships…</translation>
+        <translation>Loadin&apos; ships…</translation>
     </message>
     <message>
         <location line="+46"/>
         <source>Loading accounts…</source>
-        <translation>Loadin' accounts…</translation>
+        <translation>Loadin&apos; accounts…</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Almost ready…</source>
-        <translation>Almost ready…</translation>
+        <translation>Almost ready to sail…</translation>
     </message>
     <message>
         <location line="+62"/>
         <source>A previous update attempt was interrupted, so an update lock file is still present.
 
-Make sure no other launcher update is running. To delete the lock file and continue, select "Ignore" below.</source>
-        <translation>A previous update attempt was interrupted, so an update lock scroll be still present.
+Make sure no other launcher update is running. To delete the lock file and continue, select &quot;Ignore&quot; below.</source>
+        <translation>A previous update attempt was interrupted, so an update lock file still be present.
 
-Make sure no other launcher update be runnin'. To delete the lock scroll an' continue, select "Ignore" below.</translation>
+Make sure no other launcher update be runnin&apos;. To delete the lock file and continue, select &quot;Ignore&quot; below.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -784,9 +784,9 @@ Updating from version %3 to %4
 Target install path: %5
 Data path: %6
 Updater log: %7</source>
-        <translation>Lock scroll: %1
+        <translation>Lock file: %1
 Timestamp: %2
-Updatin' from version %3 to %4
+Updatin&apos; from version %3 to %4
 Target install path: %5
 Data path: %6
 Updater log: %7</translation>
@@ -795,10 +795,10 @@ Updater log: %7</translation>
         <location line="+27"/>
         <source>The last update attempt failed.
 
-Make sure the installation works, then select "Ignore" to continue starting the launcher.</source>
+Make sure the installation works, then select &quot;Ignore&quot; to continue starting the launcher.</source>
         <translation>The last update attempt failed.
 
-Make sure the installation works, then select "Ignore" to continue startin' the launcher.</translation>
+Make sure the installation works, then select &quot;Ignore&quot; to continue startin&apos; the launcher.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -815,7 +815,7 @@ Make sure the installation works, then select "Ignore" to continue startin' the 
         <source>You are now running %1.
 
 See the updater log for details.</source>
-        <translation>Ye be now runnin' %1.
+        <translation>Ye be now runnin&apos; %1.
 
 See the updater log fer details.</translation>
     </message>
@@ -826,52 +826,52 @@ See the updater log fer details.</translation>
     </message>
     <message>
         <location line="+33"/>
-        <source>Your /tmp directory is currently mounted with the 'noexec' flag enabled.
+        <source>Your /tmp directory is currently mounted with the &apos;noexec&apos; flag enabled.
 Some versions of Minecraft may not launch.
 
-You may solve this issue by remounting /tmp as 'exec' or setting the java.io.tmpdir JVM argument to a writeable directory in a filesystem where the 'exec' flag is set (e.g., /home/user/.local/tmp)
+You may solve this issue by remounting /tmp as &apos;exec&apos; or setting the java.io.tmpdir JVM argument to a writeable directory in a filesystem where the &apos;exec&apos; flag is set (e.g., /home/user/.local/tmp)
 </source>
-        <translation>Yer /tmp chest be currently mounted wit' the 'noexec' flag enabled.
-Some versions o' Minecraft may not set sail.
+        <translation>Yer /tmp directory be currently mounted with the &apos;noexec&apos; flag enabled.
+Some versions o&apos; Minecraft may not launch.
 
-Ye may solve this issue by remountin' /tmp as 'exec' or settin' the java.io.tmpdir JVM argument to a writeable chest in a filesystem where the 'exec' flag be set (e.g., /home/user/.local/tmp)
+Ye may solve this issue by remountin&apos; /tmp as &apos;exec&apos; or settin&apos; the java.io.tmpdir JVM argument to a writeable directory in a filesystem where the &apos;exec&apos; flag be set (e.g., /home/user/.local/tmp)
 </translation>
     </message>
     <message>
         <location line="+227"/>
         <source>Opening the launcher…</source>
-        <translation>Openin' the launcher…</translation>
+        <translation>Openin&apos; the launcher…</translation>
     </message>
     <message>
         <location line="+809"/>
         <source>Instances were found at %1, but %2 is looking in %3. Do you want to migrate them to the new location?</source>
-        <translation>Ships were found at %1, but %2 be lookin' in %3. Do ye want to migrate them to the new location?</translation>
+        <translation>Ships were found at %1, but %2 be lookin&apos; in %3. Do ye want to migrate &apos;em to the new location?</translation>
     </message>
     <message numerus="yes">
         <location line="+65"/>
         <source>Found %n instance(s) in your existing install at %1.
 Copy them into this portable folder? This will move your accounts, settings, and instance list into the portable location.</source>
         <translation>
-            <numerusform>Found %n ship(s) in yer existin' install at %1.
-Copy them into this portable chest? This will move yer accounts, settings, an' ship list into the portable location.</numerusform>
-            <numerusform>Found %n ship(s) in yer existin' install at %1.
-Copy them into this portable chest? This will move yer accounts, settings, an' ship list into the portable location.</numerusform>
+            <numerusform>Found %n ship(s) in yer existing install at %1.
+Copy &apos;em into this portable chest? This will move yer accounts, settings, and ship list into the portable location.</numerusform>
+            <numerusform>Found %n ship(s) in yer existing install at %1.
+Copy &apos;em into this portable chest? This will move yer accounts, settings, and ship list into the portable location.</numerusform>
         </translation>
     </message>
     <message>
         <location line="+11"/>
-        <source>Don't ask again for this portable folder</source>
-        <translation>Don't ask again fer this portable chest</translation>
+        <source>Don&apos;t ask again for this portable folder</source>
+        <translation>Don&apos;t ask again fer this portable chest</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Yes, copy them</source>
-        <translation>Aye, copy them</translation>
+        <translation>Aye, copy &apos;em</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>No, start fresh</source>
-        <translation>No, start fresh</translation>
+        <translation>Nay, start fresh</translation>
     </message>
     <message>
         <location line="-1440"/>
@@ -881,7 +881,7 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location line="+1284"/>
         <source>Old data from %1 was found, but you already have existing data for %2. Sadly you will need to migrate yourself. Do you want to be reminded of the pending data migration next time you start %2?</source>
-        <translation>Old data from %1 was found, but ye already have existin' data fer %2. Sadly ye will need to migrate yerself. Do ye want to be reminded o' the pendin' data migration next time ye start %2?</translation>
+        <translation>Old booty from %1 was found, but ye already have existing booty fer %2. Sadly ye will need to migrate yerself. Do ye want to be reminded o&apos; the pending data migration next time ye start %2?</translation>
     </message>
 </context>
 <context>
@@ -899,7 +899,7 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location line="-56"/>
         <source>Updating assets index...</source>
-        <translation>Updatin' assets index...</translation>
+        <translation>Updatin&apos; assets index...</translation>
     </message>
     <message>
         <location line="+81"/>
@@ -911,7 +911,7 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location line="-21"/>
         <source>Getting the asset files from %1...</source>
-        <translation>Gettin' the asset scrolls from %1...</translation>
+        <translation>Fetchin&apos; the asset files from %1...</translation>
     </message>
     <message>
         <location line="-11"/>
@@ -954,7 +954,7 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location line="-6"/>
         <source>Select Mods To Install</source>
-        <translation>Select Mods To Install</translation>
+        <translation>Pick Mods To Install</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -964,7 +964,7 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location line="+7"/>
         <source>Select Recommended</source>
-        <translation>Select Recommended</translation>
+        <translation>Pick Recommended</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/modplatform/atlauncher/AtlOptionalModDialog.cpp" line="+347"/>
@@ -974,7 +974,7 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location line="+0"/>
         <source>Select a share code</source>
-        <translation>Select a share code</translation>
+        <translation>Pick a share code</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/modplatform/atlauncher/AtlOptionalModDialog.ui" line="+7"/>
@@ -997,7 +997,7 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location line="+3"/>
         <source>Warning</source>
-        <translation>Warnin'</translation>
+        <translation>Warnin&apos;</translation>
     </message>
 </context>
 <context>
@@ -1010,20 +1010,20 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location line="-58"/>
         <source>Warning: This is still a work in progress. If you run into issues with the imported modpack, it may be a bug.</source>
-        <translation>Warnin': This be still a work in progress. If ye run into issues wit' the imported modpack, it may be a bug.</translation>
+        <translation>Warnin&apos;: This still be a work in progress. If ye run into troubles with the imported modpack, it may be a bug.</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Search and filter...</source>
-        <translation>Scour an' filter...</translation>
+        <translation>Scour an&apos; filter...</translation>
     </message>
 </context>
 <context>
     <name>AtlUserInteractionSupportImpl</name>
     <message>
         <location filename="../launcher/ui/pages/modplatform/atlauncher/AtlUserInteractionSupportImpl.cpp" line="+64"/>
-        <source>Couldn't load or download the version lists!</source>
-        <translation>Couldn't load or plunder the version lists!</translation>
+        <source>Couldn&apos;t load or download the version lists!</source>
+        <translation>Couldn&apos;t load or plunder the version lists!</translation>
     </message>
     <message>
         <location line="-4"/>
@@ -1033,7 +1033,7 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location line="+33"/>
         <source>Installing</source>
-        <translation>Installin'</translation>
+        <translation>Installin&apos;</translation>
     </message>
     <message>
         <location line="-31"/>
@@ -1061,7 +1061,7 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location line="-14"/>
         <source>Client ID has changed. New session needs to be created.</source>
-        <translation>Client ID has changed. New session needs to be created.</translation>
+        <translation>Client ID has changed. New session needs to be forged.</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -1071,22 +1071,22 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location line="-82"/>
         <source>Initializing</source>
-        <translation>Initializin'</translation>
+        <translation>Initializin&apos;</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>Preparing to log in...</source>
-        <translation>Preparin' to log in...</translation>
+        <translation>Preparin&apos; to log in...</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Failed to contact the authentication server.</source>
-        <translation>Failed to contact the authentication server, arrr.</translation>
+        <translation>Failed to hail the authentication server.</translation>
     </message>
     <message>
         <location line="-18"/>
         <source>Waiting...</source>
-        <translation>Waitin'...</translation>
+        <translation>Waitin&apos;...</translation>
     </message>
     <message>
         <location line="+54"/>
@@ -1096,7 +1096,7 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location line="-22"/>
         <source>Encountered an error during authentication.</source>
-        <translation>Encountered an error during authentication, savvy.</translation>
+        <translation>Ran into an error durin&apos; authentication.</translation>
     </message>
     <message>
         <location line="-20"/>
@@ -1139,7 +1139,7 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location filename="../launcher/ui/dialogs/AuthlibInjectorLoginDialog.cpp" line="+18"/>
         <source>Logging in...</source>
-        <translation>Loggin' in...</translation>
+        <translation>Loggin&apos; in...</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -1149,7 +1149,7 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location line="+9"/>
         <source>Server URL must start with http:// or https://</source>
-        <translation>Server URL must start wit' http:// or https://</translation>
+        <translation>Server URL must start wit&apos; http:// or https://</translation>
     </message>
 </context>
 <context>
@@ -1157,12 +1157,12 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location filename="../launcher/minecraft/auth/steps/AuthlibInjectorStep.cpp" line="+21"/>
         <source>Authenticating with Yggdrasil auth server</source>
-        <translation>Authenticatin' wit' Yggdrasil auth server</translation>
+        <translation>Authenticatin&apos; with Yggdrasil auth server</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>No auth server URL set. Remove this account and re-add it with the correct URL.</source>
-        <translation>No auth server URL set. Remove this account an' re-add it wit' the correct URL.</translation>
+        <translation>No auth server URL set. Remove this account and re-add it with the right URL.</translation>
     </message>
     <message>
         <location line="+89"/>
@@ -1187,7 +1187,7 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location line="+9"/>
         <source>Auth server did not return an access token.</source>
-        <translation>Auth server did not return an access token, by Davy Jones' locker.</translation>
+        <translation>Auth server did not return an access token, by Davy Jones&apos; locker.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -1207,7 +1207,7 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location line="+1"/>
         <source>Multiple profiles found. Select one:</source>
-        <translation>Multiple profiles found. Select one:</translation>
+        <translation>Multiple profiles found. Pick one:</translation>
     </message>
     <message>
         <location line="+53"/>
@@ -1227,7 +1227,7 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location filename="../launcher/minecraft/launch/AutoInstallJava.cpp" line="+155"/>
         <source>No compatible Java version was found (the binary file does not exist). Using the default one.</source>
-        <translation>No compatible Java version was found (the binary scroll does not exist). Using the default one.</translation>
+        <translation>No compatible Java version was found (the binary file does not exist). Usin&apos; the default one.</translation>
     </message>
     <message>
         <location line="+24"/>
@@ -1237,12 +1237,12 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location line="-94"/>
         <source>No compatible Java version was found. Using the default one.</source>
-        <translation>No compatible Java version was found. Using the default one.</translation>
+        <translation>No compatible Java version was found. Usin&apos; the default one.</translation>
     </message>
     <message>
         <location line="-6"/>
         <source>The automatic Java mechanism detected a 32-bit installation of Java.</source>
-        <translation>The automatic Java mechanism detected a 32-bit installation o' Java, by Davy Jones' locker.</translation>
+        <translation>The automatic Java mechanism spotted a 32-bit installation o&apos; Java.</translation>
     </message>
     <message>
         <location line="+104"/>
@@ -1252,27 +1252,27 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location line="-87"/>
         <source>Your system (%1-%2) is not compatible with automatic Java installation. Using the default Java path.</source>
-        <translation>Yer system (%1-%2) be not compatible wit' automatic Java installation. Using the default Java path.</translation>
+        <translation>Yer system (%1-%2) be not compatible with automatic Java installation. Usin&apos; the default Java path.</translation>
     </message>
     <message>
         <location line="+120"/>
         <source>No versions of Java were found for your operating system: %1-%2</source>
-        <translation>No versions o' Java were found fer yer operatin' system: %1-%2</translation>
+        <translation>No versions o&apos; Java were found fer yer operatin&apos; system: %1-%2</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>No compatible version of Java was found. Using the default one.</source>
-        <translation>No compatible version o' Java was found. Using the default one.</translation>
+        <translation>No compatible version o&apos; Java was found. Usin&apos; the default one.</translation>
     </message>
     <message>
         <location line="-80"/>
         <source>Compatible Java found at: %1.</source>
-        <translation>Compatible Java found at: %1.</translation>
+        <translation>Compatible Java spotted at: %1.</translation>
     </message>
     <message>
         <location line="-34"/>
-        <source>Your meta information is out of date or doesn't have the information necessary to determine what installation of Java should be used. Using the default Java path.</source>
-        <translation>Yer meta information be out o' date or doesn't have the information necessary to determine what installation o' Java should be used. Using the default Java path.</translation>
+        <source>Your meta information is out of date or doesn&apos;t have the information necessary to determine what installation of Java should be used. Using the default Java path.</source>
+        <translation>Yer meta information be out o&apos; date or doesn&apos;t have the information needed to determine what installation o&apos; Java should be used. Usin&apos; the default Java path.</translation>
     </message>
 </context>
 <context>
@@ -1284,23 +1284,23 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     </message>
     <message>
         <location line="+19"/>
-        <source>We've added a feature to automatically download the correct Java version for each version of Minecraft (this can be changed in the Java Settings). Would you like to enable or disable this feature?</source>
-        <translation>We've added a feature to automatically plunder the correct Java version fer each version o' Minecraft (this can be changed in the Java Settings). Would ye like to enable or disable this feature?</translation>
+        <source>We&apos;ve added a feature to automatically download the correct Java version for each version of Minecraft (this can be changed in the Java Settings). Would you like to enable or disable this feature?</source>
+        <translation>We&apos;ve added a feature to automatically plunder the right Java version fer each version o&apos; Minecraft (this can be changed in the Java Settings). Would ye like to enable or disable this feature?</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Disable Auto-Download</source>
-        <translation>Disable Auto-Download</translation>
+        <translation>Disable Auto-Plunder</translation>
     </message>
     <message>
         <location line="-13"/>
         <source>Enable Auto-Download</source>
-        <translation>Enable Auto-Download</translation>
+        <translation>Enable Auto-Plunder</translation>
     </message>
     <message>
         <location line="-30"/>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;New Feature Alert!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;New Feature Alert!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;New Feature Alert!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;New Feature Alert!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -1326,13 +1326,13 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     </message>
     <message>
         <location line="-22"/>
-        <source>&lt;span style="color:red"&gt; &amp;#x2718; Not Found &lt;/span&gt;</source>
-        <translation>&lt;span style="color:red"&gt; &amp;#x2718; Not Found &lt;/span&gt;</translation>
+        <source>&lt;span style=&quot;color:red&quot;&gt; &amp;#x2718; Not Found &lt;/span&gt;</source>
+        <translation>&lt;span style=&quot;color:red&quot;&gt; &amp;#x2718; Not Found &lt;/span&gt;</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Please download the missing mods.</source>
-        <translation>Please plunder the missin' mods.</translation>
+        <translation>Please plunder the missin&apos; mods.</translation>
     </message>
     <message>
         <location line="-126"/>
@@ -1342,7 +1342,7 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location filename="../launcher/ui/dialogs/BlockedModsDialog.ui" line="+77"/>
         <source>Open Missing</source>
-        <translation>Open Missin'</translation>
+        <translation>Open Missin&apos;</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/BlockedModsDialog.cpp" line="+122"/>
@@ -1356,18 +1356,18 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/BlockedModsDialog.cpp" line="-19"/>
-        <source>&lt;span style="color:green"&gt; &amp;#x2714; Found at %1 &lt;/span&gt;</source>
-        <translation>&lt;span style="color:green"&gt; &amp;#x2714; Found at %1 &lt;/span&gt;</translation>
+        <source>&lt;span style=&quot;color:green&quot;&gt; &amp;#x2714; Found at %1 &lt;/span&gt;</source>
+        <translation>&lt;span style=&quot;color:green&quot;&gt; &amp;#x2714; Found at %1 &lt;/span&gt;</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/BlockedModsDialog.ui" line="-55"/>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Your configured global mods folder and default downloads folder are automatically checked for the downloaded mods and they will be copied to the instance if found.&lt;/p&gt;&lt;p&gt;Optionally, you may drag and drop the downloaded mods onto this dialog or add a folder to watch if you did not download the mods to a default location.&lt;/p&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Click 'Open Missing' to open all the download links in the browser. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Yer configured global mods chest an' default plunders chest be automatically checked fer the plundered mods an' they will be copied to the ship if found.&lt;/p&gt;&lt;p&gt;Optionally, ye may drag an' drop the plundered mods onto this dialog or add a chest to watch if ye did not plunder the mods to a default location.&lt;/p&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Click 'Open Missin'' to open all the plunder links in the browser. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Your configured global mods folder and default downloads folder are automatically checked for the downloaded mods and they will be copied to the instance if found.&lt;/p&gt;&lt;p&gt;Optionally, you may drag and drop the downloaded mods onto this dialog or add a folder to watch if you did not download the mods to a default location.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Click &apos;Open Missing&apos; to open all the download links in the browser. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Yer configured global mods folder and default downloads folder be automatically checked fer the plundered mods and they will be copied to the ship if found.&lt;/p&gt;&lt;p&gt;Optionally, ye may drag and drop the plundered mods onto this dialog or add a folder to watch if ye did not plunder the mods to a default location.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Click &apos;Open Missin&apos;&apos; to open all the plunder links in the browser. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/BlockedModsDialog.cpp" line="+5"/>
-        <source>%1: &lt;a href='%2'&gt;%2&lt;/a&gt; &lt;p&gt;Hash: %3 %4&lt;/p&gt; &lt;br/&gt;</source>
-        <translation>%1: &lt;a href='%2'&gt;%2&lt;/a&gt; &lt;p&gt;Hash: %3 %4&lt;/p&gt; &lt;br/&gt;</translation>
+        <source>%1: &lt;a href=&apos;%2&apos;&gt;%2&lt;/a&gt; &lt;p&gt;Hash: %3 %4&lt;/p&gt; &lt;br/&gt;</source>
+        <translation>%1: &lt;a href=&apos;%2&apos;&gt;%2&lt;/a&gt; &lt;p&gt;Hash: %3 %4&lt;/p&gt; &lt;br/&gt;</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/BlockedModsDialog.ui" line="+79"/>
@@ -1377,7 +1377,7 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location filename="../launcher/ui/dialogs/BlockedModsDialog.cpp" line="-22"/>
         <source>Select directory where you downloaded the mods</source>
-        <translation>Select chest where ye plundered the mods</translation>
+        <translation>Pick directory where ye plundered the mods</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/BlockedModsDialog.ui" line="-65"/>
@@ -1425,7 +1425,7 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location line="-72"/>
         <source>Waiting for bot positions...</source>
-        <translation>Waitin' fer bot positions...</translation>
+        <translation>Waitin&apos; fer bot positions...</translation>
     </message>
 </context>
 <context>
@@ -1463,7 +1463,7 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location line="+28"/>
         <source>Select a step to edit its properties.</source>
-        <translation>Select a step to edit its properties.</translation>
+        <translation>Pick a step to edit its properties.</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -1494,7 +1494,7 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location line="-10"/>
         <source>Player:</source>
-        <translation>Player:</translation>
+        <translation>Sailor:</translation>
     </message>
     <message>
         <location line="+35"/>
@@ -1544,8 +1544,8 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     </message>
     <message>
         <location line="+14"/>
-        <source>Branches: with this step selected, Add Step appends to the then branch; with an 'else:' row selected, Add Step appends to the else branch.</source>
-        <translation>Branches: wit' this step selected, Add Step appends to the then branch; wit' an 'else:' row selected, Add Step appends to the else branch, matey.</translation>
+        <source>Branches: with this step selected, Add Step appends to the then branch; with an &apos;else:&apos; row selected, Add Step appends to the else branch.</source>
+        <translation>Branches: wit&apos; this step selected, Add Step appends to the then branch; wit&apos; an &apos;else:&apos; row selected, Add Step appends to the else branch, matey.</translation>
     </message>
     <message>
         <location line="+33"/>
@@ -1617,8 +1617,8 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     </message>
     <message>
         <location line="+9"/>
-        <source>A script named '%1' already exists. Importing it will overwrite that script when you save. Continue?</source>
-        <translation>A script named '%1' already exists. Importin' it will overwrite that script when ye save. Continue?</translation>
+        <source>A script named &apos;%1&apos; already exists. Importing it will overwrite that script when you save. Continue?</source>
+        <translation>A script named &apos;%1&apos; already exists. Importin&apos; it will overwrite that script when ye save. Continue?</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -1664,8 +1664,8 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     </message>
     <message>
         <location line="-527"/>
-        <source>Tell us what went wrong or what you would like to see. Your report goes &lt;b&gt;privately&lt;/b&gt; to the PollyMC team on Discord. Please don't include passwords or other personal information.</source>
-        <translation>Tell us what went awry or what ye would like to see. Yer report goes &lt;b&gt;privately&lt;/b&gt; to the PollyMC team on Discord. Please don't include passwords or other personal information.</translation>
+        <source>Tell us what went wrong or what you would like to see. Your report goes &lt;b&gt;privately&lt;/b&gt; to the PollyMC team on Discord. Please don&apos;t include passwords or other personal information.</source>
+        <translation>Tell us what went wrong or what ye would like to see. Yer report goes &lt;b&gt;privately&lt;/b&gt; to the PollyMC crew on Discord. Please don&apos;t include passwords or other personal secrets.</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -1680,12 +1680,12 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location line="+1"/>
         <source>See what the team answered to the reports you sent from this launcher.</source>
-        <translation>See what the team answered to the reports ye sent from this launcher, arrr.</translation>
+        <translation>See what the crew answered to the reports ye sent from this launcher.</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>What kind of report is this?</source>
-        <translation>What kind o' report be this?</translation>
+        <translation>What kind o&apos; report be this?</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1705,7 +1705,7 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location line="+1"/>
         <source>Something else</source>
-        <translation>Something else</translation>
+        <translation>Somethin&apos; else</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -1755,7 +1755,7 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location line="+7"/>
         <source>Include the launcher log (recommended, personal paths are hidden)</source>
-        <translation>Include the launcher log (recommended, personal paths be hidden)</translation>
+        <translation>Include the launcher logbook (recommended, personal paths be hidden)</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -1764,8 +1764,8 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     </message>
     <message>
         <location line="+32"/>
-        <source>Prefer GitHub? &lt;a href="%1"&gt;Open the issue tracker&lt;/a&gt;.</source>
-        <translation>Prefer GitHub? &lt;a href="%1"&gt;Open the issue tracker&lt;/a&gt;.</translation>
+        <source>Prefer GitHub? &lt;a href=&quot;%1&quot;&gt;Open the issue tracker&lt;/a&gt;.</source>
+        <translation>Prefer GitHub? &lt;a href=&quot;%1&quot;&gt;Open the issue tracker&lt;/a&gt;.</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -1776,12 +1776,12 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location line="-135"/>
         <source>What were you doing when it crashed?</source>
-        <translation>What were ye doing when it crashed?</translation>
+        <translation>What were ye doin&apos; when it crashed?</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Tell us what you were doing right before the launcher closed or froze, and whether it happens every time.</source>
-        <translation>Tell us what ye were doing right afore the launcher closed or froze, an' whether it happens every time, savvy.</translation>
+        <translation>Tell us what ye were doin&apos; right before the launcher closed or froze, and whether it happens every time.</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1791,17 +1791,17 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location line="+1"/>
         <source>Describe your idea and what it would make easier for you. Examples from other apps help too.</source>
-        <translation>Describe yer idea an' what it would make easier fer ye. Examples from other apps help too.</translation>
+        <translation>Describe yer idea and what it would make easier fer ye. Examples from other apps help too.</translation>
     </message>
     <message>
         <location line="+2"/>
-        <source>What's on your mind?</source>
-        <translation>What's on yer mind?</translation>
+        <source>What&apos;s on your mind?</source>
+        <translation>What&apos;s on yer mind?</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>Tell us anything that doesn't fit the other types: feedback, questions, or something that just feels off.</source>
-        <translation>Tell us anything that doesn't fit the other types: feedback, questions, or something that just feels off, me hearty.</translation>
+        <source>Tell us anything that doesn&apos;t fit the other types: feedback, questions, or something that just feels off.</source>
+        <translation>Tell us anythin&apos; that doesn&apos;t fit the other types: feedback, questions, or somethin&apos; that just feels off.</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1811,22 +1811,22 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location line="+1"/>
         <source>Describe the bug and, if you can, the steps to make it happen again.</source>
-        <translation>Describe the bug an', if ye can, the steps to make it happen again, by Davy Jones' locker.</translation>
+        <translation>Describe the bug and, if ye can, the steps to make it happen again.</translation>
     </message>
     <message>
         <location line="+76"/>
         <source>&lt;i&gt;An unsent report you started earlier was restored - it is ready to finish and send whenever you are.&lt;/i&gt;</source>
-        <translation>&lt;i&gt;An unsent report ye started earlier was restored - it be ready to finish an' send whenever ye be.&lt;/i&gt;</translation>
+        <translation>&lt;i&gt;An unsent report ye started earlier was restored - it be ready to finish and send whenever ye are.&lt;/i&gt;</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Sending…</source>
-        <translation>Sendin'…</translation>
+        <translation>Sendin&apos;…</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Step 1 of 2: preparing your report…</source>
-        <translation>Step 1 o' 2: preparin' yer report…</translation>
+        <translation>Step 1 o&apos; 2: preparin&apos; yer report…</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -1836,12 +1836,12 @@ Copy them into this portable chest? This will move yer accounts, settings, an' s
     <message>
         <location line="+5"/>
         <source>If that does not help, you can report it anyway with the button below - we will take a look.</source>
-        <translation>If that does not help, ye can report it anyway wit' the button below - we will take a look.</translation>
+        <translation>If that does not help, ye can report it anyway with the button below - we will take a look.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>We filled in the error for you. Add what you were doing when it happened, then send it. Your report goes &lt;b&gt;privately&lt;/b&gt; to the PollyMC team on Discord.</source>
-        <translation>We filled in the error fer ye. Add what ye were doing when it happened, then send it. Yer report goes &lt;b&gt;privately&lt;/b&gt; to the PollyMC team on Discord.</translation>
+        <translation>We filled in the error fer ye. Add what ye were doin&apos; when it happened, then send it. Yer report goes &lt;b&gt;privately&lt;/b&gt; to the PollyMC crew on Discord.</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -1853,7 +1853,7 @@ What I was doing when this happened:
         <translation>Error: %1
 %2
 
-What I was doing when this happened:
+What I was doin&apos; when this happened:
 </translation>
     </message>
     <message>
@@ -1896,12 +1896,12 @@ Qt: %5</translation>
     <message>
         <location line="+11"/>
         <source>There is no image on the clipboard.</source>
-        <translation>Thar be no image on the clipboard.</translation>
+        <translation>There be no image on the clipboard.</translation>
     </message>
     <message>
         <location line="+61"/>
         <source>You just sent a report. Please wait a minute before sending another one.</source>
-        <translation>Ye just sent a report. Hold fast a minute afore sendin' another one.</translation>
+        <translation>Ye just sent a report. Please wait a minute before sendin&apos; another one.</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -1914,23 +1914,23 @@ Send it again anyway?</translation>
     </message>
     <message>
         <location line="+9"/>
-        <source>This report is too large to send (%1 MB). Remove a screenshot or untick "Include the launcher log" and try again.</source>
-        <translation>This report be too large to send (%1 MB). Remove a screenshot or untick "Include the launcher log" an' try again.</translation>
+        <source>This report is too large to send (%1 MB). Remove a screenshot or untick &quot;Include the launcher log&quot; and try again.</source>
+        <translation>This report be too large to send (%1 MB). Remove a screenshot or untick &quot;Include the launcher logbook&quot; and try again.</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Step 2 of 2: sending your report to the team…</source>
-        <translation>Step 2 o' 2: sendin' yer report to the team…</translation>
+        <translation>Step 2 o&apos; 2: sendin&apos; yer report to the crew…</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Still sending… the server is a little slow. Please keep this window open.</source>
-        <translation>Still sendin'… the server be a little slow. Please keep this window open.</translation>
+        <translation>Still sendin&apos;… the server be a little slow. Please keep this window open.</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Too many reports, please try again later.</source>
-        <translation>Too many reports, please try again later, by Davy Jones' locker.</translation>
+        <translation>Too many reports, please try again later, by Davy Jones&apos; locker.</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1945,36 +1945,36 @@ Send it again anyway?</translation>
     <message>
         <location line="+17"/>
         <source>Thank you! Your report is on its way to the PollyMC team, and we read every one.</source>
-        <translation>Thank ye! Yer report be on its way to the PollyMC team, an' we read every one, arrr.</translation>
+        <translation>Thank ye! Yer report be on its way to the PollyMC crew, and we read every one.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>
 
-We'll use the contact you gave if we need to ask anything. Want faster help, or to follow what happens next? Come say hi on our Discord.</source>
+We&apos;ll use the contact you gave if we need to ask anything. Want faster help, or to follow what happens next? Come say hi on our Discord.</source>
         <translation>
 
-We'll use the contact ye gave if we need to ask anything. Want faster help, or to follow what happens next? Come say ahoy on our Discord.</translation>
+We&apos;ll use the contact ye gave if we need to ask anythin&apos;. Want faster help, or to follow what happens next? Come say ahoy on our Discord.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>
 
-Since you sent this anonymously we can't write back. Want help with this problem, or to see what happens next? Come say hi on our Discord.</source>
+Since you sent this anonymously we can&apos;t write back. Want help with this problem, or to see what happens next? Come say hi on our Discord.</source>
         <translation>
 
-Since ye sent this anonymously we can't write back. Want help wit' this problem, or to see what happens next? Come say ahoy on our Discord.</translation>
+Since ye sent this anonymously we can&apos;t write back. Want help with this problem, or to see what happens next? Come say ahoy on our Discord.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>
 
 Your report ID: %1
-This launcher will tell you when the team has an update. You can also check any time with "My Reports".</source>
+This launcher will tell you when the team has an update. You can also check any time with &quot;My Reports&quot;.</source>
         <translation>
 
 Yer report ID: %1
-This launcher will tell ye when the team has an update. Ye can also check any time wit' "Me Reports".</translation>
+This launcher will tell ye when the crew has an update. Ye can also check any time with &quot;My Reports&quot;.</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -2008,7 +2008,7 @@ This launcher will tell ye when the team has an update. Ye can also check any ti
     <message>
         <location line="-258"/>
         <source>Check every selected instance for mod updates, then apply all found updates in one go.</source>
-        <translation>Check every selected ship fer mod updates, then apply all found updates in one go, arrr.</translation>
+        <translation>Check every selected ship fer mod updates, then apply all found updates in one go.</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -2057,7 +2057,7 @@ This launcher will tell ye when the team has an update. Ye can also check any ti
 Up to date: %2
 Could not be checked: %3
 Skipped: %4</source>
-        <translation>Ships wit' updates: %1
+        <translation>Ships with updates: %1
 Up to date: %2
 Could not be checked: %3
 Skipped: %4</translation>
@@ -2076,7 +2076,7 @@ Skipped: %4</translation>
     <message>
         <location line="+13"/>
         <source>Instances are running</source>
-        <translation>Ships be runnin'</translation>
+        <translation>Ships be sailin&apos;</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2087,23 +2087,23 @@ Updating mods while the game is running may cause mod duplication and game crash
 The old files may not be deleted as they are in use.
 Running instances will be skipped.
 Do you want to continue?</source>
-        <translation>The followin' ships be currently runnin':
+        <translation>The followin&apos; ships be currently sailin&apos;:
 %1
 
-Updatin' mods while the game be runnin' may cause mod duplication an' game crashes.
-The old scrolls may not be deleted as they be in use.
-Runnin' ships will be skipped.
+Updatin&apos; mods while the game be runnin&apos; may cause mod duplication and game crashes.
+The old files may not be deleted as they be in use.
+Sailin&apos; ships will be skipped.
 Do ye want to continue?</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>Skipped (running)</source>
-        <translation>Skipped (runnin')</translation>
+        <translation>Skipped (sailin&apos;)</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Checking...</source>
-        <translation>Checkin'...</translation>
+        <translation>Checkin&apos;...</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -2139,7 +2139,7 @@ Do ye want to continue?</translation>
     <message>
         <location line="+6"/>
         <source>Warnings</source>
-        <translation>Warnings</translation>
+        <translation>Warnin&apos;s</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -2164,7 +2164,7 @@ Do ye want to continue?</translation>
     <message>
         <location line="+0"/>
         <source>The downloads did not complete successfully.</source>
-        <translation>The plunders did not complete successfully, arrr.</translation>
+        <translation>The plunders did not complete successfully.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2190,12 +2190,12 @@ Ships skipped: %5</translation>
     <message>
         <location line="+22"/>
         <source>Search by cape name or player name...</source>
-        <translation>Scour by cape name or player name...</translation>
+        <translation>Search by cape name or sailor name...</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Type a cape name (like Migrator or Pan) or a player name. crafty.gg does not publish a cape catalog, so capes are collected from the profiles of the players it tracks, and a cape search keeps looking through more players until it finds some matches.</source>
-        <translation>Type a cape name (like Migrator or Pan) or a player name. crafty.gg does not publish a cape catalog, so capes be collected from the profiles o' the players it tracks, an' a cape scour keeps lookin' through more players until it finds some matches.</translation>
+        <translation>Type a cape name (like Migrator or Pan) or a sailor name. crafty.gg does not publish a cape catalog, so capes be collected from the profiles o&apos; the sailors it tracks, and a cape search keeps lookin&apos; through more sailors until it finds some matches.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -2210,13 +2210,13 @@ Ships skipped: %5</translation>
     <message>
         <location line="+1"/>
         <source>Import a cape from a PNG link. Cape textures are typically 64x32, 512x256 or OptiFine 46x22 style PNG files.</source>
-        <translation>Import a cape from a PNG link. Cape textures be typically 64x32, 512x256 or OptiFine 46x22 style PNG scrolls.</translation>
+        <translation>Import a cape from a PNG link. Cape textures be typically 64x32, 512x256 or OptiFine 46x22 style PNG files.</translation>
     </message>
     <message>
         <location line="+35"/>
         <location line="+301"/>
         <source>Select a cape</source>
-        <translation>Select a cape</translation>
+        <translation>Pick a cape</translation>
     </message>
     <message>
         <location line="-295"/>
@@ -2227,7 +2227,7 @@ Ships skipped: %5</translation>
         <location line="+5"/>
         <location line="+346"/>
         <source>Finding capes...</source>
-        <translation>Findin' capes...</translation>
+        <translation>Findin&apos; capes...</translation>
     </message>
     <message>
         <location line="-329"/>
@@ -2263,7 +2263,7 @@ Ships skipped: %5</translation>
     <message>
         <location line="+49"/>
         <source>Looking for capes</source>
-        <translation>Lookin' fer capes</translation>
+        <translation>Lookin&apos; fer capes</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -2274,7 +2274,7 @@ Ships skipped: %5</translation>
         <location line="+61"/>
         <location line="+178"/>
         <source>Searching capes for %1...</source>
-        <translation>Scourin' capes fer %1...</translation>
+        <translation>Searchin&apos; capes fer %1...</translation>
     </message>
     <message>
         <location line="-157"/>
@@ -2284,7 +2284,7 @@ Ships skipped: %5</translation>
     <message>
         <location line="+0"/>
         <source>URL of a cape PNG image:</source>
-        <translation>URL o' a cape PNG image:</translation>
+        <translation>URL o&apos; a cape PNG image:</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -2294,7 +2294,7 @@ Ships skipped: %5</translation>
     <message>
         <location line="+7"/>
         <source>Downloading the cape...</source>
-        <translation>Plunderin' the cape...</translation>
+        <translation>Plunderin&apos; the cape...</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -2313,8 +2313,8 @@ Ships skipped: %5</translation>
     </message>
     <message>
         <location line="+0"/>
-        <source>%1's cape</source>
-        <translation>%1's cape</translation>
+        <source>%1&apos;s cape</source>
+        <translation>%1&apos;s cape</translation>
     </message>
     <message>
         <location line="+24"/>
@@ -2337,33 +2337,33 @@ Ships skipped: %5</translation>
     <message>
         <location line="+92"/>
         <source>Looking for capes... (%1 of %2 players)</source>
-        <translation>Lookin' fer capes... (%1 o' %2 players)</translation>
+        <translation>Lookin&apos; fer capes... (%1 o&apos; %2 sailors)</translation>
     </message>
     <message>
         <location line="+31"/>
-        <source>No capes found for "%1". Try another cape name or a player name.</source>
-        <translation>No capes found fer "%1". Try another cape name or a player name.</translation>
+        <source>No capes found for &quot;%1&quot;. Try another cape name or a player name.</source>
+        <translation>No capes found fer &quot;%1&quot;. Try another cape name or a sailor name.</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>%1 capes found for "%2". Search again to look through more players.</source>
-        <translation>%1 capes found fer "%2". Scour again to look through more players.</translation>
+        <source>%1 capes found for &quot;%2&quot;. Search again to look through more players.</source>
+        <translation>%1 capes found fer &quot;%2&quot;. Search again to look through more sailors.</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>No capes found yet. Try the next page, or search for a player.</source>
-        <translation>No capes found yet. Try the next page, or scour fer a player.</translation>
+        <translation>No capes found yet. Try the next page, or search fer a sailor.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>No capes found. Try searching by cape or player name.</source>
-        <translation>No capes found. Try scourin' by cape or player name.</translation>
+        <translation>No capes found. Try searchin&apos; by cape or sailor name.</translation>
     </message>
     <message>
         <location line="+2"/>
         <location line="+49"/>
         <source>%1 capes found. Search by cape or player name to look for more.</source>
-        <translation>%1 capes found. Scour by cape or player name to look fer more.</translation>
+        <translation>%1 capes found. Search by cape or sailor name to look fer more.</translation>
     </message>
 </context>
 <context>
@@ -2371,12 +2371,12 @@ Ships skipped: %5</translation>
     <message>
         <location filename="../launcher/minecraft/skins/CapeChange.cpp" line="+51"/>
         <source>Removing cape</source>
-        <translation>Removin' cape</translation>
+        <translation>Removin&apos; cape</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Equipping cape</source>
-        <translation>Equippin' cape</translation>
+        <translation>Equippin&apos; cape</translation>
     </message>
 </context>
 <context>
@@ -2417,7 +2417,7 @@ Ships skipped: %5</translation>
     <message>
         <location line="+7"/>
         <source>A username is valid only if it is from 3 to 16 characters in length, uses English letters, numbers, and underscores. An invalid username may prevent joining servers and singleplayer worlds.</source>
-        <translation>A username be valid only if it be from 3 to 16 characters in length, uses English letters, numbers, an' underscores. An invalid username may prevent joinin' servers an' singleplayer worlds.</translation>
+        <translation>A username be valid only if it be from 3 to 16 characters in length, uses English letters, numbers, and underscores. An invalid username may prevent joinin&apos; servers and singleplayer worlds.</translation>
     </message>
     <message>
         <location line="-26"/>
@@ -2478,7 +2478,7 @@ Ships skipped: %5</translation>
     <message>
         <location line="+123"/>
         <source>%1 of %2</source>
-        <translation>%1 o' %2</translation>
+        <translation>%1 o&apos; %2</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -2488,17 +2488,17 @@ Ships skipped: %5</translation>
     <message>
         <location line="+19"/>
         <source>Preparing language model...</source>
-        <translation>Preparin' language model...</translation>
+        <translation>Preparin&apos; language model...</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Loading model…</source>
-        <translation>Loadin' model…</translation>
+        <translation>Loadin&apos; model…</translation>
     </message>
     <message>
         <location line="+98"/>
         <source>Model download declined. Natural language search needs a one-time download; type ? again to retry.</source>
-        <translation>Model plunder declined. Natural language scour needs a one-time plunder; type ? again to retry.</translation>
+        <translation>Model plunder declined. Natural language search needs a one-time plunder; type ? again to retry.</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -2508,28 +2508,28 @@ Ships skipped: %5</translation>
     <message>
         <location line="+23"/>
         <source>Language model file was corrupted and removed. Type ? again to re-download.</source>
-        <translation>Language model scroll was corrupted an' removed. Type ? again to re-download.</translation>
+        <translation>Language model file was corrupted and removed. Type ? again to re-plunder.</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Checking for model updates…</source>
-        <translation>Checkin' fer model updates…</translation>
+        <translation>Checkin&apos; fer model updates…</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Downloading model (%1 MB remaining)…</source>
-        <translation>Plunderin' model (%1 MB remainin')…</translation>
+        <translation>Plunderin&apos; model (%1 MB remainin&apos;)…</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Downloading model…</source>
-        <translation>Plunderin' model…</translation>
+        <translation>Plunderin&apos; model…</translation>
     </message>
     <message>
         <location line="+13"/>
         <location line="+14"/>
-        <source>No matching command found. Try typing without '?' to search by name.</source>
-        <translation>No matchin' command found. Try typin' wit'out '?' to scour by name.</translation>
+        <source>No matching command found. Try typing without &apos;?&apos; to search by name.</source>
+        <translation>No matchin&apos; command found. Try typin&apos; without &apos;?&apos; to search by name.</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -2539,12 +2539,12 @@ Ships skipped: %5</translation>
     <message>
         <location line="+23"/>
         <source>New instance with %1</source>
-        <translation>New ship wit' %1</translation>
+        <translation>New ship with %1</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>%1 → (no matching instance)</source>
-        <translation>%1 → (no matchin' ship)</translation>
+        <translation>%1 → (no matchin&apos; ship)</translation>
     </message>
 </context>
 <context>
@@ -2557,12 +2557,12 @@ Ships skipped: %5</translation>
     <message>
         <location line="-307"/>
         <source>Instance has conflicting dependencies.</source>
-        <translation>Ship has conflictin' dependencies.</translation>
+        <translation>Ship has conflictin&apos; dependencies.</translation>
     </message>
     <message>
         <location line="-416"/>
         <source>Loading components</source>
-        <translation>Loadin' components</translation>
+        <translation>Loadin&apos; components</translation>
     </message>
     <message>
         <location line="+135"/>
@@ -2572,7 +2572,7 @@ Ships skipped: %5</translation>
     <message>
         <location line="+24"/>
         <source>Some component metadata downloads failed.</source>
-        <translation>Some component metadata plunders failed, me hearty.</translation>
+        <translation>Some component metadata plunders failed.</translation>
     </message>
     <message>
         <location line="+567"/>
@@ -2583,23 +2583,23 @@ Ships skipped: %5</translation>
         <location line="+7"/>
         <source>Component metadata update failed during download:
 %1</source>
-        <translation>Component metadata update failed during plunder:
+        <translation>Component metadata update failed durin&apos; plunder:
 %1</translation>
     </message>
     <message>
         <location line="-569"/>
         <source>Downloading metadata for %1 components</source>
-        <translation>Plunderin' metadata fer %1 components</translation>
+        <translation>Plunderin&apos; metadata fer %1 components</translation>
     </message>
     <message>
         <location line="+235"/>
         <source>Dependency check found conflicting requirements.</source>
-        <translation>Dependency check found conflictin' requirements, by Davy Jones' locker.</translation>
+        <translation>Dependency check found conflictin&apos; requirements.</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Instance has unresolved dependencies while loading/checking for launch.</source>
-        <translation>Ship has unresolved dependencies while loadin'/checkin' fer set sail, matey.</translation>
+        <translation>Ship has unresolved dependencies while loadin&apos;/checkin&apos; fer launch.</translation>
     </message>
 </context>
 <context>
@@ -2607,7 +2607,7 @@ Ships skipped: %5</translation>
     <message>
         <location filename="../launcher/tasks/ConcurrentTask.cpp" line="+262"/>
         <source>Waiting for a task to start...</source>
-        <translation>Waitin' fer a task to start...</translation>
+        <translation>Waitin&apos; fer a task to start...</translation>
     </message>
     <message>
         <location line="-110"/>
@@ -2629,7 +2629,7 @@ Ships skipped: %5</translation>
     <message>
         <location line="+110"/>
         <source>Executing %1 task(s) (%2 out of %3 are done)</source>
-        <translation>Executin' %1 task(s) (%2 out o' %3 be done)</translation>
+        <translation>Executin&apos; %1 task(s) (%2 out o&apos; %3 be done)</translation>
     </message>
     <message>
         <location line="-107"/>
@@ -2639,7 +2639,7 @@ Ships skipped: %5</translation>
     <message>
         <location line="-55"/>
         <source>Failed to abort all running tasks.</source>
-        <translation>Failed to abort all runnin' tasks.</translation>
+        <translation>Failed to abort all runnin&apos; tasks.</translation>
     </message>
     <message>
         <location line="+171"/>
@@ -2649,7 +2649,7 @@ Ships skipped: %5</translation>
     <message>
         <location line="-2"/>
         <source>Executing 1 task:</source>
-        <translation>Executin' 1 task:</translation>
+        <translation>Executin&apos; 1 task:</translation>
     </message>
     <message>
         <location line="-4"/>
@@ -2677,7 +2677,7 @@ Ships skipped: %5</translation>
     <message>
         <location line="+159"/>
         <source>Symbolic and Hard Link Options</source>
-        <translation>Symbolic an' Hard Link Options</translation>
+        <translation>Symbolic an&apos; Hard Link Options</translation>
     </message>
     <message>
         <location line="-89"/>
@@ -2696,8 +2696,8 @@ Ships skipped: %5</translation>
     </message>
     <message>
         <location line="+106"/>
-        <source>If "copy saves" is selected world save data will be copied instead of linked and thus not shared between instances.</source>
-        <translation>If "copy saves" be selected world save data will be copied instead o' linked an' thus not shared 'tween ships, by Davy Jones' locker.</translation>
+        <source>If &quot;copy saves&quot; is selected world save data will be copied instead of linked and thus not shared between instances.</source>
+        <translation>If &quot;copy saves&quot; be selected world save booty will be copied instead o&apos; linked and thus not shared between ships.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/CopyInstanceDialog.cpp" line="-38"/>
@@ -2721,8 +2721,8 @@ Ships skipped: %5</translation>
     </message>
     <message>
         <location line="+198"/>
-        <source>Don't link saves</source>
-        <translation>Don't link saves</translation>
+        <source>Don&apos;t link saves</source>
+        <translation>Don&apos;t link saves</translation>
     </message>
     <message>
         <location line="-167"/>
@@ -2737,7 +2737,7 @@ Ships skipped: %5</translation>
     <message>
         <location line="+114"/>
         <source>Link each resource individually instead of linking whole folders at once</source>
-        <translation>Link each resource individually instead o' linkin' whole chests at once</translation>
+        <translation>Link each resource individually instead o&apos; linkin&apos; whole folders at once</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/CopyInstanceDialog.cpp" line="+9"/>
@@ -2752,13 +2752,13 @@ Ships skipped: %5</translation>
     <message>
         <location line="+90"/>
         <source>Files cloned with reflinks take up no extra space until they are modified.</source>
-        <translation>Scrolls cloned wit' reflinks take up no extra space until they be modified, savvy.</translation>
+        <translation>Files cloned with reflinks take up no extra space until they be modified.</translation>
     </message>
     <message>
         <location line="-24"/>
         <location filename="../launcher/ui/dialogs/CopyInstanceDialog.cpp" line="-10"/>
         <source>Use symbolic links instead of copying files.</source>
-        <translation>Use symbolic links instead o' copyin' scrolls, savvy.</translation>
+        <translation>Use symbolic links instead o&apos; copyin&apos; files.</translation>
     </message>
     <message>
         <location line="-180"/>
@@ -2778,7 +2778,7 @@ Ships skipped: %5</translation>
     <message>
         <location line="+112"/>
         <source>Use symbolic or hard links instead of copying files.</source>
-        <translation>Use symbolic or hard links instead o' copyin' scrolls, me hearty.</translation>
+        <translation>Use symbolic or hard links instead o&apos; copyin&apos; files.</translation>
     </message>
     <message>
         <location line="+99"/>
@@ -2788,7 +2788,7 @@ Ships skipped: %5</translation>
     <message>
         <location line="-25"/>
         <source>Use hard links instead of copying files.</source>
-        <translation>Use hard links instead o' copyin' scrolls.</translation>
+        <translation>Use hard links instead o&apos; copyin&apos; files.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/CopyInstanceDialog.cpp" line="-7"/>
@@ -2797,8 +2797,8 @@ Ships skipped: %5</translation>
     </message>
     <message>
         <location line="+2"/>
-        <source>Reflinks aren't supported on %1</source>
-        <translation>Reflinks ain't supported on %1</translation>
+        <source>Reflinks aren&apos;t supported on %1</source>
+        <translation>Reflinks ain&apos;t supported on %1</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/CopyInstanceDialog.ui" line="-129"/>
@@ -2808,17 +2808,17 @@ Ships skipped: %5</translation>
     <message>
         <location line="+23"/>
         <source>Select all</source>
-        <translation>Select all</translation>
+        <translation>Pick all</translation>
     </message>
     <message>
         <location line="-67"/>
         <source>Disabling this will still keep the mod loader (ex: Fabric, Quilt, etc.) but erase the mods folder and their configs.</source>
-        <translation>Disablin' this will still keep the mod loader (ex: Fabric, Quilt, etc.) but erase the mods chest an' their configs.</translation>
+        <translation>Disablin&apos; this will still keep the mod loader (ex: Fabric, Quilt, etc.) but erase the mods folder and their configs.</translation>
     </message>
     <message>
         <location line="+210"/>
         <source>Clone instead of copying</source>
-        <translation>Clone instead o' copyin'</translation>
+        <translation>Clone instead o&apos; copyin&apos;</translation>
     </message>
     <message>
         <location line="-173"/>
@@ -2827,8 +2827,8 @@ Ships skipped: %5</translation>
     </message>
     <message>
         <location line="+199"/>
-        <source>Your filesystem and/or OS doesn't support reflinks</source>
-        <translation>Yer filesystem an'/or OS doesn't support reflinks</translation>
+        <source>Your filesystem and/or OS doesn&apos;t support reflinks</source>
+        <translation>Yer filesystem and/or OS doesn&apos;t support reflinks</translation>
     </message>
     <message>
         <location line="-149"/>
@@ -2869,12 +2869,12 @@ Ships skipped: %5</translation>
     <message>
         <location line="+24"/>
         <source>Download player skins</source>
-        <translation>Plunder player skins</translation>
+        <translation>Plunder sailor skins</translation>
     </message>
     <message>
         <location line="+115"/>
         <source>Find player</source>
-        <translation>Find player</translation>
+        <translation>Find sailor</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -2884,12 +2884,12 @@ Ships skipped: %5</translation>
     <message>
         <location line="+196"/>
         <source>Find player capes</source>
-        <translation>Find player capes</translation>
+        <translation>Find sailor capes</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Download player capes</source>
-        <translation>Plunder player capes</translation>
+        <translation>Plunder sailor capes</translation>
     </message>
     <message>
         <location line="+39"/>
@@ -2901,8 +2901,8 @@ Ships skipped: %5</translation>
     <name>CreateGameFolders</name>
     <message>
         <location filename="../launcher/minecraft/launch/CreateGameFolders.cpp" line="+14"/>
-        <source>Couldn't create the main game folder</source>
-        <translation>Couldn't create the main game chest</translation>
+        <source>Couldn&apos;t create the main game folder</source>
+        <translation>Couldn&apos;t create the main game chest</translation>
     </message>
 </context>
 <context>
@@ -2930,12 +2930,12 @@ Ships skipped: %5</translation>
     <message>
         <location filename="../launcher/ui/dialogs/CreateShortcutDialog.ui" line="+56"/>
         <source>Select a target to join on launch</source>
-        <translation>Select a target to join on set sail</translation>
+        <translation>Pick a target to join on launch</translation>
     </message>
     <message>
         <location line="+83"/>
-        <source>Note: If a shortcut is moved after creation, it won't be deleted when deleting the instance.</source>
-        <translation>Note: If a shortcut be moved after creation, it won't be deleted when deletin' the ship, savvy.</translation>
+        <source>Note: If a shortcut is moved after creation, it won&apos;t be deleted when deleting the instance.</source>
+        <translation>Note: If a shortcut be moved after creation, it won&apos;t be deleted when scuttlin&apos; the ship.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/CreateShortcutDialog.cpp" line="-107"/>
@@ -2980,8 +2980,8 @@ Ships skipped: %5</translation>
     </message>
     <message>
         <location line="+163"/>
-        <source>You'll need to delete them manually if that is the case.</source>
-        <translation>Ye'll need to delete them manually if that be the case, by Davy Jones' locker.</translation>
+        <source>You&apos;ll need to delete them manually if that is the case.</source>
+        <translation>Ye&apos;ll need to delete &apos;em by hand if that be the case.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/CreateShortcutDialog.cpp" line="-97"/>
@@ -3038,8 +3038,8 @@ Ships skipped: %5</translation>
     </message>
     <message>
         <location line="+29"/>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher's working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like 'optirun' on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs afore the ship launches an' post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher's workin' chest wit' extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name o' the ship&lt;/li&gt;&lt;li&gt;$INST_ID - ID o' the ship (its chest name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path o' the ship&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path o' Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used fer set sail&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used fer set sail (warnin': will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows settin' sail using an extra wrapper program (like 'optirun' on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the instance launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s working folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name of the instance&lt;/li&gt;&lt;li&gt;$INST_ID - ID of the instance (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path of the instance&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path of Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used for launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used for launch (warning: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launching using an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pre-launch command runs before the ship launches and post-exit command runs after it exits.&lt;/p&gt;&lt;p&gt;Both will be run in the launcher&apos;s workin&apos; folder with extra environment variables:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;$INST_NAME - Name o&apos; the ship&lt;/li&gt;&lt;li&gt;$INST_ID - ID o&apos; the ship (its folder name)&lt;/li&gt;&lt;li&gt;$INST_DIR - absolute path o&apos; the ship&lt;/li&gt;&lt;li&gt;$INST_MC_DIR - absolute path o&apos; Minecraft&lt;/li&gt;&lt;li&gt;$INST_JAVA - Java binary used fer launch&lt;/li&gt;&lt;li&gt;$INST_JAVA_ARGS - command-line parameters used fer launch (warnin&apos;: will not work correctly if arguments contain spaces)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Wrapper command allows launchin&apos; usin&apos; an extra wrapper program (like &apos;optirun&apos; on Linux)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-99"/>
@@ -3156,7 +3156,7 @@ Ships skipped: %5</translation>
     <message>
         <location line="+13"/>
         <source>Copying %1…</source>
-        <translation>Copyin' %1…</translation>
+        <translation>Copyin&apos; %1…</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -3166,7 +3166,7 @@ Ships skipped: %5</translation>
     <message>
         <location line="-52"/>
         <source>Scanning files...</source>
-        <translation>Scannin' scrolls...</translation>
+        <translation>Scannin&apos; files...</translation>
     </message>
 </context>
 <context>
@@ -3189,7 +3189,7 @@ Ships skipped: %5</translation>
         <location line="+59"/>
         <source>The data pack format ID, as well as the Minecraft versions it was designed for.</source>
         <extracomment>The string being explained by this is in the format: ID (Lower version - Upper version)</extracomment>
-        <translation>The data pack format ID, as well as the Minecraft versions it was designed fer, me hearty.</translation>
+        <translation>The data pack format ID, as well as the Minecraft versions it was designed fer.</translation>
     </message>
     <message>
         <location line="-94"/>
@@ -3204,12 +3204,12 @@ Ships skipped: %5</translation>
     <message>
         <location line="+7"/>
         <source>The date and time this data pack was last changed (or added).</source>
-        <translation>The date an' time this data pack was last changed (or added), savvy.</translation>
+        <translation>The date an&apos; time this data pack was last changed (or added), savvy.</translation>
     </message>
     <message>
         <location line="-5"/>
         <source>The name of the data pack.</source>
-        <translation>The name o' the data pack.</translation>
+        <translation>The name o&apos; the data pack.</translation>
     </message>
     <message>
         <location line="-91"/>
@@ -3259,16 +3259,16 @@ Ships skipped: %5</translation>
     </message>
     <message>
         <location line="+21"/>
-        <source>Change a data pack's version.</source>
-        <translation>Change a data pack's version.</translation>
+        <source>Change a data pack&apos;s version.</source>
+        <translation>Change a data pack&apos;s version.</translation>
     </message>
     <message>
         <location line="+79"/>
         <source>Updating data packs while the game is running may cause pack duplication and game crashes.
 The old files may not be deleted as they are in use.
 Are you sure you want to do this?</source>
-        <translation>Updatin' data packs while the game be runnin' may cause pack duplication an' game crashes.
-The old scrolls may not be deleted as they be in use.
+        <translation>Updatin&apos; data packs while the game be runnin&apos; may cause pack duplication and game crashes.
+The old files may not be deleted as they be in use.
 Be ye sure ye want to do this?</translation>
     </message>
     <message>
@@ -3285,8 +3285,8 @@ Be ye sure?</translation>
     </message>
     <message>
         <location line="-51"/>
-        <source>'%1' is up-to-date! :)</source>
-        <translation>'%1' be up-to-date! :)</translation>
+        <source>&apos;%1&apos; is up-to-date! :)</source>
+        <translation>&apos;%1&apos; be up-to-date! :)</translation>
     </message>
     <message>
         <location line="-125"/>
@@ -3311,7 +3311,7 @@ Be ye sure?</translation>
         <location line="+89"/>
         <location line="+78"/>
         <source>Warnings</source>
-        <translation>Warnings</translation>
+        <translation>Warnin&apos;s</translation>
     </message>
     <message>
         <location line="-135"/>
@@ -3355,7 +3355,7 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/ui/pages/global/DeveloperPage.cpp" line="+90"/>
         <source>Developer tools are intended for testing and troubleshooting. Actions below change launcher preferences; they do not delete instances or accounts.</source>
-        <translation>Developer tools be intended fer testin' an' troubleshootin'. Actions below change launcher preferences; they do not delete ships or accounts.</translation>
+        <translation>Developer tools be intended fer testin&apos; and troubleshootin&apos;. Actions below change launcher preferences; they do not scuttle ships or accounts.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -3365,7 +3365,7 @@ Be ye sure?</translation>
     <message>
         <location line="+1"/>
         <source>Display the reminder immediately, ignoring its normal schedule and dismissed state.</source>
-        <translation>Display the reminder immediately, ignorin' its normal schedule an' dismissed state, me hearty.</translation>
+        <translation>Display the reminder immediately, ignorin&apos; its normal schedule and dismissed state.</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -3374,8 +3374,8 @@ Be ye sure?</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>Display a sample "your report has news" notification in the window you are in, to test notifications without waiting for the team.</source>
-        <translation>Display a sample "yer report has news" notification in the window ye be in, to test notifications wit'out waitin' fer the team, arrr.</translation>
+        <source>Display a sample &quot;your report has news&quot; notification in the window you are in, to test notifications without waiting for the team.</source>
+        <translation>Display a sample &quot;yer report has news&quot; notification in the window ye be in, to test notifications without waitin&apos; fer the crew.</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -3385,7 +3385,7 @@ Be ye sure?</translation>
     <message>
         <location line="+1"/>
         <source>Make the language and Java setup prompts eligible to appear again.</source>
-        <translation>Make the language an' Java setup prompts eligible to appear again, savvy.</translation>
+        <translation>Make the language an&apos; Java setup prompts eligible to appear again, savvy.</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -3404,7 +3404,7 @@ Be ye sure?</translation>
     <message>
         <location line="-163"/>
         <source>First-run preferences will be reset when Settings closes. The language and Java setup prompts may appear after restarting PollyMC-Continued.</source>
-        <translation>First-run preferences will be reset when Settings closes. The language an' Java setup prompts may appear after restartin' PollyMC-Continued.</translation>
+        <translation>First-run preferences will be reset when Settings closes. The language and Java setup prompts may appear after restartin&apos; PollyMC-Continued.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -3414,7 +3414,7 @@ Be ye sure?</translation>
     <message>
         <location line="+1"/>
         <source>Allow the GitHub star reminder to be shown again.</source>
-        <translation>Allow the GitHub star reminder to be shown again, by Davy Jones' locker.</translation>
+        <translation>Allow the GitHub star reminder to be shown again, by Davy Jones&apos; locker.</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -3424,7 +3424,7 @@ Be ye sure?</translation>
     <message>
         <location line="+1"/>
         <source>Show a temporary preview; this does not change startup behavior.</source>
-        <translation>Show a temporary preview; this does not change startup behavior, by Davy Jones' locker.</translation>
+        <translation>Show a temporary preview; this does not change startup behavior, by Davy Jones&apos; locker.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -3446,22 +3446,22 @@ Be ye sure?</translation>
     <message>
         <location line="+1"/>
         <source>Copies version, platform, and log-file metadata only; log contents and account details are not included.</source>
-        <translation>Copies version, platform, an' log-file metadata only; log contents an' account details be not included.</translation>
+        <translation>Copies version, platform, and logbook metadata only; logbook contents and account details be not included.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Diagnostic summary copied to the clipboard. Review it before sharing because it includes the local logs-folder path.</source>
-        <translation>Diagnostic summary copied to the clipboard. Review it afore sharin' because it includes the local logs-folder path.</translation>
+        <translation>Diagnostic summary copied to the clipboard. Review it before sharin&apos; because it includes the local logs-folder path.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Enable verbose Qt logging until restart</source>
-        <translation>Enable verbose Qt loggin' until restart</translation>
+        <translation>Enable verbose Qt loggin&apos; until restart</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Enables debug and informational Qt messages for this session. This may produce more output and can expose diagnostic details in logs.</source>
-        <translation>Enables debug an' informational Qt messages fer this session. This may produce more output an' can expose diagnostic details in logs.</translation>
+        <translation>Enables debug and informational Qt messages fer this session. This may produce more output and can expose diagnostic details in logbooks.</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -3470,8 +3470,8 @@ Be ye sure?</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>Runs PollyMC's normal update check. This contacts the configured update service.</source>
-        <translation>Runs PollyMC's normal update check. This contacts the configured update service.</translation>
+        <source>Runs PollyMC&apos;s normal update check. This contacts the configured update service.</source>
+        <translation>Runs PollyMC&apos;s normal update check. This hails the configured update service.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -3484,7 +3484,7 @@ Be ye sure?</translation>
         <location line="-37"/>
         <location line="+11"/>
         <source>The updater is not enabled in this build.</source>
-        <translation>The updater be not enabled in this build, by Davy Jones' locker.</translation>
+        <translation>The updater be not enabled in this build.</translation>
     </message>
     <message>
         <location line="-5"/>
@@ -3494,32 +3494,32 @@ Be ye sure?</translation>
     <message>
         <location line="+1"/>
         <source>Fetches the most recent release and shows it in the normal update dialog, even if you are already up to date. Installing is disabled in this preview.</source>
-        <translation>Fetches the most recent release an' shows it in the normal update dialog, even if ye be already up to date. Installin' be disabled in this preview.</translation>
+        <translation>Fetches the most recent release and shows it in the normal update dialog, even if ye be already up to date. Installin&apos; be disabled in this preview.</translation>
     </message>
     <message>
         <location line="+8"/>
-        <source>This platform's updater does not support the update UI preview.</source>
-        <translation>This platform's updater does not support the update UI preview, arrr.</translation>
+        <source>This platform&apos;s updater does not support the update UI preview.</source>
+        <translation>This platform&apos;s updater does not support the update UI preview, arrr.</translation>
     </message>
     <message>
         <location line="+3"/>
-        <source>Show What's New toolbar</source>
-        <translation>Show What's New toolbar</translation>
+        <source>Show What&apos;s New toolbar</source>
+        <translation>Show What&apos;s New toolbar</translation>
     </message>
     <message>
         <location line="+2"/>
-        <source>Reveals the bottom What's New toolbar. Use this if it went missing, for example after running an older launcher that hid it again.</source>
-        <translation>Reveals the bottom What's New toolbar. Use this if it went missin', fer example after runnin' an older launcher that hid it again.</translation>
+        <source>Reveals the bottom What&apos;s New toolbar. Use this if it went missing, for example after running an older launcher that hid it again.</source>
+        <translation>Reveals the bottom What&apos;s New toolbar. Use this if it went missin&apos;, fer example after runnin&apos; an older launcher that hid it again.</translation>
     </message>
     <message>
         <location line="+11"/>
-        <source>Open What's New browser</source>
-        <translation>Open What's New browser</translation>
+        <source>Open What&apos;s New browser</source>
+        <translation>Open What&apos;s New browser</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>Opens the What's New version browser without using the toolbar or the Help menu.</source>
-        <translation>Opens the What's New version browser wit'out using the toolbar or the Help menu, matey.</translation>
+        <source>Opens the What&apos;s New version browser without using the toolbar or the Help menu.</source>
+        <translation>Opens the What&apos;s New version browser without usin&apos; the toolbar or the Help menu.</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -3529,7 +3529,7 @@ Be ye sure?</translation>
     <message>
         <location line="+1"/>
         <source>Shows a test-only failure message. It does not contact the updater or change update settings.</source>
-        <translation>Shows a test-only failure message. It does not contact the updater or change update settings.</translation>
+        <translation>Shows a test-only failure message. It does not hail the updater or change update settings.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -3539,7 +3539,7 @@ Be ye sure?</translation>
     <message>
         <location line="+1"/>
         <source>This is a simulated network failure for UI testing. No update request was sent and no launcher files were changed.</source>
-        <translation>This be a simulated network failure fer UI testin'. No update request was sent an' no launcher scrolls were changed.</translation>
+        <translation>This be a simulated network failure fer UI testin&apos;. No update request was sent and no launcher files were changed.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -3554,7 +3554,7 @@ Be ye sure?</translation>
     <message>
         <location line="+3"/>
         <source>Simulating a slow update response…</source>
-        <translation>Simulatin' a slow update response…</translation>
+        <translation>Simulatin&apos; a slow update response…</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -3590,7 +3590,7 @@ Be ye sure?</translation>
     <message>
         <location line="+1"/>
         <source>This will immediately terminate PollyMC-Continued without a normal shutdown. Unsaved settings or UI state may be lost. Only continue when testing crash handling.</source>
-        <translation>This will immediately terminate PollyMC-Continued wit'out a normal shutdown. Unsaved settings or UI state may be lost. Only continue when testin' crash handlin'.</translation>
+        <translation>This will immediately terminate PollyMC-Continued without a normal shutdown. Unsaved settings or UI state may be lost. Only continue when testin&apos; crash handlin&apos;.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -3621,7 +3621,7 @@ Launch anyway?</source>
 This may lead to severe slowdowns, crashes or system instability.
 It be recommended to close other applications or restart yer system.
 
-Set sail anyway?</translation>
+Launch anyway?</translation>
     </message>
     <message>
         <location line="+48"/>
@@ -3646,12 +3646,12 @@ Continue anyway? This may cause severe slowdowns or crashes.</translation>
     <message>
         <location line="-4"/>
         <source>Not enough RAM available to launch this instance</source>
-        <translation>Not enough RAM available to set sail this ship</translation>
+        <translation>Not enough RAM available to launch this ship</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Note: only %1 MiB RAM is currently free, but this instance requests %2 MiB. Other running programs may cause slowdowns; consider closing some before playing.</source>
-        <translation>Note: only %1 MiB RAM be currently free, but this ship requests %2 MiB. Other runnin' programs may cause slowdowns; consider closin' some afore playin'.</translation>
+        <translation>Note: only %1 MiB RAM be currently free, but this ship requests %2 MiB. Other runnin&apos; programs may cause slowdowns; consider closin&apos; some before playin&apos;.</translation>
     </message>
     <message>
         <location line="-64"/>
@@ -3667,9 +3667,9 @@ If possible, close other applications before continuing.
 Launch anyway?</source>
         <translation>The system be under increased memory pressure.
 This may lead to lag or slowdowns.
-If possible, close other applications afore continuin'.
+If possible, close other applications before continuin&apos;.
 
-Set sail anyway?</translation>
+Launch anyway?</translation>
     </message>
     <message>
         <location line="+25"/>
@@ -3682,29 +3682,29 @@ Set sail anyway?</translation>
     <message>
         <location filename="../launcher/modplatform/EnsureMetadataTask.cpp" line="+390"/>
         <location line="+68"/>
-        <source>Parsing API response from CurseForge for '%1'...</source>
-        <translation>Parsin' API response from CurseForge fer '%1'...</translation>
+        <source>Parsing API response from CurseForge for &apos;%1&apos;...</source>
+        <translation>Parsin&apos; API response from CurseForge fer &apos;%1&apos;...</translation>
     </message>
     <message>
         <location line="-215"/>
         <location line="+88"/>
-        <source>Parsing API response from Modrinth for '%1'...</source>
-        <translation>Parsin' API response from Modrinth fer '%1'...</translation>
+        <source>Parsing API response from Modrinth for &apos;%1&apos;...</source>
+        <translation>Parsin&apos; API response from Modrinth fer &apos;%1&apos;...</translation>
     </message>
     <message>
         <location line="-168"/>
         <source>Requesting metadata information from %1...</source>
-        <translation>Requestin' metadata information from %1...</translation>
+        <translation>Requestin&apos; metadata information from %1...</translation>
     </message>
     <message>
         <location line="-71"/>
         <source>Checking if resources have metadata...</source>
-        <translation>Checkin' if resources have metadata...</translation>
+        <translation>Checkin&apos; if resources have metadata...</translation>
     </message>
     <message>
         <location line="+73"/>
-        <source>Requesting metadata information from %1 for '%2'...</source>
-        <translation>Requestin' metadata information from %1 fer '%2'...</translation>
+        <source>Requesting metadata information from %1 for &apos;%2&apos;...</source>
+        <translation>Requestin&apos; metadata information from %1 fer &apos;%2&apos;...</translation>
     </message>
 </context>
 <context>
@@ -3714,7 +3714,7 @@ Set sail anyway?</translation>
         <source>
 This instance cannot be launched because some libraries are missing or have not been downloaded yet. Please try again in online mode with a working Internet connection</source>
         <translation>
-This ship cannot be set sail because some libraries be missin' or have not been plundered yet. Please try again in online mode wit' a workin' Internet connection</translation>
+This ship cannot be launched because some libraries be missin&apos; or have not been plundered yet. Please try again in online mode with a workin&apos; Internet connection</translation>
     </message>
 </context>
 <context>
@@ -3724,8 +3724,8 @@ This ship cannot be set sail because some libraries be missin' or have not been 
         <source>Software rendering is turned on, but the software renderer is not installed and cannot be downloaded by this version.
 Copy the 64-bit Mesa files opengl32.dll, libgallium_wgl.dll and libglapi.dll into this folder, or turn software rendering off:
   %1</source>
-        <translation>Software renderin' be turned on, but the software renderer be not installed an' cannot be plundered by this version.
-Copy the 64-bit Mesa scrolls opengl32.dll, libgallium_wgl.dll an' libglapi.dll into this chest, or turn software renderin' off:
+        <translation>Software renderin&apos; be turned on, but the software renderer be not installed and cannot be plundered by this version.
+Copy the 64-bit Mesa files opengl32.dll, libgallium_wgl.dll and libglapi.dll into this folder, or turn software renderin&apos; off:
   %1</translation>
     </message>
     <message>
@@ -3736,7 +3736,7 @@ Copy the 64-bit Mesa scrolls opengl32.dll, libgallium_wgl.dll an' libglapi.dll i
     <message>
         <location line="+5"/>
         <source>Downloading the software renderer (needed once)...</source>
-        <translation>Plunderin' the software renderer (needed once)...</translation>
+        <translation>Plunderin&apos; the software renderer (needed once)...</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -3748,7 +3748,7 @@ Copy the 64-bit Mesa scrolls opengl32.dll, libgallium_wgl.dll an' libglapi.dll i
         <source>Could not download the software renderer: %1
 Turn software rendering off or try again with a working Internet connection.</source>
         <translation>Could not plunder the software renderer: %1
-Turn software renderin' off or try again wit' a workin' Internet connection.</translation>
+Turn software renderin&apos; off or try again with a workin&apos; Internet connection.</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -3771,7 +3771,7 @@ Turn software renderin' off or try again wit' a workin' Internet connection.</tr
     <message>
         <location line="-35"/>
         <source>Determining game ownership.</source>
-        <translation>Determinin' game ownership.</translation>
+        <translation>Determinin&apos; game ownership.</translation>
     </message>
 </context>
 <context>
@@ -4022,7 +4022,7 @@ Turn software renderin' off or try again wit' a workin' Internet connection.</tr
 {url}      - Mod URL
 {version}  - Mod version
 {authors}  - Mod authors</source>
-        <translation>This text supports the followin' placeholders:
+        <translation>This text supports the followin&apos; placeholders:
 {name}     - Mod name
 {mod_id}   - Mod ID
 {url}      - Mod URL
@@ -4051,8 +4051,8 @@ Turn software renderin' off or try again wit' a workin' Internet connection.</tr
     </message>
     <message>
         <location line="+29"/>
-        <source>This depends on the mods' metadata. To ensure it is available, run an update on the instance. Installing the updates isn't necessary.</source>
-        <translation>This depends on the mods' metadata. To ensure it be available, run an update on the ship. Installin' the updates ain't necessary.</translation>
+        <source>This depends on the mods&apos; metadata. To ensure it is available, run an update on the instance. Installing the updates isn&apos;t necessary.</source>
+        <translation>This depends on the mods&apos; metadata. To ensure it be available, run an update on the ship. Installin&apos; the updates ain&apos;t necessary.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/ExportToModListDialog.cpp" line="+100"/>
@@ -4102,28 +4102,28 @@ Turn software renderin' off or try again wit' a workin' Internet connection.</tr
     <message>
         <location filename="../launcher/ui/pages/instance/ExternalResourcesPage.ui" line="+95"/>
         <source>Add a locally downloaded file.</source>
-        <translation>Add a locally plundered scroll.</translation>
+        <translation>Add a locally plundered file.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="+288"/>
         <source>If you remove this resource while the game is running it may crash your game.
 Are you sure you want to do this?</source>
-        <translation>If ye remove this resource while the game be runnin' it may crash yer game.
+        <translation>If ye remove this resource while the game be runnin&apos; it may crash yer game.
 Be ye sure ye want to do this?</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/ExternalResourcesPage.ui" line="+98"/>
-        <source>Export resource's metadata to text.</source>
-        <translation>Export resource's metadata to text.</translation>
+        <source>Export resource&apos;s metadata to text.</source>
+        <translation>Export resource&apos;s metadata to text.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="-22"/>
-        <source>You are about to remove the folder "%1".
+        <source>You are about to remove the folder &quot;%1&quot;.
 This may be permanent and it will be gone from the parent folder.
 
 Are you sure?</source>
-        <translation>Ye be about to remove the chest "%1".
-This may be permanent an' it will be gone from the parent chest.
+        <translation>Ye be about to remove the folder &quot;%1&quot;.
+This may be permanent and it will be gone from the parent folder.
 
 Be ye sure?</translation>
     </message>
@@ -4154,8 +4154,8 @@ Be ye sure?</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/ExternalResourcesPage.ui" line="-43"/>
-        <source>Open the 'config' folder in the system file manager.</source>
-        <translation>Open the 'config' chest in the system scroll manager.</translation>
+        <source>Open the &apos;config&apos; folder in the system file manager.</source>
+        <translation>Open the &apos;config&apos; chest in the system scroll manager.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="+77"/>
@@ -4170,7 +4170,7 @@ Be ye sure?</translation>
     <message>
         <location line="+107"/>
         <source>Try to check or update all selected resources (all resources if none are selected).</source>
-        <translation>Try to check or update all selected resources (all resources if none be selected), matey.</translation>
+        <translation>Try to check or update all selected resources (all resources if none be selected).</translation>
     </message>
     <message>
         <location line="-33"/>
@@ -4185,7 +4185,7 @@ Be ye sure?</translation>
     <message>
         <location line="+3"/>
         <source>Download resources from online mod platforms.</source>
-        <translation>Plunder resources from online mod platforms, by Davy Jones' locker.</translation>
+        <translation>Plunder resources from online mod platforms.</translation>
     </message>
     <message>
         <location line="-88"/>
@@ -4204,8 +4204,8 @@ Be ye sure?</translation>
     </message>
     <message>
         <location line="+98"/>
-        <source>Change a resource's version.</source>
-        <translation>Change a resource's version.</translation>
+        <source>Change a resource&apos;s version.</source>
+        <translation>Change a resource&apos;s version.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="-103"/>
@@ -4214,7 +4214,7 @@ This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
         <translation>Ye be about to remove %1 items.
-This may be permanent an' they will be gone from the chest.
+This may be permanent and they will be gone from the folder.
 
 Be ye sure?</translation>
     </message>
@@ -4251,8 +4251,8 @@ Be ye sure?</translation>
     <message>
         <location line="+86"/>
         <source>Select %1</source>
-        <comment>Select whatever type of files the page contains. Example: 'Loader Mods'</comment>
-        <translation>Select %1</translation>
+        <comment>Select whatever type of files the page contains. Example: &apos;Loader Mods&apos;</comment>
+        <translation>Pick %1</translation>
     </message>
     <message>
         <location line="+42"/>
@@ -4272,7 +4272,7 @@ Be ye sure?</translation>
     <message>
         <location line="+55"/>
         <source>View the homepages of all selected items.</source>
-        <translation>View the homepages o' all selected items, matey.</translation>
+        <translation>View the homepages o&apos; all selected items.</translation>
     </message>
     <message>
         <location line="-77"/>
@@ -4302,7 +4302,7 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="+150"/>
         <source>Profilers are accessible through the Launch dropdown menu.</source>
-        <translation>Profilers be accessible through the Set sail dropdown menu.</translation>
+        <translation>Profilers be accessible through the Launch dropdown menu.</translation>
     </message>
     <message>
         <location line="-23"/>
@@ -4374,7 +4374,7 @@ Be ye sure?</translation>
         <location line="+12"/>
         <source>Error while checking JProfiler install:
 %1</source>
-        <translation>Error while checkin' JProfiler install:
+        <translation>Error while checkin&apos; JProfiler install:
 %1</translation>
     </message>
     <message>
@@ -4392,7 +4392,7 @@ Be ye sure?</translation>
         <location line="+12"/>
         <source>Error while checking MCEdit install:
 %1</source>
-        <translation>Error while checkin' MCEdit install:
+        <translation>Error while checkin&apos; MCEdit install:
 %1</translation>
     </message>
     <message>
@@ -4410,7 +4410,7 @@ Be ye sure?</translation>
         <location line="+12"/>
         <source>Error while checking VisualVM install:
 %1</source>
-        <translation>Error while checkin' VisualVM install:
+        <translation>Error while checkin&apos; VisualVM install:
 %1</translation>
     </message>
     <message>
@@ -4448,8 +4448,8 @@ Be ye sure?</translation>
     <name>ExtractNatives</name>
     <message>
         <location filename="../launcher/minecraft/launch/ExtractNatives.cpp" line="+75"/>
-        <source>Couldn't extract native jar '%1' to destination '%2'</source>
-        <translation>Couldn't extract native jar '%1' to destination '%2'</translation>
+        <source>Couldn&apos;t extract native jar &apos;%1&apos; to destination &apos;%2&apos;</source>
+        <translation>Couldn&apos;t unpack native jar &apos;%1&apos; to destination &apos;%2&apos;</translation>
     </message>
 </context>
 <context>
@@ -4457,17 +4457,17 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/modplatform/ftb/FTBPackInstallTask.cpp" line="+297"/>
         <source>Downloading mods...</source>
-        <translation>Plunderin' mods...</translation>
+        <translation>Plunderin&apos; mods...</translation>
     </message>
     <message>
         <location line="-84"/>
         <source>The following files are not available for download in third party launchers.&lt;br/&gt;You will need to manually download them and add them to the instance.</source>
-        <translation>The followin' scrolls be not available fer plunder in third party launchers.&lt;br/&gt;Ye will need to manually plunder them an' add them to the ship.</translation>
+        <translation>These here files ain&apos;t available fer plunderin&apos; in third party launchers.&lt;br/&gt;Ye&apos;ll need to haul &apos;em aboard by hand and add &apos;em to the ship.</translation>
     </message>
     <message>
         <location line="-74"/>
         <source>Resolving mods...</source>
-        <translation>Resolvin' mods...</translation>
+        <translation>Resolvin&apos; mods...</translation>
     </message>
     <message>
         <location line="+161"/>
@@ -4478,23 +4478,23 @@ Be ye sure?</translation>
         <location line="-172"/>
         <source>Could not understand pack manifest:
 </source>
-        <translation>Could not understand pack manifest:
+        <translation>Could not make heads or tails o&apos; pack manifest:
 </translation>
     </message>
     <message>
         <location line="+234"/>
         <source>Copying Blocked Mods...</source>
-        <translation>Copyin' Blocked Mods...</translation>
+        <translation>Copyin&apos; Blocked Mods...</translation>
     </message>
     <message>
         <location line="-150"/>
         <source>Blocked files found</source>
-        <translation>Blocked scrolls found</translation>
+        <translation>Blocked files spotted</translation>
     </message>
     <message>
         <location line="-135"/>
         <source>Getting the manifest...</source>
-        <translation>Gettin' the manifest...</translation>
+        <translation>Fetchin&apos; the manifest...</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -4503,18 +4503,18 @@ Be ye sure?</translation>
     </message>
     <message>
         <location line="+64"/>
-        <source>Invalid manifest: no download information available for file '%1'.</source>
-        <translation>Invalid manifest: no plunder information available fer scroll '%1'.</translation>
+        <source>Invalid manifest: no download information available for file &apos;%1&apos;.</source>
+        <translation>Invalid manifest: no plunder information available fer file &apos;%1&apos;.</translation>
     </message>
     <message>
         <location line="+86"/>
         <source>Creating the instance...</source>
-        <translation>Creatin' the ship...</translation>
+        <translation>Buildin&apos; the ship...</translation>
     </message>
     <message>
         <location line="+140"/>
         <source>Copying Blocked Mods (%1 out of %2 are done)</source>
-        <translation>Copyin' Blocked Mods (%1 out o' %2 be done)</translation>
+        <translation>Copyin&apos; Blocked Mods (%1 out o&apos; %2 be done)</translation>
     </message>
 </context>
 <context>
@@ -4536,7 +4536,7 @@ Be ye sure?</translation>
         <location filename="../launcher/ui/pages/modplatform/import_ftb/ImportFTBPage.ui" line="+47"/>
         <location filename="../launcher/ui/pages/modplatform/import_ftb/ImportFTBPage.cpp" line="+63"/>
         <source>Select FTBApp instances directory</source>
-        <translation>Select FTBApp ships chest</translation>
+        <translation>Pick FTBApp ships directory</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/modplatform/import_ftb/ImportFTBPage.h" line="+43"/>
@@ -4546,12 +4546,12 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/ui/pages/modplatform/import_ftb/ImportFTBPage.ui" line="-10"/>
         <source>Search and filter...</source>
-        <translation>Scour an' filter...</translation>
+        <translation>Scour an&apos; filter...</translation>
     </message>
     <message>
         <location line="-15"/>
         <source>Note: Many recent FTB modpacks are also available from CurseForge! Also, if your FTB instances are not in the default location, select it using the button next to search.</source>
-        <translation>Note: Many recent FTB modpacks be also available from CurseForge! Also, if yer FTB ships be not in the default location, select it using the button next to scour, by Davy Jones' locker.</translation>
+        <translation>Note: Many recent FTB modpacks be also available from CurseForge! Also, if yer FTB ships be not in the default location, pick it usin&apos; the button next to search.</translation>
     </message>
 </context>
 <context>
@@ -4568,58 +4568,58 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/modplatform/import_ftb/PackInstallTask.cpp" line="+35"/>
         <source>Copying files...</source>
-        <translation>Copyin' scrolls...</translation>
+        <translation>Copyin&apos; files...</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Copying settings...</source>
-        <translation>Copyin' settings...</translation>
+        <translation>Copyin&apos; settings...</translation>
     </message>
 </context>
 <context>
     <name>Flame::FileResolvingTask</name>
     <message>
         <location filename="../launcher/modplatform/flame/FileResolvingTask.cpp" line="+252"/>
-        <source>Parsing API response from CurseForge for '%1'...</source>
-        <translation>Parsin' API response from CurseForge fer '%1'...</translation>
+        <source>Parsing API response from CurseForge for &apos;%1&apos;...</source>
+        <translation>Parsin&apos; API response from CurseForge fer &apos;%1&apos;...</translation>
     </message>
     <message>
         <location line="-103"/>
         <source>Invalid data returned from the API.</source>
-        <translation>Invalid data returned from the API.</translation>
+        <translation>Invalid booty returned from the API.</translation>
     </message>
     <message>
         <location line="-95"/>
         <source>Resolving mod IDs...</source>
-        <translation>Resolvin' mod IDs...</translation>
+        <translation>Resolvin&apos; mod IDs...</translation>
     </message>
     <message>
         <location line="+73"/>
         <source>CurseForge API returned invalid data.</source>
-        <translation>CurseForge API returned invalid data.</translation>
+        <translation>CurseForge API returned invalid booty.</translation>
     </message>
 </context>
 <context>
     <name>FlameCheckUpdate</name>
     <message>
         <location filename="../launcher/modplatform/flame/FlameCheckUpdate.cpp" line="+182"/>
-        <source>Parsing API response from CurseForge for '%1'...</source>
-        <translation>Parsin' API response from CurseForge fer '%1'...</translation>
+        <source>Parsing API response from CurseForge for &apos;%1&apos;...</source>
+        <translation>Parsin&apos; API response from CurseForge fer &apos;%1&apos;...</translation>
     </message>
     <message>
         <location line="-90"/>
-        <source>Parsing the API response from CurseForge for '%1'...</source>
-        <translation>Parsin' the API response from CurseForge fer '%1'...</translation>
+        <source>Parsing the API response from CurseForge for &apos;%1&apos;...</source>
+        <translation>Parsin&apos; the API response from CurseForge fer &apos;%1&apos;...</translation>
     </message>
     <message>
         <location line="-54"/>
         <source>Preparing resources for CurseForge...</source>
-        <translation>Preparin' resources fer CurseForge...</translation>
+        <translation>Preparin&apos; resources fer CurseForge...</translation>
     </message>
     <message>
         <location line="+63"/>
-        <source>No valid version found for this resource. It's probably unavailable for the current game version.</source>
-        <translation>No valid version found fer this resource. It's probably unavailable fer the current game version.</translation>
+        <source>No valid version found for this resource. It&apos;s probably unavailable for the current game version.</source>
+        <translation>No valid version found fer this resource. It&apos;s probably unavailable fer the current game version.</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -4628,13 +4628,13 @@ Be ye sure?</translation>
     </message>
     <message>
         <location line="-22"/>
-        <source>No valid version found for this resource. It's probably unavailable for the current game version / mod loader.</source>
-        <translation>No valid version found fer this resource. It's probably unavailable fer the current game version / mod loader.</translation>
+        <source>No valid version found for this resource. It&apos;s probably unavailable for the current game version / mod loader.</source>
+        <translation>No valid version found fer this resource. It&apos;s probably unavailable fer the current game version / mod loader.</translation>
     </message>
     <message>
         <location line="+88"/>
         <source>Resource has a new update available, but is not downloadable using CurseForge.</source>
-        <translation>Resource has a new update available, but be not downloadable using CurseForge, me hearty.</translation>
+        <translation>Resource has a new update available, but be not plunderable usin&apos; CurseForge.</translation>
     </message>
     <message>
         <location line="-68"/>
@@ -4647,12 +4647,12 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/modplatform/flame/FlameInstanceCreationTask.cpp" line="+780"/>
         <source>Downloading mods...</source>
-        <translation>Plunderin' mods...</translation>
+        <translation>Plunderin&apos; mods...</translation>
     </message>
     <message>
         <location line="-71"/>
         <source>The following files are not available for download in third party launchers.&lt;br/&gt;You will need to manually download them and add them to the instance.</source>
-        <translation>The followin' scrolls be not available fer plunder in third party launchers.&lt;br/&gt;Ye will need to manually plunder them an' add them to the ship.</translation>
+        <translation>These here files ain&apos;t available fer plunderin&apos; in third party launchers.&lt;br/&gt;Ye&apos;ll need to haul &apos;em aboard by hand and add &apos;em to the ship.</translation>
     </message>
     <message>
         <location line="-412"/>
@@ -4664,45 +4664,45 @@ Be ye sure?</translation>
         <source>The launcher could not get the file names of the previous pack version from CurseForge, so the old mod files cannot be removed. Updating now would likely leave duplicate mods in the instance, which stops the game from starting.
 
 Do you want to continue anyway?</source>
-        <translation>The launcher could not get the scroll names o' the previous pack version from CurseForge, so the old mod scrolls cannot be removed. Updatin' now would likely leave duplicate mods in the ship, which stops the game from startin'.
+        <translation>The launcher could not fetch the file names o&apos; the previous pack version from CurseForge, so the old mod files cannot be removed. Updatin&apos; now would likely leave duplicate mods on the ship, which stops the game from startin&apos;.
 
 Do ye want to continue anyway?</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>%1 file(s) of the previous pack version could not be identified on CurseForge anymore, so they could not be removed. If the game reports duplicate mods, delete the older copies by hand.</source>
-        <translation>%1 scroll(s) o' the previous pack version could not be identified on CurseForge anymore, so they could not be removed. If the game reports duplicate mods, delete the older copies by hand.</translation>
+        <translation>%1 file(s) o&apos; the previous pack version could not be identified on CurseForge anymore, so they could not be removed. If the game reports duplicate mods, scuttle the older copies by hand.</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>These files were part of the pack before, but you replaced them with another version of the same mod, so they are not downloaded again:
 %1</source>
-        <translation>These scrolls were part o' the pack afore, but ye replaced them wit' another version o' the same mod, so they be not plundered again:
+        <translation>These files were part o&apos; the pack before, but ye replaced &apos;em with another version o&apos; the same mod, so they be not plundered again:
 %1</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>These files were extra copies of mods the pack already provides, so they are removed:
 %1</source>
-        <translation>These scrolls were extra copies o' mods the pack already provides, so they be removed:
+        <translation>These files were extra copies o&apos; mods the pack already provides, so they be removed:
 %1</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>These files were part of the pack before, but are no longer on disk (perhaps they were updated or removed individually), so they will be downloaded again:
 %1</source>
-        <translation>These scrolls were part o' the pack afore, but be no longer on disk (perhaps they were updated or removed individually), so they will be plundered again:
+        <translation>These files were part o&apos; the pack before, but be no longer on disk (perhaps they were updated or removed individually), so they will be plundered again:
 %1</translation>
     </message>
     <message>
         <location line="+126"/>
-        <source>The overrides has a path that leads to an arbitrary location (%1). This is a security risk and isn't allowed.</source>
-        <translation>The overrides has a path that leads to an arbitrary location (%1). This be a security risk an' ain't allowed.</translation>
+        <source>The overrides has a path that leads to an arbitrary location (%1). This is a security risk and isn&apos;t allowed.</source>
+        <translation>The overrides has a path that leads to an arbitrary location (%1). This be a security risk and ain&apos;t allowed.</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>The specified overrides folder (%1) is missing. Maybe the modpack was already used before?</source>
-        <translation>The specified overrides chest (%1) be missin'. Maybe the modpack was already used afore?</translation>
+        <translation>The specified overrides folder (%1) be missin&apos;. Maybe the modpack was already used before?</translation>
     </message>
     <message>
         <location line="+35"/>
@@ -4711,8 +4711,8 @@ Do ye want to continue anyway?</translation>
     </message>
     <message>
         <location line="+295"/>
-        <source>Pack resource '%1' (for the '%2' folder) is not on disk: it was not downloaded, so it is left out of the instance.</source>
-        <translation>Pack resource '%1' (fer the '%2' chest) be not on disk: it was not plundered, so it be left out o' the ship, arrr.</translation>
+        <source>Pack resource &apos;%1&apos; (for the &apos;%2&apos; folder) is not on disk: it was not downloaded, so it is left out of the instance.</source>
+        <translation>Pack resource &apos;%1&apos; (fer the &apos;%2&apos; folder) be not on disk: it was not plundered, so it be left off the ship.</translation>
     </message>
     <message>
         <location line="-402"/>
@@ -4729,7 +4729,7 @@ Do ye want to continue anyway?</translation>
     <message>
         <location line="-39"/>
         <source>The recommended memory of the modpack exceeds 90% of your system RAM—reducing it from %1 MiB to %2 MiB!</source>
-        <translation>The recommended memory o' the modpack exceeds 90% o' yer system RAM—reducin' it from %1 MiB to %2 MiB!</translation>
+        <translation>The recommended memory o&apos; the modpack exceeds 90% o&apos; yer system RAM—reducin&apos; it from %1 MiB to %2 MiB!</translation>
     </message>
     <message>
         <location line="+142"/>
@@ -4739,35 +4739,35 @@ Do ye want to continue anyway?</translation>
     <message>
         <location line="-335"/>
         <source>Failed to get local metadata index for %1</source>
-        <translation>Failed to get local metadata index fer %1</translation>
+        <translation>Failed to fetch local metadata index fer %1</translation>
     </message>
     <message>
         <location line="-24"/>
-        <source>We couldn't find a suitable index file for the older version. This may cause some of the files to be duplicated. Do you want to continue?</source>
-        <translation>We couldn't find a suitable index scroll fer the older version. This may cause some o' the scrolls to be duplicated. Do ye want to continue?</translation>
+        <source>We couldn&apos;t find a suitable index file for the older version. This may cause some of the files to be duplicated. Do you want to continue?</source>
+        <translation>We couldn&apos;t find a suitable index file fer the older version. This may cause some o&apos; the files to be duplicated. Do ye want to continue?</translation>
     </message>
     <message>
         <location line="-251"/>
         <location line="+362"/>
         <source>Could not understand pack manifest:
 </source>
-        <translation>Could not understand pack manifest:
+        <translation>Could not make heads or tails o&apos; pack manifest:
 </translation>
     </message>
     <message>
         <location line="+305"/>
         <source>Copying Blocked Mods...</source>
-        <translation>Copyin' Blocked Mods...</translation>
+        <translation>Copyin&apos; Blocked Mods...</translation>
     </message>
     <message>
         <location line="-80"/>
         <source>Blocked mods found</source>
-        <translation>Blocked mods found</translation>
+        <translation>Blocked mods spotted</translation>
     </message>
     <message>
         <location line="+67"/>
         <source>%1 out of %2 complete</source>
-        <translation>%1 out o' %2 complete</translation>
+        <translation>%1 out o&apos; %2 complete</translation>
     </message>
     <message>
         <location line="-404"/>
@@ -4794,12 +4794,12 @@ Do ye want to continue anyway?</translation>
     <message>
         <location line="+677"/>
         <source>Copying Blocked Mods (%1 out of %2 are done)</source>
-        <translation>Copyin' Blocked Mods (%1 out o' %2 be done)</translation>
+        <translation>Copyin&apos; Blocked Mods (%1 out o&apos; %2 be done)</translation>
     </message>
     <message>
         <location line="-247"/>
         <source>Mysterious trailing dots removed from Minecraft version while importing pack.</source>
-        <translation>Mysterious trailin' dots removed from Minecraft version while importin' pack.</translation>
+        <translation>Mysterious trailin&apos; dots removed from Minecraft version while importin&apos; pack.</translation>
     </message>
 </context>
 <context>
@@ -4821,8 +4821,8 @@ Do ye want to continue anyway?</translation>
     </message>
     <message>
         <location line="-42"/>
-        <source>&lt;h1&gt;Hey there!&lt;/h1&gt;&lt;h4&gt;It seems like your Pack ID is null. This is because of a bug in older versions of the launcher.&lt;br/&gt;Unfortunately, we can't do the proper API requests without this information.&lt;br/&gt;&lt;br/&gt;So, in order for this feature to work, you will need to re-download the modpack from the built-in downloader.&lt;br/&gt;&lt;br/&gt;Don't worry though, it will ask you to update this instance instead, so you'll not lose this instance!&lt;/h4&gt;</source>
-        <translation>&lt;h1&gt;Hey thar!&lt;/h1&gt;&lt;h4&gt;It seems like yer Pack ID be null. This be because o' a bug in older versions o' the launcher.&lt;br/&gt;Unfortunately, we can't do the proper API requests wit'out this information.&lt;br/&gt;&lt;br/&gt;So, in order fer this feature to work, ye will need to re-download the modpack from the built-in downloader.&lt;br/&gt;&lt;br/&gt;Don't worry though, it will ask ye to update this ship instead, so ye'll not lose this ship!&lt;/h4&gt;</translation>
+        <source>&lt;h1&gt;Hey there!&lt;/h1&gt;&lt;h4&gt;It seems like your Pack ID is null. This is because of a bug in older versions of the launcher.&lt;br/&gt;Unfortunately, we can&apos;t do the proper API requests without this information.&lt;br/&gt;&lt;br/&gt;So, in order for this feature to work, you will need to re-download the modpack from the built-in downloader.&lt;br/&gt;&lt;br/&gt;Don&apos;t worry though, it will ask you to update this instance instead, so you&apos;ll not lose this instance!&lt;/h4&gt;</source>
+        <translation>&lt;h1&gt;Ahoy there!&lt;/h1&gt;&lt;h4&gt;It seems like yer Pack ID be null. This be because o&apos; a bug in older versions o&apos; the launcher.&lt;br/&gt;Unfortunately, we can&apos;t do the proper API requests without this information.&lt;br/&gt;&lt;br/&gt;So, in order fer this feature to work, ye will need to re-plunder the modpack from the built-in downloader.&lt;br/&gt;&lt;br/&gt;Don&apos;t fret though, it will ask ye to update this ship instead, so ye&apos;ll not lose this ship!&lt;/h4&gt;</translation>
     </message>
 </context>
 <context>
@@ -4830,38 +4830,38 @@ Do ye want to continue anyway?</translation>
     <message>
         <location filename="../launcher/modplatform/flame/FlamePackExportTask.cpp" line="+219"/>
         <location line="+63"/>
-        <source>Parsing API response from CurseForge for '%1'...</source>
-        <translation>Parsin' API response from CurseForge fer '%1'...</translation>
+        <source>Parsing API response from CurseForge for &apos;%1&apos;...</source>
+        <translation>Parsin&apos; API response from CurseForge fer &apos;%1&apos;...</translation>
     </message>
     <message>
         <location line="-231"/>
         <source>Searching for files...</source>
-        <translation>Scourin' fer scrolls...</translation>
+        <translation>Searchin&apos; fer files...</translation>
     </message>
     <message>
         <location line="+268"/>
         <source>Adding files...</source>
-        <translation>Addin' scrolls...</translation>
+        <translation>Addin&apos; files...</translation>
     </message>
     <message>
         <location line="-247"/>
         <source>Could not search for files</source>
-        <translation>Could not scour fer scrolls</translation>
+        <translation>Could not search fer files</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Finding file hashes...</source>
-        <translation>Findin' scroll hashes...</translation>
+        <translation>Findin&apos; file hashes...</translation>
     </message>
     <message>
         <location line="+82"/>
         <source>Finding versions for hashes...</source>
-        <translation>Findin' versions fer hashes...</translation>
+        <translation>Findin&apos; versions fer hashes...</translation>
     </message>
     <message>
         <location line="+71"/>
         <source>Finding project info from CurseForge...</source>
-        <translation>Findin' project info from CurseForge...</translation>
+        <translation>Findin&apos; project info from CurseForge...</translation>
     </message>
 </context>
 <context>
@@ -4884,7 +4884,7 @@ Do ye want to continue anyway?</translation>
     <message>
         <location filename="../launcher/ui/pages/modplatform/flame/FlamePage.ui" line="+22"/>
         <source>Note: CurseForge allows creators to block access to third-party tools. As such, you may need to manually download some mods to be able to install a modpack.</source>
-        <translation>Note: CurseForge allows creators to block access to third-party tools. As such, ye may need to manually plunder some mods to be able to install a modpack.</translation>
+        <translation>Note: CurseForge allows creators to block access to third-party tools. As such, ye may need to haul some mods aboard by hand to be able to install a modpack.</translation>
     </message>
     <message>
         <location line="+75"/>
@@ -4945,7 +4945,7 @@ Do ye want to continue anyway?</translation>
     <message>
         <location filename="../launcher/ui/pages/modplatform/flame/FlamePage.ui" line="+7"/>
         <source>Search and filter...</source>
-        <translation>Scour an' filter...</translation>
+        <translation>Scour an&apos; filter...</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/modplatform/flame/FlamePage.cpp" line="+2"/>
@@ -4958,7 +4958,7 @@ Do ye want to continue anyway?</translation>
     <message>
         <location filename="../launcher/minecraft/update/FoldersTask.cpp" line="+50"/>
         <source>Failed to create folder for Minecraft binaries.</source>
-        <translation>Failed to create chest fer Minecraft binaries, matey.</translation>
+        <translation>Failed to create folder fer Minecraft binaries.</translation>
     </message>
 </context>
 <context>
@@ -4994,7 +4994,7 @@ Do ye want to continue anyway?</translation>
     <message>
         <location line="+15"/>
         <source>Search and filter...</source>
-        <translation>Scour an' filter...</translation>
+        <translation>Scour an&apos; filter...</translation>
     </message>
 </context>
 <context>
@@ -5064,7 +5064,7 @@ Do ye want to continue anyway?</translation>
     <message>
         <location filename="../launcher/minecraft/auth/steps/GetSkinStep.cpp" line="+12"/>
         <source>Getting skin.</source>
-        <translation>Gettin' skin.</translation>
+        <translation>Fetchin&apos; skin.</translation>
     </message>
     <message>
         <location line="+24"/>
@@ -5082,7 +5082,7 @@ Do ye want to continue anyway?</translation>
     <message>
         <location line="+6"/>
         <source>Your graphics card could not be detected automatically.</source>
-        <translation>Yer graphics card could not be detected automatically, savvy.</translation>
+        <translation>Yer graphics card could not be detected automatically.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -5092,7 +5092,7 @@ Do ye want to continue anyway?</translation>
     <message>
         <location line="+7"/>
         <source>Windows is using its basic built-in display driver, so no real graphics driver is installed.</source>
-        <translation>Windows be using its basic built-in display driver, so no real graphics driver be installed, matey.</translation>
+        <translation>Windows be usin&apos; its basic built-in display driver, so no real graphics driver be installed.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -5101,8 +5101,8 @@ Do ye want to continue anyway?</translation>
     </message>
     <message>
         <location line="+17"/>
-        <source>&lt;h3&gt;How to update your graphics driver&lt;/h3&gt;&lt;ol&gt;&lt;li&gt;&lt;b&gt;Find your graphics card.&lt;/b&gt; Press &lt;i&gt;Win + R&lt;/i&gt;, type &lt;i&gt;dxdiag&lt;/i&gt; and press Enter, then open the &lt;i&gt;Display&lt;/i&gt; tab. Or open &lt;i&gt;Device Manager&lt;/i&gt; and expand &lt;i&gt;Display adapters&lt;/i&gt;.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Laptop or ready-made PC?&lt;/b&gt; Check the maker's support page for your exact model first (Dell, HP, Lenovo, ASUS, Acer...). Their drivers are tested for your machine. Otherwise use the buttons above:&lt;ul&gt;&lt;li&gt;&lt;b&gt;Intel:&lt;/b&gt; run the &lt;i&gt;Intel Driver &amp;amp; Support Assistant&lt;/i&gt;, it finds the right driver for you.&lt;/li&gt;&lt;li&gt;&lt;b&gt;AMD:&lt;/b&gt; pick your product on the AMD page, or run the AMD auto-detect tool.&lt;/li&gt;&lt;li&gt;&lt;b&gt;NVIDIA:&lt;/b&gt; pick your product on the NVIDIA page, or use the NVIDIA app.&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;&lt;b&gt;Install it and restart your PC.&lt;/b&gt; Choose a clean or standard install, both are fine.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Check it worked.&lt;/b&gt; In &lt;i&gt;dxdiag&lt;/i&gt; the Display tab should show your real card with a driver version, not "Microsoft Basic Display Adapter".&lt;/li&gt;&lt;/ol&gt;&lt;h3&gt;Still not working?&lt;/h3&gt;&lt;p&gt;Very old graphics (for example Intel HD Graphics 2000/3000 and older, or cards from before about 2012) cannot run recent Minecraft versions even with the latest driver. In that case:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Play an older Minecraft version (1.16.5 or older work on much older hardware), or&lt;/li&gt;&lt;li&gt;turn on &lt;i&gt;Use software rendering&lt;/i&gt; in the instance's settings under Performance. It works on almost any PC but is slow, or&lt;/li&gt;&lt;li&gt;upgrade the graphics card.&lt;/li&gt;&lt;/ul&gt;</source>
-        <translation>&lt;h3&gt;How to update yer graphics driver&lt;/h3&gt;&lt;ol&gt;&lt;li&gt;&lt;b&gt;Find yer graphics card.&lt;/b&gt; Press &lt;i&gt;Win + R&lt;/i&gt;, type &lt;i&gt;dxdiag&lt;/i&gt; an' press Enter, then open the &lt;i&gt;Display&lt;/i&gt; tab. Or open &lt;i&gt;Device Manager&lt;/i&gt; an' expand &lt;i&gt;Display adapters&lt;/i&gt;.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Laptop or ready-made PC?&lt;/b&gt; Check the maker's support page fer yer exact model first (Dell, HP, Lenovo, ASUS, Acer...). Their drivers be tested fer yer machine. Otherwise use the buttons above:&lt;ul&gt;&lt;li&gt;&lt;b&gt;Intel:&lt;/b&gt; run the &lt;i&gt;Intel Driver &amp;amp; Support Assistant&lt;/i&gt;, it finds the right driver fer ye.&lt;/li&gt;&lt;li&gt;&lt;b&gt;AMD:&lt;/b&gt; pick yer product on the AMD page, or run the AMD auto-detect tool.&lt;/li&gt;&lt;li&gt;&lt;b&gt;NVIDIA:&lt;/b&gt; pick yer product on the NVIDIA page, or use the NVIDIA app.&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;&lt;b&gt;Install it an' restart yer PC.&lt;/b&gt; Choose a clean or standard install, both be fine.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Check it worked.&lt;/b&gt; In &lt;i&gt;dxdiag&lt;/i&gt; the Display tab should show yer real card wit' a driver version, not "Microsoft Basic Display Adapter".&lt;/li&gt;&lt;/ol&gt;&lt;h3&gt;Still not workin'?&lt;/h3&gt;&lt;p&gt;Mighty old graphics (fer example Intel HD Graphics 2000/3000 an' older, or cards from afore about 2012) cannot run recent Minecraft versions even wit' the latest driver. In that case:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Play an older Minecraft version (1.16.5 or older work on much older hardware), or&lt;/li&gt;&lt;li&gt;turn on &lt;i&gt;Use software renderin'&lt;/i&gt; in the instance's settings under Performance. It works on almost any PC but be slow, or&lt;/li&gt;&lt;li&gt;upgrade the graphics card.&lt;/li&gt;&lt;/ul&gt;</translation>
+        <source>&lt;h3&gt;How to update your graphics driver&lt;/h3&gt;&lt;ol&gt;&lt;li&gt;&lt;b&gt;Find your graphics card.&lt;/b&gt; Press &lt;i&gt;Win + R&lt;/i&gt;, type &lt;i&gt;dxdiag&lt;/i&gt; and press Enter, then open the &lt;i&gt;Display&lt;/i&gt; tab. Or open &lt;i&gt;Device Manager&lt;/i&gt; and expand &lt;i&gt;Display adapters&lt;/i&gt;.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Laptop or ready-made PC?&lt;/b&gt; Check the maker&apos;s support page for your exact model first (Dell, HP, Lenovo, ASUS, Acer...). Their drivers are tested for your machine. Otherwise use the buttons above:&lt;ul&gt;&lt;li&gt;&lt;b&gt;Intel:&lt;/b&gt; run the &lt;i&gt;Intel Driver &amp;amp; Support Assistant&lt;/i&gt;, it finds the right driver for you.&lt;/li&gt;&lt;li&gt;&lt;b&gt;AMD:&lt;/b&gt; pick your product on the AMD page, or run the AMD auto-detect tool.&lt;/li&gt;&lt;li&gt;&lt;b&gt;NVIDIA:&lt;/b&gt; pick your product on the NVIDIA page, or use the NVIDIA app.&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;&lt;b&gt;Install it and restart your PC.&lt;/b&gt; Choose a clean or standard install, both are fine.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Check it worked.&lt;/b&gt; In &lt;i&gt;dxdiag&lt;/i&gt; the Display tab should show your real card with a driver version, not &quot;Microsoft Basic Display Adapter&quot;.&lt;/li&gt;&lt;/ol&gt;&lt;h3&gt;Still not working?&lt;/h3&gt;&lt;p&gt;Very old graphics (for example Intel HD Graphics 2000/3000 and older, or cards from before about 2012) cannot run recent Minecraft versions even with the latest driver. In that case:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Play an older Minecraft version (1.16.5 or older work on much older hardware), or&lt;/li&gt;&lt;li&gt;turn on &lt;i&gt;Use software rendering&lt;/i&gt; in the instance&apos;s settings under Performance. It works on almost any PC but is slow, or&lt;/li&gt;&lt;li&gt;upgrade the graphics card.&lt;/li&gt;&lt;/ul&gt;</source>
+        <translation>&lt;h3&gt;How to update yer graphics driver&lt;/h3&gt;&lt;ol&gt;&lt;li&gt;&lt;b&gt;Find yer graphics card.&lt;/b&gt; Press &lt;i&gt;Win + R&lt;/i&gt;, type &lt;i&gt;dxdiag&lt;/i&gt; and press Enter, then open the &lt;i&gt;Display&lt;/i&gt; tab. Or open &lt;i&gt;Device Manager&lt;/i&gt; and expand &lt;i&gt;Display adapters&lt;/i&gt;.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Laptop or ready-made PC?&lt;/b&gt; Check the maker&apos;s support page fer yer exact model first (Dell, HP, Lenovo, ASUS, Acer...). Their drivers be tested fer yer machine. Otherwise use the buttons above:&lt;ul&gt;&lt;li&gt;&lt;b&gt;Intel:&lt;/b&gt; run the &lt;i&gt;Intel Driver &amp;amp; Support Assistant&lt;/i&gt;, it finds the right driver fer ye.&lt;/li&gt;&lt;li&gt;&lt;b&gt;AMD:&lt;/b&gt; pick yer product on the AMD page, or run the AMD auto-detect tool.&lt;/li&gt;&lt;li&gt;&lt;b&gt;NVIDIA:&lt;/b&gt; pick yer product on the NVIDIA page, or use the NVIDIA app.&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;&lt;b&gt;Install it and restart yer PC.&lt;/b&gt; Choose a clean or standard install, both be fine.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Check it worked.&lt;/b&gt; In &lt;i&gt;dxdiag&lt;/i&gt; the Display tab should show yer real card with a driver version, not &quot;Microsoft Basic Display Adapter&quot;.&lt;/li&gt;&lt;/ol&gt;&lt;h3&gt;Still not workin&apos;?&lt;/h3&gt;&lt;p&gt;Very old graphics (fer example Intel HD Graphics 2000/3000 and older, or cards from before about 2012) cannot run recent Minecraft versions even with the latest driver. In that case:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Play an older Minecraft version (1.16.5 or older work on much older hardware), or&lt;/li&gt;&lt;li&gt;turn on &lt;i&gt;Use software renderin&apos;&lt;/i&gt; in the ship&apos;s settings under Performance. It works on almost any PC but be slow, or&lt;/li&gt;&lt;li&gt;upgrade the graphics card.&lt;/li&gt;&lt;/ul&gt;</translation>
     </message>
 </context>
 <context>
@@ -5129,7 +5129,7 @@ Do ye want to continue anyway?</translation>
         <location line="+40"/>
         <source>Select Icons</source>
         <extracomment>The title of the select icons open file dialog</extracomment>
-        <translation>Select Icons</translation>
+        <translation>Pick Icons</translation>
     </message>
     <message>
         <location line="-41"/>
@@ -5172,7 +5172,7 @@ Do ye want to continue anyway?</translation>
     <message>
         <location filename="../launcher/screenshots/ImgurUpload.cpp" line="+55"/>
         <source>Could not open file %1 for reading: %2</source>
-        <translation>Could not open scroll %1 fer readin': %2</translation>
+        <translation>Could not open file %1 fer readin&apos;: %2</translation>
     </message>
 </context>
 <context>
@@ -5197,12 +5197,12 @@ Do ye want to continue anyway?</translation>
     <message>
         <location filename="../launcher/ui/pages/modplatform/ImportPage.ui" line="+98"/>
         <source>Local file or link to a direct download:</source>
-        <translation>Local scroll or link to a direct plunder:</translation>
+        <translation>Local file or link to a direct plunder:</translation>
     </message>
     <message>
         <location line="-65"/>
         <source>The following file types are implemented (both for local files and URLs):</source>
-        <translation>The followin' scroll types be implemented (both fer local scrolls an' URLs):</translation>
+        <translation>The followin&apos; file types be implemented (both fer local files and URLs):</translation>
     </message>
     <message>
         <location line="-9"/>
@@ -5222,7 +5222,7 @@ Do ye want to continue anyway?</translation>
     <message>
         <location filename="../launcher/ui/pages/modplatform/ImportPage.cpp" line="-56"/>
         <source>The modpack %1 is blocked for third-parties! Please download it manually.</source>
-        <translation>The modpack %1 be blocked fer third-parties! Please plunder it manually, savvy.</translation>
+        <translation>The modpack %1 be blocked fer third-parties! Please haul it aboard by hand.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/modplatform/ImportPage.ui" line="-20"/>
@@ -5241,13 +5241,13 @@ Do ye want to continue anyway?</translation>
     </message>
     <message>
         <location line="-43"/>
-        <source>This url isn't a valid modpack !</source>
-        <translation>This url ain't a valid modpack !</translation>
+        <source>This url isn&apos;t a valid modpack !</source>
+        <translation>This url ain&apos;t a valid modpack !</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/modplatform/ImportPage.ui" line="-20"/>
         <source>- Modrinth modpacks (ZIP and mrpack)</source>
-        <translation>- Modrinth modpacks (ZIP an' mrpack)</translation>
+        <translation>- Modrinth modpacks (ZIP an&apos; mrpack)</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/modplatform/ImportPage.cpp" line="+42"/>
@@ -5271,7 +5271,7 @@ Do ye want to continue anyway?</translation>
     <message>
         <location line="-1"/>
         <source>Choose the instance you would like to import this %1 to.</source>
-        <translation>Choose the ship ye would like to import this %1 to, matey.</translation>
+        <translation>Choose the ship ye would like to import this %1 to.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -5281,7 +5281,7 @@ Do ye want to continue anyway?</translation>
     <message>
         <location filename="../launcher/ui/dialogs/ImportResourceDialog.ui" line="+20"/>
         <source>Choose the instance you would like to import this resource pack to.</source>
-        <translation>Choose the ship ye would like to import this resource pack to, by Davy Jones' locker.</translation>
+        <translation>Choose the ship ye would like to import this resource pack to.</translation>
     </message>
     <message>
         <location line="-6"/>
@@ -5307,7 +5307,7 @@ Do ye want to continue anyway?</translation>
     <message>
         <location filename="../launcher/ui/java/InstallJavaDialog.cpp" line="+64"/>
         <source>No Java versions are currently available for your OS.</source>
-        <translation>No Java versions be currently available fer yer OS, by Davy Jones' locker.</translation>
+        <translation>No Java versions be currently available fer yer OS.</translation>
     </message>
     <message>
         <location line="-5"/>
@@ -5317,8 +5317,8 @@ Do ye want to continue anyway?</translation>
     <message>
         <location line="+1"/>
         <location line="+5"/>
-        <source>Couldn't load or download the Java version lists!</source>
-        <translation>Couldn't load or plunder the Java version lists!</translation>
+        <source>Couldn&apos;t load or download the Java version lists!</source>
+        <translation>Couldn&apos;t load or plunder the Java version lists!</translation>
     </message>
 </context>
 <context>
@@ -5382,17 +5382,17 @@ Do ye want to continue anyway?</translation>
     <message>
         <location filename="../launcher/InstanceCopyTask.cpp" line="+40"/>
         <source>Copying instance %1</source>
-        <translation>Copyin' ship %1</translation>
+        <translation>Copyin&apos; ship %1</translation>
     </message>
     <message>
         <location line="+147"/>
         <source>Instance folder copy has been aborted.</source>
-        <translation>Ship chest copy has been aborted.</translation>
+        <translation>Ship folder copy has been aborted.</translation>
     </message>
     <message>
         <location line="-43"/>
         <source>Instance folder copy failed.</source>
-        <translation>Ship chest copy failed.</translation>
+        <translation>Ship folder copy failed.</translation>
     </message>
 </context>
 <context>
@@ -5401,18 +5401,18 @@ Do ye want to continue anyway?</translation>
         <location filename="../launcher/InstanceCreationTask.cpp" line="+51"/>
         <source>Could not create instance:
 %1</source>
-        <translation>Could not create ship:
+        <translation>Could not build ship:
 %1</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Could not create instance.</source>
-        <translation>Could not create ship.</translation>
+        <translation>Could not build ship.</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Could not remove old conflicting files.</source>
-        <translation>Could not remove old conflictin' scrolls.</translation>
+        <translation>Could not remove old conflictin&apos; files.</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -5422,17 +5422,17 @@ Do ye want to continue anyway?</translation>
     <message>
         <location line="-23"/>
         <source>Removing old conflicting files...</source>
-        <translation>Removin' old conflictin' scrolls...</translation>
+        <translation>Removin&apos; old conflictin&apos; files...</translation>
     </message>
     <message>
         <location line="+44"/>
         <source>Downloading game files</source>
-        <translation>Plunderin' game scrolls</translation>
+        <translation>Plunderin&apos; game files</translation>
     </message>
     <message>
         <location line="-4"/>
         <source>Could not download game files: %1</source>
-        <translation>Could not plunder game scrolls: %1</translation>
+        <translation>Could not plunder game files: %1</translation>
     </message>
 </context>
 <context>
@@ -5445,9 +5445,9 @@ Do ye want to continue anyway?</translation>
     <message>
         <location line="+1"/>
         <source>This instance has no Java installation selected, so it cannot start.
-Pick one in the instance's Java settings, or let the launcher download a matching Java automatically.</source>
-        <translation>This ship has no Java installation selected, so it cannot start.
-Pick one in the instance's Java settings, or let the launcher plunder a matchin' Java automatically.</translation>
+Pick one in the instance&apos;s Java settings, or let the launcher download a matching Java automatically.</source>
+        <translation>This ship has no Java installation selected, so it cannot set sail.
+Pick one in the ship&apos;s Java settings, or let the launcher plunder a matchin&apos; Java automatically.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -5466,9 +5466,9 @@ It may have been moved, uninstalled, or blocked by antivirus software.</translat
     <message>
         <location line="+16"/>
         <source>This instance needs Java %1, but the selected Java is version %2.
-Switch Java in the instance's Java settings, or turn off the compatibility check if you know what you're doing.</source>
+Switch Java in the instance&apos;s Java settings, or turn off the compatibility check if you know what you&apos;re doing.</source>
         <translation>This ship needs Java %1, but the selected Java be version %2.
-Switch Java in the instance's Java settings, or turn off the compatibility check if ye know what ye be doing.</translation>
+Switch Java in the ship&apos;s Java settings, or turn off the compatibility check if ye know what ye&apos;re doin&apos;.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -5478,7 +5478,7 @@ Switch Java in the instance's Java settings, or turn off the compatibility check
     <message>
         <location line="+256"/>
         <source>Checking &lt;b&gt;%1&lt;/b&gt;…</source>
-        <translation>Checkin' &lt;b&gt;%1&lt;/b&gt;…</translation>
+        <translation>Checkin&apos; &lt;b&gt;%1&lt;/b&gt;…</translation>
     </message>
     <message>
         <location line="+39"/>
@@ -5491,10 +5491,10 @@ Switch Java in the instance's Java settings, or turn off the compatibility check
 %1
 
 Delete or re-download them (a fresh download of the same version is usually enough).</source>
-        <translation>These scrolls in the mods chest be empty or damaged, an' usually make the game crash on startup:
+        <translation>These files in the mods folder be empty or damaged, and usually make the game crash on startup:
 %1
 
-Delete or re-download them (a fresh plunder o' the same version be usually enough).</translation>
+Delete or re-plunder &apos;em (a fresh plunder o&apos; the same version be usually enough).</translation>
     </message>
     <message>
         <location line="-283"/>
@@ -5509,7 +5509,7 @@ Delete or re-download them (a fresh plunder o' the same version be usually enoug
     <message>
         <location line="+2"/>
         <source>Warning</source>
-        <translation>Warnin'</translation>
+        <translation>Warnin&apos;</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -5522,17 +5522,17 @@ Delete or re-download them (a fresh plunder o' the same version be usually enoug
 … and %n more</source>
         <translation>
             <numerusform>
-… an' %n more</numerusform>
+… and %n more</numerusform>
             <numerusform>
-… an' %n more</numerusform>
+… and %n more</numerusform>
         </translation>
     </message>
     <message>
         <location line="+55"/>
-        <source>The launcher could not read this instance's version list, so the loader check was skipped.
+        <source>The launcher could not read this instance&apos;s version list, so the loader check was skipped.
 Open the instance, go to the Version page and let it load once (or press Reload) before launching.</source>
-        <translation>The launcher could not read this instance's version list, so the loader check was skipped.
-Open the ship, go to the Version page an' let it load once (or press Reload) afore settin' sail.</translation>
+        <translation>The launcher could not read this ship&apos;s version list, so the loader check was skipped.
+Open the ship, go to the Version page and let it load once (or press Reload) before launchin&apos;.</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -5544,7 +5544,7 @@ Open the ship, go to the Version page an' let it load once (or press Reload) afo
         <source>Only %1 MiB are free on the drive this instance is stored on.
 Free up some space, or the game can fail while saving worlds or downloading files.</source>
         <translation>Only %1 MiB be free on the drive this ship be stored on.
-Free up some space, or the game can fail while savin' worlds or plunderin' scrolls.</translation>
+Free up some space, or the game can fail while savin&apos; worlds or plunderin&apos; files.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -5559,26 +5559,26 @@ Free up some space, or the game can fail while savin' worlds or plunderin' scrol
     <message>
         <location line="+1"/>
         <source>This instance is set to use up to %1 MiB, but the computer only has %2 MiB.
-Lower the maximum memory in the instance's settings.</source>
+Lower the maximum memory in the instance&apos;s settings.</source>
         <translation>This ship be set to use up to %1 MiB, but the computer only has %2 MiB.
-Lower the maximum memory in the instance's settings.</translation>
+Lower the maximum memory in the ship&apos;s settings.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>A lot of memory allocated</source>
-        <translation>A lot o' memory allocated</translation>
+        <translation>A lot o&apos; memory allocated</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>This instance may use up to %1 MiB of the computer's %2 MiB.
+        <source>This instance may use up to %1 MiB of the computer&apos;s %2 MiB.
 That leaves little for the system and can make the game stutter; around half of the total is usually plenty.</source>
-        <translation>This ship may use up to %1 MiB o' the computer's %2 MiB.
-That leaves little fer the system an' can make the game stutter; around half o' the total be usually plenty.</translation>
+        <translation>This ship may use up to %1 MiB o&apos; the computer&apos;s %2 MiB.
+That leaves little fer the system and can make the game stutter; around half o&apos; the total be usually plenty.</translation>
     </message>
     <message>
         <location line="+86"/>
         <source>Pack files missing (%1)</source>
-        <translation>Pack scrolls missin' (%1)</translation>
+        <translation>Pack files missin&apos; (%1)</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -5586,23 +5586,23 @@ That leaves little fer the system an' can make the game stutter; around half o' 
 %2
 
 Running Update Pack downloads them again. If you removed any of them on purpose, disable them instead of deleting, so the launcher can tell the difference.</source>
-        <translation>These scrolls belong to %1, but they be not in the ship anymore:
+        <translation>These files belong to %1, but they be not on the ship anymore:
 %2
 
-Runnin' Update Pack plunders them again. If ye removed any o' them on purpose, disable them instead o' deletin', so the launcher can tell the difference.</translation>
+Runnin&apos; Update Pack plunders &apos;em again. If ye removed any o&apos; &apos;em on purpose, disable &apos;em instead o&apos; deletin&apos;, so the launcher can tell the difference.</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Mods that are not part of %1 (%2)</source>
-        <translation>Mods that be not part o' %1 (%2)</translation>
+        <translation>Mods that be not part o&apos; %1 (%2)</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>These jars in the mods folder are not in the pack's file list. They were either added outside the pack, or left behind when the pack updated a mod to a different file name:
+        <source>These jars in the mods folder are not in the pack&apos;s file list. They were either added outside the pack, or left behind when the pack updated a mod to a different file name:
 %1
 
 If the game complains about duplicate or incompatible mods, remove or disable the ones you did not add yourself.</source>
-        <translation>These jars in the mods chest be not in the pack's scroll list. They were either added outside the pack, or left behind when the pack updated a mod to a different scroll name:
+        <translation>These jars in the mods folder be not in the pack&apos;s file list. They were either added outside the pack, or left behind when the pack updated a mod to a different file name:
 %1
 
 If the game complains about duplicate or incompatible mods, remove or disable the ones ye did not add yerself.</translation>
@@ -5639,34 +5639,34 @@ If the game complains about duplicate or incompatible mods, remove or disable th
     </message>
     <message>
         <location line="+1"/>
-        <source>These mods are not marked as compatible with this instance's Minecraft version:
+        <source>These mods are not marked as compatible with this instance&apos;s Minecraft version:
 %1
 
 They may still work, but if the game crashes, update or remove them first.</source>
-        <translation>These mods be not marked as compatible wit' this instance's Minecraft version:
+        <translation>These mods be not marked as compatible with this ship&apos;s Minecraft version:
 %1
 
-They may still work, but if the game crashes, update or remove them first.</translation>
+They may still work, but if the game crashes, update or remove &apos;em first.</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>&lt;b&gt;%1&lt;/b&gt; looks good - Java was found, the mods have no broken files or conflicts, and the loader version checks out. Nothing stood in the way of launching.</source>
-        <translation>&lt;b&gt;%1&lt;/b&gt; looks good - Java was found, the mods have no broken scrolls or conflicts, an' the loader version checks out. Nothing stood in the way o' settin' sail.</translation>
+        <translation>&lt;b&gt;%1&lt;/b&gt; looks shipshape - Java was found, the mods have no broken files or conflicts, and the loader version checks out. Nothin&apos; stood in the way o&apos; launchin&apos;.</translation>
     </message>
     <message numerus="yes">
         <location line="+8"/>
         <source>&lt;b&gt;%1&lt;/b&gt; has %n problem(s) that can stop the game from starting</source>
         <translation>
-            <numerusform>&lt;b&gt;%1&lt;/b&gt; has %n problem(s) that can stop the game from startin'</numerusform>
-            <numerusform>&lt;b&gt;%1&lt;/b&gt; has %n problem(s) that can stop the game from startin'</numerusform>
+            <numerusform>&lt;b&gt;%1&lt;/b&gt; has %n problem(s) that can stop the game from startin&apos;</numerusform>
+            <numerusform>&lt;b&gt;%1&lt;/b&gt; has %n problem(s) that can stop the game from startin&apos;</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location line="+1"/>
         <source>, and %n warning(s) worth a look</source>
         <translation>
-            <numerusform>, an' %n warnin'(s) worth a look</numerusform>
-            <numerusform>, an' %n warnin'(s) worth a look</numerusform>
+            <numerusform>, and %n warnin&apos;(s) worth a look</numerusform>
+            <numerusform>, and %n warnin&apos;(s) worth a look</numerusform>
         </translation>
     </message>
     <message>
@@ -5678,14 +5678,14 @@ They may still work, but if the game crashes, update or remove them first.</tran
         <location line="+2"/>
         <source>&lt;b&gt;%1&lt;/b&gt; should start, but has %n warning(s) worth a look. The details are below each entry.</source>
         <translation>
-            <numerusform>&lt;b&gt;%1&lt;/b&gt; should start, but has %n warnin'(s) worth a look. The details be below each entry.</numerusform>
-            <numerusform>&lt;b&gt;%1&lt;/b&gt; should start, but has %n warnin'(s) worth a look. The details be below each entry.</numerusform>
+            <numerusform>&lt;b&gt;%1&lt;/b&gt; should start, but has %n warnin&apos;(s) worth a look. The details be below each entry.</numerusform>
+            <numerusform>&lt;b&gt;%1&lt;/b&gt; should start, but has %n warnin&apos;(s) worth a look. The details be below each entry.</numerusform>
         </translation>
     </message>
     <message>
         <location line="+17"/>
-        <source>Instance check for "%1"</source>
-        <translation>Ship check fer "%1"</translation>
+        <source>Instance check for &quot;%1&quot;</source>
+        <translation>Ship check fer &quot;%1&quot;</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -5709,13 +5709,13 @@ They may still work, but if the game crashes, update or remove them first.</tran
         <location line="-143"/>
         <source>Downloading modpack:
 %1</source>
-        <translation>Plunderin' modpack:
+        <translation>Plunderin&apos; modpack:
 %1</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>Attempting to determine instance type</source>
-        <translation>Attemptin' to determine ship type</translation>
+        <translation>Attemptin&apos; to determine ship type</translation>
     </message>
     <message>
         <location line="+44"/>
@@ -5731,7 +5731,7 @@ They may still work, but if the game crashes, update or remove them first.</tran
     <message>
         <location line="-75"/>
         <source>Extracting modpack</source>
-        <translation>Extractin' modpack</translation>
+        <translation>Unpackin&apos; modpack</translation>
     </message>
 </context>
 <context>
@@ -5768,12 +5768,12 @@ They may still work, but if the game crashes, update or remove them first.</tran
     <message>
         <location filename="../launcher/InstanceList.cpp" line="+782"/>
         <source>Failed to commit instance, even after multiple retries. It is being blocked by something.</source>
-        <translation>Failed to commit ship, even after multiple retries. It be being blocked by something.</translation>
+        <translation>Failed to commit ship, even after multiple retries. It be bein&apos; blocked by somethin&apos;.</translation>
     </message>
     <message>
         <location line="-20"/>
         <source>Could not create staging folder</source>
-        <translation>Could not create stagin' chest</translation>
+        <translation>Could not create stagin&apos; folder</translation>
     </message>
 </context>
 <context>
@@ -5781,12 +5781,12 @@ They may still work, but if the game crashes, update or remove them first.</tran
     <message>
         <location filename="../launcher/ui/instanceview/InstanceView.cpp" line="+450"/>
         <source>Welcome!</source>
-        <translation>Welcome!</translation>
+        <translation>Ahoy!</translation>
     </message>
     <message>
         <location line="+0"/>
-        <source>Click "Add Instance" to get started.</source>
-        <translation>Click "Add Ship" to get started.</translation>
+        <source>Click &quot;Add Instance&quot; to get started.</source>
+        <translation>Click &quot;Add Ship&quot; to set sail.</translation>
     </message>
 </context>
 <context>
@@ -5799,7 +5799,7 @@ They may still work, but if the game crashes, update or remove them first.</tran
     <message>
         <location line="+16"/>
         <source>&amp;Kill</source>
-        <translation>&amp;Kill</translation>
+        <translation>&amp;Scuttle</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -5809,7 +5809,7 @@ They may still work, but if the game crashes, update or remove them first.</tran
     <message>
         <location line="-16"/>
         <source>Launch the instance</source>
-        <translation>Set sail the ship</translation>
+        <translation>Launch the ship</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -5829,7 +5829,7 @@ They may still work, but if the game crashes, update or remove them first.</tran
     <message>
         <location line="+41"/>
         <source>Kill the running instance</source>
-        <translation>Kill the runnin' ship</translation>
+        <translation>Scuttle the sailin&apos; ship</translation>
     </message>
 </context>
 <context>
@@ -5842,7 +5842,7 @@ They may still work, but if the game crashes, update or remove them first.</tran
     <message>
         <location line="+4"/>
         <source>Creating instance %1 from template</source>
-        <translation>Creatin' ship %1 from template</translation>
+        <translation>Buildin&apos; ship %1 from template</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -5860,7 +5860,7 @@ They may still work, but if the game crashes, update or remove them first.</tran
     <message>
         <location filename="../launcher/tools/JProfiler.cpp" line="+29"/>
         <source>Listening on port: %1</source>
-        <translation>Listenin' on port: %1</translation>
+        <translation>Listenin&apos; on port: %1</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -5886,7 +5886,7 @@ They may still work, but if the game crashes, update or remove them first.</tran
     <message>
         <location filename="../launcher/java/download/ArchiveDownloadTask.cpp" line="+36"/>
         <source>Downloading Java</source>
-        <translation>Plunderin' Java</translation>
+        <translation>Plunderin&apos; Java</translation>
     </message>
     <message>
         <location line="+41"/>
@@ -5901,7 +5901,7 @@ They may still work, but if the game crashes, update or remove them first.</tran
     <message>
         <location line="-4"/>
         <source>Extracting Java</source>
-        <translation>Extractin' Java</translation>
+        <translation>Unpackin&apos; Java</translation>
     </message>
 </context>
 <context>
@@ -5969,7 +5969,7 @@ They may still work, but if the game crashes, update or remove them first.</tran
     <message>
         <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+40"/>
         <source>Downloading Java</source>
-        <translation>Plunderin' Java</translation>
+        <translation>Plunderin&apos; Java</translation>
     </message>
 </context>
 <context>
@@ -5982,22 +5982,22 @@ They may still work, but if the game crashes, update or remove them first.</tran
     <message>
         <location line="-4"/>
         <source>Searching for Java binary path</source>
-        <translation>Scourin' fer Java binary path</translation>
+        <translation>Searchin&apos; fer Java binary path</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Symlinking Java binary path</source>
-        <translation>Symlinkin' Java binary path</translation>
+        <translation>Symlinkin&apos; Java binary path</translation>
     </message>
     <message>
         <location line="-25"/>
         <source>Checking for Java binary path</source>
-        <translation>Checkin' fer Java binary path</translation>
+        <translation>Checkin&apos; fer Java binary path</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Collecting folders to symlink</source>
-        <translation>Collectin' chests to symlink</translation>
+        <translation>Collectin&apos; folders to symlink</translation>
     </message>
 </context>
 <context>
@@ -6005,7 +6005,7 @@ They may still work, but if the game crashes, update or remove them first.</tran
     <message>
         <location filename="../launcher/java/JavaInstallList.cpp" line="+159"/>
         <source>Detecting Java installations...</source>
-        <translation>Detectin' Java installations...</translation>
+        <translation>Detectin&apos; Java installations...</translation>
     </message>
 </context>
 <context>
@@ -6042,9 +6042,9 @@ They may still work, but if the game crashes, update or remove them first.</tran
     </message>
     <message>
         <location filename="../launcher/ui/pages/global/JavaPage.cpp" line="+1"/>
-        <source>You are about to remove  the Java installation named "%1".
+        <source>You are about to remove  the Java installation named &quot;%1&quot;.
 Are you sure?</source>
-        <translation>Ye be about to remove  the Java installation named "%1".
+        <translation>Ye be about to remove  the Java installation named &quot;%1&quot;.
 Be ye sure?</translation>
     </message>
     <message>
@@ -6054,8 +6054,8 @@ Be ye sure?</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>Couldn't load the managed Java list!</source>
-        <translation>Couldn't load the managed Java list, arrr!</translation>
+        <source>Couldn&apos;t load the managed Java list!</source>
+        <translation>Couldn&apos;t load the managed Java list, arrr!</translation>
     </message>
 </context>
 <context>
@@ -6088,7 +6088,7 @@ Be ye sure?</translation>
     <message>
         <location line="-71"/>
         <source>The amount of memory Minecraft is started with.</source>
-        <translation>The amount o' memory Minecraft be started wit'.</translation>
+        <translation>The amount o&apos; memory Minecraft be started with.</translation>
     </message>
     <message>
         <location line="-18"/>
@@ -6103,17 +6103,17 @@ Be ye sure?</translation>
     <message>
         <location line="+81"/>
         <source>The maximum amount of memory Minecraft is allowed to use.</source>
-        <translation>The maximum amount o' memory Minecraft be allowed to use, savvy.</translation>
+        <translation>The maximum amount o&apos; memory Minecraft be allowed to use.</translation>
     </message>
     <message>
         <location line="-143"/>
         <source>Auto-download &amp;Mojang Java</source>
-        <translation>Auto-download &amp;Mojang Java</translation>
+        <translation>Auto-plunder &amp;Mojang Java</translation>
     </message>
     <message>
         <location line="+30"/>
-        <source>If enabled, the launcher won't prompt you to choose a Java version if one is not found on startup.</source>
-        <translation>If enabled, the launcher won't prompt ye to choose a Java version if one be not found on startup, arrr.</translation>
+        <source>If enabled, the launcher won&apos;t prompt you to choose a Java version if one is not found on startup.</source>
+        <translation>If enabled, the launcher won&apos;t prompt ye to choose a Java version if one be not found on startup.</translation>
     </message>
     <message>
         <location line="+144"/>
@@ -6123,7 +6123,7 @@ Be ye sure?</translation>
     <message>
         <location line="+51"/>
         <source>Warn when there is not enough free memory</source>
-        <translation>Warn when thar be not enough free memory</translation>
+        <translation>Warn when there be not enough free memory</translation>
     </message>
     <message>
         <location filename="../launcher/ui/widgets/JavaSettingsWidget.cpp" line="-49"/>
@@ -6138,7 +6138,7 @@ Be ye sure?</translation>
     <message>
         <location line="-53"/>
         <source>The amount of memory available to store loaded Java classes.</source>
-        <translation>The amount o' memory available to store loaded Java classes.</translation>
+        <translation>The amount o&apos; memory available to store loaded Java classes.</translation>
     </message>
     <message>
         <location line="+40"/>
@@ -6153,7 +6153,7 @@ Be ye sure?</translation>
     <message>
         <location line="-128"/>
         <source>Automatically downloads and selects the Java build recommended by Mojang.</source>
-        <translation>Automatically plunders an' selects the Java build recommended by Mojang.</translation>
+        <translation>Automatically plunders and selects the Java build recommended by Mojang.</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -6163,7 +6163,7 @@ Be ye sure?</translation>
     <message>
         <location line="-13"/>
         <source>If enabled, the launcher will not check if an instance is compatible with the selected Java version.</source>
-        <translation>If enabled, the launcher will not check if a ship be compatible wit' the selected Java version, me hearty.</translation>
+        <translation>If enabled, the launcher will not check if a ship be compatible with the selected Java version.</translation>
     </message>
     <message>
         <location line="-107"/>
@@ -6183,7 +6183,7 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/ui/widgets/JavaSettingsWidget.cpp" line="+40"/>
         <source>Select a Java version</source>
-        <translation>Select a Java version</translation>
+        <translation>Pick a Java version</translation>
     </message>
     <message>
         <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="-9"/>
@@ -6205,8 +6205,8 @@ Be ye sure?</translation>
         <source>You selected a 32-bit version of Java.
 This installation does not support more than 2048MiB of RAM.
 Please make sure that the maximum memory value is lower.</source>
-        <translation>Ye selected a 32-bit version o' Java.
-This installation does not support more than 2048MiB o' RAM.
+        <translation>Ye selected a 32-bit version o&apos; Java.
+This installation does not support more than 2048MiB o&apos; RAM.
 Please make sure that the maximum memory value be lower.</translation>
     </message>
     <message>
@@ -6217,7 +6217,7 @@ Please make sure that the maximum memory value be lower.</translation>
     <message>
         <location filename="../launcher/ui/widgets/JavaSettingsWidget.cpp" line="+24"/>
         <source>Your maximum memory allocation is below the minimum memory allocation.</source>
-        <translation>Yer maximum memory allocation be below the minimum memory allocation, arrr.</translation>
+        <translation>Yer maximum memory allocation be below the minimum memory allocation.</translation>
     </message>
     <message>
         <location line="-3"/>
@@ -6232,7 +6232,7 @@ Please make sure that the maximum memory value be lower.</translation>
     <message>
         <location filename="../launcher/ui/widgets/JavaSettingsWidget.cpp" line="-3"/>
         <source>Your maximum memory allocation exceeds your system memory capacity.</source>
-        <translation>Yer maximum memory allocation exceeds yer system memory capacity, arrr.</translation>
+        <translation>Yer maximum memory allocation exceeds yer system memory capacity.</translation>
     </message>
 </context>
 <context>
@@ -6245,7 +6245,7 @@ Please make sure that the maximum memory value be lower.</translation>
     <message>
         <location line="+2"/>
         <source>Please select how much memory to allocate to instances and if PollyMC-Continued should manage Java automatically or manually.</source>
-        <translation>Please select how much memory to allocate to ships an' if PollyMC-Continued should manage Java automatically or manually, matey.</translation>
+        <translation>Please select how much memory to allocate to ships and if PollyMC-Continued should manage Java automatically or by hand.</translation>
     </message>
 </context>
 <context>
@@ -6258,12 +6258,12 @@ Please make sure that the maximum memory value be lower.</translation>
     <message>
         <location line="-7"/>
         <source>The amount of memory Minecraft is started with.</source>
-        <translation>The amount o' memory Minecraft be started wit'.</translation>
+        <translation>The amount o&apos; memory Minecraft be started with.</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>The maximum amount of memory Minecraft is allowed to use.</source>
-        <translation>The maximum amount o' memory Minecraft be allowed to use, savvy.</translation>
+        <translation>The maximum amount o&apos; memory Minecraft be allowed to use.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -6283,7 +6283,7 @@ Please make sure that the maximum memory value be lower.</translation>
     <message>
         <location line="+30"/>
         <source>You are exceeding the maximum allocation supported by 32-bit installations of Java.</source>
-        <translation>Ye be exceedin' the maximum allocation supported by 32-bit installations o' Java, savvy.</translation>
+        <translation>Ye be exceedin&apos; the maximum allocation supported by 32-bit installations o&apos; Java.</translation>
     </message>
     <message>
         <location line="-174"/>
@@ -6292,15 +6292,15 @@ Please make sure that the maximum memory value be lower.</translation>
     </message>
     <message>
         <location line="-106"/>
-        <source>You either didn't select a Java version or selected one that does not work.
+        <source>You either didn&apos;t select a Java version or selected one that does not work.
 %1 will not be able to start Minecraft.
 Do you wish to proceed without a functional version of Java?
 
 You can change the Java version in the settings later.
 </source>
-        <translation>Ye either didn't select a Java version or selected one that does not work.
+        <translation>Ye either didn&apos;t select a Java version or selected one that does not work.
 %1 will not be able to start Minecraft.
-Do ye wish to proceed wit'out a functional version o' Java?
+Do ye wish to proceed without a functional version o&apos; Java?
 
 Ye can change the Java version in the settings later.
 </translation>
@@ -6313,12 +6313,12 @@ Ye can change the Java version in the settings later.
     <message>
         <location line="-5"/>
         <source>The amount of memory available to store loaded Java classes.</source>
-        <translation>The amount o' memory available to store loaded Java classes.</translation>
+        <translation>The amount o&apos; memory available to store loaded Java classes.</translation>
     </message>
     <message>
         <location line="-265"/>
         <source>32-bit Java detected</source>
-        <translation>32-bit Java detected</translation>
+        <translation>32-bit Java spotted</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -6328,7 +6328,7 @@ Do you wish to proceed?
 
 You can change the Java version in the settings later.
 </source>
-        <translation>Ye selected a 32-bit installation o' Java, but allocated more than 2048MiB as maximum memory.
+        <translation>Ye selected a 32-bit installation o&apos; Java, but allocated more than 2048MiB as maximum memory.
 %1 will not be able to start Minecraft.
 Do ye wish to proceed?
 
@@ -6343,7 +6343,7 @@ Ye can change the Java version in the settings later.
     <message>
         <location line="+364"/>
         <source>Auto-download Mojang Java</source>
-        <translation>Auto-download Mojang Java</translation>
+        <translation>Auto-plunder Mojang Java</translation>
     </message>
     <message>
         <location line="-257"/>
@@ -6358,7 +6358,7 @@ Ye can change the Java version in the settings later.
     <message>
         <location line="+20"/>
         <source>Your maximum memory allocation approaches your system memory capacity.</source>
-        <translation>Yer maximum memory allocation approaches yer system memory capacity, savvy.</translation>
+        <translation>Yer maximum memory allocation approaches yer system memory capacity.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -6368,7 +6368,7 @@ Ye can change the Java version in the settings later.
     <message>
         <location line="-6"/>
         <source>Your maximum memory allocation exceeds your system memory capacity.</source>
-        <translation>Yer maximum memory allocation exceeds yer system memory capacity, arrr.</translation>
+        <translation>Yer maximum memory allocation exceeds yer system memory capacity.</translation>
     </message>
 </context>
 <context>
@@ -6383,18 +6383,18 @@ Ye can change the Java version in the settings later.
     <name>LanguageSelectionWidget</name>
     <message>
         <location filename="../launcher/ui/widgets/LanguageSelectionWidget.cpp" line="+92"/>
-        <source>Don't see your language or the quality is poor?&lt;br/&gt;&lt;a href="%1"&gt;Help us with translations!&lt;/a&gt;</source>
-        <translation>Don't see yer language or the quality be poor?&lt;br/&gt;&lt;a href="%1"&gt;Help us wit' translations!&lt;/a&gt;</translation>
+        <source>Don&apos;t see your language or the quality is poor?&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;Help us with translations!&lt;/a&gt;</source>
+        <translation>Don&apos;t see yer tongue or the quality be poor?&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;Help us with translations!&lt;/a&gt;</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Language picked automatically from your region (%1). Not right? Choose another one above.</source>
-        <translation>Language picked automatically from yer region (%1). Not right? Choose another one above.</translation>
+        <translation>Tongue picked automatically from yer region (%1). Not right? Choose another one above.</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Downloading the list of languages… You can continue in English now and switch languages at any time - the list fills in by itself.</source>
-        <translation>Plunderin' the list o' languages… Ye can continue in English now an' switch languages at any time - the list fills in by itself.</translation>
+        <translation>Plunderin&apos; the list o&apos; tongues… Ye can continue in English now and switch tongues at any time - the list fills in by itself.</translation>
     </message>
     <message>
         <location line="-22"/>
@@ -6407,7 +6407,7 @@ Ye can change the Java version in the settings later.
     <message>
         <location filename="../launcher/ui/setupwizard/LanguageWizardPage.cpp" line="+45"/>
         <source>Select the language to use in %1</source>
-        <translation>Select the language to use in %1</translation>
+        <translation>Pick the tongue to use in %1</translation>
     </message>
     <message>
         <location line="-1"/>
@@ -6445,25 +6445,25 @@ Ye can change the Java version in the settings later.
     </message>
     <message>
         <location line="+87"/>
-        <source>'%1' has expired and needs to be reauthenticated</source>
-        <translation>'%1' has expired an' needs to be reauthenticated</translation>
+        <source>&apos;%1&apos; has expired and needs to be reauthenticated</source>
+        <translation>&apos;%1&apos; has expired an&apos; needs to be reauthenticated</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>No account was selected for launch.</source>
-        <translation>No account was selected fer set sail.</translation>
+        <translation>No account was selected fer launch.</translation>
     </message>
     <message>
         <location line="-21"/>
-        <source>'%1' no longer exists on the servers</source>
-        <translation>'%1' no longer exists on the servers</translation>
+        <source>&apos;%1&apos; no longer exists on the servers</source>
+        <translation>&apos;%1&apos; no longer exists on the servers</translation>
     </message>
     <message>
         <location line="+56"/>
         <source>You are not connected to the Internet, launching in offline mode.
 
 </source>
-        <translation>Ye be not connected to the Internet, settin' sail in offline mode, matey.
+        <translation>Ye be not connected to the Internet, launchin&apos; in offline mode.
 
 </translation>
     </message>
@@ -6480,15 +6480,15 @@ Ye can change the Java version in the settings later.
     </message>
     <message>
         <location line="-49"/>
-        <source>Couldn't instantiate a launcher.</source>
-        <translation>Couldn't instantiate a launcher.</translation>
+        <source>Couldn&apos;t instantiate a launcher.</source>
+        <translation>Couldn&apos;t instantiate a launcher.</translation>
     </message>
     <message>
         <location line="-179"/>
         <source>The Minecraft authentication servers are currently unavailable, launching in offline mode.
 
 </source>
-        <translation>The Minecraft authentication servers be currently unavailable, settin' sail in offline mode.
+        <translation>The Minecraft authentication servers be currently unavailable, launchin&apos; in offline mode.
 
 </translation>
     </message>
@@ -6505,7 +6505,7 @@ Ye can change the Java version in the settings later.
     <message>
         <location line="+45"/>
         <source>Graphics hardware warning</source>
-        <translation>Graphics hardware warnin'</translation>
+        <translation>Graphics hardware warnin&apos;</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -6518,17 +6518,17 @@ Recent Minecraft versions need a working OpenGL driver. Without one, the game us
 
 Detected: %1
 
-Recent Minecraft versions need a workin' OpenGL driver. Wit'out one, the game usually crashes right after it starts.</translation>
+Recent Minecraft versions need a workin&apos; OpenGL driver. Without one, the game usually crashes right after it starts.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>You can update your graphics driver, or turn on software rendering, which works on almost any PC but is slow. If the game already runs fine for you, choose Launch Anyway.</source>
-        <translation>Ye can update yer graphics driver, or turn on software renderin', which works on almost any PC but be slow. If the game already runs fine fer ye, choose Set sail Anyway.</translation>
+        <translation>Ye can update yer graphics driver, or turn on software renderin&apos;, which works on almost any PC but be slow. If the game already runs fine fer ye, choose Launch Anyway.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Use Software Rendering</source>
-        <translation>Use Software Renderin'</translation>
+        <translation>Use Software Renderin&apos;</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -6542,19 +6542,19 @@ Recent Minecraft versions need a workin' OpenGL driver. Wit'out one, the game us
     </message>
     <message>
         <location line="+3"/>
-        <source>Don't show this again</source>
-        <translation>Don't show this again</translation>
+        <source>Don&apos;t show this again</source>
+        <translation>Don&apos;t show this again</translation>
     </message>
     <message>
         <location line="+91"/>
         <source>Waiting.</source>
-        <translation>Waitin'.</translation>
+        <translation>Waitin&apos;.</translation>
     </message>
     <message>
         <location line="-113"/>
         <location line="+1"/>
-        <source>Couldn't load the instance profile.</source>
-        <translation>Couldn't load the ship profile.</translation>
+        <source>Couldn&apos;t load the instance profile.</source>
+        <translation>Couldn&apos;t load the ship profile.</translation>
     </message>
     <message>
         <location line="-125"/>
@@ -6568,13 +6568,13 @@ Recent Minecraft versions need a workin' OpenGL driver. Wit'out one, the game us
     </message>
     <message>
         <location line="+275"/>
-        <source>Couldn't start the profiler: %1</source>
-        <translation>Couldn't start the profiler: %1</translation>
+        <source>Couldn&apos;t start the profiler: %1</source>
+        <translation>Couldn&apos;t start the profiler: %1</translation>
     </message>
     <message>
         <location line="+41"/>
         <source>Kill Minecraft?</source>
-        <translation>Kill Minecraft?</translation>
+        <translation>Scuttle Minecraft?</translation>
     </message>
     <message>
         <location line="-435"/>
@@ -6584,7 +6584,7 @@ Recent Minecraft versions need a workin' OpenGL driver. Wit'out one, the game us
     <message>
         <location line="+153"/>
         <source>Choose your offline mode player name</source>
-        <translation>Choose yer offline mode player name</translation>
+        <translation>Choose yer offline mode sailor name</translation>
     </message>
     <message>
         <location line="-39"/>
@@ -6595,8 +6595,8 @@ Ye need to purchase the game first to play the full version.</translation>
     </message>
     <message>
         <location line="-23"/>
-        <source>The launcher's client identification has changed</source>
-        <translation>The launcher's client identification has changed</translation>
+        <source>The launcher&apos;s client identification has changed</source>
+        <translation>The launcher&apos;s client identification has changed</translation>
     </message>
     <message>
         <location line="-73"/>
@@ -6606,7 +6606,7 @@ Ye need to purchase the game first to play the full version.</translation>
     <message>
         <location line="+184"/>
         <source>No account selected for launch</source>
-        <translation>No account selected fer set sail</translation>
+        <translation>No account selected fer launch</translation>
     </message>
     <message>
         <location line="+173"/>
@@ -6631,26 +6631,26 @@ Ye need to purchase the game first to play the full version.</translation>
     <message>
         <location line="-100"/>
         <source>Player name</source>
-        <translation>Player name</translation>
+        <translation>Sailor name</translation>
     </message>
     <message>
         <location line="+243"/>
         <source>The game launch is delayed until you press the button. This is the right time to setup the profiler, as the profiler server is running now.
 
 %1</source>
-        <translation>The game set sail be delayed until ye press the button. This be the right time to setup the profiler, as the profiler server be runnin' now.
+        <translation>The game launch be delayed until ye press the button. This be the right time to setup the profiler, as the profiler server be runnin&apos; now.
 
 %1</translation>
     </message>
     <message>
         <location line="-297"/>
-        <source>An error occurred while refreshing '%1'</source>
-        <translation>An error occurred while refreshin' '%1'</translation>
+        <source>An error occurred while refreshing &apos;%1&apos;</source>
+        <translation>An error occurred while refreshin&apos; &apos;%1&apos;</translation>
     </message>
     <message>
         <location line="+351"/>
         <source>This can cause the instance to get corrupted and should only be used if Minecraft is frozen for some reason</source>
-        <translation>This can cause the ship to get corrupted an' should only be used if Minecraft be frozen fer some reason</translation>
+        <translation>This can cause the ship to get corrupted and should only be used if Minecraft be frozen fer some reason</translation>
     </message>
     <message>
         <location line="-320"/>
@@ -6664,7 +6664,7 @@ Do ye want to play the demo?</translation>
     <message>
         <location line="+24"/>
         <source>Choose your demo mode player name</source>
-        <translation>Choose yer demo mode player name</translation>
+        <translation>Choose yer demo mode sailor name</translation>
     </message>
 </context>
 <context>
@@ -6673,8 +6673,8 @@ Do ye want to play the demo?</translation>
         <location filename="../launcher/launch/LaunchTask.cpp" line="+210"/>
         <source>Stopped watching the game log because the log length surpassed %1 lines.
 You may have to fix your mods because the game is still logging to files and likely wasting harddrive space at an alarming rate!</source>
-        <translation>Stopped watchin' the game log because the log length surpassed %1 lines.
-Ye may have to fix yer mods because the game be still loggin' to scrolls an' likely wastin' harddrive space at an alarmin' rate!</translation>
+        <translation>Stopped watchin&apos; the game logbook because the log length surpassed %1 lines.
+Ye may have to fix yer mods because the game be still loggin&apos; to files and likely wastin&apos; harddrive space at an alarmin&apos; rate!</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -6687,7 +6687,7 @@ Ye may have to fix yer mods because the game be still loggin' to scrolls an' lik
     <message>
         <location filename="../launcher/minecraft/auth/steps/LauncherLoginStep.cpp" line="+17"/>
         <source>Fetching Minecraft access token</source>
-        <translation>Fetchin' Minecraft access token</translation>
+        <translation>Fetchin&apos; Minecraft access token</translation>
     </message>
     <message>
         <location line="+54"/>
@@ -6716,7 +6716,7 @@ Ye may have to fix yer mods because the game be still loggin' to scrolls an' lik
     <message>
         <location line="-126"/>
         <source>Suggest to update an existing instance during modpack installation</source>
-        <translation>Suggest to update an existin' ship during modpack installation</translation>
+        <translation>Suggest to update an existing ship durin&apos; modpack installation</translation>
     </message>
     <message>
         <location line="-20"/>
@@ -6736,7 +6736,7 @@ Ye may have to fix yer mods because the game be still loggin' to scrolls an' lik
     <message>
         <location line="-123"/>
         <source>When enabled, it will move blocked resources instead of copying them.</source>
-        <translation>When enabled, it will move blocked resources instead o' copyin' them, arrr.</translation>
+        <translation>When enabled, it will move blocked resources instead o&apos; copyin&apos; &apos;em.</translation>
     </message>
     <message>
         <location line="+78"/>
@@ -6756,7 +6756,7 @@ Ye may have to fix yer mods because the game be still loggin' to scrolls an' lik
     <message>
         <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="-190"/>
         <source>Move blocked mods instead of copying them</source>
-        <translation>Move blocked mods instead o' copyin' them</translation>
+        <translation>Move blocked mods instead o&apos; copyin&apos; &apos;em</translation>
     </message>
     <message>
         <location line="-362"/>
@@ -6781,7 +6781,7 @@ Ye may have to fix yer mods because the game be still loggin' to scrolls an' lik
     <message>
         <location line="-54"/>
         <source>Currently this just shows mods which are not marked as compatible with the current Minecraft version.</source>
-        <translation>Currently this just shows mods which be not marked as compatible wit' the current Minecraft version, by Davy Jones' locker.</translation>
+        <translation>Currently this just shows mods which be not marked as compatible with the current Minecraft version.</translation>
     </message>
     <message>
         <location line="+146"/>
@@ -6801,7 +6801,7 @@ Ye may have to fix yer mods because the game be still loggin' to scrolls an' lik
     <message>
         <location line="+429"/>
         <source>Mods and Modpacks</source>
-        <translation>Mods an' Modpacks</translation>
+        <translation>Mods an&apos; Modpacks</translation>
     </message>
     <message>
         <location line="+219"/>
@@ -6821,7 +6821,7 @@ Ye may have to fix yer mods because the game be still loggin' to scrolls an' lik
     <message>
         <location line="+26"/>
         <source>Instance Renaming</source>
-        <translation>Ship Renamin'</translation>
+        <translation>Ship Renamin&apos;</translation>
     </message>
     <message>
         <location line="+81"/>
@@ -6831,7 +6831,7 @@ Ye may have to fix yer mods because the game be still loggin' to scrolls an' lik
     <message>
         <location line="+7"/>
         <source>Always: install updates automatically. Ask: prompt before installing. Never: do not check.</source>
-        <translation>Always: install updates automatically. Ask: prompt afore installin'. Never: do not check.</translation>
+        <translation>Always: install updates automatically. Ask: prompt before installin&apos;. Never: do not check.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -6846,7 +6846,7 @@ Ye may have to fix yer mods because the game be still loggin' to scrolls an' lik
     <message>
         <location line="+5"/>
         <source>Ask before installing</source>
-        <translation>Ask afore installin'</translation>
+        <translation>Ask before installin&apos;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -6866,32 +6866,32 @@ Ye may have to fix yer mods because the game be still loggin' to scrolls an' lik
     <message>
         <location line="+78"/>
         <source>Updates are not available for macOS builds yet: they require a code-signed app and a signed update feed that the project does not currently provide.</source>
-        <translation>Updates be not available fer macOS builds yet: they require a code-signed app an' a signed update feed that the project does not currently provide, matey.</translation>
+        <translation>Updates be not available fer macOS builds yet: they require a code-signed app and a signed update feed that the project does not currently provide.</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Auto-launch last played instance on startup</source>
-        <translation>Auto-launch last played ship on startup</translation>
+        <translation>Auto-launch last sailed ship on startup</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Minimize to system tray instead of closing</source>
-        <translation>Minimize to system tray instead o' closin'</translation>
+        <translation>Minimize to system tray instead o&apos; closin&apos;</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>When enabled, the launcher shares the name of your running instance with Discord Rich Presence. Turning this off hides launcher activity from your Discord status.</source>
-        <translation>When enabled, the launcher shares the name o' yer runnin' ship wit' Discord Rich Presence. Turnin' this off hides launcher activity from yer Discord status.</translation>
+        <translation>When enabled, the launcher shares the name o&apos; yer sailin&apos; ship with Discord Rich Presence. Turnin&apos; this off hides launcher activity from yer Discord status.</translation>
     </message>
     <message>
         <location line="+3"/>
-        <source>Show what you're playing on Discord</source>
-        <translation>Show what ye be playin' on Discord</translation>
+        <source>Show what you&apos;re playing on Discord</source>
+        <translation>Show what ye&apos;re playin&apos; on Discord</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Folder where PollyMC-Continued stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
-        <translation>Chest where PollyMC-Continued stores automatically plundered Java versions. Do NOT set this to yer system Java installation.</translation>
+        <translation>Folder where PollyMC-Continued stores automatically plundered Java versions. Do NOT set this to yer system Java installation.</translation>
     </message>
     <message>
         <location line="+122"/>
@@ -6921,12 +6921,12 @@ Ye may have to fix yer mods because the game be still loggin' to scrolls an' lik
     <message>
         <location line="+116"/>
         <source>Updates are mandatory: the launcher checks at startup and every 30 minutes.</source>
-        <translation>Updates be mandatory: the launcher checks at startup an' every 30 minutes, savvy.</translation>
+        <translation>Updates be mandatory: the launcher checks at startup and every 30 minutes.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+32"/>
         <source>When enabled, in addition to the downloads folder, its sub folders will also be searched when looking for resources (e.g. when looking for blocked mods on CurseForge).</source>
-        <translation>When enabled, in addition to the plunders chest, its sub chests will also be searched when lookin' fer resources (e.g. when lookin' fer blocked mods on CurseForge).</translation>
+        <translation>When enabled, in addition to the downloads folder, its sub folders will also be searched when lookin&apos; fer resources (e.g. when lookin&apos; fer blocked mods on CurseForge).</translation>
     </message>
     <message>
         <location line="-215"/>
@@ -6936,12 +6936,12 @@ Ye may have to fix yer mods because the game be still loggin' to scrolls an' lik
     <message>
         <location line="-214"/>
         <source>Instance Sorting</source>
-        <translation>Ship Sortin'</translation>
+        <translation>Ship Sortin&apos;</translation>
     </message>
     <message>
         <location line="+459"/>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600; color:#f5c211;"&gt;Warning&lt;/span&gt;&lt;span style=" color:#f5c211;"&gt;: Disabling mod metadata may also disable some QoL features, such as mod updating!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600; color:#f5c211;"&gt;Warnin'&lt;/span&gt;&lt;span style=" color:#f5c211;"&gt;: Disablin' mod metadata may also disable some QoL features, such as mod updatin'!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Disabling mod metadata may also disable some QoL features, such as mod updating!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warnin&apos;&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Disablin&apos; mod metadata may also disable some QoL features, such as mod updatin&apos;!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-105"/>
@@ -6966,12 +6966,12 @@ Ye may have to fix yer mods because the game be still loggin' to scrolls an' lik
     <message>
         <location line="-157"/>
         <source>Detect and show mod incompatibilities (experimental)</source>
-        <translation>Detect an' show mod incompatibilities (experimental)</translation>
+        <translation>Detect an&apos; show mod incompatibilities (experimental)</translation>
     </message>
     <message>
         <location line="+70"/>
         <source>&amp;Stop logging when log overflows</source>
-        <translation>&amp;Stop loggin' when log overflows</translation>
+        <translation>&amp;Stop loggin&apos; when log overflows</translation>
     </message>
     <message>
         <location line="-347"/>
@@ -6986,17 +6986,17 @@ Ye may have to fix yer mods because the game be still loggin' to scrolls an' lik
     <message>
         <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+247"/>
         <source>Keep track of mod metadata</source>
-        <translation>Keep track o' mod metadata</translation>
+        <translation>Keep track o&apos; mod metadata</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Automatically detect, install, and update mod dependencies.</source>
-        <translation>Automatically detect, install, an' update mod dependencies.</translation>
+        <translation>Automatically detect, install, an&apos; update mod dependencies.</translation>
     </message>
     <message>
         <location line="-363"/>
         <source>The menubar is more friendly for keyboard-driven interaction.</source>
-        <translation>The menubar be more friendly fer keyboard-driven interaction, me hearty.</translation>
+        <translation>The menubar be more friendly fer keyboard-driven interaction.</translation>
     </message>
     <message>
         <location line="+562"/>
@@ -7021,7 +7021,7 @@ Ye may have to fix yer mods because the game be still loggin' to scrolls an' lik
     <message>
         <location line="-13"/>
         <source>When creating a new modpack instance, suggest updating an existing instance instead.</source>
-        <translation>When creatin' a new modpack ship, suggest updatin' an existin' ship instead, arrr.</translation>
+        <translation>When buildin&apos; a new modpack ship, suggest updatin&apos; an existing ship instead.</translation>
     </message>
     <message>
         <location line="-79"/>
@@ -7046,7 +7046,7 @@ Ye may have to fix yer mods because the game be still loggin' to scrolls an' lik
     <message>
         <location line="-10"/>
         <source>&amp;Replace toolbar with menubar</source>
-        <translation>&amp;Replace toolbar wit' menubar</translation>
+        <translation>&amp;Replace toolbar wit&apos; menubar</translation>
     </message>
     <message>
         <location line="+182"/>
@@ -7061,8 +7061,8 @@ Ye may have to fix yer mods because the game be still loggin' to scrolls an' lik
     </message>
     <message>
         <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="-16"/>
-        <source>Do you really want to use this path? Selecting "No" will close this and not alter your instance path.</source>
-        <translation>Do ye really want to use this path? Selectin' "No" will close this an' not alter yer ship path, matey.</translation>
+        <source>Do you really want to use this path? Selecting &quot;No&quot; will close this and not alter your instance path.</source>
+        <translation>Do ye truly want to use this path? Pickin&apos; &quot;Nay&quot; will close this and not alter yer ship path.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="-133"/>
@@ -7076,24 +7076,24 @@ Ye may have to fix yer mods because the game be still loggin' to scrolls an' lik
     </message>
     <message>
         <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+9"/>
-        <source>You're trying to specify an instance folder which was granted temporarily via Flatpak.
+        <source>You&apos;re trying to specify an instance folder which was granted temporarily via Flatpak.
 This is known to cause problems. After a restart the launcher might break, because it will no longer have access to that directory.
 
 Granting %1 access to it via Flatseal is recommended.</source>
-        <translation>Ye be tryin' to specify a ship chest which was granted temporarily via Flatpak.
-This be known to cause problems. After a restart the launcher might break, because it will no longer have access to that chest.
+        <translation>Ye&apos;re tryin&apos; to specify a ship folder which was granted temporarily via Flatpak.
+This be known to cause troubles. After a restart the launcher might break, because it will no longer have access to that directory.
 
-Grantin' %1 access to it via Flatseal be recommended.</translation>
+Grantin&apos; %1 access to it via Flatseal be recommended.</translation>
     </message>
     <message>
         <location line="-22"/>
         <source>Instance Folder</source>
-        <translation>Ship Chest</translation>
+        <translation>Ship Folder</translation>
     </message>
     <message>
         <location line="+8"/>
-        <source>You're trying to specify an instance folder which's path contains at least one '!'. Java is known to cause problems if that is the case, your instances (probably) won't start!</source>
-        <translation>Ye be tryin' to specify a ship chest which's path contains at least one '!'. Java be known to cause problems if that be the case, yer ships (probably) won't start!</translation>
+        <source>You&apos;re trying to specify an instance folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
+        <translation>Ye&apos;re tryin&apos; to specify a ship folder which&apos;s path contains at least one &apos;!&apos;. Java be known to cause troubles if that be the case, yer ships (probably) won&apos;t start!</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+142"/>
@@ -7122,17 +7122,17 @@ Grantin' %1 access to it via Flatseal be recommended.</translation>
     <message>
         <location line="+35"/>
         <source>Could not set the Windows GPU preference for this Java installation; launching anyway.</source>
-        <translation>Could not set the Windows GPU preference fer this Java installation; settin' sail anyway, by Davy Jones' locker.</translation>
+        <translation>Could not set the Windows GPU preference fer this Java installation; launchin&apos; anyway.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Could not clear the Windows GPU preference for this Java installation; launching anyway.</source>
-        <translation>Could not clear the Windows GPU preference fer this Java installation; settin' sail anyway, matey.</translation>
+        <translation>Could not clear the Windows GPU preference fer this Java installation; launchin&apos; anyway.</translation>
     </message>
     <message>
         <location line="+76"/>
-        <source>The wrapper command "%1" couldn't be found.</source>
-        <translation>The wrapper command "%1" couldn't be found.</translation>
+        <source>The wrapper command &quot;%1&quot; couldn&apos;t be found.</source>
+        <translation>The wrapper command &quot;%1&quot; couldn&apos;t be found.</translation>
     </message>
     <message>
         <location line="-103"/>
@@ -7142,7 +7142,7 @@ Grantin' %1 access to it via Flatseal be recommended.</translation>
     <message>
         <location line="+130"/>
         <source>Could not launch Minecraft: %1</source>
-        <extracomment>Error message displayed if instace can't start</extracomment>
+        <extracomment>Error message displayed if instace can&apos;t start</extracomment>
         <translation>Could not set sail Minecraft: %1</translation>
     </message>
 </context>
@@ -7151,27 +7151,27 @@ Grantin' %1 access to it via Flatseal be recommended.</translation>
     <message>
         <location filename="../launcher/minecraft/update/LegacyFMLLibrariesTask.cpp" line="+60"/>
         <source>Downloading FML libraries...</source>
-        <translation>Plunderin' FML libraries...</translation>
+        <translation>Plunderin&apos; FML libraries...</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>Failed creating FML library folder inside the instance.</source>
-        <translation>Failed creatin' FML library chest inside the ship.</translation>
+        <translation>Failed creatin&apos; FML library folder inside the ship.</translation>
     </message>
     <message>
         <location line="-59"/>
         <source>Checking for FML libraries...</source>
-        <translation>Checkin' fer FML libraries...</translation>
+        <translation>Checkin&apos; fer FML libraries...</translation>
     </message>
     <message>
         <location line="+50"/>
         <source>Copying FML libraries into the instance...</source>
-        <translation>Copyin' FML libraries into the ship...</translation>
+        <translation>Copyin&apos; FML libraries into the ship...</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Failed copying Forge/FML library: %1.</source>
-        <translation>Failed copyin' Forge/FML library: %1.</translation>
+        <translation>Failed copyin&apos; Forge/FML library: %1.</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -7180,7 +7180,7 @@ Grantin' %1 access to it via Flatseal be recommended.</translation>
 
 Reason:%2
 Please try again.</source>
-        <translation>Failed to plunder the followin' scrolls:
+        <translation>Failed to plunder the followin&apos; files:
 %1
 
 Reason:%2
@@ -7241,7 +7241,7 @@ Please try again.</translation>
     <message>
         <location filename="../launcher/modplatform/legacy_ftb/PackInstallTask.cpp" line="+69"/>
         <source>Downloading zip for %1</source>
-        <translation>Plunderin' zip fer %1</translation>
+        <translation>Plunderin&apos; zip fer %1</translation>
     </message>
     <message>
         <location line="+125"/>
@@ -7251,12 +7251,12 @@ Please try again.</translation>
     <message>
         <location line="-70"/>
         <source>Installing modpack</source>
-        <translation>Installin' modpack</translation>
+        <translation>Riggin&apos; modpack</translation>
     </message>
     <message>
         <location line="-25"/>
         <source>Extracting modpack</source>
-        <translation>Extractin' modpack</translation>
+        <translation>Unpackin&apos; modpack</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -7341,7 +7341,7 @@ Should it be removed now?</translation>
     <message>
         <location line="-105"/>
         <source>Search and filter...</source>
-        <translation>Scour an' filter...</translation>
+        <translation>Scour an&apos; filter...</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="+15"/>
@@ -7354,7 +7354,7 @@ Should it be removed now?</translation>
     <message>
         <location filename="../launcher/minecraft/update/LibrariesTask.cpp" line="+31"/>
         <source>Null jar is specified in the metadata, aborting.</source>
-        <translation>Null jar be specified in the metadata, abortin'.</translation>
+        <translation>Null jar be specified in the metadata, abortin&apos;.</translation>
     </message>
     <message>
         <location line="+50"/>
@@ -7368,7 +7368,7 @@ Reason:
     <message>
         <location line="-66"/>
         <source>Downloading required library files...</source>
-        <translation>Plunderin' required library scrolls...</translation>
+        <translation>Plunderin&apos; required library files...</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -7377,16 +7377,16 @@ Reason:
     </message>
     <message>
         <location line="+36"/>
-        <source>Some artifacts marked as 'local' are missing their files:
+        <source>Some artifacts marked as &apos;local&apos; are missing their files:
 %1
 
 You need to either add the files, or removed the packages that require them.
-You'll have to correct this problem manually.</source>
-        <translation>Some artifacts marked as 'local' be missin' their scrolls:
+You&apos;ll have to correct this problem manually.</source>
+        <translation>Some artifacts marked as &apos;local&apos; be missin&apos; their files:
 %1
 
-Ye need to either add the scrolls, or removed the packages that require them.
-Ye'll have to correct this problem manually.</translation>
+Ye need to either add the files, or removed the packages that require &apos;em.
+Ye&apos;ll have to correct this problem by hand.</translation>
     </message>
 </context>
 <context>
@@ -7400,7 +7400,7 @@ Ye'll have to correct this problem manually.</translation>
         <location line="-15"/>
         <source>Updating index for resource:
 %1</source>
-        <translation>Updatin' index fer resource:
+        <translation>Updatin&apos; index fer resource:
 %1</translation>
     </message>
 </context>
@@ -7424,7 +7424,7 @@ Ye'll have to correct this problem manually.</translation>
     <message>
         <location line="-3"/>
         <source>Clear the log</source>
-        <translation>Clear the log</translation>
+        <translation>Clear the logbook</translation>
     </message>
     <message>
         <location line="-53"/>
@@ -7440,7 +7440,7 @@ Ye'll have to correct this problem manually.</translation>
         <location filename="../launcher/ui/pages/instance/LogPage.cpp" line="+246"/>
         <location filename="../launcher/ui/pages/instance/LogPage.h" line="+68"/>
         <source>Minecraft Log</source>
-        <translation>Minecraft Log</translation>
+        <translation>Minecraft Logbook</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/LogPage.ui" line="-74"/>
@@ -7465,17 +7465,17 @@ Ye'll have to correct this problem manually.</translation>
     <message>
         <location line="-56"/>
         <source>Keep updating</source>
-        <translation>Keep updatin'</translation>
+        <translation>Keep updatin&apos;</translation>
     </message>
     <message>
         <location line="+43"/>
         <source>Copy the whole log into the clipboard</source>
-        <translation>Copy the whole log into the clipboard</translation>
+        <translation>Copy the whole logbook into the clipboard</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Upload the log to the paste service configured in preferences</source>
-        <translation>Upload the log to the paste service configured in preferences</translation>
+        <translation>Upload the logbook to the paste service configured in preferences</translation>
     </message>
 </context>
 <context>
@@ -7484,7 +7484,7 @@ Ye'll have to correct this problem manually.</translation>
         <location filename="../launcher/LoggedProcess.cpp" line="+108"/>
         <source>Process was killed by user.</source>
         <extracomment>Message displayed after the instance exits due to kill request</extracomment>
-        <translation>Process was killed by user.</translation>
+        <translation>Process was scuttled by user.</translation>
     </message>
     <message>
         <location line="-7"/>
@@ -7496,12 +7496,12 @@ Ye'll have to correct this problem manually.</translation>
         <location line="-5"/>
         <source>Process exited with code %1.</source>
         <extracomment>Message displayed on instance exit</extracomment>
-        <translation>Process exited wit' code %1.</translation>
+        <translation>Process exited wit&apos; code %1.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Process crashed with exitcode %1.</source>
-        <translation>Process crashed wit' exitcode %1.</translation>
+        <translation>Process crashed wit&apos; exitcode %1.</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -7518,13 +7518,13 @@ Ye'll have to correct this problem manually.</translation>
     </message>
     <message>
         <location line="+6"/>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;Add an account&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;Add an account&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Add an account&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Add an account&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Add a Microsoft account if you own Minecraft, or an offline account to play without authentication.</source>
-        <translation>Add a Microsoft account if ye own Minecraft, or an offline account to play wit'out authentication, me hearty.</translation>
+        <translation>Add a Microsoft account if ye own Minecraft, or an offline account to play without authentication.</translation>
     </message>
     <message>
         <location line="+24"/>
@@ -7557,7 +7557,7 @@ Ye'll have to correct this problem manually.</translation>
     <message>
         <location line="+20"/>
         <source>Could not read and compress %1</source>
-        <translation>Could not read an' compress %1</translation>
+        <translation>Could not read an&apos; compress %1</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -7566,8 +7566,8 @@ Ye'll have to correct this problem manually.</translation>
     </message>
     <message>
         <location line="-35"/>
-        <source>Folder doesn't exist</source>
-        <translation>Chest doesn't exist</translation>
+        <source>Folder doesn&apos;t exist</source>
+        <translation>Chest doesn&apos;t exist</translation>
     </message>
 </context>
 <context>
@@ -7580,7 +7580,7 @@ Ye'll have to correct this problem manually.</translation>
     <message>
         <location line="-20"/>
         <source>Extracting %1 was cancelled, because it was effectively outside of the target path %2</source>
-        <translation>Extractin' %1 was cancelled, because it was effectively outside o' the target path %2</translation>
+        <translation>Unpackin&apos; %1 was cancelled, because it was effectively outside o&apos; the target path %2</translation>
     </message>
     <message>
         <location line="-89"/>
@@ -7600,17 +7600,17 @@ Ye'll have to correct this problem manually.</translation>
     <message>
         <location line="+17"/>
         <source>Not enough free space to extract %1: about %2 is needed, but only %3 is free on %4.</source>
-        <translation>Not enough free space to extract %1: about %2 be needed, but only %3 be free on %4, matey.</translation>
+        <translation>Not enough free space to unpack %1: about %2 be needed, but only %3 be free on %4.</translation>
     </message>
     <message>
         <location line="+60"/>
         <source>Failed to extract file %1 to %2%3</source>
-        <translation>Failed to extract scroll %1 to %2%3</translation>
+        <translation>Failed to unpack file %1 to %2%3</translation>
     </message>
     <message>
         <location line="-74"/>
         <source>Extracting empty archives seems odd...</source>
-        <translation>Extractin' empty archives seems odd...</translation>
+        <translation>Unpackin&apos; empty archives seems odd...</translation>
     </message>
 </context>
 <context>
@@ -7618,7 +7618,7 @@ Ye'll have to correct this problem manually.</translation>
     <message>
         <location filename="../launcher/minecraft/auth/steps/MSADeviceCodeStep.cpp" line="+131"/>
         <source>Device authorization failed: required fields missing</source>
-        <translation>Device authorization failed: required fields missin'</translation>
+        <translation>Device authorization failed: required fields missin&apos;</translation>
     </message>
     <message>
         <location line="+25"/>
@@ -7634,7 +7634,7 @@ Ye'll have to correct this problem manually.</translation>
     <message>
         <location line="-71"/>
         <source>Logging in with Microsoft account(device code).</source>
-        <translation>Loggin' in wit' Microsoft account(device code), matey.</translation>
+        <translation>Loggin&apos; in with Microsoft account(device code).</translation>
     </message>
     <message>
         <location line="+207"/>
@@ -7683,7 +7683,7 @@ Ye'll have to correct this problem manually.</translation>
     <message>
         <location line="+97"/>
         <source>Sign in with Microsoft</source>
-        <translation>Sign in wit' Microsoft</translation>
+        <translation>Sign in wit&apos; Microsoft</translation>
     </message>
     <message>
         <location line="+243"/>
@@ -7693,7 +7693,7 @@ Ye'll have to correct this problem manually.</translation>
     <message>
         <location filename="../launcher/ui/dialogs/MSALoginDialog.cpp" line="+130"/>
         <source>Open %1 or scan the QR and enter the above code if needed.</source>
-        <translation>Open %1 or scan the QR an' enter the above code if needed, by Davy Jones' locker.</translation>
+        <translation>Open %1 or scan the QR an&apos; enter the above code if needed, by Davy Jones&apos; locker.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/MSALoginDialog.ui" line="-307"/>
@@ -7722,7 +7722,7 @@ Ye'll have to correct this problem manually.</translation>
     <message>
         <location line="-12"/>
         <source>Logging in with Microsoft account.</source>
-        <translation>Loggin' in wit' Microsoft account.</translation>
+        <translation>Loggin&apos; in with Microsoft account.</translation>
     </message>
     <message>
         <location line="-34"/>
@@ -7750,7 +7750,7 @@ Ye'll have to correct this problem manually.</translation>
     <message>
         <location line="-213"/>
         <source>Logs</source>
-        <translation>Logs</translation>
+        <translation>Logbooks</translation>
     </message>
     <message>
         <location line="+202"/>
@@ -7775,17 +7775,17 @@ Ye'll have to correct this problem manually.</translation>
     <message>
         <location line="+37"/>
         <source>Show or hide the status bar at the bottom of the window.</source>
-        <translation>Show or hide the status bar at the bottom o' the window, savvy.</translation>
+        <translation>Show or hide the status bar at the bottom o&apos; the window.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Stop the toolbars from being dragged around.</source>
-        <translation>Stop the toolbars from being dragged around.</translation>
+        <translation>Stop the toolbars from bein&apos; dragged around.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Restore the instance you deleted most recently.</source>
-        <translation>Restore the ship ye deleted most recently, matey.</translation>
+        <translation>Restore the ship ye scuttled most recently.</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -7794,13 +7794,13 @@ Ye'll have to correct this problem manually.</translation>
     </message>
     <message>
         <location line="+14"/>
-        <source>What's New...</source>
-        <translation>What's New...</translation>
+        <source>What&apos;s New...</source>
+        <translation>What&apos;s New...</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Browse what changed in each release of %1.</source>
-        <translation>Browse what changed in each release o' %1, arrr.</translation>
+        <translation>Browse what changed in each release o&apos; %1.</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -7825,12 +7825,12 @@ Ye'll have to correct this problem manually.</translation>
     <message>
         <location line="+3"/>
         <source>Launch the last played instance.</source>
-        <translation>Set sail the last played ship.</translation>
+        <translation>Launch the last sailed ship.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>&amp;Kill</source>
-        <translation>&amp;Kill</translation>
+        <translation>&amp;Scuttle</translation>
     </message>
     <message>
         <location line="+122"/>
@@ -7840,7 +7840,7 @@ Ye'll have to correct this problem manually.</translation>
     <message>
         <location line="+3"/>
         <source>Save the selected instance (loader, mods, configs and settings) as a reusable template.</source>
-        <translation>Save the selected ship (loader, mods, configs an' settings) as a reusable template, by Davy Jones' locker.</translation>
+        <translation>Save the selected ship (loader, mods, configs and settings) as a reusable template.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -7850,7 +7850,7 @@ Ye'll have to correct this problem manually.</translation>
     <message>
         <location line="+3"/>
         <source>Create a new instance from a saved template.</source>
-        <translation>Create a new ship from a saved template, matey.</translation>
+        <translation>Build a new ship from a saved template.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -7860,7 +7860,7 @@ Ye'll have to correct this problem manually.</translation>
     <message>
         <location line="+3"/>
         <source>Check and install mod updates for every instance in one go.</source>
-        <translation>Check an' install mod updates fer every ship in one go, by Davy Jones' locker.</translation>
+        <translation>Check and install mod updates fer every ship in one go.</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -7875,7 +7875,7 @@ Ye'll have to correct this problem manually.</translation>
     <message>
         <location line="+11"/>
         <source>Export the instance as a CurseForge-style zip.</source>
-        <translation>Export the ship as a CurseForge-style zip, arrr.</translation>
+        <translation>Export the ship as a CurseForge-style zip.</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -7884,13 +7884,13 @@ Ye'll have to correct this problem manually.</translation>
     </message>
     <message>
         <location line="+14"/>
-        <source>Don't pin any account as the default.</source>
-        <translation>Don't pin any account as the default.</translation>
+        <source>Don&apos;t pin any account as the default.</source>
+        <translation>Don&apos;t pin any account as the default.</translation>
     </message>
     <message>
         <location line="+91"/>
-        <source>Switch the launcher's look between light, dark and other themes.</source>
-        <translation>Switch the launcher's look 'tween light, dark an' other themes.</translation>
+        <source>Switch the launcher&apos;s look between light, dark and other themes.</source>
+        <translation>Switch the launcher&apos;s look &apos;tween light, dark an&apos; other themes.</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -7900,7 +7900,7 @@ Ye'll have to correct this problem manually.</translation>
     <message>
         <location line="+3"/>
         <source>Keep the selected instance at the top of its group.</source>
-        <translation>Keep the selected ship at the top o' its group, arrr.</translation>
+        <translation>Keep the selected ship at the top o&apos; its fleet.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -7915,7 +7915,7 @@ Ye'll have to correct this problem manually.</translation>
     <message>
         <location line="+3"/>
         <source>Copy the launcher version, system, Qt and Java information to the clipboard, ready to paste into a support chat.</source>
-        <translation>Copy the launcher version, system, Qt an' Java information to the clipboard, ready to paste into a support chat.</translation>
+        <translation>Copy the launcher version, system, Qt and Java information to the clipboard, ready to paste into a support parley.</translation>
     </message>
     <message>
         <location line="+122"/>
@@ -7925,7 +7925,7 @@ Ye'll have to correct this problem manually.</translation>
     <message>
         <location line="+14"/>
         <source>Choose which account to play with.</source>
-        <translation>Choose which account to play wit'.</translation>
+        <translation>Choose which account to play wit&apos;.</translation>
     </message>
     <message>
         <location line="+41"/>
@@ -7935,7 +7935,7 @@ Ye'll have to correct this problem manually.</translation>
     <message>
         <location line="+3"/>
         <source>Open the bot terminal to control Minecraft bots.</source>
-        <translation>Open the bot terminal to control Minecraft bots, savvy.</translation>
+        <translation>Open the bot terminal to command Minecraft bots.</translation>
     </message>
     <message>
         <location line="-736"/>
@@ -7944,12 +7944,12 @@ Ye'll have to correct this problem manually.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.cpp" line="+1891"/>
-        <source>You are about to delete "%1"%2.
+        <source>You are about to delete &quot;%1&quot;%2.
 This may be permanent and will completely delete the instance.
 
 Are you sure?</source>
-        <translation>Ye be about to delete "%1"%2.
-This may be permanent an' will completely delete the ship.
+        <translation>Ye be about to scuttle &quot;%1&quot;%2.
+This may be permanent and will completely delete the ship.
 
 Be ye sure?</translation>
     </message>
@@ -8004,7 +8004,7 @@ Be ye sure?</translation>
     <message>
         <location line="+1"/>
         <source>This kind of instance cannot be checked automatically.</source>
-        <translation>This kind o' ship cannot be checked automatically.</translation>
+        <translation>This kind o&apos; ship cannot be checked automatically.</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -8053,13 +8053,13 @@ Be ye sure?</translation>
     </message>
     <message>
         <location line="+6"/>
-        <source>Java (instance "%1"): %2</source>
-        <translation>Java (ship "%1"): %2</translation>
+        <source>Java (instance &quot;%1&quot;): %2</source>
+        <translation>Java (ship &quot;%1&quot;): %2</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Diagnostics copied to the clipboard - paste it into a support chat.</source>
-        <translation>Diagnostics copied to the clipboard - paste it into a support chat, arrr.</translation>
+        <translation>Diagnostics copied to the clipboard - paste it into a support parley.</translation>
     </message>
     <message>
         <location line="+64"/>
@@ -8081,32 +8081,32 @@ Be ye sure?</translation>
     <message>
         <location line="-9"/>
         <source>No instance has been launched yet.</source>
-        <translation>No ship has been set sail yet.</translation>
+        <translation>No ship has been launched yet.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last launched instance no longer exists.</source>
-        <translation>Last set sail ship no longer exists.</translation>
+        <translation>Last launched ship no longer exists.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Instance is already running.</source>
-        <translation>Ship be already runnin'.</translation>
+        <translation>Ship be already sailin&apos;.</translation>
     </message>
     <message>
         <location line="+120"/>
-        <source>Your instance folder contains '!' and this is known to cause Java problems!</source>
-        <translation>Yer ship chest contains '!' an' this be known to cause Java problems!</translation>
+        <source>Your instance folder contains &apos;!&apos; and this is known to cause Java problems!</source>
+        <translation>Yer ship folder contains &apos;!&apos; and this be known to cause Java troubles!</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.ui" line="+397"/>
         <source>&amp;Change Group...</source>
-        <translation>&amp;Change Group...</translation>
+        <translation>&amp;Change Fleet...</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.cpp" line="+21"/>
-        <source>Your instance folder is in a temporary folder: '%1'!</source>
-        <translation>Yer ship chest be in a temporary chest: '%1'!</translation>
+        <source>Your instance folder is in a temporary folder: &apos;%1&apos;!</source>
+        <translation>Yer ship folder be in a temporary folder: &apos;%1&apos;!</translation>
     </message>
     <message>
         <location line="-33"/>
@@ -8116,12 +8116,12 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/ui/MainWindow.ui" line="-152"/>
         <source>&amp;Undo Last Instance Deletion</source>
-        <translation>&amp;Undo Last Ship Deletion</translation>
+        <translation>&amp;Undo Last Ship Scuttlin&apos;</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Add Instanc&amp;e...</source>
-        <translation>Add Instanc&amp;e...</translation>
+        <translation>Add Shi&amp;p...</translation>
     </message>
     <message>
         <location line="+489"/>
@@ -8131,7 +8131,7 @@ Be ye sure?</translation>
     <message>
         <location line="-96"/>
         <source>Open the instance icons folder in a file browser.</source>
-        <translation>Open the ship icons chest in a scroll browser.</translation>
+        <translation>Open the ship icons folder in a file browser.</translation>
     </message>
     <message>
         <location line="+158"/>
@@ -8152,14 +8152,14 @@ Be ye sure?</translation>
         <location filename="../launcher/ui/MainWindow.cpp" line="-260"/>
         <source> and its %n registered shortcut(s)</source>
         <translation>
-            <numerusform> an' its %n registered shortcut(s)</numerusform>
-            <numerusform> an' its %n registered shortcut(s)</numerusform>
+            <numerusform> and its %n registered shortcut(s)</numerusform>
+            <numerusform> and its %n registered shortcut(s)</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.ui" line="+127"/>
         <source>Open the bug tracker to report a bug with %1.</source>
-        <translation>Open the bug tracker to report a bug wit' %1, me hearty.</translation>
+        <translation>Open the bug tracker to report a bug wit&apos; %1, me hearty.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.cpp" line="-782"/>
@@ -8173,7 +8173,7 @@ Be ye sure?</translation>
 
 URL:
 %2</source>
-        <translation>Do ye want to plunder an' import a modpack from:
+        <translation>Do ye want to plunder and import a modpack from:
 %1
 
 URL:
@@ -8182,12 +8182,12 @@ URL:
     <message>
         <location line="+330"/>
         <source>This instance is not editable. It may be broken, invalid, or too old. Check logs for details.</source>
-        <translation>This ship be not editable. It may be broken, invalid, or too old. Check logs fer details.</translation>
+        <translation>This ship be not editable. It may be broken, invalid, or too old. Check logbooks fer details.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.ui" line="+81"/>
         <source>View current and previous launcher logs</source>
-        <translation>View current an' previous launcher logs</translation>
+        <translation>View current and previous launcher logbooks</translation>
     </message>
     <message>
         <location line="-161"/>
@@ -8197,12 +8197,12 @@ URL:
     <message>
         <location line="-83"/>
         <source>Creates a shortcut on a selected folder to launch the selected instance.</source>
-        <translation>Creates a shortcut on a selected chest to set sail the selected ship, savvy.</translation>
+        <translation>Creates a shortcut on a selected folder to launch the selected ship.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.cpp" line="-120"/>
         <source>Rename group</source>
-        <translation>Rename group</translation>
+        <translation>Rename fleet</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.ui" line="+94"/>
@@ -8217,17 +8217,17 @@ URL:
     <message>
         <location filename="../launcher/ui/MainWindow.cpp" line="+9"/>
         <source>Group already exists. :/</source>
-        <translation>Group already exists. :/</translation>
+        <translation>Fleet already exists. :/</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.ui" line="-274"/>
         <source>Kill the running instance.</source>
-        <translation>Kill the runnin' ship.</translation>
+        <translation>Scuttle the sailin&apos; ship.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.cpp" line="-19"/>
         <source>Delete group</source>
-        <translation>Delete group</translation>
+        <translation>Delete fleet</translation>
     </message>
     <message>
         <location line="+282"/>
@@ -8272,12 +8272,12 @@ URL:
     <message>
         <location filename="../launcher/ui/MainWindow.cpp" line="+43"/>
         <source>The selected instance is currently running and cannot be deleted. Please stop the instance before attempting to delete it.</source>
-        <translation>The selected ship be currently runnin' an' cannot be deleted. Please stop the ship afore attemptin' to delete it.</translation>
+        <translation>The selected ship be currently sailin&apos; and cannot be scuttled. Please stop the ship before attemptin&apos; to delete it.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.ui" line="+517"/>
         <source>Open the Java folder in a file browser. Only available if the built-in Java downloader is used.</source>
-        <translation>Open the Java chest in a scroll browser. Only available if the built-in Java downloader be used.</translation>
+        <translation>Open the Java folder in a file browser. Only available if the built-in Java downloader be used.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.cpp" line="-771"/>
@@ -8287,7 +8287,7 @@ URL:
     <message>
         <location filename="../launcher/ui/MainWindow.ui" line="-55"/>
         <source>Open one of the folders shared between instances.</source>
-        <translation>Open one o' the chests shared 'tween ships.</translation>
+        <translation>Open one o&apos; the folders shared between ships.</translation>
     </message>
     <message>
         <location line="-454"/>
@@ -8307,7 +8307,7 @@ URL:
     <message>
         <location filename="../launcher/ui/MainWindow.cpp" line="+161"/>
         <source>The modpack, mod, or resource %1 is blocked for third-parties! Please download it manually.</source>
-        <translation>The modpack, mod, or resource %1 be blocked fer third-parties! Please plunder it manually, by Davy Jones' locker.</translation>
+        <translation>The modpack, mod, or resource %1 be blocked fer third-parties! Please haul it aboard by hand.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.ui" line="-301"/>
@@ -8324,17 +8324,17 @@ URL:
         <source>No instance available to add the resource to.
 Please create a new instance before attempting to install this resource again.</source>
         <translation>No ship available to add the resource to.
-Please create a new ship afore attemptin' to install this resource again.</translation>
+Please build a new ship before attemptin&apos; to install this resource again.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.ui" line="-216"/>
         <source>Change the instance settings, mods and versions.</source>
-        <translation>Change the ship settings, mods an' versions, savvy.</translation>
+        <translation>Change the ship settings, mods and versions.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.cpp" line="+755"/>
         <source>This is a problem: &lt;br/&gt; - The launcher will likely be deleted without warning by the operating system &lt;br/&gt; - close the launcher now and extract it to a real location, not a temporary folder</source>
-        <translation>This be a problem: &lt;br/&gt; - The launcher will likely be deleted wit'out warnin' by the operatin' system &lt;br/&gt; - close the launcher now an' extract it to a real location, not a temporary chest</translation>
+        <translation>This be a problem: &lt;br/&gt; - The launcher will likely be deleted without warnin&apos; by the operatin&apos; system &lt;br/&gt; - close the launcher now and unpack it to a real location, not a temporary folder</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.ui" line="+315"/>
@@ -8343,8 +8343,8 @@ Please create a new ship afore attemptin' to install this resource again.</trans
     </message>
     <message>
         <location line="-301"/>
-        <source>Open the selected instance's root folder in a file browser.</source>
-        <translation>Open the selected instance's root chest in a scroll browser.</translation>
+        <source>Open the selected instance&apos;s root folder in a file browser.</source>
+        <translation>Open the selected ship&apos;s root folder in a file browser.</translation>
     </message>
     <message>
         <location line="+113"/>
@@ -8369,12 +8369,12 @@ Please create a new ship afore attemptin' to install this resource again.</trans
     <message>
         <location line="+324"/>
         <source>Get help with %1 or Minecraft.</source>
-        <translation>Get help wit' %1 or Minecraft.</translation>
+        <translation>Get help wit&apos; %1 or Minecraft.</translation>
     </message>
     <message>
         <location line="-213"/>
-        <source>Open the launcher's root folder in a file browser.</source>
-        <translation>Open the launcher's root chest in a scroll browser, arrr.</translation>
+        <source>Open the launcher&apos;s root folder in a file browser.</source>
+        <translation>Open the launcher&apos;s root chest in a scroll browser, arrr.</translation>
     </message>
     <message>
         <location line="+96"/>
@@ -8409,7 +8409,7 @@ Please create a new ship afore attemptin' to install this resource again.</trans
     <message>
         <location line="-469"/>
         <source>Warnings</source>
-        <translation>Warnings</translation>
+        <translation>Warnin&apos;s</translation>
     </message>
     <message>
         <location line="-920"/>
@@ -8424,7 +8424,7 @@ Please create a new ship afore attemptin' to install this resource again.</trans
     <message>
         <location line="+563"/>
         <source>Enjoying PollyMC-Continued?</source>
-        <translation>Enjoyin' PollyMC-Continued?</translation>
+        <translation>Enjoyin&apos; PollyMC-Continued?</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -8449,7 +8449,7 @@ Please create a new ship afore attemptin' to install this resource again.</trans
     <message>
         <location line="-99"/>
         <source>Failed to undo trashing instance</source>
-        <translation>Failed to undo trashin' ship</translation>
+        <translation>Failed to undo scuttlin&apos; ship</translation>
     </message>
     <message>
         <location line="-1107"/>
@@ -8459,8 +8459,8 @@ Please create a new ship afore attemptin' to install this resource again.</trans
     </message>
     <message>
         <location line="-149"/>
-        <source>"%1": %2</source>
-        <translation>"%1": %2</translation>
+        <source>&quot;%1&quot;: %2</source>
+        <translation>&quot;%1&quot;: %2</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -8470,17 +8470,17 @@ Please create a new ship afore attemptin' to install this resource again.</trans
     <message>
         <location line="+1"/>
         <source>%1 of your reports have news.</source>
-        <translation>%1 o' yer reports have news.</translation>
+        <translation>%1 o&apos; yer reports have news.</translation>
     </message>
     <message>
         <location line="+147"/>
-        <source>"Sample report": Seen - the team is looking into it</source>
-        <translation>"Sample report": Seen - the team be lookin' into it</translation>
+        <source>&quot;Sample report&quot;: Seen - the team is looking into it</source>
+        <translation>&quot;Sample report&quot;: Seen - the crew be lookin&apos; into it</translation>
     </message>
     <message>
         <location line="+945"/>
         <source>Cannot rename group</source>
-        <translation>Cannot rename group</translation>
+        <translation>Cannot rename fleet</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.ui" line="-81"/>
@@ -8501,12 +8501,12 @@ Please create a new ship afore attemptin' to install this resource again.</trans
     <message>
         <location filename="../launcher/ui/MainWindow.cpp" line="+802"/>
         <source>%1 was successfully added to your PATH. You can now start it by running `%2`.</source>
-        <translation>%1 was successfully added to yer PATH. Ye can now start it by runnin' `%2`.</translation>
+        <translation>%1 was successfully added to yer PATH. Ye can now start it by runnin&apos; `%2`.</translation>
     </message>
     <message>
         <location line="+330"/>
         <source>You have now two options: &lt;br/&gt; - change the instance folder in the settings &lt;br/&gt; - move this installation of %1 to a different folder</source>
-        <translation>Ye have now two options: &lt;br/&gt; - change the ship chest in the settings &lt;br/&gt; - move this installation o' %1 to a different chest</translation>
+        <translation>Ye have now two options: &lt;br/&gt; - change the ship folder in the settings &lt;br/&gt; - move this installation o&apos; %1 to a different folder</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.ui" line="-578"/>
@@ -8516,7 +8516,7 @@ Please create a new ship afore attemptin' to install this resource again.</trans
     <message>
         <location filename="../launcher/ui/MainWindow.cpp" line="-285"/>
         <source>Cannot Delete Running Instance</source>
-        <translation>Cannot Delete Runnin' Ship</translation>
+        <translation>Cannot Scuttle Sailin&apos; Ship</translation>
     </message>
     <message>
         <location line="-1571"/>
@@ -8556,7 +8556,7 @@ Please create a new ship afore attemptin' to install this resource again.</trans
     <message>
         <location filename="../launcher/ui/MainWindow.ui" line="+227"/>
         <source>Open the logs folder in a file browser.</source>
-        <translation>Open the logs chest in a scroll browser.</translation>
+        <translation>Open the logbooks folder in a file browser.</translation>
     </message>
     <message>
         <location line="-332"/>
@@ -8580,8 +8580,8 @@ Please create a new ship afore attemptin' to install this resource again.</trans
     </message>
     <message>
         <location line="-391"/>
-        <source>What's New Toolbar</source>
-        <translation>What's New Toolbar</translation>
+        <source>What&apos;s New Toolbar</source>
+        <translation>What&apos;s New Toolbar</translation>
     </message>
     <message>
         <location line="+195"/>
@@ -8596,7 +8596,7 @@ Please create a new ship afore attemptin' to install this resource again.</trans
     <message>
         <location line="+3"/>
         <source>Backup the selected instance as a zip file.</source>
-        <translation>Backup the selected ship as a zip scroll, matey.</translation>
+        <translation>Backup the selected ship as a zip file.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -8606,7 +8606,7 @@ Please create a new ship afore attemptin' to install this resource again.</trans
     <message>
         <location line="+3"/>
         <source>Open the crash reports folder for the selected instance.</source>
-        <translation>Open the crash reports chest fer the selected ship, matey.</translation>
+        <translation>Open the crash reports folder fer the selected ship.</translation>
     </message>
     <message>
         <location line="+127"/>
@@ -8616,7 +8616,7 @@ Please create a new ship afore attemptin' to install this resource again.</trans
     <message>
         <location line="+177"/>
         <source>Look for missing Java, broken or conflicting mods, a wrong loader version or too little memory/disk space before launching.</source>
-        <translation>Look fer missin' Java, broken or conflictin' mods, a wrong loader version or too little memory/disk space afore settin' sail, by Davy Jones' locker.</translation>
+        <translation>Look fer missin&apos; Java, broken or conflictin&apos; mods, a wrong loader version or too little memory/disk space before launchin&apos;.</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -8628,7 +8628,7 @@ Please create a new ship afore attemptin' to install this resource again.</trans
     <message>
         <location line="+3"/>
         <source>See what the team answered to the bug reports you sent from this launcher.</source>
-        <translation>See what the team answered to the bug reports ye sent from this launcher.</translation>
+        <translation>See what the crew answered to the bug reports ye sent from this launcher.</translation>
     </message>
     <message>
         <location line="+44"/>
@@ -8638,32 +8638,32 @@ Please create a new ship afore attemptin' to install this resource again.</trans
     <message>
         <location line="+81"/>
         <source>Open the widget themes folder in a file browser.</source>
-        <translation>Open the widget themes chest in a scroll browser, by Davy Jones' locker.</translation>
+        <translation>Open the widget themes chest in a scroll browser, by Davy Jones&apos; locker.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.cpp" line="+913"/>
         <source>Group name</source>
-        <translation>Group name</translation>
+        <translation>Fleet name</translation>
     </message>
     <message>
         <location line="+360"/>
         <source>Deleting</source>
-        <translation>Deletin'</translation>
+        <translation>Scuttlin&apos;</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.ui" line="-58"/>
         <source>View logs</source>
-        <translation>View logs</translation>
+        <translation>View logbooks</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.cpp" line="-572"/>
-        <source>Invalid import link: missing 'url' parameter.</source>
-        <translation>Invalid import link: missin' 'url' parameter, me hearty.</translation>
+        <source>Invalid import link: missing &apos;url&apos; parameter.</source>
+        <translation>Invalid import link: missin&apos; &apos;url&apos; parameter.</translation>
     </message>
     <message>
         <location line="-492"/>
         <source>&amp;Rename group</source>
-        <translation>&amp;Rename group</translation>
+        <translation>&amp;Rename fleet</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.ui" line="-180"/>
@@ -8690,10 +8690,10 @@ Please create a new ship afore attemptin' to install this resource again.</trans
     <message>
         <location filename="../launcher/ui/MainWindow.cpp" line="-334"/>
         <source>Metadata cache clear Failed!
-To clear the metadata cache manually, press Folders -&gt; View Launcher Root Folder, and after closing the launcher delete the folder named "meta"
+To clear the metadata cache manually, press Folders -&gt; View Launcher Root Folder, and after closing the launcher delete the folder named &quot;meta&quot;
 </source>
         <translation>Metadata cache clear Failed!
-To clear the metadata cache manually, press Chests -&gt; View Launcher Root Chest, an' after closin' the launcher delete the chest named "meta"
+To clear the metadata cache by hand, press Folders -&gt; View Launcher Root Folder, and after closin&apos; the launcher delete the folder named &quot;meta&quot;
 </translation>
     </message>
     <message>
@@ -8713,8 +8713,8 @@ To clear the metadata cache manually, press Chests -&gt; View Launcher Root Ches
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.cpp" line="+367"/>
-        <source>Your instance folder contains 'Rar$' - that means you haven't extracted the launcher archive!</source>
-        <translation>Yer ship chest contains 'Rar$' - that means ye haven't extracted the launcher archive!</translation>
+        <source>Your instance folder contains &apos;Rar$&apos; - that means you haven&apos;t extracted the launcher archive!</source>
+        <translation>Yer ship folder contains &apos;Rar$&apos; - that means ye haven&apos;t unpacked the launcher archive!</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.ui" line="-191"/>
@@ -8729,19 +8729,19 @@ To clear the metadata cache manually, press Chests -&gt; View Launcher Root Ches
     <message>
         <location line="-309"/>
         <source>Delete the selected instance.</source>
-        <translation>Delete the selected ship.</translation>
+        <translation>Scuttle the selected ship.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.cpp" line="-1343"/>
         <source>&amp;Delete group</source>
-        <translation>&amp;Delete group</translation>
+        <translation>&amp;Delete fleet</translation>
     </message>
     <message>
         <location line="+751"/>
         <source>Some instances and shortcuts could not be restored.
 Please check your trashbin to manually restore them.</source>
-        <translation>Some ships an' shortcuts could not be restored.
-Please check yer trashbin to manually restore them.</translation>
+        <translation>Some ships and shortcuts could not be restored.
+Please check yer trashbin to restore &apos;em by hand.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.ui" line="+61"/>
@@ -8751,7 +8751,7 @@ Please check yer trashbin to manually restore them.</translation>
     <message>
         <location filename="../launcher/ui/MainWindow.cpp" line="-765"/>
         <source>&amp;Create instance</source>
-        <translation>&amp;Create ship</translation>
+        <translation>&amp;Build ship</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.ui" line="+66"/>
@@ -8761,12 +8761,12 @@ Please check yer trashbin to manually restore them.</translation>
     <message>
         <location line="-243"/>
         <source>Launch the selected instance.</source>
-        <translation>Set sail the selected ship.</translation>
+        <translation>Launch the selected ship.</translation>
     </message>
     <message>
         <location line="+69"/>
-        <source>Change the selected instance's group.</source>
-        <translation>Change the selected instance's group.</translation>
+        <source>Change the selected instance&apos;s group.</source>
+        <translation>Change the selected ship&apos;s fleet.</translation>
     </message>
     <message>
         <location line="+138"/>
@@ -8790,8 +8790,8 @@ Please check yer trashbin to manually restore them.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.ui" line="-373"/>
-        <source>Change the selected instance's icon.</source>
-        <translation>Change the selected instance's icon.</translation>
+        <source>Change the selected instance&apos;s icon.</source>
+        <translation>Change the selected ship&apos;s icon.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.cpp" line="-377"/>
@@ -8802,17 +8802,17 @@ Please check yer trashbin to manually restore them.</translation>
         <location line="-290"/>
         <location line="+22"/>
         <source>Enter a new group name.</source>
-        <translation>Enter a new group name.</translation>
+        <translation>Enter a new fleet name.</translation>
     </message>
     <message>
         <location line="+273"/>
         <source>An error occurred while trying to add %1 to PATH</source>
-        <translation>An error occurred while tryin' to add %1 to PATH</translation>
+        <translation>An error occurred while tryin&apos; to add %1 to PATH</translation>
     </message>
     <message>
         <location line="-283"/>
-        <source>Are you sure you want to delete the group '%1'?</source>
-        <translation>Be ye sure ye want to delete the group '%1'?</translation>
+        <source>Are you sure you want to delete the group &apos;%1&apos;?</source>
+        <translation>Be ye sure ye want to delete the fleet &apos;%1&apos;?</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.ui" line="-116"/>
@@ -8822,7 +8822,7 @@ Please check yer trashbin to manually restore them.</translation>
     <message>
         <location line="+310"/>
         <source>Open the instances folder in a file browser.</source>
-        <translation>Open the ships chest in a scroll browser.</translation>
+        <translation>Open the ships folder in a file browser.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.cpp" line="-139"/>
@@ -8840,7 +8840,7 @@ Please check yer trashbin to manually restore them.</translation>
     <message>
         <location line="+198"/>
         <source>The instance updated to pack version %1 successfully.</source>
-        <translation>The ship updated to pack version %1 successfully, me hearty.</translation>
+        <translation>The ship updated to pack version %1 successfully.</translation>
     </message>
     <message>
         <location line="-126"/>
@@ -8885,7 +8885,7 @@ Please check yer trashbin to manually restore them.</translation>
     <message>
         <location line="+137"/>
         <source>The instance failed to update to pack version %1. Please check launcher logs for more information.</source>
-        <translation>The ship failed to update to pack version %1. Please check launcher logs fer more information.</translation>
+        <translation>The ship failed to update to pack version %1. Please check launcher logbooks fer more information.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/ManagedPackPage.ui" line="-26"/>
@@ -8905,7 +8905,7 @@ Please check yer trashbin to manually restore them.</translation>
     <message>
         <location filename="../launcher/ui/pages/instance/ManagedPackPage.cpp" line="-141"/>
         <source>Warnings</source>
-        <translation>Warnings</translation>
+        <translation>Warnin&apos;s</translation>
     </message>
     <message>
         <location line="+140"/>
@@ -8920,7 +8920,7 @@ Do not use a different format than the one mentioned as it may break the instanc
 Make sure you also trust the URL.
 </source>
         <translation>This be a local modpack.
-This can be updated either using a scroll in %1 format or an URL.
+This can be updated either usin&apos; a file in %1 format or an URL.
 Do not use a different format than the one mentioned as it may break the ship.
 Make sure ye also trust the URL.
 </translation>
@@ -8928,7 +8928,7 @@ Make sure ye also trust the URL.
     <message>
         <location line="+85"/>
         <source>Failed to search for available versions.</source>
-        <translation>Failed to scour fer available versions.</translation>
+        <translation>Failed to search fer available versions.</translation>
     </message>
     <message>
         <location line="-90"/>
@@ -8949,7 +8949,7 @@ Make sure ye also trust the URL.
     <message>
         <location filename="../launcher/ui/pages/instance/ManagedPackPage.ui" line="-34"/>
         <source>Fetching versions...</source>
-        <translation>Fetchin' versions...</translation>
+        <translation>Fetchin&apos; versions...</translation>
     </message>
     <message>
         <location line="-110"/>
@@ -8969,7 +8969,7 @@ Make sure ye also trust the URL.
     <message>
         <location filename="../launcher/ui/pages/instance/ManagedPackPage.cpp" line="+78"/>
         <source>Failed to request changelog data for this modpack.</source>
-        <translation>Failed to request changelog data fer this modpack, matey.</translation>
+        <translation>Failed to request changelog data fer this modpack.</translation>
     </message>
 </context>
 <context>
@@ -8977,7 +8977,7 @@ Make sure ye also trust the URL.
     <message>
         <location filename="../launcher/meta/BaseEntity.cpp" line="+124"/>
         <source>Loading local file</source>
-        <translation>Loadin' local scroll</translation>
+        <translation>Loadin&apos; local file</translation>
     </message>
 </context>
 <context>
@@ -9022,7 +9022,7 @@ Make sure ye also trust the URL.
     <message>
         <location line="+55"/>
         <source>, last played on %1 for %2</source>
-        <translation>, last played on %1 fer %2</translation>
+        <translation>, last sailed on %1 fer %2</translation>
     </message>
     <message>
         <location line="-798"/>
@@ -9037,7 +9037,7 @@ Make sure ye also trust the URL.
     <message>
         <location line="+23"/>
         <source>, total played for %1</source>
-        <translation>, total played fer %1</translation>
+        <translation>, total sailed fer %1</translation>
     </message>
     <message>
         <location line="-816"/>
@@ -9118,7 +9118,7 @@ Make sure ye also trust the URL.
     <message>
         <location line="-57"/>
         <source>Fetching the Minecraft profile.</source>
-        <translation>Fetchin' the Minecraft profile.</translation>
+        <translation>Fetchin&apos; the Minecraft profile.</translation>
     </message>
     <message>
         <location line="+43"/>
@@ -9166,8 +9166,8 @@ Make sure ye also trust the URL.
     </message>
     <message>
         <location line="-738"/>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600; color:#f5c211;"&gt;Warning&lt;/span&gt;&lt;span style=" color:#f5c211;"&gt;: The maximized option may not be fully supported on all Minecraft versions.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600; color:#f5c211;"&gt;Warnin'&lt;/span&gt;&lt;span style=" color:#f5c211;"&gt;: The maximized option may not be fully supported on all Minecraft versions.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: The maximized option may not be fully supported on all Minecraft versions.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warnin&apos;&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: The maximized option may not be fully supported on all Minecraft versions.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+270"/>
@@ -9192,12 +9192,12 @@ Make sure ye also trust the URL.
     <message>
         <location line="+24"/>
         <source>&amp;Record time playing this instance</source>
-        <translation>&amp;Record time playin' this ship</translation>
+        <translation>&amp;Record time playin&apos; this ship</translation>
     </message>
     <message>
         <location line="+158"/>
-        <source>Sets Windows' GPU preference for this Java installation to High performance. Affects every app using the same javaw.exe.</source>
-        <translation>Sets Windows' GPU preference fer this Java installation to High performance. Affects every app using the same javaw.exe.</translation>
+        <source>Sets Windows&apos; GPU preference for this Java installation to High performance. Affects every app using the same javaw.exe.</source>
+        <translation>Sets Windows&apos; GPU preference fer this Java installation to High performance. Affects every app usin&apos; the same javaw.exe.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="-582"/>
@@ -9207,14 +9207,14 @@ Make sure ye also trust the URL.
     <message>
         <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+348"/>
         <source>Select Global Data Packs Folder</source>
-        <translation>Select Global Data Packs Chest</translation>
+        <translation>Pick Global Data Packs Folder</translation>
     </message>
     <message>
         <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+91"/>
         <source>Allows installing data packs across all worlds if an applicable mod is installed.
-It is most likely you will need to change the path - please refer to the mod's website.</source>
-        <translation>Allows installin' data packs across all worlds if an applicable mod be installed.
-It be most likely ye will need to change the path - please refer to the mod's website.</translation>
+It is most likely you will need to change the path - please refer to the mod&apos;s website.</source>
+        <translation>Allows installin&apos; data packs across all worlds if an applicable mod be installed.
+It be most likely ye will need to change the path - please refer to the mod&apos;s website.</translation>
     </message>
     <message>
         <location line="-161"/>
@@ -9254,7 +9254,7 @@ It be most likely ye will need to change the path - please refer to the mod's we
     <message>
         <location line="-606"/>
         <source>The settings here are overrides for global settings.</source>
-        <translation>The settings here be overrides fer global settings, me hearty.</translation>
+        <translation>The settings here be overrides fer global settings.</translation>
     </message>
     <message>
         <location line="+216"/>
@@ -9279,7 +9279,7 @@ It be most likely ye will need to change the path - please refer to the mod's we
     <message>
         <location line="+277"/>
         <source>Use Zink, a Mesa OpenGL driver that implements OpenGL on top of Vulkan. Performance may vary depending on the situation. Note: If no suitable Vulkan driver is found, software rendering will be used.</source>
-        <translation>Use Zink, a Mesa OpenGL driver that implements OpenGL on top o' Vulkan. Performance may vary dependin' on the situation. Note: If no suitable Vulkan driver be found, software renderin' will be used.</translation>
+        <translation>Use Zink, a Mesa OpenGL driver that implements OpenGL on top o&apos; Vulkan. Performance may vary dependin&apos; on the situation. Note: If no suitable Vulkan driver be found, software renderin&apos; will be used.</translation>
     </message>
     <message>
         <location line="-749"/>
@@ -9288,8 +9288,8 @@ It be most likely ye will need to change the path - please refer to the mod's we
     </message>
     <message>
         <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="-501"/>
-        <source>&lt;span style=" font-weight:600; color:#f5c211;"&gt;Warning&lt;/span&gt;&lt;span style=" color:#f5c211;"&gt;: The maximized option is not fully supported on this Minecraft version.&lt;/span&gt;</source>
-        <translation>&lt;span style=" font-weight:600; color:#f5c211;"&gt;Warnin'&lt;/span&gt;&lt;span style=" color:#f5c211;"&gt;: The maximized option be not fully supported on this Minecraft version.&lt;/span&gt;</translation>
+        <source>&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: The maximized option is not fully supported on this Minecraft version.&lt;/span&gt;</source>
+        <translation>&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warnin&apos;&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: The maximized option be not fully supported on this Minecraft version.&lt;/span&gt;</translation>
     </message>
     <message>
         <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+573"/>
@@ -9320,12 +9320,12 @@ It be most likely ye will need to change the path - please refer to the mod's we
     <message>
         <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="-309"/>
         <source>When the game is launched, show the console window</source>
-        <translation>When the game be set sail, show the console window</translation>
+        <translation>When the game be launched, show the console window</translation>
     </message>
     <message>
         <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="-75"/>
         <source>MangoHud could not be found on your system.</source>
-        <translation>MangoHud could not be found on yer system, me hearty.</translation>
+        <translation>MangoHud could not be found on yer system.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+389"/>
@@ -9335,7 +9335,7 @@ It be most likely ye will need to change the path - please refer to the mod's we
     <message>
         <location line="+145"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Use the discrete GPU instead of the primary GPU.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Use the discrete GPU instead o' the primary GPU.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Use the discrete GPU instead o&apos; the primary GPU.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-443"/>
@@ -9344,8 +9344,8 @@ It be most likely ye will need to change the path - please refer to the mod's we
     </message>
     <message>
         <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="-5"/>
-        <source>Feral Interactive's GameMode could not be found on your system.</source>
-        <translation>Feral Interactive's GameMode could not be found on yer system, by Davy Jones' locker.</translation>
+        <source>Feral Interactive&apos;s GameMode could not be found on your system.</source>
+        <translation>Feral Interactive&apos;s GameMode could not be found on yer system.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="-129"/>
@@ -9359,8 +9359,8 @@ It be most likely ye will need to change the path - please refer to the mod's we
     </message>
     <message>
         <location line="+390"/>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable MangoHud's advanced performance overlay.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable MangoHud's advanced performance overlay.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable MangoHud&apos;s advanced performance overlay.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable MangoHud&apos;s advanced performance overlay.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-107"/>
@@ -9399,8 +9399,8 @@ It be most likely ye will need to change the path - please refer to the mod's we
     </message>
     <message>
         <location line="+445"/>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable Feral Interactive's GameMode, to potentially improve gaming performance.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable Feral Interactive's GameMode, to potentially improve gamin' performance.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable Feral Interactive&apos;s GameMode, to potentially improve gaming performance.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable Feral Interactive&apos;s GameMode, to potentially improve gamin&apos; performance.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-653"/>
@@ -9415,7 +9415,7 @@ It be most likely ye will need to change the path - please refer to the mod's we
     <message>
         <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="-68"/>
         <source>Show time &amp;playing this instance</source>
-        <translation>Show time &amp;playin' this ship</translation>
+        <translation>Show time &amp;playin&apos; this ship</translation>
     </message>
     <message>
         <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+94"/>
@@ -9450,7 +9450,7 @@ It be most likely ye will need to change the path - please refer to the mod's we
     <message>
         <location line="+475"/>
         <source>Use system installation of OpenAL</source>
-        <translation>Use system installation o' OpenAL</translation>
+        <translation>Use system installation o&apos; OpenAL</translation>
     </message>
     <message>
         <location line="-241"/>
@@ -9460,17 +9460,17 @@ It be most likely ye will need to change the path - please refer to the mod's we
     <message>
         <location line="+160"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Emulates usages of old online services which are no longer operating.&lt;/p&gt;&lt;p&gt;Current fixes include: skin and online mode support.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Emulates usages o' old online services which be no longer operatin'.&lt;/p&gt;&lt;p&gt;Current fixes include: skin an' online mode support.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Emulates usages o&apos; old online services which be no longer operatin&apos;.&lt;/p&gt;&lt;p&gt;Current fixes include: skin and online mode support.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>Use system installation of GLFW</source>
-        <translation>Use system installation o' GLFW</translation>
+        <translation>Use system installation o&apos; GLFW</translation>
     </message>
     <message>
         <location line="-372"/>
         <source>Show time spent &amp;playing instances</source>
-        <translation>Show time spent &amp;playin' ships</translation>
+        <translation>Show time spent &amp;playin&apos; ships</translation>
     </message>
     <message>
         <location line="-264"/>
@@ -9480,7 +9480,7 @@ It be most likely ye will need to change the path - please refer to the mod's we
     <message>
         <location line="+271"/>
         <source>&amp;Record time spent playing instances</source>
-        <translation>&amp;Record time spent playin' ships</translation>
+        <translation>&amp;Record time spent playin&apos; ships</translation>
     </message>
     <message>
         <location line="+348"/>
@@ -9490,12 +9490,12 @@ It be most likely ye will need to change the path - please refer to the mod's we
     <message>
         <location line="+96"/>
         <source>Runs OpenGL on the CPU (Mesa llvmpipe). Use this only if Minecraft crashes at startup because your graphics hardware or driver is too old or missing. It works on almost any PC but is slow. The renderer (about 40 MB) is downloaded once on the first launch.</source>
-        <translation>Runs OpenGL on the CPU (Mesa llvmpipe). Use this only if Minecraft crashes at startup because yer graphics hardware or driver be too old or missin'. It works on almost any PC but be slow. The renderer (about 40 MB) be plundered once on the first set sail.</translation>
+        <translation>Runs OpenGL on the CPU (Mesa llvmpipe). Use this only if Minecraft crashes at startup because yer graphics hardware or driver be too old or missin&apos;. It works on almost any PC but be slow. The renderer (about 40 MB) be plundered once on the first launch.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Use software rendering (slow, for PCs without a working graphics driver)</source>
-        <translation>Use software renderin' (slow, fer PCs wit'out a workin' graphics driver)</translation>
+        <translation>Use software renderin&apos; (slow, fer PCs without a workin&apos; graphics driver)</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -9527,24 +9527,24 @@ It be most likely ye will need to change the path - please refer to the mod's we
     </message>
     <message>
         <location line="+1"/>
-        <source>These files all provide the mod id "%1", and the game will not start with more than one of them:
+        <source>These files all provide the mod id &quot;%1&quot;, and the game will not start with more than one of them:
 %2
 Keep only one (usually the newest) and delete or disable the others.</source>
-        <translation>These scrolls all provide the mod id "%1", an' the game will not start wit' more than one o' them:
+        <translation>These files all provide the mod id &quot;%1&quot;, and the game will not start with more than one o&apos; &apos;em:
 %2
-Keep only one (usually the newest) an' delete or disable the others.</translation>
+Keep only one (usually the newest) and delete or disable the others.</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>%1 conflicts with %2</source>
-        <translation>%1 conflicts wit' %2</translation>
+        <translation>%1 conflicts wit&apos; %2</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>%1 (%2) says it is incompatible with %3 (%4), and both are enabled.
 Disable or remove one of them.</source>
-        <translation>%1 (%2) says it be incompatible wit' %3 (%4), an' both be enabled.
-Disable or remove one o' them.</translation>
+        <translation>%1 (%2) says it be incompatible with %3 (%4), and both be enabled.
+Disable or remove one o&apos; &apos;em.</translation>
     </message>
     <message>
         <location line="+58"/>
@@ -9553,21 +9553,21 @@ Disable or remove one o' them.</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>%1 needs the mod "%2", which is installed (%3) but disabled.
+        <source>%1 needs the mod &quot;%2&quot;, which is installed (%3) but disabled.
 Enable it to avoid a crash on startup.</source>
-        <translation>%1 needs the mod "%2", which be installed (%3) but disabled.
+        <translation>%1 needs the mod &quot;%2&quot;, which be installed (%3) but disabled.
 Enable it to avoid a crash on startup.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Possibly missing dependency: %1</source>
-        <translation>Possibly missin' dependency: %1</translation>
+        <translation>Possibly missin&apos; dependency: %1</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>%1 needs a mod with the id "%2", but it was not found in the mods folder or bundled inside any of the installed mods.
+        <source>%1 needs a mod with the id &quot;%2&quot;, but it was not found in the mods folder or bundled inside any of the installed mods.
 Download it, unless the game already starts fine.</source>
-        <translation>%1 needs a mod wit' the id "%2", but it was not found in the mods chest or bundled inside any o' the installed mods.
+        <translation>%1 needs a mod with the id &quot;%2&quot;, but it was not found in the mods folder or bundled inside any o&apos; the installed mods.
 Plunder it, unless the game already starts fine.</translation>
     </message>
     <message>
@@ -9581,7 +9581,7 @@ Plunder it, unless the game already starts fine.</translation>
 The game will refuse to start with this combination.
 Update the mod that bundles it, or install a separate copy inside that range.</source>
         <translation>%1 (%2) requires %3 version %4, but the copy bundled inside %5 (%6) be version %7.
-The game will refuse to start wit' this combination.
+The game will refuse to start with this combination.
 Update the mod that bundles it, or install a separate copy inside that range.</translation>
     </message>
     <message>
@@ -9595,8 +9595,8 @@ Update the mod that bundles it, or install a separate copy inside that range.</t
 The game will refuse to start with this combination.
 Update or replace the dependency with a version inside that range.</source>
         <translation>%1 (%2) requires %3 version %4, but %5 (%6) be installed.
-The game will refuse to start wit' this combination.
-Update or replace the dependency wit' a version inside that range.</translation>
+The game will refuse to start with this combination.
+Update or replace the dependency with a version inside that range.</translation>
     </message>
 </context>
 <context>
@@ -9797,7 +9797,7 @@ Update or replace the dependency wit' a version inside that range.</translation>
     <message>
         <location line="+22"/>
         <source>For each mod, the number of other mods it depends on.</source>
-        <translation>Fer each mod, the number o' other mods it depends on, me hearty.</translation>
+        <translation>Fer each mod, the number o&apos; other mods it depends on.</translation>
     </message>
     <message>
         <location line="-146"/>
@@ -9807,7 +9807,7 @@ Update or replace the dependency wit' a version inside that range.</translation>
     <message>
         <location line="+128"/>
         <source>The version of the mod.</source>
-        <translation>The version o' the mod.</translation>
+        <translation>The version o&apos; the mod.</translation>
     </message>
     <message numerus="yes">
         <location line="+268"/>
@@ -9823,7 +9823,7 @@ Update or replace the dependency wit' a version inside that range.</translation>
     <message>
         <location line="-252"/>
         <source>For each mod, the number of other mods which depend on it.</source>
-        <translation>Fer each mod, the number o' other mods which depend on it, arrr.</translation>
+        <translation>Fer each mod, the number o&apos; other mods which depend on it.</translation>
     </message>
     <message>
         <location line="-145"/>
@@ -9843,7 +9843,7 @@ Update or replace the dependency wit' a version inside that range.</translation>
     <message>
         <location line="+103"/>
         <source>The source provider of the mod.</source>
-        <translation>The source provider o' the mod.</translation>
+        <translation>The source provider o&apos; the mod.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -9854,8 +9854,8 @@ Update or replace the dependency wit' a version inside that range.</translation>
         <location line="+273"/>
         <source>Would you like to disable them as well?
 Ignoring them may break the game.</source>
-        <translation>Would ye like to disable them as well?
-Ignorin' them may break the game.</translation>
+        <translation>Would ye like to disable &apos;em as well?
+Ignorin&apos; &apos;em may break the game.</translation>
     </message>
     <message>
         <location line="-10"/>
@@ -9867,9 +9867,9 @@ Ignorin' them may break the game.</translation>
         <source>The disabled mod(s) are required by %n mod(s).
 </source>
         <translation>
-            <numerusform>The disabled mod(s) be required by %n mod(s), matey.
+            <numerusform>The disabled mod(s) be required by %n mod(s).
 </numerusform>
-            <numerusform>The disabled mod(s) be required by %n mod(s), matey.
+            <numerusform>The disabled mod(s) be required by %n mod(s).
 </numerusform>
         </translation>
     </message>
@@ -9881,17 +9881,17 @@ Ignorin' them may break the game.</translation>
     <message>
         <location line="+143"/>
         <source>The size of the mod.</source>
-        <translation>The size o' the mod.</translation>
+        <translation>The size o&apos; the mod.</translation>
     </message>
     <message>
         <location line="-16"/>
         <source>The name of the mod.</source>
-        <translation>The name o' the mod.</translation>
+        <translation>The name o&apos; the mod.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>The date and time this mod was last changed (or added).</source>
-        <translation>The date an' time this mod was last changed (or added), arrr.</translation>
+        <translation>The date an&apos; time this mod was last changed (or added), arrr.</translation>
     </message>
     <message numerus="yes">
         <location line="+272"/>
@@ -9908,8 +9908,8 @@ Ignorin' them may break the game.</translation>
         <location line="+1"/>
         <source>Would you like to enable them as well?
 Ignoring them may break the game.</source>
-        <translation>Would ye like to enable them as well?
-Ignorin' them may break the game.</translation>
+        <translation>Would ye like to enable &apos;em as well?
+Ignorin&apos; &apos;em may break the game.</translation>
     </message>
     <message>
         <location line="-404"/>
@@ -9955,13 +9955,13 @@ Ignorin' them may break the game.</translation>
         <location line="+394"/>
         <source>Toggling these mod(s) will cause changes to other mods.
 </source>
-        <translation>Togglin' these mod(s) will cause changes to other mods, matey.
+        <translation>Togglin&apos; these mod(s) will cause changes to other mods.
 </translation>
     </message>
     <message>
         <location line="-260"/>
         <source>On what environment the mod is running.</source>
-        <translation>On what environment the mod be runnin'.</translation>
+        <translation>On what environment the mod be runnin&apos;.</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -9973,7 +9973,7 @@ Ignorin' them may break the game.</translation>
         <source>Do you want to automatically apply these related changes?
 Ignoring them may break the game.</source>
         <translation>Do ye want to automatically apply these related changes?
-Ignorin' them may break the game.</translation>
+Ignorin&apos; &apos;em may break the game.</translation>
     </message>
     <message numerus="yes">
         <location line="-2"/>
@@ -10024,8 +10024,8 @@ Ignorin' them may break the game.</translation>
         <location line="-306"/>
         <source>The mods you are trying to delete are required by %1 mods.
 Do you want to disable them?</source>
-        <translation>The mods ye be tryin' to delete be required by %1 mods.
-Do ye want to disable them?</translation>
+        <translation>The mods ye be tryin&apos; to scuttle be required by %1 mods.
+Do ye want to disable &apos;em?</translation>
     </message>
     <message>
         <location line="-60"/>
@@ -10049,23 +10049,23 @@ Do ye want to disable them?</translation>
     </message>
     <message>
         <location line="+34"/>
-        <source>'%1' is up-to-date! :)</source>
-        <translation>'%1' be up-to-date! :)</translation>
+        <source>&apos;%1&apos; is up-to-date! :)</source>
+        <translation>&apos;%1&apos; be up-to-date! :)</translation>
     </message>
     <message>
         <location line="-169"/>
-        <source>Change a mod's version.</source>
-        <translation>Change a mod's version.</translation>
+        <source>Change a mod&apos;s version.</source>
+        <translation>Change a mod&apos;s version.</translation>
     </message>
     <message>
         <location line="+334"/>
         <source>You need to install a compatible mod loader before installing mods. Would you like to do so?</source>
-        <translation>Ye need to install a compatible mod loader afore installin' mods. Would ye like to do so?</translation>
+        <translation>Ye need to install a compatible mod loader before installin&apos; mods. Would ye like to do so?</translation>
     </message>
     <message>
         <location line="-1"/>
         <source>Missing Mod Loader</source>
-        <translation>Missin' Mod Loader</translation>
+        <translation>Missin&apos; Mod Loader</translation>
     </message>
     <message>
         <location line="-245"/>
@@ -10078,28 +10078,28 @@ Do ye want to disable them?</translation>
         <location line="-98"/>
         <location line="+104"/>
         <source>Warnings</source>
-        <translation>Warnings</translation>
+        <translation>Warnin&apos;s</translation>
     </message>
     <message>
         <location line="-62"/>
         <source>Updating mods while the game is running may cause mod duplication and game crashes.
 The old files may not be deleted as they are in use.
 Are you sure you want to do this?</source>
-        <translation>Updatin' mods while the game be runnin' may cause mod duplication an' game crashes.
-The old scrolls may not be deleted as they be in use.
+        <translation>Updatin&apos; mods while the game be runnin&apos; may cause mod duplication and game crashes.
+The old files may not be deleted as they be in use.
 Be ye sure ye want to do this?</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>There are no mods to check for updates.</source>
-        <translation>Thar be no mods to check fer updates.</translation>
+        <translation>There be no mods to check fer updates.</translation>
     </message>
     <message numerus="yes">
         <location line="+23"/>
         <source>No updates were found, but %n mod(s) could not be checked.</source>
         <translation>
-            <numerusform>No updates were found, but %n mod(s) could not be checked, me hearty.</numerusform>
-            <numerusform>No updates were found, but %n mod(s) could not be checked, me hearty.</numerusform>
+            <numerusform>No updates were found, but %n mod(s) could not be checked.</numerusform>
+            <numerusform>No updates were found, but %n mod(s) could not be checked.</numerusform>
         </translation>
     </message>
     <message>
@@ -10127,8 +10127,8 @@ Be ye sure?</translation>
     </message>
     <message>
         <location line="-76"/>
-        <source>Export mod's metadata to text.</source>
-        <translation>Export mod's metadata to text.</translation>
+        <source>Export mod&apos;s metadata to text.</source>
+        <translation>Export mod&apos;s metadata to text.</translation>
     </message>
     <message>
         <location line="+217"/>
@@ -10166,7 +10166,7 @@ Be ye sure?</translation>
         <location line="-135"/>
         <source>If you remove mods while the game is running it may crash your game.
 Are you sure you want to do this?</source>
-        <translation>If ye remove mods while the game be runnin' it may crash yer game.
+        <translation>If ye remove mods while the game be runnin&apos; it may crash yer game.
 Be ye sure ye want to do this?</translation>
     </message>
     <message>
@@ -10177,20 +10177,20 @@ Be ye sure ye want to do this?</translation>
     <message>
         <location line="-39"/>
         <source>View the homepages of all selected mods.</source>
-        <translation>View the homepages o' all selected mods.</translation>
+        <translation>View the homepages o&apos; all selected mods.</translation>
     </message>
 </context>
 <context>
     <name>ModMinecraftJar</name>
     <message>
         <location filename="../launcher/minecraft/launch/ModMinecraftJar.cpp" line="+59"/>
-        <source>Couldn't remove stale jar file: %1</source>
-        <translation>Couldn't remove stale jar scroll: %1</translation>
+        <source>Couldn&apos;t remove stale jar file: %1</source>
+        <translation>Couldn&apos;t remove stale jar scroll: %1</translation>
     </message>
     <message>
         <location line="-6"/>
-        <source>Couldn't create the bin folder for Minecraft.jar</source>
-        <translation>Couldn't create the bin chest fer Minecraft.jar</translation>
+        <source>Couldn&apos;t create the bin folder for Minecraft.jar</source>
+        <translation>Couldn&apos;t create the bin folder fer Minecraft.jar</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -10208,7 +10208,7 @@ Be ye sure ye want to do this?</translation>
     <message>
         <location line="+1"/>
         <source>Natural language commands need a one-time download of about 130 MB (the intent classifier, vocabulary, and command labels). It is stored on this device and works offline afterwards. Download now?</source>
-        <translation>Natural language commands need a one-time plunder o' about 130 MB (the intent classifier, vocabulary, an' command labels). It be stored on this device an' works offline afterwards. Plunder now?</translation>
+        <translation>Natural language commands need a one-time plunder o&apos; about 130 MB (the intent classifier, vocabulary, and command labels). It be stored on this device and works offline afterwards. Plunder now?</translation>
     </message>
     <message>
         <location line="+153"/>
@@ -10243,22 +10243,22 @@ Please update %1, arrr!</translation>
     <message>
         <location filename="../launcher/modplatform/modrinth/ModrinthCheckUpdate.cpp" line="+53"/>
         <source>Preparing resources for Modrinth...</source>
-        <translation>Preparin' resources fer Modrinth...</translation>
+        <translation>Preparin&apos; resources fer Modrinth...</translation>
     </message>
     <message>
         <location line="+68"/>
         <source>Parsing the API response from Modrinth...</source>
-        <translation>Parsin' the API response from Modrinth...</translation>
+        <translation>Parsin&apos; the API response from Modrinth...</translation>
     </message>
     <message>
         <location line="+109"/>
-        <source>No valid version found for this resource. It's probably unavailable for the current game version.</source>
-        <translation>No valid version found fer this resource. It's probably unavailable fer the current game version.</translation>
+        <source>No valid version found for this resource. It&apos;s probably unavailable for the current game version.</source>
+        <translation>No valid version found fer this resource. It&apos;s probably unavailable fer the current game version.</translation>
     </message>
     <message>
         <location line="-140"/>
         <source>Waiting for the API response from Modrinth...</source>
-        <translation>Waitin' fer the API response from Modrinth...</translation>
+        <translation>Waitin&apos; fer the API response from Modrinth...</translation>
     </message>
     <message>
         <location line="+99"/>
@@ -10267,8 +10267,8 @@ Please update %1, arrr!</translation>
     </message>
     <message>
         <location line="+38"/>
-        <source>No valid version found for this resource. It's probably unavailable for the current game version / mod loader.</source>
-        <translation>No valid version found fer this resource. It's probably unavailable fer the current game version / mod loader.</translation>
+        <source>No valid version found for this resource. It&apos;s probably unavailable for the current game version / mod loader.</source>
+        <translation>No valid version found fer this resource. It&apos;s probably unavailable fer the current game version / mod loader.</translation>
     </message>
     <message>
         <location line="-40"/>
@@ -10281,7 +10281,7 @@ Please update %1, arrr!</translation>
     <message>
         <location filename="../launcher/modplatform/modrinth/ModrinthInstanceCreationTask.cpp" line="+430"/>
         <source>Downloading mods...</source>
-        <translation>Plunderin' mods...</translation>
+        <translation>Plunderin&apos; mods...</translation>
     </message>
     <message>
         <location line="-71"/>
@@ -10302,14 +10302,14 @@ Please update %1, arrr!</translation>
     </message>
     <message>
         <location line="+79"/>
-        <source>The file '%1' is missing a download link. This is invalid in the pack format.</source>
-        <translation>The scroll '%1' be missin' a plunder link. This be invalid in the pack format.</translation>
+        <source>The file &apos;%1&apos; is missing a download link. This is invalid in the pack format.</source>
+        <translation>The file &apos;%1&apos; be missin&apos; a plunder link. This be invalid in the pack format.</translation>
     </message>
     <message>
         <location line="+40"/>
         <location line="+24"/>
         <source>%1 out of %2 complete</source>
-        <translation>%1 out o' %2 complete</translation>
+        <translation>%1 out o&apos; %2 complete</translation>
     </message>
     <message>
         <location line="-202"/>
@@ -10320,27 +10320,27 @@ Please update %1, arrr!</translation>
         <location line="-29"/>
         <source>These files were part of the pack before, but you replaced them with another version of the same mod, so they are not downloaded again:
 %1</source>
-        <translation>These scrolls were part o' the pack afore, but ye replaced them wit' another version o' the same mod, so they be not plundered again:
+        <translation>These files were part o&apos; the pack before, but ye replaced &apos;em with another version o&apos; the same mod, so they be not plundered again:
 %1</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>These files were extra copies of mods the pack already provides, so they are removed:
 %1</source>
-        <translation>These scrolls were extra copies o' mods the pack already provides, so they be removed:
+        <translation>These files were extra copies o&apos; mods the pack already provides, so they be removed:
 %1</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>These files were part of the pack before, but are no longer on disk (perhaps they were updated or removed individually), so they will be downloaded again:
 %1</source>
-        <translation>These scrolls were part o' the pack afore, but be no longer on disk (perhaps they were updated or removed individually), so they will be plundered again:
+        <translation>These files were part o&apos; the pack before, but be no longer on disk (perhaps they were updated or removed individually), so they will be plundered again:
 %1</translation>
     </message>
     <message>
         <location line="+21"/>
-        <source>We couldn't find a usable index file for the older version. This may cause some of the files to be duplicated. Do you want to continue?</source>
-        <translation>We couldn't find a usable index scroll fer the older version. This may cause some o' the scrolls to be duplicated. Do ye want to continue?</translation>
+        <source>We couldn&apos;t find a usable index file for the older version. This may cause some of the files to be duplicated. Do you want to continue?</source>
+        <translation>We couldn&apos;t find a usable index file fer the older version. This may cause some o&apos; the files to be duplicated. Do ye want to continue?</translation>
     </message>
     <message>
         <location line="+45"/>
@@ -10353,7 +10353,7 @@ Please update %1, arrr!</translation>
         <location line="+310"/>
         <source>Could not understand pack index:
 </source>
-        <translation>Could not understand pack index:
+        <translation>Could not make heads or tails o&apos; pack index:
 </translation>
     </message>
     <message>
@@ -10363,8 +10363,8 @@ Please update %1, arrr!</translation>
     </message>
     <message>
         <location line="+270"/>
-        <source>One of the files has a path that leads to an arbitrary location (%1). This is a security risk and isn't allowed.</source>
-        <translation>One o' the scrolls has a path that leads to an arbitrary location (%1). This be a security risk an' ain't allowed.</translation>
+        <source>One of the files has a path that leads to an arbitrary location (%1). This is a security risk and isn&apos;t allowed.</source>
+        <translation>One o&apos; the files has a path that leads to an arbitrary location (%1). This be a security risk and ain&apos;t allowed.</translation>
     </message>
 </context>
 <context>
@@ -10372,7 +10372,7 @@ Please update %1, arrr!</translation>
     <message>
         <location filename="../launcher/ui/pages/instance/ManagedPackPage.cpp" line="+69"/>
         <source>Fetching changelogs...</source>
-        <translation>Fetchin' changelogs...</translation>
+        <translation>Fetchin&apos; changelogs...</translation>
     </message>
     <message>
         <location line="+67"/>
@@ -10395,7 +10395,7 @@ Please update %1, arrr!</translation>
     <message>
         <location filename="../launcher/modplatform/modrinth/ModrinthPackExportTask.cpp" line="+59"/>
         <source>Searching for files...</source>
-        <translation>Scourin' fer scrolls...</translation>
+        <translation>Searchin&apos; fer files...</translation>
     </message>
     <message>
         <location line="+134"/>
@@ -10405,22 +10405,22 @@ Please update %1, arrr!</translation>
     <message>
         <location line="+9"/>
         <source>Adding files...</source>
-        <translation>Addin' scrolls...</translation>
+        <translation>Addin&apos; files...</translation>
     </message>
     <message>
         <location line="-122"/>
         <source>Could not search for files</source>
-        <translation>Could not scour fer scrolls</translation>
+        <translation>Could not search fer files</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Finding file hashes...</source>
-        <translation>Findin' scroll hashes...</translation>
+        <translation>Findin&apos; file hashes...</translation>
     </message>
     <message>
         <location line="+61"/>
         <source>Finding versions for hashes...</source>
-        <translation>Findin' versions fer hashes...</translation>
+        <translation>Findin&apos; versions fer hashes...</translation>
     </message>
 </context>
 <context>
@@ -10509,7 +10509,7 @@ Please update %1, arrr!</translation>
     <message>
         <location filename="../launcher/ui/pages/modplatform/modrinth/ModrinthPage.ui" line="+7"/>
         <source>Search and filter...</source>
-        <translation>Scour an' filter...</translation>
+        <translation>Scour an&apos; filter...</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/modplatform/modrinth/ModrinthPage.cpp" line="-194"/>
@@ -10522,7 +10522,7 @@ Please update %1, arrr!</translation>
     <message>
         <location filename="../launcher/tasks/MultipleOptionsTask.cpp" line="+60"/>
         <source>Attempting task %1 out of %2</source>
-        <translation>Attemptin' task %1 out o' %2</translation>
+        <translation>Attemptin&apos; task %1 out o&apos; %2</translation>
     </message>
     <message>
         <location line="-11"/>
@@ -10541,7 +10541,7 @@ Please update %1, arrr!</translation>
     <message>
         <location line="+6"/>
         <source>Bug reports and suggestions you sent from this launcher, and what the team answered.</source>
-        <translation>Bug reports an' suggestions ye sent from this launcher, an' what the team answered.</translation>
+        <translation>Bug reports and suggestions ye sent from this launcher, and what the crew answered.</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -10551,7 +10551,7 @@ Please update %1, arrr!</translation>
     <message>
         <location line="+6"/>
         <source>When you send a bug report or suggestion from this launcher, it shows up here, and you will be told when the team answers.</source>
-        <translation>When ye send a bug report or suggestion from this launcher, it shows up here, an' ye will be told when the team answers, arrr.</translation>
+        <translation>When ye send a bug report or suggestion from this launcher, it shows up here, and ye will be told when the crew answers.</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -10572,7 +10572,7 @@ Please update %1, arrr!</translation>
     <message>
         <location line="+32"/>
         <source>Checking…</source>
-        <translation>Checkin'…</translation>
+        <translation>Checkin&apos;…</translation>
     </message>
 </context>
 <context>
@@ -10586,7 +10586,7 @@ Please update %1, arrr!</translation>
     <message>
         <location line="-89"/>
         <source>Requesting %1</source>
-        <translation>Requestin' %1</translation>
+        <translation>Requestin&apos; %1</translation>
     </message>
     <message>
         <location line="+86"/>
@@ -10613,8 +10613,8 @@ Please update %1, arrr!</translation>
         <source>Rate Limited: Waiting %n second(s)</source>
         <comment>seconds</comment>
         <translation>
-            <numerusform>Rate Limited: Waitin' %n second(s)</numerusform>
-            <numerusform>Rate Limited: Waitin' %n second(s)</numerusform>
+            <numerusform>Rate Limited: Waitin&apos; %n second(s)</numerusform>
+            <numerusform>Rate Limited: Waitin&apos; %n second(s)</numerusform>
         </translation>
     </message>
     <message>
@@ -10639,7 +10639,7 @@ Please update %1, arrr!</translation>
     <message>
         <location line="+26"/>
         <source>Executing %1 task(s) (%2 out of %3 are done)</source>
-        <translation>Executin' %1 task(s) (%2 out o' %3 be done)</translation>
+        <translation>Executin&apos; %1 task(s) (%2 out o&apos; %3 be done)</translation>
     </message>
 </context>
 <context>
@@ -10667,12 +10667,12 @@ Please update %1, arrr!</translation>
     <message>
         <location line="+3"/>
         <source>Only %2 of %1 requests failed (after %3 attempts)</source>
-        <translation>Only %2 o' %1 requests failed (after %3 attempts)</translation>
+        <translation>Only %2 o&apos; %1 requests failed (after %3 attempts)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Only %2 of %1 requests succeeded (after %3 attempts)</source>
-        <translation>Only %2 o' %1 requests succeeded (after %3 attempts)</translation>
+        <translation>Only %2 o&apos; %1 requests succeeded (after %3 attempts)</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -10696,18 +10696,18 @@ Please update %1, arrr!</translation>
     </message>
     <message>
         <location line="+11"/>
-        <source>This looks like antivirus software (or ransomware protection) blocking the launcher's temporary files. You can retry through a different temporary folder, or open the guide on letting your antivirus leave the launcher alone.</source>
-        <translation>This looks like antivirus software (or ransomware protection) blockin' the launcher's temporary scrolls. Ye can retry through a different temporary chest, or open the guide on lettin' yer antivirus leave the launcher alone.</translation>
+        <source>This looks like antivirus software (or ransomware protection) blocking the launcher&apos;s temporary files. You can retry through a different temporary folder, or open the guide on letting your antivirus leave the launcher alone.</source>
+        <translation>This looks like antivirus software (or ransomware protection) blockin&apos; the launcher&apos;s temporary files. Ye can retry through a different temporary folder, or open the guide on lettin&apos; yer antivirus leave the launcher alone.</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Retry with a different temp folder…</source>
-        <translation>Retry wit' a different temp chest…</translation>
+        <translation>Retry wit&apos; a different temp chest…</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Pick a folder the launcher will use to stage downloads, then retry. Choose one that your antivirus does not watch, such as a folder in your home directory.</source>
-        <translation>Pick a chest the launcher will use to stage plunders, then retry. Choose one that yer antivirus does not watch, such as a chest in yer home chest.</translation>
+        <translation>Pick a folder the launcher will use to stage plunders, then retry. Choose one that yer antivirus does not watch, such as a folder in yer home directory.</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -10717,12 +10717,12 @@ Please update %1, arrr!</translation>
     <message>
         <location line="+1"/>
         <source>Opens a guide explaining how to add the launcher to your antivirus exclusions.</source>
-        <translation>Opens a guide explainin' how to add the launcher to yer antivirus exclusions, arrr.</translation>
+        <translation>Opens a guide explainin&apos; how to add the launcher to yer antivirus exclusions.</translation>
     </message>
     <message>
         <location line="+75"/>
-        <source>This looks like a connection problem on your side, not a launcher bug. Please don't report it unless it keeps happening on a working connection.</source>
-        <translation>This looks like a connection problem on yer side, not a launcher bug. Please don't report it unless it keeps happenin' on a workin' connection.</translation>
+        <source>This looks like a connection problem on your side, not a launcher bug. Please don&apos;t report it unless it keeps happening on a working connection.</source>
+        <translation>This looks like a connection problem on yer side, not a launcher bug. Please don&apos;t report it unless it keeps happenin&apos; on a workin&apos; connection.</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -10737,7 +10737,7 @@ Please update %1, arrr!</translation>
     <message>
         <location line="+7"/>
         <source>Pick a temporary download folder</source>
-        <translation>Pick a temporary plunder chest</translation>
+        <translation>Pick a temporary plunder folder</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/NetworkJobFailedDialog.ui" line="+14"/>
@@ -10799,7 +10799,7 @@ Please update %1, arrr!</translation>
     <message>
         <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="-113"/>
         <source>No group</source>
-        <translation>No group</translation>
+        <translation>No fleet</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/NewInstanceDialog.ui" line="+39"/>
@@ -10814,7 +10814,7 @@ Please update %1, arrr!</translation>
     <message>
         <location filename="../launcher/ui/dialogs/NewInstanceDialog.ui" line="-17"/>
         <source>&amp;Group:</source>
-        <translation>&amp;Group:</translation>
+        <translation>&amp;Fleet:</translation>
     </message>
 </context>
 <context>
@@ -10822,12 +10822,12 @@ Please update %1, arrr!</translation>
     <message>
         <location filename="../launcher/ui/dialogs/NewInstanceFromTemplateDialog.cpp" line="+79"/>
         <source>Create instance from template</source>
-        <translation>Create ship from template</translation>
+        <translation>Build ship from template</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Select a template to create a new instance from:</source>
-        <translation>Select a template to create a new ship from:</translation>
+        <translation>Pick a template to build a new ship from:</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -10852,12 +10852,12 @@ Please update %1, arrr!</translation>
     <message>
         <location line="+5"/>
         <source>Group:</source>
-        <translation>Group:</translation>
+        <translation>Fleet:</translation>
     </message>
     <message>
         <location line="+6"/>
-        <source>Change the new instance's icon.</source>
-        <translation>Change the new instance's icon.</translation>
+        <source>Change the new instance&apos;s icon.</source>
+        <translation>Change the new ship&apos;s icon.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -10867,7 +10867,7 @@ Please update %1, arrr!</translation>
     <message>
         <location line="+5"/>
         <source>Create instance</source>
-        <translation>Create ship</translation>
+        <translation>Build ship</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -10878,12 +10878,12 @@ Please update %1, arrr!</translation>
         <location line="+4"/>
         <location line="+199"/>
         <source>Delete template</source>
-        <translation>Delete template</translation>
+        <translation>Scuttle template</translation>
     </message>
     <message>
         <location line="-190"/>
         <source>No group</source>
-        <translation>No group</translation>
+        <translation>No fleet</translation>
     </message>
     <message>
         <location line="+78"/>
@@ -10915,7 +10915,7 @@ Please update %1, arrr!</translation>
         <location line="+52"/>
         <source>Are you sure you want to delete the template %1?
 This cannot be undone.</source>
-        <translation>Be ye sure ye want to delete the template %1?
+        <translation>Be ye sure ye want to scuttle the template %1?
 This cannot be undone.</translation>
     </message>
     <message>
@@ -11019,12 +11019,12 @@ This cannot be undone.</translation>
     <message>
         <location line="-27"/>
         <source>Select All</source>
-        <translation>Select All</translation>
+        <translation>Pick All</translation>
     </message>
     <message>
         <location line="-23"/>
         <source>Select Optional Mods</source>
-        <translation>Select Optional Mods</translation>
+        <translation>Pick Optional Mods</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -11059,12 +11059,12 @@ This cannot be undone.</translation>
     <message>
         <location line="+47"/>
         <source>Clear the log</source>
-        <translation>Clear the log</translation>
+        <translation>Clear the logbook</translation>
     </message>
     <message>
         <location line="-302"/>
         <source>Current logs</source>
-        <translation>Current logs</translation>
+        <translation>Current logbooks</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/OtherLogsPage.ui" line="+100"/>
@@ -11074,23 +11074,23 @@ This cannot be undone.</translation>
     <message>
         <location filename="../launcher/ui/pages/instance/OtherLogsPage.cpp" line="+227"/>
         <source>Are you sure you want to delete all log files?</source>
-        <translation>Be ye sure ye want to delete all log scrolls?</translation>
+        <translation>Be ye sure ye want to scuttle all logbook files?</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/OtherLogsPage.ui" line="+53"/>
         <location filename="../launcher/ui/pages/instance/OtherLogsPage.cpp" line="+69"/>
         <source>Reload the contents of the log from the disk</source>
-        <translation>Reload the contents o' the log from the disk</translation>
+        <translation>Reload the contents o&apos; the logbook from the disk</translation>
     </message>
     <message>
         <location line="-77"/>
         <source>Delete all the logs</source>
-        <translation>Delete all the logs</translation>
+        <translation>Scuttle all the logbooks</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/OtherLogsPage.cpp" line="-149"/>
         <source>The file (%1) encountered an error when reading: %2.</source>
-        <translation>The scroll (%1) encountered an error when readin': %2, arrr.</translation>
+        <translation>The file (%1) ran into an error when readin&apos;: %2.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/OtherLogsPage.ui" line="-56"/>
@@ -11101,7 +11101,7 @@ This cannot be undone.</translation>
         <location filename="../launcher/ui/pages/instance/OtherLogsPage.cpp" line="-243"/>
         <location line="+221"/>
         <source>Cannot display this log since the log length surpassed %1 lines.</source>
-        <translation>Cannot display this log since the log length surpassed %1 lines.</translation>
+        <translation>Cannot display this logbook since the log length surpassed %1 lines.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/OtherLogsPage.ui" line="+90"/>
@@ -11115,20 +11115,20 @@ This cannot be undone.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/OtherLogsPage.cpp" line="+135"/>
-        <source>Couldn't delete some files:
+        <source>Couldn&apos;t delete some files:
 %1</source>
-        <translation>Couldn't delete some scrolls:
+        <translation>Couldn&apos;t delete some scrolls:
 %1</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/OtherLogsPage.ui" line="-101"/>
         <source>Delete the selected log</source>
-        <translation>Delete the selected log</translation>
+        <translation>Scuttle the selected logbook</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Keep updating</source>
-        <translation>Keep updatin'</translation>
+        <translation>Keep updatin&apos;</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/OtherLogsPage.cpp" line="-61"/>
@@ -11138,12 +11138,12 @@ This cannot be undone.</translation>
     <message>
         <location line="-115"/>
         <source>The file (%1) is too big. You may want to open it in a viewer optimized for large files.</source>
-        <translation>The scroll (%1) be too big. Ye may want to open it in a viewer optimized fer large scrolls.</translation>
+        <translation>The file (%1) be too big. Ye may want to open it in a viewer optimized fer large files.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/OtherLogsPage.ui" line="+43"/>
         <source>Copy the whole log into the clipboard</source>
-        <translation>Copy the whole log into the clipboard</translation>
+        <translation>Copy the whole logbook into the clipboard</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/OtherLogsPage.cpp" line="+130"/>
@@ -11153,7 +11153,7 @@ This cannot be undone.</translation>
     <message>
         <location filename="../launcher/ui/pages/instance/OtherLogsPage.ui" line="-54"/>
         <source>Delete &amp;All</source>
-        <translation>Delete &amp;All</translation>
+        <translation>Scuttle &amp;All</translation>
     </message>
     <message>
         <location line="-56"/>
@@ -11163,12 +11163,12 @@ This cannot be undone.</translation>
     <message>
         <location line="+46"/>
         <source>&amp;Delete Selected</source>
-        <translation>&amp;Delete Selected</translation>
+        <translation>&amp;Scuttle Selected</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/OtherLogsPage.cpp" line="+43"/>
-        <source>Couldn't delete some files!</source>
-        <translation>Couldn't delete some scrolls, arrr!</translation>
+        <source>Couldn&apos;t delete some files!</source>
+        <translation>Couldn&apos;t delete some scrolls, arrr!</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/OtherLogsPage.ui" line="+87"/>
@@ -11183,12 +11183,12 @@ This cannot be undone.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/OtherLogsPage.cpp" line="-95"/>
-        <source>You are about to delete "%1".
+        <source>You are about to delete &quot;%1&quot;.
 This may be permanent and it will be gone from the logs folder.
 
 Are you sure?</source>
-        <translation>Ye be about to delete "%1".
-This may be permanent an' it will be gone from the logs chest.
+        <translation>Ye be about to scuttle &quot;%1&quot;.
+This may be permanent and it will be gone from the logbooks folder.
 
 Be ye sure?</translation>
     </message>
@@ -11201,18 +11201,18 @@ Be ye sure?</translation>
         <location line="+5"/>
         <source>Are you sure you want to delete all these files?
 %1</source>
-        <translation>Be ye sure ye want to delete all these scrolls?
+        <translation>Be ye sure ye want to scuttle all these files?
 %1</translation>
     </message>
     <message>
         <location line="-154"/>
         <source>Unable to open %1 for reading: %2</source>
-        <translation>Unable to open %1 fer readin': %2</translation>
+        <translation>Unable to open %1 fer readin&apos;: %2</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/OtherLogsPage.ui" line="-3"/>
         <source>Upload the log to the paste service configured in preferences</source>
-        <translation>Upload the log to the paste service configured in preferences</translation>
+        <translation>Upload the logbook to the paste service configured in preferences</translation>
     </message>
 </context>
 <context>
@@ -11249,13 +11249,13 @@ Be ye sure?</translation>
     </message>
     <message>
         <location line="+297"/>
-        <source>No settings match "%1"</source>
-        <translation>No settings match "%1"</translation>
+        <source>No settings match &quot;%1&quot;</source>
+        <translation>No settings match &quot;%1&quot;</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>Try fewer or shorter words, or part of the setting's name.</source>
-        <translation>Try fewer or shorter words, or part o' the setting's name, savvy.</translation>
+        <source>Try fewer or shorter words, or part of the setting&apos;s name.</source>
+        <translation>Try fewer or shorter words, or part o&apos; the setting&apos;s name.</translation>
     </message>
 </context>
 <context>
@@ -11296,7 +11296,7 @@ Be ye sure?</translation>
     <message>
         <location line="-30"/>
         <source>The default paste service has changed to mclo.gs, please choose what you want to do with your settings.</source>
-        <translation>The default paste service has changed to mclo.gs, please choose what ye want to do wit' yer settings.</translation>
+        <translation>The default paste service has changed to mclo.gs, please choose what ye want to do with yer settings.</translation>
     </message>
 </context>
 <context>
@@ -11309,12 +11309,12 @@ Be ye sure?</translation>
     <message>
         <location line="+1"/>
         <source>Total time played:</source>
-        <translation>Total time played:</translation>
+        <translation>Total time sailed:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Last session:</source>
-        <translation>Last session:</translation>
+        <translation>Last voyage:</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -11389,7 +11389,7 @@ Be ye sure?</translation>
     <message>
         <location line="+1"/>
         <source>CPU usage is measured as a share of a single core and can exceed 100% on multi-core systems.</source>
-        <translation>CPU usage be measured as a share o' a single core an' can exceed 100% on multi-core systems, savvy.</translation>
+        <translation>CPU usage be measured as a share o&apos; a single core and can exceed 100% on multi-core systems.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -11413,8 +11413,8 @@ The total time played, the last session and the launch count
 will be reset to zero.
 
 Are you sure you want to do this?</source>
-        <translation>Ye be about to reset the playtime statistics o' this ship.
-The total time played, the last session an' the set sail count
+        <translation>Ye be about to reset the playtime statistics o&apos; this ship.
+The total time sailed, the last voyage and the launch count
 will be reset to zero.
 
 Be ye sure ye want to do this?</translation>
@@ -11455,7 +11455,7 @@ Be ye sure ye want to do this?</translation>
         <location line="+1"/>
         <location line="+1"/>
         <source>not running</source>
-        <translation>not runnin'</translation>
+        <translation>not sailin&apos;</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -11498,7 +11498,7 @@ Be ye sure ye want to do this?</translation>
     <message>
         <location line="+6"/>
         <source>Select Preset</source>
-        <translation>Select Preset</translation>
+        <translation>Pick Preset</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -11517,8 +11517,8 @@ Be ye sure ye want to do this?</translation>
     </message>
     <message>
         <location line="+21"/>
-        <source>Apply hardware-tuned JVM arguments (Aikar's flags)</source>
-        <translation>Apply hardware-tuned JVM arguments (Aikar's flags)</translation>
+        <source>Apply hardware-tuned JVM arguments (Aikar&apos;s flags)</source>
+        <translation>Apply hardware-tuned JVM arguments (Aikar&apos;s flags)</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -11536,19 +11536,19 @@ Be ye sure ye want to do this?</translation>
 These are global defaults. You can override per-instance in instance settings.
 Minecraft will use this as -Xms (min) and -Xmx (max) JVM arguments.
 
-Aikar's flags fully replace the global JVM arguments. Instances that use their
+Aikar&apos;s flags fully replace the global JVM arguments. Instances that use their
 own Java arguments (Java tab of the instance settings) are not affected.</source>
         <translation>Performance presets adjust how much RAM Minecraft can use.
 
-- Low: Best fer laptops wit' 4GB RAM. Less memory = fewer chunks loaded.
-- Medium: Good fer most PCs wit' 8GB RAM.
-- High: Fer gamin' PCs wit' 16GB+ RAM. More memory = more chunks an' mods.
+- Low: Best fer laptops with 4GB RAM. Less memory = fewer chunks loaded.
+- Medium: Good fer most PCs with 8GB RAM.
+- High: Fer gamin&apos; PCs with 16GB+ RAM. More memory = more chunks and mods.
 
-These be global defaults. Ye can override per-instance in ship settings.
-Minecraft will use this as -Xms (min) an' -Xmx (max) JVM arguments.
+These be global defaults. Ye can override per-ship in ship settings.
+Minecraft will use this as -Xms (min) and -Xmx (max) JVM arguments.
 
-Aikar's flags fully replace the global JVM arguments. Ships that use their
-own Java arguments (Java tab o' the ship settings) be not affected.</translation>
+Aikar&apos;s flags fully replace the global JVM arguments. Ships that use their
+own Java arguments (Java tab o&apos; the ship settings) be not affected.</translation>
     </message>
     <message>
         <location line="+74"/>
@@ -11558,14 +11558,14 @@ own Java arguments (Java tab o' the ship settings) be not affected.</translation
 Best for: Laptops, 4GB RAM PCs
 Recommended for: Vanilla Minecraft, small modpacks
 Warning: Large modpacks may crash with out-of-memory
-JVM arguments: not modified (Aikar's flags need at least 3 GB)</source>
+JVM arguments: not modified (Aikar&apos;s flags need at least 3 GB)</source>
         <translation>Low Preset
 -Xms%1m -Xmx%2m
 
 Best fer: Laptops, 4GB RAM PCs
 Recommended fer: Vanilla Minecraft, small modpacks
-Warnin': Large modpacks may crash wit' out-of-memory
-JVM arguments: not modified (Aikar's flags need at least 3 GB)</translation>
+Warnin&apos;: Large modpacks may crash with out-of-memory
+JVM arguments: not modified (Aikar&apos;s flags need at least 3 GB)</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -11575,14 +11575,14 @@ JVM arguments: not modified (Aikar's flags need at least 3 GB)</translation>
 Best for: Desktop PCs, 8GB RAM
 Recommended for: Medium modpacks, shaders
 Good balance of performance and stability
-JVM arguments: Aikar's flags with 8M heap regions (if enabled)</source>
+JVM arguments: Aikar&apos;s flags with 8M heap regions (if enabled)</source>
         <translation>Medium Preset
 -Xms%1m -Xmx%2m
 
 Best fer: Desktop PCs, 8GB RAM
 Recommended fer: Medium modpacks, shaders
-Good balance o' performance an' stability
-JVM arguments: Aikar's flags wit' 8M heap regions (if enabled)</translation>
+Good balance o&apos; performance and stability
+JVM arguments: Aikar&apos;s flags with 8M heap regions (if enabled)</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -11592,29 +11592,29 @@ JVM arguments: Aikar's flags wit' 8M heap regions (if enabled)</translation>
 Best for: Gaming PCs, 16GB+ RAM
 Recommended for: Large modpacks, heavy shaders
 Maximum performance for demanding setups
-JVM arguments: Aikar's flags with 16M heap regions,
+JVM arguments: Aikar&apos;s flags with 16M heap regions,
 string deduplication and AlwaysPreTouch (if enabled)</source>
         <translation>High Preset
 -Xms%1m -Xmx%2m
 
-Best fer: Gamin' PCs, 16GB+ RAM
+Best fer: Gamin&apos; PCs, 16GB+ RAM
 Recommended fer: Large modpacks, heavy shaders
-Maximum performance fer demandin' setups
-JVM arguments: Aikar's flags wit' 16M heap regions,
-string deduplication an' AlwaysPreTouch (if enabled)</translation>
+Maximum performance fer demandin&apos; setups
+JVM arguments: Aikar&apos;s flags with 16M heap regions,
+string deduplication and AlwaysPreTouch (if enabled)</translation>
     </message>
 </context>
 <context>
     <name>PixmapCache</name>
     <message>
         <location filename="../launcher/MTPixmapCache.h" line="+125"/>
-        <source>pixmap cache misses by eviction happened too fast, doing nothing as the cache size reached it's limit</source>
-        <translation>pixmap cache misses by eviction happened too fast, doing nothing as the cache size reached it's limit</translation>
+        <source>pixmap cache misses by eviction happened too fast, doing nothing as the cache size reached it&apos;s limit</source>
+        <translation>pixmap cache misses by eviction happened too fast, doin&apos; nothin&apos; as the cache size reached it&apos;s limit</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>pixmap cache misses by eviction happened too fast, increasing cache size to</source>
-        <translation>pixmap cache misses by eviction happened too fast, increasin' cache size to</translation>
+        <translation>pixmap cache misses by eviction happened too fast, increasin&apos; cache size to</translation>
     </message>
 </context>
 <context>
@@ -11628,12 +11628,12 @@ string deduplication an' AlwaysPreTouch (if enabled)</translation>
     <message>
         <location line="-129"/>
         <source>An update check is already running. Try again in a moment.</source>
-        <translation>An update check be already runnin'. Try again in a moment.</translation>
+        <translation>An update check be already runnin&apos;. Try again in a moment.</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Checking for updates...</source>
-        <translation>Checkin' fer updates...</translation>
+        <translation>Checkin&apos; fer updates...</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -11675,7 +11675,7 @@ Reason: %1.</translation>
     <message>
         <location line="+0"/>
         <source>You are running the latest version.</source>
-        <translation>Ye be runnin' the latest version.</translation>
+        <translation>Ye be runnin&apos; the latest version.</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -11685,7 +11685,7 @@ Reason: %1.</translation>
     <message>
         <location line="+1"/>
         <source>There was an error running the update check.</source>
-        <translation>Thar was an error runnin' the update check, savvy.</translation>
+        <translation>There was an error runnin&apos; the update check.</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -11702,7 +11702,7 @@ Reason: %1.</translation>
         <location line="+1"/>
         <source>The updater exited with an unknown condition.
 Exit Code: %1</source>
-        <translation>The updater exited wit' an unknown condition.
+        <translation>The updater exited wit&apos; an unknown condition.
 Exit Code: %1</translation>
     </message>
     <message>
@@ -11727,9 +11727,9 @@ StdErr: %2</translation>
         <source>Version %1 is available and must be installed.
 
 The launcher will close, update, and start again.</source>
-        <translation>Version %1 be available an' must be installed.
+        <translation>Version %1 be available and must be installed.
 
-The launcher will close, update, an' start again.</translation>
+The launcher will close, update, and start again.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -11741,8 +11741,8 @@ The launcher will close, update, an' start again.</translation>
     <name>PollyMCUpdaterApp</name>
     <message>
         <location filename="../launcher/updater/pollymcupdater/PollyMCUpdater.cpp" line="+100"/>
-        <source>Use a custom path as application root (use '.' for current directory).</source>
-        <translation>Use a custom path as application root (use '.' fer current chest), by Davy Jones' locker.</translation>
+        <source>Use a custom path as application root (use &apos;.&apos; for current directory).</source>
+        <translation>Use a custom path as application root (use &apos;.&apos; fer current directory).</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -11777,17 +11777,17 @@ The launcher will close, update, an' start again.</translation>
     <message>
         <location line="+2"/>
         <source>Only check if an update is needed. Exit status 100 if true, 0 if false (or non 0 if there was an error).</source>
-        <translation>Only check if an update be needed. Exit status 100 if true, 0 if false (or non 0 if thar was an error).</translation>
+        <translation>Only check if an update be needed. Exit status 100 if true, 0 if false (or non 0 if there was an error).</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Allow updating to pre-release releases</source>
-        <translation>Allow updatin' to pre-release releases</translation>
+        <translation>Allow updatin&apos; to pre-release releases</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Force an update, even if one is not needed.</source>
-        <translation>Force an update, even if one be not needed, arrr.</translation>
+        <translation>Force an update, even if one be not needed.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -11797,7 +11797,7 @@ The launcher will close, update, an' start again.</translation>
     <message>
         <location line="+1"/>
         <source>Together with --check-only: report the latest release even if it is not newer (exit status 100 if there is one).</source>
-        <translation>Together wit' --check-only: report the latest release even if it be not newer (exit status 100 if thar be one), matey.</translation>
+        <translation>Together with --check-only: report the latest release even if it be not newer (exit status 100 if there be one).</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -11807,34 +11807,34 @@ The launcher will close, update, an' start again.</translation>
     <message>
         <location line="+1"/>
         <source>Select the version to install with a GUI.</source>
-        <translation>Select the version to install wit' a GUI.</translation>
+        <translation>Pick the version to install with a GUI.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Allow the updater to downgrade to previous versions.</source>
-        <translation>Allow the updater to downgrade to previous versions, by Davy Jones' locker.</translation>
+        <translation>Allow the updater to downgrade to previous versions, by Davy Jones&apos; locker.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Run without any UI (for automatic updates). Errors go to stderr and the update log.</source>
-        <translation>Run wit'out any UI (fer automatic updates). Errors go to stderr an' the update log.</translation>
+        <translation>Run without any UI (fer automatic updates). Errors go to stderr and the update logbook.</translation>
     </message>
     <message>
         <location line="+84"/>
         <source>The launcher data folder is not writable!</source>
-        <translation>The launcher data chest be not writable, arrr!</translation>
+        <translation>The launcher data folder be not writable!</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>The updater couldn't create a log file - %1.
+        <source>The updater couldn&apos;t create a log file - %1.
 
 Make sure you have write permissions to the data folder.
 (%2)
 
 The updater cannot continue until you fix this problem.</source>
-        <translation>The updater couldn't create a log scroll - %1.
+        <translation>The updater couldn&apos;t create a logbook file - %1.
 
-Make sure ye have write permissions to the data chest.
+Make sure ye have write permissions to the data folder.
 (%2)
 
 The updater cannot continue until ye fix this problem.</translation>
@@ -11858,7 +11858,7 @@ The updater cannot continue until ye fix this problem.</translation>
     <message>
         <location line="-12"/>
         <source>Updater is running as misconfigured AppImage? ($APPIMAGE environment variable is missing)</source>
-        <translation>Updater be runnin' as misconfigured AppImage? ($APPIMAGE environment variable be missin')</translation>
+        <translation>Updater be runnin&apos; as misconfigured AppImage? ($APPIMAGE environment variable be missin&apos;)</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -11868,41 +11868,41 @@ The updater cannot continue until ye fix this problem.</translation>
     <message>
         <location line="+149"/>
         <source>Updating flatpack not supported</source>
-        <translation>Updatin' flatpack not supported</translation>
+        <translation>Updatin&apos; flatpack not supported</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Actions outside of checking if an update is available are not supported when running the flatpak version of PollyMC-Continued.</source>
-        <translation>Actions outside o' checkin' if an update be available be not supported when runnin' the flatpak version o' PollyMC-Continued, savvy.</translation>
+        <translation>Actions outside o&apos; checkin&apos; if an update be available be not supported when runnin&apos; the flatpak version o&apos; PollyMC-Continued.</translation>
     </message>
     <message>
         <location line="+57"/>
         <location line="+486"/>
         <source>Reading manifest from %1</source>
-        <translation>Readin' manifest from %1</translation>
+        <translation>Readin&apos; manifest from %1</translation>
     </message>
     <message>
         <location line="-474"/>
         <source>Manifest empty, making best guess of the directory contents of %1</source>
-        <translation>Manifest empty, makin' best guess o' the chest contents o' %1</translation>
+        <translation>Manifest empty, makin&apos; best guess o&apos; the directory contents o&apos; %1</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Installing the following to %1 :
  %2</source>
-        <translation>Installin' the followin' to %1 :
+        <translation>Installin&apos; the followin&apos; to %1 :
  %2</translation>
     </message>
     <message>
         <location line="+4"/>
         <location line="+8"/>
         <source>Installing from %1</source>
-        <translation>Installin' from %1</translation>
+        <translation>Installin&apos; from %1</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Installing %1 from %2</source>
-        <translation>Installin' %1 from %2</translation>
+        <translation>Installin&apos; %1 from %2</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -11912,13 +11912,13 @@ The updater cannot continue until ye fix this problem.</translation>
     <message>
         <location line="+15"/>
         <location line="+507"/>
-        <source>File doesn't exist, ignoring: %1</source>
-        <translation>Scroll doesn't exist, ignorin': %1</translation>
+        <source>File doesn&apos;t exist, ignoring: %1</source>
+        <translation>File doesn&apos;t exist, ignorin&apos;: %1</translation>
     </message>
     <message>
         <location line="-491"/>
         <source>There were errors installing the update.</source>
-        <translation>Thar were errors installin' the update.</translation>
+        <translation>There were errors installin&apos; the update.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -11950,7 +11950,7 @@ The updater cannot continue until ye fix this problem.</translation>
         <location line="-179"/>
         <location line="+179"/>
         <source>no</source>
-        <translation>no</translation>
+        <translation>nay</translation>
     </message>
     <message>
         <location line="-171"/>
@@ -11975,7 +11975,7 @@ The updater cannot continue until ye fix this problem.</translation>
     <message>
         <location line="+114"/>
         <source>Update lock present, aborting silent update.</source>
-        <translation>Update lock present, abortin' silent update, arrr.</translation>
+        <translation>Update lock present, abortin&apos; silent update.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -11986,7 +11986,7 @@ The updater cannot continue until ye fix this problem.</translation>
     <message>
         <location line="-26"/>
         <source>A previous update lock file is present.</source>
-        <translation>A previous update lock scroll be present.</translation>
+        <translation>A previous update lock file be present.</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -11997,10 +11997,10 @@ The updater cannot continue until ye fix this problem.</translation>
         <location line="+2"/>
         <source>A previous update attempt was interrupted, so an update lock file is still present.
 
-Make sure no other update is running. To delete the lock file and continue anyway, select "Ignore" below.</source>
-        <translation>A previous update attempt was interrupted, so an update lock scroll be still present.
+Make sure no other update is running. To delete the lock file and continue anyway, select &quot;Ignore&quot; below.</source>
+        <translation>A previous update attempt was interrupted, so an update lock file still be present.
 
-Make sure no other update be runnin'. To delete the lock scroll an' continue anyway, select "Ignore" below.</translation>
+Make sure no other update be runnin&apos;. To delete the lock file and continue anyway, select &quot;Ignore&quot; below.</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -12010,9 +12010,9 @@ Updating from version %3 to %4
 Target install path: %5
 Data path: %6
 Updater log: %7</source>
-        <translation>Lock scroll: %1
+        <translation>Lock file: %1
 Timestamp: %2
-Updatin' from version %3 to %4
+Updatin&apos; from version %3 to %4
 Target install path: %5
 Data path: %6
 Updater log: %7</translation>
@@ -12020,7 +12020,7 @@ Updater log: %7</translation>
     <message>
         <location line="+11"/>
         <source>Ignoring stale update lock file %1</source>
-        <translation>Ignorin' stale update lock scroll %1</translation>
+        <translation>Ignorin&apos; stale update lock file %1</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -12030,17 +12030,17 @@ Updater log: %7</translation>
     <message>
         <location line="+8"/>
         <source>Updating from %1 to %2</source>
-        <translation>Updatin' from %1 to %2</translation>
+        <translation>Updatin&apos; from %1 to %2</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Updating portable install at %1</source>
-        <translation>Updatin' portable install at %1</translation>
+        <translation>Updatin&apos; portable install at %1</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Running installer file at %1</source>
-        <translation>Runnin' installer scroll at %1</translation>
+        <translation>Runnin&apos; installer file at %1</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -12050,35 +12050,35 @@ Updater log: %7</translation>
     <message>
         <location line="+7"/>
         <source>Backing up install</source>
-        <translation>Backin' up install</translation>
+        <translation>Backin&apos; up install</translation>
     </message>
     <message>
         <location line="+23"/>
-        <source>Starting new updater at '%1'</source>
-        <translation>Startin' new updater at '%1'</translation>
+        <source>Starting new updater at &apos;%1&apos;</source>
+        <translation>Startin&apos; new updater at &apos;%1&apos;</translation>
     </message>
     <message>
         <location line="+2"/>
-        <source>Failed to launch '%1' %2</source>
-        <translation>Failed to set sail '%1' %2</translation>
+        <source>Failed to launch &apos;%1&apos; %2</source>
+        <translation>Failed to set sail &apos;%1&apos; %2</translation>
     </message>
     <message>
         <location line="+50"/>
         <source>Backing up:
   %1</source>
-        <translation>Backin' up:
+        <translation>Backin&apos; up:
   %1</translation>
     </message>
     <message>
         <location line="+10"/>
         <location line="+7"/>
         <source>Backing up install at %1</source>
-        <translation>Backin' up install at %1</translation>
+        <translation>Backin&apos; up install at %1</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Backing up and then removing %1</source>
-        <translation>Backin' up an' then removin' %1</translation>
+        <translation>Backin&apos; up and then removin&apos; %1</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -12092,26 +12092,26 @@ Updater log: %7</translation>
     </message>
     <message>
         <location line="+39"/>
-        <source>Extracted the following to "%1":
+        <source>Extracted the following to &quot;%1&quot;:
   %2</source>
-        <translation>Extracted the followin' to "%1":
+        <translation>Unpacked the followin&apos; to &quot;%1&quot;:
   %2</translation>
     </message>
     <message>
         <location line="+2"/>
         <location line="+2"/>
         <source>Failed to extract %1 to %2</source>
-        <translation>Failed to extract %1 to %2</translation>
+        <translation>Failed to unpack %1 to %2</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Failed to launch child process to read version, using the built-in version instead.</source>
-        <translation>Failed to set sail child process to read version, using the built-in version instead, savvy.</translation>
+        <translation>Failed to launch child process to read version, usin&apos; the built-in version instead.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Child launcher process did not finish in time, using the built-in version instead.</source>
-        <translation>Child launcher process did not finish in time, using the built-in version instead, matey.</translation>
+        <translation>Child launcher process did not finish in time, usin&apos; the built-in version instead.</translation>
     </message>
 </context>
 <context>
@@ -12119,7 +12119,7 @@ Updater log: %7</translation>
     <message>
         <location filename="../launcher/launch/steps/PostLaunchCommand.cpp" line="+51"/>
         <source>Running Post-Launch command: %1</source>
-        <translation>Runnin' Post-Launch command: %1</translation>
+        <translation>Runnin&apos; Post-Launch command: %1</translation>
     </message>
     <message>
         <location line="+25"/>
@@ -12135,7 +12135,7 @@ Updater log: %7</translation>
         <source>Post-Launch command failed with code %1.
 
 </source>
-        <translation>Post-Launch command failed wit' code %1.
+        <translation>Post-Launch command failed wit&apos; code %1.
 
 </translation>
     </message>
@@ -12154,14 +12154,14 @@ Updater log: %7</translation>
     <message>
         <location line="-24"/>
         <source>Running Pre-Launch command: %1</source>
-        <translation>Runnin' Pre-Launch command: %1</translation>
+        <translation>Runnin&apos; Pre-Launch command: %1</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Pre-Launch command failed with code %1.
 
 </source>
-        <translation>Pre-Launch command failed wit' code %1.
+        <translation>Pre-Launch command failed wit&apos; code %1.
 
 </translation>
     </message>
@@ -12176,7 +12176,7 @@ Updater log: %7</translation>
     <message>
         <location filename="../launcher/ui/dialogs/ProfileSelectDialog.ui" line="+20"/>
         <source>Select a profile.</source>
-        <translation>Select a profile.</translation>
+        <translation>Pick a profile.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/ProfileSelectDialog.cpp" line="-1"/>
@@ -12191,7 +12191,7 @@ Updater log: %7</translation>
     <message>
         <location line="-18"/>
         <source>Select an Account</source>
-        <translation>Select an Account</translation>
+        <translation>Pick an Account</translation>
     </message>
     <message>
         <location line="+25"/>
@@ -12214,7 +12214,7 @@ Updater log: %7</translation>
     <message>
         <location line="-4"/>
         <source>Minecraft profile with name %1 already exists.</source>
-        <translation>Minecraft profile wit' name %1 already exists.</translation>
+        <translation>Minecraft profile wit&apos; name %1 already exists.</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -12229,7 +12229,7 @@ Updater log: %7</translation>
     <message>
         <location line="+50"/>
         <source>Name is too short - must be between 3 and 16 characters long.</source>
-        <translation>Name be too short - must be 'tween 3 an' 16 characters long, arrr.</translation>
+        <translation>Name be too short - must be between 3 and 16 characters long.</translation>
     </message>
     <message>
         <location line="+146"/>
@@ -12260,7 +12260,7 @@ Choose yer name carefully:</translation>
     <message>
         <location filename="../launcher/ui/dialogs/ProfileSetupDialog.cpp" line="+95"/>
         <source>The server responded with the following error:</source>
-        <translation>The server responded wit' the followin' error:</translation>
+        <translation>The server responded with the followin&apos; error:</translation>
     </message>
 </context>
 <context>
@@ -12333,8 +12333,8 @@ Choose yer name carefully:</translation>
     </message>
     <message>
         <location line="-122"/>
-        <source>Uses your system's default proxy settings.</source>
-        <translation>Uses yer system's default proxy settings, savvy.</translation>
+        <source>Uses your system&apos;s default proxy settings.</source>
+        <translation>Uses yer system&apos;s default proxy settings.</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -12344,7 +12344,7 @@ Choose yer name carefully:</translation>
     <message>
         <location line="+23"/>
         <source>&amp;Address and Port</source>
-        <translation>&amp;Address an' Port</translation>
+        <translation>&amp;Address an&apos; Port</translation>
     </message>
     <message>
         <location line="+63"/>
@@ -12353,8 +12353,8 @@ Choose yer name carefully:</translation>
     </message>
     <message>
         <location line="+30"/>
-        <source>Note: Proxy username and password are stored in plain text inside the launcher's configuration file!</source>
-        <translation>Note: Proxy username an' password be stored in plain text inside the launcher's configuration scroll!</translation>
+        <source>Note: Proxy username and password are stored in plain text inside the launcher&apos;s configuration file!</source>
+        <translation>Note: Proxy username and password be stored in plain text inside the launcher&apos;s configuration file!</translation>
     </message>
     <message>
         <location line="-136"/>
@@ -12391,13 +12391,13 @@ Choose yer name carefully:</translation>
     </message>
     <message>
         <location filename="../launcher/minecraft/PackProfile.cpp" line="-406"/>
-        <source>Components file %1 doesn't exist. This should never happen.</source>
-        <translation>Components scroll %1 doesn't exist. This should never happen.</translation>
+        <source>Components file %1 doesn&apos;t exist. This should never happen.</source>
+        <translation>Components scroll %1 doesn&apos;t exist. This should never happen.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Could not open %1 for reading: %2</source>
-        <translation>Could not open %1 fer readin': %2</translation>
+        <translation>Could not open %1 fer readin&apos;: %2</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -12426,23 +12426,23 @@ Choose yer name carefully:</translation>
     </message>
     <message>
         <location filename="../launcher/ui/GuiUtil.cpp" line="+113"/>
-        <source>The log has %1 lines, exceeding mclo.gs' limit of %2.
+        <source>The log has %1 lines, exceeding mclo.gs&apos; limit of %2.
 The launcher can keep the first %3 and last %4 lines, trimming the middle.
 
-If you choose 'No', mclo.gs will only keep the first %2 lines, cutting off potentially useful info like crashes at the end.
+If you choose &apos;No&apos;, mclo.gs will only keep the first %2 lines, cutting off potentially useful info like crashes at the end.
 
 Proceed with truncation?</source>
-        <translation>The log has %1 lines, exceedin' mclo.gs' limit o' %2.
-The launcher can keep the first %3 an' last %4 lines, trimmin' the middle.
+        <translation>The logbook has %1 lines, exceedin&apos; mclo.gs&apos; limit o&apos; %2.
+The launcher can keep the first %3 and last %4 lines, trimmin&apos; the middle.
 
-If ye choose 'No', mclo.gs will only keep the first %2 lines, cuttin' off potentially useful info like crashes at the end.
+If ye choose &apos;Nay&apos;, mclo.gs will only keep the first %2 lines, cuttin&apos; off potentially useful info like crashes at the end.
 
-Proceed wit' truncation?</translation>
+Proceed with truncation?</translation>
     </message>
     <message>
         <location filename="../launcher/minecraft/ComponentUpdateTask.cpp" line="+204"/>
         <source>%1, a dependency of this component, has reported issues</source>
-        <translation>%1, a dependency o' this component, has reported issues</translation>
+        <translation>%1, a dependency o&apos; this component, has reported issues</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.cpp" line="-1254"/>
@@ -12457,7 +12457,7 @@ Proceed wit' truncation?</translation>
     <message>
         <location filename="../launcher/ui/dialogs/AboutDialog.cpp" line="-70"/>
         <source>MultiMC Developers</source>
-        <translation>MultiMC Developers</translation>
+        <translation>MultiMC Crew</translation>
     </message>
     <message>
         <location filename="../launcher/minecraft/mod/Resource.cpp" line="+2"/>
@@ -12482,18 +12482,18 @@ Proceed wit' truncation?</translation>
     <message>
         <location filename="../launcher/ui/GuiUtil.cpp" line="+32"/>
         <source>Logs upload aborted</source>
-        <translation>Logs upload aborted</translation>
+        <translation>Logbooks upload aborted</translation>
     </message>
     <message>
         <location filename="../launcher/JavaCommon.cpp" line="+53"/>
         <location line="+9"/>
         <source>JVM arguments warning</source>
-        <translation>JVM arguments warnin'</translation>
+        <translation>JVM arguments warnin&apos;</translation>
     </message>
     <message>
         <location filename="../launcher/ui/widgets/JavaWizardWidget.cpp" line="-138"/>
-        <source>The specified file either doesn't exist or is not a proper executable.</source>
-        <translation>The specified scroll either doesn't exist or be not a proper executable, me hearty.</translation>
+        <source>The specified file either doesn&apos;t exist or is not a proper executable.</source>
+        <translation>The specified file either doesn&apos;t exist or be not a proper executable.</translation>
     </message>
     <message>
         <location filename="../launcher/JavaCommon.cpp" line="+44"/>
@@ -12513,7 +12513,7 @@ Proceed wit' truncation?</translation>
     <message>
         <location filename="../launcher/minecraft/ShortcutUtils.cpp" line="-18"/>
         <source>The launcher is in the folder it was extracted from, therefore it cannot create shortcuts.</source>
-        <translation>The launcher be in the chest it was extracted from, therefore it cannot create shortcuts, arrr.</translation>
+        <translation>The launcher be in the folder it was unpacked from, therefore it cannot create shortcuts.</translation>
     </message>
     <message>
         <location filename="../launcher/modplatform/ResourceType.cpp" line="-5"/>
@@ -12523,12 +12523,12 @@ Proceed wit' truncation?</translation>
     <message>
         <location filename="../launcher/GZip.cpp" line="+208"/>
         <source>out of memory</source>
-        <translation>out o' memory</translation>
+        <translation>out o&apos; memory</translation>
     </message>
     <message>
         <location filename="../launcher/minecraft/OneSixVersionFormat.cpp" line="+122"/>
-        <source>The component's 'uid' contains illegal characters! This can cause security issues.</source>
-        <translation>The component's 'uid' contains illegal characters! This can cause security issues, matey.</translation>
+        <source>The component&apos;s &apos;uid&apos; contains illegal characters! This can cause security issues.</source>
+        <translation>The component&apos;s &apos;uid&apos; contains illegal characters! This can cause security issues, matey.</translation>
     </message>
     <message>
         <location filename="../launcher/modplatform/flame/FlameAPI.cpp" line="+167"/>
@@ -12538,7 +12538,7 @@ Proceed wit' truncation?</translation>
     <message>
         <location filename="../launcher/minecraft/ComponentUpdateTask.cpp" line="-6"/>
         <source>No compatible version of %1 found for %2 %3</source>
-        <translation>No compatible version o' %1 found fer %2 %3</translation>
+        <translation>No compatible version o&apos; %1 found fer %2 %3</translation>
     </message>
     <message>
         <location filename="../launcher/MMCTime.cpp" line="-37"/>
@@ -12560,14 +12560,14 @@ Proceed wit' truncation?</translation>
         <source>The instance folder cannot be renamed while the instance is running.
 
 Only the instance name will be changed. The folder will keep its current name.</source>
-        <translation>The ship chest cannot be renamed while the ship be runnin'.
+        <translation>The ship folder cannot be renamed while the ship be sailin&apos;.
 
-Only the ship name will be changed. The chest will keep its current name.</translation>
+Only the ship name will be changed. The folder will keep its current name.</translation>
     </message>
     <message>
         <location filename="../launcher/minecraft/MojangVersionFormat.cpp" line="+175"/>
-        <source>The 'minimumLauncherVersion' value of this version (%1) is higher than supported by %3 (%2). It might not work properly!</source>
-        <translation>The 'minimumLauncherVersion' value o' this version (%1) be higher than supported by %3 (%2). It might not work properly, arrr!</translation>
+        <source>The &apos;minimumLauncherVersion&apos; value of this version (%1) is higher than supported by %3 (%2). It might not work properly!</source>
+        <translation>The &apos;minimumLauncherVersion&apos; value o&apos; this version (%1) be higher than supported by %3 (%2). It might not work properly!</translation>
     </message>
     <message>
         <location filename="../launcher/minecraft/ProfileUtils.cpp" line="+115"/>
@@ -12587,29 +12587,29 @@ Only the ship name will be changed. The chest will keep its current name.</trans
     </message>
     <message>
         <location filename="../launcher/minecraft/OneSixVersionFormat.cpp" line="+155"/>
-        <source>Version file contains unsupported element '-minecraftArguments'</source>
-        <translation>Version scroll contains unsupported element '-minecraftArguments'</translation>
+        <source>Version file contains unsupported element &apos;-minecraftArguments&apos;</source>
+        <translation>Version scroll contains unsupported element &apos;-minecraftArguments&apos;</translation>
     </message>
     <message>
         <location line="+3"/>
-        <source>Version file contains unsupported element '+minecraftArguments'</source>
-        <translation>Version scroll contains unsupported element '+minecraftArguments'</translation>
+        <source>Version file contains unsupported element &apos;+minecraftArguments&apos;</source>
+        <translation>Version scroll contains unsupported element &apos;+minecraftArguments&apos;</translation>
     </message>
     <message>
         <location filename="../launcher/InstanceTask.cpp" line="+89"/>
         <source>Delete Existing Save Files</source>
-        <translation>Delete Existin' Save Scrolls</translation>
+        <translation>Scuttle Existing Save Files</translation>
     </message>
     <message>
         <location filename="../launcher/minecraft/ShortcutUtils.cpp" line="+72"/>
         <source>Failed to create instances folder in applications folder!</source>
-        <translation>Failed to create ships chest in applications chest!</translation>
+        <translation>Failed to create ships folder in applications folder!</translation>
     </message>
     <message>
         <location filename="../launcher/ui/GuiUtil.cpp" line="-3"/>
         <location line="+10"/>
         <source>Failed to upload logs!</source>
-        <translation>Failed to upload logs!</translation>
+        <translation>Failed to upload logbooks!</translation>
     </message>
     <message>
         <location filename="../launcher/meta/JsonFormat.cpp" line="+133"/>
@@ -12626,7 +12626,7 @@ Only the ship name will be changed. The chest will keep its current name.</trans
     <message>
         <location filename="../launcher/ui/dialogs/AboutDialog.cpp" line="+1"/>
         <source>With special thanks to</source>
-        <translation>Wit' special thanks to</translation>
+        <translation>Wit&apos; special thanks to</translation>
     </message>
     <message numerus="yes">
         <location filename="../launcher/InstanceDirUpdate.cpp" line="+49"/>
@@ -12638,14 +12638,14 @@ Only the ship name will be changed. The chest will keep its current name.</trans
 
 Do you wish to proceed?</source>
         <translation>
-            <numerusform>The followin' ship(s) might reference scrolls in this ship:
+            <numerusform>The followin&apos; ship(s) might reference files in this ship:
 
 %1
 
 %2 it could break the other ship(s), 
 
 Do ye wish to proceed?</numerusform>
-            <numerusform>The followin' ship(s) might reference scrolls in this ship:
+            <numerusform>The followin&apos; ship(s) might reference files in this ship:
 
 %1
 
@@ -12662,12 +12662,12 @@ Do ye wish to proceed?</numerusform>
     <message>
         <location filename="../launcher/InstanceDirUpdate.cpp" line="-15"/>
         <source>An error occurred when performing the following renaming operation: &lt;br/&gt; - Old instance root: %1&lt;br/&gt; - New instance root: %2&lt;br/&gt;Only the metadata is renamed.</source>
-        <translation>An error occurred when performin' the followin' renamin' operation: &lt;br/&gt; - Old ship root: %1&lt;br/&gt; - New ship root: %2&lt;br/&gt;Only the metadata be renamed.</translation>
+        <translation>An error occurred when performin&apos; the followin&apos; renamin&apos; operation: &lt;br/&gt; - Old ship root: %1&lt;br/&gt; - New ship root: %2&lt;br/&gt;Only the metadata be renamed.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/themes/SystemTheme.cpp" line="+115"/>
         <source>Widget style trying to look like your win32 theme</source>
-        <translation>Widget style tryin' to look like yer win32 theme</translation>
+        <translation>Widget style tryin&apos; to look like yer win32 theme</translation>
     </message>
     <message>
         <location filename="../launcher/modplatform/modrinth/ModrinthAPI.cpp" line="+122"/>
@@ -12682,7 +12682,7 @@ Do ye wish to proceed?</numerusform>
     <message>
         <location filename="../launcher/minecraft/ComponentUpdateTask.cpp" line="+79"/>
         <source>%1 is missing requirement %2 %3</source>
-        <translation>%1 be missin' requirement %2 %3</translation>
+        <translation>%1 be missin&apos; requirement %2 %3</translation>
     </message>
     <message>
         <location filename="../launcher/MMCTime.cpp" line="-5"/>
@@ -12697,7 +12697,7 @@ Do ye wish to proceed?</numerusform>
     <message>
         <location filename="../launcher/meta/BaseEntity.cpp" line="+36"/>
         <source>Download of meta file %1</source>
-        <translation>Plunder o' meta scroll %1</translation>
+        <translation>Plunder o&apos; meta file %1</translation>
     </message>
     <message>
         <location filename="../launcher/ui/themes/SystemTheme.cpp" line="+8"/>
@@ -12707,7 +12707,7 @@ Do ye wish to proceed?</numerusform>
     <message>
         <location filename="../launcher/ui/dialogs/AboutDialog.cpp" line="-1"/>
         <source>%1 Developers</source>
-        <translation>%1 Developers</translation>
+        <translation>%1 Crew</translation>
     </message>
     <message>
         <location filename="../launcher/net/PasteUpload.cpp" line="-62"/>
@@ -12717,7 +12717,7 @@ Do ye wish to proceed?</numerusform>
     <message>
         <location filename="../launcher/InstanceDirUpdate.cpp" line="-25"/>
         <source>Rename instance folder</source>
-        <translation>Rename ship chest</translation>
+        <translation>Rename ship folder</translation>
     </message>
     <message>
         <location line="-16"/>
@@ -12739,13 +12739,13 @@ Do ye wish to proceed?</numerusform>
         <location filename="../launcher/InstanceTask.cpp" line="+1"/>
         <source>An earlier version of this mod pack installed save files.
 Would you like to remove those existing saves as part of this update?</source>
-        <translation>An earlier version o' this mod pack installed save scrolls.
-Would ye like to remove those existin' saves as part o' this update?</translation>
+        <translation>An earlier version o&apos; this mod pack installed save files.
+Would ye like to remove those existing saves as part o&apos; this update?</translation>
     </message>
     <message>
         <location filename="../launcher/minecraft/OneSixVersionFormat.cpp" line="-9"/>
-        <source>Version file contains unsupported element '-libraries'</source>
-        <translation>Version scroll contains unsupported element '-libraries'</translation>
+        <source>Version file contains unsupported element &apos;-libraries&apos;</source>
+        <translation>Version scroll contains unsupported element &apos;-libraries&apos;</translation>
     </message>
     <message>
         <location filename="../launcher/tools/JProfiler.cpp" line="+56"/>
@@ -12790,11 +12790,11 @@ Would ye like to remove those existin' saves as part o' this update?</translatio
     </message>
     <message>
         <location filename="../launcher/InstanceTask.cpp" line="-76"/>
-        <source>The instance's name seems to include the old version. Would you like to update it?
+        <source>The instance&apos;s name seems to include the old version. Would you like to update it?
 
 Old name: %1
 New name: %2</source>
-        <translation>The instance's name seems to include the old version. Would ye like to update it?
+        <translation>The ship&apos;s name seems to include the old version. Would ye like to update it?
 
 Old name: %1
 New name: %2</translation>
@@ -12807,22 +12807,22 @@ New name: %2</translation>
     <message>
         <location filename="../launcher/minecraft/MojangVersionFormat.cpp" line="+124"/>
         <source>Library %1 name is broken and cannot be processed.</source>
-        <translation>Library %1 name be broken an' cannot be processed.</translation>
+        <translation>Library %1 name be broken and cannot be processed.</translation>
     </message>
     <message>
         <location filename="../launcher/minecraft/ShortcutUtils.cpp" line="-64"/>
         <source>Launcher is running as misconfigured AppImage? ($APPIMAGE environment variable is missing)</source>
-        <translation>Launcher be runnin' as misconfigured AppImage? ($APPIMAGE environment variable be missin')</translation>
+        <translation>Launcher be runnin&apos; as misconfigured AppImage? ($APPIMAGE environment variable be missin&apos;)</translation>
     </message>
     <message>
         <location filename="../launcher/GZip.cpp" line="-8"/>
         <source>error handling file</source>
-        <translation>error handlin' scroll</translation>
+        <translation>error handlin&apos; file</translation>
     </message>
     <message>
         <location filename="../launcher/JavaCommon.cpp" line="-17"/>
-        <source>The specified Java binary didn't work with the arguments you provided:&lt;br /&gt;</source>
-        <translation>The specified Java binary didn't work wit' the arguments ye provided:&lt;br /&gt;</translation>
+        <source>The specified Java binary didn&apos;t work with the arguments you provided:&lt;br /&gt;</source>
+        <translation>The specified Java binary didn&apos;t work with the arguments ye provided:&lt;br /&gt;</translation>
     </message>
     <message>
         <location filename="../launcher/tools/JProfiler.cpp" line="+4"/>
@@ -12841,8 +12841,8 @@ New name: %2</translation>
     </message>
     <message>
         <location filename="../launcher/minecraft/OneSixVersionFormat.cpp" line="-80"/>
-        <source>Version file has both '+libraries' and 'libraries'. This is no longer supported.</source>
-        <translation>Version scroll has both '+libraries' an' 'libraries'. This be no longer supported.</translation>
+        <source>Version file has both &apos;+libraries&apos; and &apos;libraries&apos;. This is no longer supported.</source>
+        <translation>Version file has both &apos;+libraries&apos; and &apos;libraries&apos;. This be no longer supported.</translation>
     </message>
     <message>
         <location filename="../launcher/minecraft/ShortcutUtils.cpp" line="-29"/>
@@ -12867,26 +12867,26 @@ New name: %2</translation>
     </message>
     <message>
         <location filename="../launcher/JavaCommon.cpp" line="-41"/>
-        <source>You tried to manually set a JVM memory option (using "-XX:PermSize", "-XX-MaxHeapSize", "-XX:InitialHeapSize", "-Xmx" or "-Xms").
+        <source>You tried to manually set a JVM memory option (using &quot;-XX:PermSize&quot;, &quot;-XX-MaxHeapSize&quot;, &quot;-XX:InitialHeapSize&quot;, &quot;-Xmx&quot; or &quot;-Xms&quot;).
 There are dedicated boxes for these in the settings (Java tab, in the Memory group at the top).
 This message will be displayed until you remove them from the JVM arguments.</source>
-        <translation>Ye tried to manually set a JVM memory option (using "-XX:PermSize", "-XX-MaxHeapSize", "-XX:InitialHeapSize", "-Xmx" or "-Xms").
-Thar be dedicated boxes fer these in the settings (Java tab, in the Memory group at the top).
-This message will be displayed until ye remove them from the JVM arguments.</translation>
+        <translation>Ye tried to set a JVM memory option by hand (usin&apos; &quot;-XX:PermSize&quot;, &quot;-XX-MaxHeapSize&quot;, &quot;-XX:InitialHeapSize&quot;, &quot;-Xmx&quot; or &quot;-Xms&quot;).
+There be dedicated boxes fer these in the settings (Java tab, in the Memory group at the top).
+This message will be displayed until ye remove &apos;em from the JVM arguments.</translation>
     </message>
     <message>
         <location filename="../launcher/InstanceTask.cpp" line="+19"/>
         <source>One or more of your instances are from this same modpack%1. Do you want to create a separate instance, or update the existing one?
 
 NOTE: Make sure you made a backup of your important instance data before updating, as worlds can be corrupted and some configuration may be lost (due to pack overrides).</source>
-        <translation>One or more o' yer ships be from this same modpack%1. Do ye want to create a separate ship, or update the existin' one?
+        <translation>One or more o&apos; yer ships be from this same modpack%1. Do ye want to build a separate ship, or update the existing one?
 
-NOTE: Make sure ye made a backup o' yer important ship data afore updatin', as worlds can be corrupted an' some configuration may be lost (due to pack overrides).</translation>
+NOTE: Make sure ye made a backup o&apos; yer important ship booty before updatin&apos;, as worlds can be corrupted and some configuration may be lost (due to pack overrides).</translation>
     </message>
     <message>
         <location filename="../launcher/minecraft/ComponentUpdateTask.cpp" line="+11"/>
         <source>%1, a dependency of this component, is not the required version %2</source>
-        <translation>%1, a dependency o' this component, be not the required version %2</translation>
+        <translation>%1, a dependency o&apos; this component, be not the required version %2</translation>
     </message>
     <message>
         <location filename="../launcher/JavaCommon.cpp" line="+23"/>
@@ -12895,8 +12895,8 @@ NOTE: Make sure ye made a backup o' yer important ship data afore updatin', as w
     </message>
     <message>
         <location filename="../launcher/minecraft/OneSixVersionFormat.cpp" line="+83"/>
-        <source>Version file contains unsupported element '-tweakers'</source>
-        <translation>Version scroll contains unsupported element '-tweakers'</translation>
+        <source>Version file contains unsupported element &apos;-tweakers&apos;</source>
+        <translation>Version scroll contains unsupported element &apos;-tweakers&apos;</translation>
     </message>
     <message>
         <location filename="../launcher/modplatform/flame/FlameAPI.cpp" line="-3"/>
@@ -12906,7 +12906,7 @@ NOTE: Make sure ye made a backup o' yer important ship data afore updatin', as w
     <message>
         <location filename="../launcher/InstanceTask.cpp" line="+7"/>
         <source>Create new instance</source>
-        <translation>Create new ship</translation>
+        <translation>Build new ship</translation>
     </message>
     <message>
         <location line="-8"/>
@@ -12921,7 +12921,7 @@ NOTE: Make sure ye made a backup o' yer important ship data afore updatin', as w
     <message>
         <location filename="../launcher/minecraft/ShortcutUtils.cpp" line="-32"/>
         <source>Created a shortcut to this %1 in your applications folder!</source>
-        <translation>Created a shortcut to this %1 in yer applications chest!</translation>
+        <translation>Forged a shortcut to this %1 in yer applications folder!</translation>
     </message>
     <message>
         <location filename="../launcher/tools/MCEditTool.cpp" line="+5"/>
@@ -12953,12 +12953,12 @@ NOTE: Make sure ye made a backup o' yer important ship data afore updatin', as w
     <message>
         <location filename="../launcher/minecraft/ShortcutUtils.cpp" line="-30"/>
         <source>Created a shortcut to this %1 on your desktop!</source>
-        <translation>Created a shortcut to this %1 on yer desktop!</translation>
+        <translation>Forged a shortcut to this %1 on yer desktop!</translation>
     </message>
     <message>
         <location line="+11"/>
-        <source>Couldn't find applications folder?!</source>
-        <translation>Couldn't find applications chest?!</translation>
+        <source>Couldn&apos;t find applications folder?!</source>
+        <translation>Couldn&apos;t find applications chest?!</translation>
     </message>
     <message>
         <location line="-80"/>
@@ -12969,18 +12969,18 @@ NOTE: Make sure ye made a backup o' yer important ship data afore updatin', as w
     <message>
         <location line="+5"/>
         <source>Not supported on your platform!</source>
-        <translation>Not supported on yer platform, arrr!</translation>
+        <translation>Not supported on yer platform!</translation>
     </message>
     <message>
         <location filename="../launcher/ui/GuiUtil.cpp" line="+48"/>
-        <source>The &lt;a href="%1"&gt;link to the uploaded log&lt;/a&gt; has been placed in your clipboard.</source>
-        <translation>The &lt;a href="%1"&gt;link to the uploaded log&lt;/a&gt; has been placed in yer clipboard.</translation>
+        <source>The &lt;a href=&quot;%1&quot;&gt;link to the uploaded log&lt;/a&gt; has been placed in your clipboard.</source>
+        <translation>The &lt;a href=&quot;%1&quot;&gt;link to the uploaded logbook&lt;/a&gt; has been placed in yer clipboard.</translation>
     </message>
     <message>
         <location filename="../launcher/JavaCommon.cpp" line="-13"/>
-        <source>You tried to pass required Java version argument to the JVM (using "-version:xxx"). This is not safe and will not be allowed.
+        <source>You tried to pass required Java version argument to the JVM (using &quot;-version:xxx&quot;). This is not safe and will not be allowed.
 This message will be displayed until you remove this from the JVM arguments.</source>
-        <translation>Ye tried to pass required Java version argument to the JVM (using "-version:xxx"). This be not safe an' will not be allowed.
+        <translation>Ye tried to pass required Java version argument to the JVM (usin&apos; &quot;-version:xxx&quot;). This be not safe and will not be allowed.
 This message will be displayed until ye remove this from the JVM arguments.</translation>
     </message>
     <message>
@@ -13019,13 +13019,13 @@ This message will be displayed until ye remove this from the JVM arguments.</tra
     </message>
     <message>
         <location filename="../launcher/minecraft/OneSixVersionFormat.cpp" line="-6"/>
-        <source>Version file contains unsupported element 'tweakers'</source>
-        <translation>Version scroll contains unsupported element 'tweakers'</translation>
+        <source>Version file contains unsupported element &apos;tweakers&apos;</source>
+        <translation>Version scroll contains unsupported element &apos;tweakers&apos;</translation>
     </message>
     <message>
         <location filename="../launcher/minecraft/ShortcutUtils.cpp" line="+98"/>
         <source>Created a shortcut to this %1!</source>
-        <translation>Created a shortcut to this %1, arrr!</translation>
+        <translation>Forged a shortcut to this %1!</translation>
     </message>
     <message>
         <location filename="../launcher/modplatform/flame/FlameAPI.cpp" line="+2"/>
@@ -13040,7 +13040,7 @@ This message will be displayed until ye remove this from the JVM arguments.</tra
     <message>
         <location filename="../launcher/InstanceDirUpdate.cpp" line="+21"/>
         <source>Renaming</source>
-        <translation>Renamin'</translation>
+        <translation>Renamin&apos;</translation>
     </message>
     <message>
         <location filename="../launcher/modplatform/ResourceType.cpp" line="+3"/>
@@ -13074,7 +13074,7 @@ This message will be displayed until ye remove this from the JVM arguments.</tra
         <location line="+2"/>
         <source>Working</source>
         <comment>Account status</comment>
-        <translation>Workin'</translation>
+        <translation>Workin&apos;</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -13114,8 +13114,8 @@ This message will be displayed until ye remove this from the JVM arguments.</tra
     </message>
     <message>
         <location filename="../launcher/JavaCommon.cpp" line="-28"/>
-        <source>&lt;br /&gt;Warnings:&lt;br /&gt;&lt;font color="orange"&gt;%1&lt;/font&gt;</source>
-        <translation>&lt;br /&gt;Warnings:&lt;br /&gt;&lt;font color="orange"&gt;%1&lt;/font&gt;</translation>
+        <source>&lt;br /&gt;Warnings:&lt;br /&gt;&lt;font color=&quot;orange&quot;&gt;%1&lt;/font&gt;</source>
+        <translation>&lt;br /&gt;Warnin&apos;s:&lt;br /&gt;&lt;font color=&quot;orange&quot;&gt;%1&lt;/font&gt;</translation>
     </message>
     <message>
         <location filename="../launcher/net/PasteUpload.cpp" line="-34"/>
@@ -13124,12 +13124,12 @@ This message will be displayed until ye remove this from the JVM arguments.</tra
     </message>
     <message>
         <location filename="../launcher/ui/GuiUtil.cpp" line="-60"/>
-        <source>You are about to upload "%1" to %2.
+        <source>You are about to upload &quot;%1&quot; to %2.
 You should double-check for personal information.
 
 Are you sure?</source>
-        <translation>Ye be about to upload "%1" to %2.
-Ye should double-check fer personal information.
+        <translation>Ye be about to upload &quot;%1&quot; to %2.
+Ye should double-check fer personal secrets.
 
 Be ye sure?</translation>
     </message>
@@ -13145,8 +13145,8 @@ Be ye sure?</translation>
     </message>
     <message>
         <location filename="../launcher/minecraft/ShortcutUtils.cpp" line="-71"/>
-        <source>Couldn't find desktop?!</source>
-        <translation>Couldn't find desktop?!</translation>
+        <source>Couldn&apos;t find desktop?!</source>
+        <translation>Couldn&apos;t find desktop?!</translation>
     </message>
     <message>
         <location filename="../launcher/JavaCommon.cpp" line="+2"/>
@@ -13162,12 +13162,12 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/InstanceDirUpdate.cpp" line="+20"/>
         <source>There are linked instances</source>
-        <translation>Thar be linked ships</translation>
+        <translation>There be linked ships</translation>
     </message>
     <message>
         <location filename="../launcher/InstanceTask.cpp" line="+26"/>
         <source>Update existing instance</source>
-        <translation>Update existin' ship</translation>
+        <translation>Update existing ship</translation>
     </message>
     <message>
         <location filename="../launcher/modplatform/flame/FlameAPI.cpp" line="-5"/>
@@ -13181,8 +13181,8 @@ Be ye sure?</translation>
     </message>
     <message>
         <location filename="../launcher/JavaCommon.cpp" line="+16"/>
-        <source>The specified Java binary didn't work.&lt;br /&gt;You should press 'Detect', or set the path to the Java executable.&lt;br /&gt;</source>
-        <translation>The specified Java binary didn't work.&lt;br /&gt;Ye should press 'Detect', or set the path to the Java executable.&lt;br /&gt;</translation>
+        <source>The specified Java binary didn&apos;t work.&lt;br /&gt;You should press &apos;Detect&apos;, or set the path to the Java executable.&lt;br /&gt;</source>
+        <translation>The specified Java binary didn&apos;t work.&lt;br /&gt;Ye should press &apos;Detect&apos;, or set the path to the Java executable.&lt;br /&gt;</translation>
     </message>
     <message>
         <location filename="../launcher/ui/widgets/JavaWizardWidget.cpp" line="-19"/>
@@ -13192,7 +13192,7 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/minecraft/ComponentUpdateTask.cpp" line="+4"/>
         <source>%1, a dependency of this component, is not the suggested version %2</source>
-        <translation>%1, a dependency o' this component, be not the suggested version %2</translation>
+        <translation>%1, a dependency o&apos; this component, be not the suggested version %2</translation>
     </message>
     <message>
         <location filename="../launcher/minecraft/AssetsUtils.cpp" line="+313"/>
@@ -13202,7 +13202,7 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/InstanceDirUpdate.cpp" line="-49"/>
         <source>Cannot rename instance folder</source>
-        <translation>Cannot rename ship chest</translation>
+        <translation>Cannot rename ship folder</translation>
     </message>
     <message>
         <location filename="../launcher/modplatform/flame/FlameAPI.cpp" line="+7"/>
@@ -13216,8 +13216,8 @@ Be ye sure?</translation>
     </message>
     <message>
         <location filename="../launcher/ui/widgets/JavaWizardWidget.cpp" line="-10"/>
-        <source>The specified Java binary didn't start properly.&lt;br /&gt;</source>
-        <translation>The specified Java binary didn't start properly.&lt;br /&gt;</translation>
+        <source>The specified Java binary didn&apos;t start properly.&lt;br /&gt;</source>
+        <translation>The specified Java binary didn&apos;t start properly.&lt;br /&gt;</translation>
     </message>
     <message>
         <location filename="../launcher/GZip.cpp" line="+2"/>
@@ -13232,7 +13232,7 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/minecraft/ComponentUpdateTask.cpp" line="+14"/>
         <source>%1 and %2 are known to not work together. It is recommended to remove one of them.</source>
-        <translation>%1 an' %2 be known to not work together. It be recommended to remove one o' them.</translation>
+        <translation>%1 and %2 be known to not work together. It be recommended to remove one o&apos; &apos;em.</translation>
     </message>
     <message>
         <location filename="../launcher/net/PasteUpload.cpp" line="+29"/>
@@ -13267,7 +13267,7 @@ Error message: %3</translation>
 
 Old name: %1
 New name: %2</source>
-        <translation>Would ye also like to rename the ship chest?
+        <translation>Would ye also like to rename the ship folder?
 
 Old name: %1
 New name: %2</translation>
@@ -13296,7 +13296,7 @@ New name: %2</translation>
     <message>
         <location filename="../launcher/filelink/FileLink.cpp" line="+49"/>
         <source>a batch MKLINK program for windows to be used with pollymc</source>
-        <translation>a batch MKLINK program fer windows to be used wit' pollymc</translation>
+        <translation>a batch MKLINK program fer windows to be used with pollymc</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/global/DeveloperPage.cpp" line="-153"/>
@@ -13311,7 +13311,7 @@ New name: %2</translation>
     <message>
         <location filename="../launcher/net/BugReportUpload.cpp" line="+51"/>
         <source>Too many reports, please try again later.</source>
-        <translation>Too many reports, please try again later, by Davy Jones' locker.</translation>
+        <translation>Too many reports, please try again later, by Davy Jones&apos; locker.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -13321,7 +13321,7 @@ New name: %2</translation>
     <message>
         <location line="+5"/>
         <source>The report server returned an unexpected response.</source>
-        <translation>The report server returned an unexpected response, by Davy Jones' locker.</translation>
+        <translation>The report server returned an unexpected response, by Davy Jones&apos; locker.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/CustomMessageBox.cpp" line="+55"/>
@@ -13349,32 +13349,32 @@ New name: %2</translation>
     <message>
         <location line="+1"/>
         <source>You are sending way too many reports. Please slow down and try again in about %1.</source>
-        <translation>Ye be sendin' way too many reports. Please slow down an' try again in about %1.</translation>
+        <translation>Ye be sendin&apos; way too many reports. Please slow down and try again in about %1.</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Waiting for a dev to check it</source>
-        <translation>Waitin' fer a dev to check it</translation>
+        <translation>Waitin&apos; fer a dev to check it</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Seen - the team is looking into it</source>
-        <translation>Seen - the team be lookin' into it</translation>
+        <translation>Seen - the crew be lookin&apos; into it</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>The team needs more information - please reach out on Discord</source>
-        <translation>The team needs more information - please reach out on Discord</translation>
+        <translation>The crew needs more info - please reach out on Discord</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>A fix is being worked on</source>
-        <translation>A fix be being worked on</translation>
+        <translation>A fix be bein&apos; worked on</translation>
     </message>
     <message>
         <location line="+2"/>
-        <source>The team couldn't reproduce it - more details would help</source>
-        <translation>The team couldn't reproduce it - more details would help</translation>
+        <source>The team couldn&apos;t reproduce it - more details would help</source>
+        <translation>The crew couldn&apos;t reproduce it - more details would help</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -13395,13 +13395,13 @@ New name: %2</translation>
     <message>
         <location line="+2"/>
         <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+8"/>
-        <source>Won't be fixed</source>
-        <translation>Won't be fixed</translation>
+        <source>Won&apos;t be fixed</source>
+        <translation>Won&apos;t be fixed</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Duplicate of another report</source>
-        <translation>Duplicate o' another report</translation>
+        <translation>Duplicate o&apos; another report</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -13453,7 +13453,7 @@ New name: %2</translation>
     <message>
         <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-23"/>
         <source>Waiting</source>
-        <translation>Waitin'</translation>
+        <translation>Waitin&apos;</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -13472,8 +13472,8 @@ New name: %2</translation>
     </message>
     <message>
         <location line="+2"/>
-        <source>Can't reproduce</source>
-        <translation>Can't reproduce</translation>
+        <source>Can&apos;t reproduce</source>
+        <translation>Can&apos;t reproduce</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -13524,7 +13524,7 @@ New name: %2</translation>
     <message>
         <location line="-7"/>
         <source>Give this ID to the team if you contact them about this report.</source>
-        <translation>Give this ID to the team if ye contact them about this report.</translation>
+        <translation>Give this ID to the crew if ye hail &apos;em about this report.</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -13549,7 +13549,7 @@ New name: %2</translation>
     <message>
         <location filename="../launcher/SoftwareRenderer.cpp" line="+82"/>
         <source>The downloaded Mesa archive could not be read.</source>
-        <translation>The plundered Mesa archive could not be read, me hearty.</translation>
+        <translation>The plundered Mesa archive could not be read.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -13569,7 +13569,7 @@ New name: %2</translation>
     <message>
         <location line="+5"/>
         <source>%1 inside the Mesa archive is empty or damaged.</source>
-        <translation>%1 inside the Mesa archive be empty or damaged, savvy.</translation>
+        <translation>%1 inside the Mesa archive be empty or damaged.</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -13581,8 +13581,8 @@ New name: %2</translation>
     <name>Resource</name>
     <message>
         <location filename="../launcher/minecraft/mod/Resource.cpp" line="+114"/>
-        <source>Not marked as compatible with the instance's game version.</source>
-        <translation>Not marked as compatible wit' the instance's game version, by Davy Jones' locker.</translation>
+        <source>Not marked as compatible with the instance&apos;s game version.</source>
+        <translation>Not marked as compatible with the ship&apos;s game version.</translation>
     </message>
     <message>
         <location line="-50"/>
@@ -13595,7 +13595,7 @@ New name: %2</translation>
     <message>
         <location filename="../launcher/ui/dialogs/ResourceDownloadDialog.h" line="+196"/>
         <source>data packs</source>
-        <extracomment>String that gets appended to the data pack download dialog title ("Download " + resourcesString())</extracomment>
+        <extracomment>String that gets appended to the data pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>data packs</translation>
     </message>
 </context>
@@ -13604,13 +13604,13 @@ New name: %2</translation>
     <message>
         <location filename="../launcher/ui/pages/modplatform/DataPackPage.h" line="+37"/>
         <source>data packs</source>
-        <extracomment>The plural version of 'data pack'</extracomment>
+        <extracomment>The plural version of &apos;data pack&apos;</extracomment>
         <translation>data packs</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>data pack</source>
-        <extracomment>The singular version of 'data packs'</extracomment>
+        <extracomment>The singular version of &apos;data packs&apos;</extracomment>
         <translation>data pack</translation>
     </message>
 </context>
@@ -13619,7 +13619,7 @@ New name: %2</translation>
     <message>
         <location filename="../launcher/ui/dialogs/ResourceDownloadDialog.h" line="-81"/>
         <source>mods</source>
-        <extracomment>String that gets appended to the mod download dialog title ("Download " + resourcesString())</extracomment>
+        <extracomment>String that gets appended to the mod download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>mods</translation>
     </message>
 </context>
@@ -13628,13 +13628,13 @@ New name: %2</translation>
     <message>
         <location filename="../launcher/ui/pages/modplatform/ModPage.h" line="+49"/>
         <source>mod</source>
-        <extracomment>The singular version of 'mods'</extracomment>
+        <extracomment>The singular version of &apos;mods&apos;</extracomment>
         <translation>mod</translation>
     </message>
     <message>
         <location line="-2"/>
         <source>mods</source>
-        <extracomment>The plural version of 'mod'</extracomment>
+        <extracomment>The plural version of &apos;mod&apos;</extracomment>
         <translation>mods</translation>
     </message>
 </context>
@@ -13675,22 +13675,22 @@ Be ye sure ye want to close this dialog?</translation>
     <message>
         <location line="+52"/>
         <source>Opens a new popup to review your selected %1 and confirm your selection. Shortcut: Ctrl+Return</source>
-        <translation>Opens a new popup to review yer selected %1 an' confirm yer selection. Shortcut: Ctrl+Return</translation>
+        <translation>Opens a new popup to review yer selected %1 and confirm yer selection. Shortcut: Ctrl+Return</translation>
     </message>
     <message>
         <location line="-80"/>
         <source>Review and confirm</source>
-        <translation>Review an' confirm</translation>
+        <translation>Review an&apos; confirm</translation>
     </message>
     <message>
         <location line="+115"/>
         <source>Checking for dependencies...</source>
-        <translation>Checkin' fer dependencies...</translation>
+        <translation>Checkin&apos; fer dependencies...</translation>
     </message>
     <message>
         <location line="-7"/>
         <source>Warnings</source>
-        <translation>Warnings</translation>
+        <translation>Warnin&apos;s</translation>
     </message>
     <message>
         <location line="-16"/>
@@ -13700,7 +13700,7 @@ Be ye sure ye want to close this dialog?</translation>
     <message>
         <location filename="../launcher/ui/dialogs/ResourceDownloadDialog.h" line="-2"/>
         <source>resources</source>
-        <extracomment>String that gets appended to the download dialog title ("Download " + resourcesString())</extracomment>
+        <extracomment>String that gets appended to the download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>resources</translation>
     </message>
     <message>
@@ -13752,7 +13752,7 @@ Please update %1, arrr!</translation>
     <message>
         <location filename="../launcher/ui/dialogs/ResourceDownloadDialog.h" line="+74"/>
         <source>resource packs</source>
-        <extracomment>String that gets appended to the resource pack download dialog title ("Download " + resourcesString())</extracomment>
+        <extracomment>String that gets appended to the resource pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>resource packs</translation>
     </message>
 </context>
@@ -13761,13 +13761,13 @@ Please update %1, arrr!</translation>
     <message>
         <location filename="../launcher/ui/pages/modplatform/ResourcePackPage.h" line="+38"/>
         <source>resource pack</source>
-        <extracomment>The singular version of 'resource packs'</extracomment>
+        <extracomment>The singular version of &apos;resource packs&apos;</extracomment>
         <translation>resource pack</translation>
     </message>
     <message>
         <location line="-2"/>
         <source>resource packs</source>
-        <extracomment>The plural version of 'resource pack'</extracomment>
+        <extracomment>The plural version of &apos;resource pack&apos;</extracomment>
         <translation>resource packs</translation>
     </message>
 </context>
@@ -13797,7 +13797,7 @@ Please update %1, arrr!</translation>
     <message>
         <location line="-241"/>
         <source>Cannot select invalid version :(</source>
-        <translation>Cannot select invalid version :(</translation>
+        <translation>Cannot pick invalid version :(</translation>
     </message>
     <message>
         <location line="-1"/>
@@ -13842,7 +13842,7 @@ Please update %1, arrr!</translation>
     <message>
         <location line="-222"/>
         <source>Loading versions...</source>
-        <translation>Loadin' versions...</translation>
+        <translation>Loadin&apos; versions...</translation>
     </message>
     <message>
         <location line="-92"/>
@@ -13852,7 +13852,7 @@ Please update %1, arrr!</translation>
     <message>
         <location filename="../launcher/ui/pages/modplatform/ResourcePage.h" line="+46"/>
         <source>resources</source>
-        <extracomment>The plural version of 'resource'</extracomment>
+        <extracomment>The plural version of &apos;resource&apos;</extracomment>
         <translation>resources</translation>
     </message>
     <message>
@@ -13864,26 +13864,26 @@ Please update %1, arrr!</translation>
         <location line="-176"/>
         <location line="+178"/>
         <source>Select %1 for download</source>
-        <translation>Select %1 fer plunder</translation>
+        <translation>Pick %1 fer plunder</translation>
     </message>
     <message>
         <location line="+169"/>
-        <source>No versions for '%1' are available.
+        <source>No versions for &apos;%1&apos; are available.
 The author likely blocked third-party launchers.</source>
-        <translation>No versions fer '%1' be available.
+        <translation>No versions fer &apos;%1&apos; be available.
 The author likely blocked third-party launchers.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/modplatform/ResourcePage.h" line="+2"/>
         <source>resource</source>
-        <extracomment>The singular version of 'resources'</extracomment>
+        <extracomment>The singular version of &apos;resources&apos;</extracomment>
         <translation>resource</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/modplatform/ResourcePage.cpp" line="-348"/>
         <source>Search for %1...</source>
         <extracomment>String in the search bar of the mod downloading dialog</extracomment>
-        <translation>Scour fer %1...</translation>
+        <translation>Search fer %1...</translation>
     </message>
     <message>
         <location line="+124"/>
@@ -13906,7 +13906,7 @@ The author likely blocked third-party launchers.</translation>
     <message>
         <location filename="../launcher/ui/dialogs/ResourceDownloadDialog.h" line="+40"/>
         <source>shader packs</source>
-        <extracomment>String that gets appended to the shader pack download dialog title ("Download " + resourcesString())</extracomment>
+        <extracomment>String that gets appended to the shader pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>shader packs</translation>
     </message>
 </context>
@@ -13915,13 +13915,13 @@ The author likely blocked third-party launchers.</translation>
     <message>
         <location filename="../launcher/ui/pages/modplatform/ShaderPackPage.h" line="+36"/>
         <source>shader packs</source>
-        <extracomment>The plural version of 'shader pack'</extracomment>
+        <extracomment>The plural version of &apos;shader pack&apos;</extracomment>
         <translation>shader packs</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>shader pack</source>
-        <extracomment>The singular version of 'shader packs'</extracomment>
+        <extracomment>The singular version of &apos;shader packs&apos;</extracomment>
         <translation>shader pack</translation>
     </message>
 </context>
@@ -13930,7 +13930,7 @@ The author likely blocked third-party launchers.</translation>
     <message>
         <location filename="../launcher/ui/dialogs/ResourceDownloadDialog.h" line="-20"/>
         <source>texture packs</source>
-        <extracomment>String that gets appended to the texture pack download dialog title ("Download " + resourcesString())</extracomment>
+        <extracomment>String that gets appended to the texture pack download dialog title (&quot;Download &quot; + resourcesString())</extracomment>
         <translation>texture packs</translation>
     </message>
 </context>
@@ -13939,13 +13939,13 @@ The author likely blocked third-party launchers.</translation>
     <message>
         <location filename="../launcher/ui/pages/modplatform/TexturePackPage.h" line="+38"/>
         <source>texture packs</source>
-        <extracomment>The plural version of 'texture pack'</extracomment>
+        <extracomment>The plural version of &apos;texture pack&apos;</extracomment>
         <translation>texture packs</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>texture pack</source>
-        <extracomment>The singular version of 'texture packs'</extracomment>
+        <extracomment>The singular version of &apos;texture packs&apos;</extracomment>
         <translation>texture pack</translation>
     </message>
 </context>
@@ -13953,8 +13953,8 @@ The author likely blocked third-party launchers.</translation>
     <name>ResourceDownloadTask</name>
     <message>
         <location filename="../launcher/ResourceDownloadTask.cpp" line="+131"/>
-        <source>Failed to rename shader config from '%1' to '%2'</source>
-        <translation>Failed to rename shader config from '%1' to '%2'</translation>
+        <source>Failed to rename shader config from &apos;%1&apos; to &apos;%2&apos;</source>
+        <translation>Failed to rename shader config from &apos;%1&apos; to &apos;%2&apos;</translation>
     </message>
     <message>
         <location line="-57"/>
@@ -13965,7 +13965,7 @@ The author likely blocked third-party launchers.</translation>
         <location line="+1"/>
         <source>Downloading resource:
 %1</source>
-        <translation>Plunderin' resource:
+        <translation>Plunderin&apos; resource:
 %1</translation>
     </message>
 </context>
@@ -13994,7 +13994,7 @@ The author likely blocked third-party launchers.</translation>
     <message>
         <location line="-95"/>
         <source>The date and time this resource was last changed (or added).</source>
-        <translation>The date an' time this resource was last changed (or added), me hearty.</translation>
+        <translation>The date an&apos; time this resource was last changed (or added), me hearty.</translation>
     </message>
     <message>
         <location filename="../launcher/minecraft/mod/ResourceFolderModel.h" line="+0"/>
@@ -14019,7 +14019,7 @@ The author likely blocked third-party launchers.</translation>
     <message>
         <location filename="../launcher/minecraft/mod/ResourceFolderModel.cpp" line="-104"/>
         <source>The size of the resource.</source>
-        <translation>The size o' the resource.</translation>
+        <translation>The size o&apos; the resource.</translation>
     </message>
     <message>
         <location line="-8"/>
@@ -14030,7 +14030,7 @@ The author likely blocked third-party launchers.</translation>
     <message>
         <location line="+2"/>
         <source>The name of the resource.</source>
-        <translation>The name o' the resource.</translation>
+        <translation>The name o&apos; the resource.</translation>
     </message>
     <message>
         <location line="-65"/>
@@ -14038,19 +14038,19 @@ The author likely blocked third-party launchers.</translation>
 Warning: This resource is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
         <translation>
-Warnin': This resource be symbolically linked from elsewhere. Editin' it will also change the original.
+Warnin&apos;: This resource be symbolically linked from elsewhere. Editin&apos; it will also change the original.
 Canonical Path: %1</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>The source provider of the resource.</source>
-        <translation>The source provider o' the resource.</translation>
+        <translation>The source provider o&apos; the resource.</translation>
     </message>
     <message>
         <location line="-356"/>
         <source>If you enable/disable this resource while the game is running it may crash your game.
 Are you sure you want to do this?</source>
-        <translation>If ye enable/disable this resource while the game be runnin' it may crash yer game.
+        <translation>If ye enable/disable this resource while the game be runnin&apos; it may crash yer game.
 Be ye sure ye want to do this?</translation>
     </message>
     <message>
@@ -14058,7 +14058,7 @@ Be ye sure ye want to do this?</translation>
         <source>
 Warning: This resource is hard linked elsewhere. Editing it will also change the original.</source>
         <translation>
-Warnin': This resource be hard linked elsewhere. Editin' it will also change the original.</translation>
+Warnin&apos;: This resource be hard linked elsewhere. Editin&apos; it will also change the original.</translation>
     </message>
 </context>
 <context>
@@ -14081,7 +14081,7 @@ Warnin': This resource be hard linked elsewhere. Editin' it will also change the
     <message>
         <location line="+100"/>
         <source>The date and time this resource pack was last changed (or added).</source>
-        <translation>The date an' time this resource pack was last changed (or added), savvy.</translation>
+        <translation>The date an&apos; time this resource pack was last changed (or added), savvy.</translation>
     </message>
     <message>
         <location line="-100"/>
@@ -14106,7 +14106,7 @@ Warnin': This resource be hard linked elsewhere. Editin' it will also change the
     <message>
         <location line="+104"/>
         <source>The size of the resource pack.</source>
-        <translation>The size o' the resource pack.</translation>
+        <translation>The size o&apos; the resource pack.</translation>
     </message>
     <message>
         <location line="-11"/>
@@ -14116,19 +14116,19 @@ Warnin': This resource be hard linked elsewhere. Editin' it will also change the
     <message>
         <location line="+9"/>
         <source>The source provider of the resource pack.</source>
-        <translation>The source provider o' the resource pack, matey.</translation>
+        <translation>The source provider o&apos; the resource pack.</translation>
     </message>
     <message>
         <location line="-67"/>
         <location line="+63"/>
         <source>The resource pack format ID, as well as the Minecraft versions it was designed for.</source>
         <extracomment>The string being explained by this is in the format: ID (Lower version - Upper version)</extracomment>
-        <translation>The resource pack format ID, as well as the Minecraft versions it was designed fer, arrr.</translation>
+        <translation>The resource pack format ID, as well as the Minecraft versions it was designed fer.</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>The name of the resource pack.</source>
-        <translation>The name o' the resource pack.</translation>
+        <translation>The name o&apos; the resource pack.</translation>
     </message>
 </context>
 <context>
@@ -14165,13 +14165,13 @@ Warnin': This resource be hard linked elsewhere. Editin' it will also change the
     </message>
     <message>
         <location line="+27"/>
-        <source>'%1' is up-to-date! :)</source>
-        <translation>'%1' be up-to-date! :)</translation>
+        <source>&apos;%1&apos; is up-to-date! :)</source>
+        <translation>&apos;%1&apos; be up-to-date! :)</translation>
     </message>
     <message>
         <location line="-105"/>
-        <source>Change a mod's version.</source>
-        <translation>Change a mod's version.</translation>
+        <source>Change a mod&apos;s version.</source>
+        <translation>Change a mod&apos;s version.</translation>
     </message>
     <message>
         <location line="+35"/>
@@ -14184,7 +14184,7 @@ Warnin': This resource be hard linked elsewhere. Editin' it will also change the
         <location line="-83"/>
         <location line="+89"/>
         <source>Warnings</source>
-        <translation>Warnings</translation>
+        <translation>Warnin&apos;s</translation>
     </message>
     <message>
         <location line="-29"/>
@@ -14244,8 +14244,8 @@ Be ye sure?</translation>
         <source>Updating resource packs while the game is running may cause pack duplication and game crashes.
 The old files may not be deleted as they are in use.
 Are you sure you want to do this?</source>
-        <translation>Updatin' resource packs while the game be runnin' may cause pack duplication an' game crashes.
-The old scrolls may not be deleted as they be in use.
+        <translation>Updatin&apos; resource packs while the game be runnin&apos; may cause pack duplication and game crashes.
+The old files may not be deleted as they be in use.
 Be ye sure ye want to do this?</translation>
     </message>
 </context>
@@ -14293,7 +14293,7 @@ Be ye sure ye want to do this?</translation>
     <message>
         <location line="+104"/>
         <source>Could not check or get the following resources for updates:&lt;br&gt;Do you wish to proceed without those resources?</source>
-        <translation>Could not check or get the followin' resources fer updates:&lt;br&gt;Do ye wish to proceed wit'out those resources?</translation>
+        <translation>Could not check or get the followin&apos; resources fer updates:&lt;br&gt;Do ye wish to proceed without those resources?</translation>
     </message>
     <message>
         <location line="-141"/>
@@ -14323,28 +14323,28 @@ Be ye sure ye want to do this?</translation>
     <message>
         <location line="-252"/>
         <source>Checking for dependencies...</source>
-        <translation>Checkin' fer dependencies...</translation>
+        <translation>Checkin&apos; fer dependencies...</translation>
     </message>
     <message>
         <location line="-105"/>
         <location line="+99"/>
         <source>Warnings</source>
-        <translation>Warnings</translation>
+        <translation>Warnin&apos;s</translation>
     </message>
     <message>
         <location line="-138"/>
         <source>Could not generate metadata for the following resources:&lt;br&gt;Do you wish to proceed without those resources?</source>
-        <translation>Could not generate metadata fer the followin' resources:&lt;br&gt;Do ye wish to proceed wit'out those resources?</translation>
+        <translation>Could not generate metadata fer the followin&apos; resources:&lt;br&gt;Do ye wish to proceed without those resources?</translation>
     </message>
     <message>
         <location line="+367"/>
-        <source>Couldn't find a valid version on the selected mod provider(s)</source>
-        <translation>Couldn't find a valid version on the selected mod provider(s)</translation>
+        <source>Couldn&apos;t find a valid version on the selected mod provider(s)</source>
+        <translation>Couldn&apos;t find a valid version on the selected mod provider(s)</translation>
     </message>
     <message>
         <location line="-394"/>
-        <source>You're about to update the following resources:</source>
-        <translation>Ye be about to update the followin' resources:</translation>
+        <source>You&apos;re about to update the following resources:</source>
+        <translation>Ye&apos;re about to update the followin&apos; resources:</translation>
     </message>
     <message>
         <location line="+419"/>
@@ -14360,17 +14360,17 @@ Be ye sure ye want to do this?</translation>
         <location line="+4"/>
         <source>Possible solution: Getting the latest version manually:&lt;br&gt;%1&lt;br&gt;</source>
         <extracomment>%1 is the link to download it manually</extracomment>
-        <translation>Possible solution: Gettin' the latest version manually:&lt;br&gt;%1&lt;br&gt;</translation>
+        <translation>Possible solution: Gettin&apos; the latest version by hand:&lt;br&gt;%1&lt;br&gt;</translation>
     </message>
     <message>
         <location line="-83"/>
         <source>Checking for updates</source>
-        <translation>Checkin' fer updates</translation>
+        <translation>Checkin&apos; fer updates</translation>
     </message>
     <message>
         <location line="+191"/>
         <source>Looking for metadata</source>
-        <translation>Lookin' fer metadata</translation>
+        <translation>Lookin&apos; fer metadata</translation>
     </message>
     <message>
         <location line="+207"/>
@@ -14384,8 +14384,8 @@ Be ye sure ye want to do this?</translation>
     </message>
     <message>
         <location line="-158"/>
-        <source>The resource '%1' does not have a metadata yet. We need to generate it in order to track relevant information on how to update this mod. To do this, please select a mod provider which we can use to check for updates for this mod.</source>
-        <translation>The resource '%1' does not have a metadata yet. We need to generate it in order to track relevant information on how to update this mod. To do this, please select a mod provider which we can use to check fer updates fer this mod.</translation>
+        <source>The resource &apos;%1&apos; does not have a metadata yet. We need to generate it in order to track relevant information on how to update this mod. To do this, please select a mod provider which we can use to check for updates for this mod.</source>
+        <translation>The resource &apos;%1&apos; does not have a metadata yet. We need to generate it in order to track relevant information on how to update this mod. To do this, please pick a mod provider which we can use to check fer updates fer this mod.</translation>
     </message>
     <message>
         <location line="-254"/>
@@ -14395,30 +14395,30 @@ Be ye sure ye want to do this?</translation>
     <message>
         <location line="-22"/>
         <source>Only resources with a check will be updated!</source>
-        <translation>Only resources wit' a check will be updated!</translation>
+        <translation>Only resources wit&apos; a check will be updated!</translation>
     </message>
     <message>
         <location line="+72"/>
         <source>Checking for updates...</source>
-        <translation>Checkin' fer updates...</translation>
+        <translation>Checkin&apos; fer updates...</translation>
     </message>
     <message numerus="yes">
         <location line="+145"/>
-        <source>%n update(s) found. You're about to update the following resources:</source>
+        <source>%n update(s) found. You&apos;re about to update the following resources:</source>
         <translation>
-            <numerusform>%n update(s) found. Ye be about to update the followin' resources:</numerusform>
-            <numerusform>%n update(s) found. Ye be about to update the followin' resources:</numerusform>
+            <numerusform>%n update(s) found. Ye&apos;re about to update the followin&apos; resources:</numerusform>
+            <numerusform>%n update(s) found. Ye&apos;re about to update the followin&apos; resources:</numerusform>
         </translation>
     </message>
     <message>
         <location line="+122"/>
         <source>Generating metadata...</source>
-        <translation>Generatin' metadata...</translation>
+        <translation>Generatin&apos; metadata...</translation>
     </message>
     <message>
         <location line="+110"/>
         <source>Changelog of the latest version</source>
-        <translation>Changelog o' the latest version</translation>
+        <translation>Changelog o&apos; the latest version</translation>
     </message>
     <message>
         <location line="-35"/>
@@ -14445,8 +14445,8 @@ Be ye sure ye want to do this?</translation>
     </message>
     <message>
         <location line="+109"/>
-        <source>You're about to download the following %1:</source>
-        <translation>Ye be about to plunder the followin' %1:</translation>
+        <source>You&apos;re about to download the following %1:</source>
+        <translation>Ye&apos;re about to plunder the followin&apos; %1:</translation>
     </message>
     <message>
         <location line="-99"/>
@@ -14481,7 +14481,7 @@ Be ye sure ye want to do this?</translation>
     <message>
         <location line="+28"/>
         <source>Only %1 with a check will be downloaded!</source>
-        <translation>Only %1 wit' a check will be plundered!</translation>
+        <translation>Only %1 with a check will be plundered!</translation>
     </message>
     <message>
         <location line="-40"/>
@@ -14513,8 +14513,8 @@ Be ye sure ye want to do this?</translation>
     </message>
     <message>
         <location line="+13"/>
-        <source>Change the template's icon.</source>
-        <translation>Change the template's icon.</translation>
+        <source>Change the template&apos;s icon.</source>
+        <translation>Change the template&apos;s icon.</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -14544,7 +14544,7 @@ Be ye sure ye want to do this?</translation>
     <message>
         <location line="+4"/>
         <source>Worlds, logs, screenshots and crash reports are never included.</source>
-        <translation>Worlds, logs, screenshots an' crash reports be never included.</translation>
+        <translation>Worlds, logbooks, screenshots and crash reports be never included.</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -14581,7 +14581,7 @@ Do ye want to overwrite it?</translation>
     <message>
         <location filename="../launcher/InstanceTemplateTask.cpp" line="-150"/>
         <source>The template name is empty after removing invalid characters.</source>
-        <translation>The template name be empty after removin' invalid characters, by Davy Jones' locker.</translation>
+        <translation>The template name be empty after removin&apos; invalid characters.</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -14596,17 +14596,17 @@ Do ye want to overwrite it?</translation>
     <message>
         <location line="+4"/>
         <source>Removing existing template %1</source>
-        <translation>Removin' existin' template %1</translation>
+        <translation>Removin&apos; existing template %1</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Could not remove the existing template: %1</source>
-        <translation>Could not remove the existin' template: %1</translation>
+        <translation>Could not remove the existin&apos; template: %1</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Creating template %1 from instance %2</source>
-        <translation>Creatin' template %1 from ship %2</translation>
+        <translation>Buildin&apos; template %1 from ship %2</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -14677,7 +14677,7 @@ You should double-check for personal information.
 
 Are you sure?</source>
         <translation>Ye be about to upload the selected screenshot to %1.
-Ye should double-check fer personal information.
+Ye should double-check fer personal secrets.
 
 Be ye sure?</translation>
     </message>
@@ -14703,8 +14703,8 @@ Be ye sure?</translation>
 This may be permanent and it will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Ye be about to delete the selected screenshot.
-This may be permanent an' it will be gone from the chest.
+        <translation>Ye be about to scuttle the selected screenshot.
+This may be permanent and it will be gone from the folder.
 
 Be ye sure?</translation>
     </message>
@@ -14726,7 +14726,7 @@ You should double-check for personal information.
 
 Are you sure?</source>
         <translation>Ye be about to upload %1 screenshots to %2.
-Ye should double-check fer personal information.
+Ye should double-check fer personal secrets.
 
 Be ye sure?</translation>
     </message>
@@ -14752,20 +14752,20 @@ Be ye sure?</translation>
 This may be permanent and they will be gone from the folder.
 
 Are you sure?</source>
-        <translation>Ye be about to delete %1 screenshots.
-This may be permanent an' they will be gone from the chest.
+        <translation>Ye be about to scuttle %1 screenshots.
+This may be permanent and they will be gone from the folder.
 
 Be ye sure?</translation>
     </message>
     <message>
         <location line="-48"/>
-        <source>The &lt;a href="%1"&gt;link  to the uploaded album&lt;/a&gt; has been placed in your clipboard.</source>
-        <translation>The &lt;a href="%1"&gt;link  to the uploaded album&lt;/a&gt; has been placed in yer clipboard.</translation>
+        <source>The &lt;a href=&quot;%1&quot;&gt;link  to the uploaded album&lt;/a&gt; has been placed in your clipboard.</source>
+        <translation>The &lt;a href=&quot;%1&quot;&gt;link  to the uploaded album&lt;/a&gt; has been placed in yer clipboard.</translation>
     </message>
     <message>
         <location line="-43"/>
-        <source>The &lt;a href="%1"&gt;link  to the uploaded screenshot&lt;/a&gt; has been placed in your clipboard.</source>
-        <translation>The &lt;a href="%1"&gt;link  to the uploaded screenshot&lt;/a&gt; has been placed in yer clipboard.</translation>
+        <source>The &lt;a href=&quot;%1&quot;&gt;link  to the uploaded screenshot&lt;/a&gt; has been placed in your clipboard.</source>
+        <translation>The &lt;a href=&quot;%1&quot;&gt;link  to the uploaded screenshot&lt;/a&gt; has been placed in yer clipboard.</translation>
     </message>
 </context>
 <context>
@@ -14791,7 +14791,7 @@ Be ye sure?</translation>
     <message>
         <location line="+3"/>
         <source>Select a version to install.</source>
-        <translation>Select a version to install.</translation>
+        <translation>Pick a version to install.</translation>
     </message>
     <message>
         <location line="-3"/>
@@ -14816,7 +14816,7 @@ Be ye sure?</translation>
         <source>Select a version to install.
 
 Currently installed version: %1</source>
-        <translation>Select a version to install.
+        <translation>Pick a version to install.
 
 Currently installed version: %1</translation>
     </message>
@@ -14828,12 +14828,12 @@ Currently installed version: %1</translation>
     <message>
         <location filename="../launcher/updater/pollymcupdater/SelectReleaseDialog.ui" line="+23"/>
         <source>Please select the release you wish to update to.</source>
-        <translation>Please select the release ye wish to update to, by Davy Jones' locker.</translation>
+        <translation>Please pick the release ye wish to update to.</translation>
     </message>
     <message>
         <location line="-9"/>
         <source>Select Release to Install</source>
-        <translation>Select Release to Install</translation>
+        <translation>Pick Release to Install</translation>
     </message>
     <message>
         <location filename="../launcher/updater/pollymcupdater/UpdaterDialogs.cpp" line="-15"/>
@@ -14846,7 +14846,7 @@ Currently installed version: %1</translation>
     <message>
         <location filename="../launcher/tasks/SequentialTask.cpp" line="+53"/>
         <source>Executing task %1 out of %2</source>
-        <translation>Executin' task %1 out o' %2</translation>
+        <translation>Executin&apos; task %1 out o&apos; %2</translation>
     </message>
 </context>
 <context>
@@ -14864,7 +14864,7 @@ Currently installed version: %1</translation>
     <message>
         <location line="+54"/>
         <source>This server is joined automatically on launch</source>
-        <translation>This server be joined automatically on set sail</translation>
+        <translation>This server be joined automatically on launch</translation>
     </message>
     <message>
         <location line="-56"/>
@@ -14926,12 +14926,12 @@ Currently installed version: %1</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/ServersPage.cpp" line="+482"/>
-        <source>You are about to remove "%1".
+        <source>You are about to remove &quot;%1&quot;.
 This is permanent and the server will be gone from your list forever (A LONG TIME).
 
 Are you sure?</source>
-        <translation>Ye be about to remove "%1".
-This be permanent an' the server will be gone from yer list forever (A LONG TIME).
+        <translation>Ye be about to scuttle &quot;%1&quot;.
+This be permanent and the server will be gone from yer list forever (A LONG TIME).
 
 Be ye sure?</translation>
     </message>
@@ -15036,8 +15036,8 @@ Be ye sure?</translation>
     </message>
     <message>
         <location line="-169"/>
-        <source>Change a shader pack's version.</source>
-        <translation>Change a shader pack's version.</translation>
+        <source>Change a shader pack&apos;s version.</source>
+        <translation>Change a shader pack&apos;s version.</translation>
     </message>
     <message>
         <location line="-21"/>
@@ -15049,8 +15049,8 @@ Be ye sure?</translation>
         <source>Updating shader packs while the game is running may pack duplication and game crashes.
 The old files may not be deleted as they are in use.
 Are you sure you want to do this?</source>
-        <translation>Updatin' shader packs while the game be runnin' may pack duplication an' game crashes.
-The old scrolls may not be deleted as they be in use.
+        <translation>Updatin&apos; shader packs while the game be runnin&apos; may pack duplication and game crashes.
+The old files may not be deleted as they be in use.
 Be ye sure ye want to do this?</translation>
     </message>
     <message>
@@ -15076,8 +15076,8 @@ Be ye sure ye want to do this?</translation>
     </message>
     <message>
         <location line="-3"/>
-        <source>'%1' is up-to-date! :)</source>
-        <translation>'%1' be up-to-date! :)</translation>
+        <source>&apos;%1&apos; is up-to-date! :)</source>
+        <translation>&apos;%1&apos; be up-to-date! :)</translation>
     </message>
     <message>
         <location line="-4"/>
@@ -15095,7 +15095,7 @@ Be ye sure ye want to do this?</translation>
         <location line="-83"/>
         <location line="+89"/>
         <source>Warnings</source>
-        <translation>Warnings</translation>
+        <translation>Warnin&apos;s</translation>
     </message>
     <message>
         <location line="-142"/>
@@ -15140,7 +15140,7 @@ Be ye sure?</translation>
     <message>
         <location line="+8"/>
         <source>Search by player, tag or style…</source>
-        <translation>Scour by player, tag or style…</translation>
+        <translation>Search by sailor, tag or style…</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -15151,7 +15151,7 @@ Be ye sure?</translation>
         <location line="+73"/>
         <location filename="../launcher/ui/dialogs/skins/SkinBrowserDialog.cpp" line="+291"/>
         <source>Select a skin</source>
-        <translation>Select a skin</translation>
+        <translation>Pick a skin</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -15201,7 +15201,7 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinBrowserDialog.cpp" line="-204"/>
         <source>Looking for skins</source>
-        <translation>Lookin' fer skins</translation>
+        <translation>Lookin&apos; fer skins</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -15216,7 +15216,7 @@ Be ye sure?</translation>
     <message>
         <location line="+13"/>
         <source>Loading…</source>
-        <translation>Hoistin' the sails…</translation>
+        <translation>Loadin&apos;…</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -15242,17 +15242,17 @@ Be ye sure?</translation>
     <message>
         <location line="+3"/>
         <source>%1 · used by %2 players</source>
-        <translation>%1 · used by %2 players</translation>
+        <translation>%1 · used by %2 sailors</translation>
     </message>
     <message>
         <location line="+58"/>
         <source>Unknown player</source>
-        <translation>Unknown player</translation>
+        <translation>Unknown sailor</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>%1 players</source>
-        <translation>%1 players</translation>
+        <translation>%1 sailors</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -15275,7 +15275,7 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/minecraft/skins/SkinDelete.cpp" line="+49"/>
         <source>Deleting skin</source>
-        <translation>Deletin' skin</translation>
+        <translation>Scuttlin&apos; skin</translation>
     </message>
 </context>
 <context>
@@ -15283,7 +15283,7 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/minecraft/skins/SkinList.cpp" line="+301"/>
         <source>File is not readable.</source>
-        <translation>Scroll be not readable.</translation>
+        <translation>File be not readable.</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -15302,8 +15302,8 @@ Be ye sure?</translation>
     </message>
     <message>
         <location line="-10"/>
-        <source>File doesn't exist.</source>
-        <translation>Scroll doesn't exist.</translation>
+        <source>File doesn&apos;t exist.</source>
+        <translation>Scroll doesn&apos;t exist.</translation>
     </message>
     <message>
         <location line="-3"/>
@@ -15368,7 +15368,7 @@ Be ye sure?</translation>
     <message>
         <location line="+3"/>
         <source>Look up capes online by scrolling or searching player names.</source>
-        <translation>Look up capes online by scrollin' or scourin' player names, me hearty.</translation>
+        <translation>Look up capes online by scrollin&apos; or searchin&apos; sailor names.</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -15418,13 +15418,13 @@ Be ye sure?</translation>
     <message>
         <location line="+3"/>
         <source>Browse and use skins published online</source>
-        <translation>Browse an' use skins published online</translation>
+        <translation>Browse an&apos; use skins published online</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+329"/>
-        <source>You are about to delete "%1".
+        <source>You are about to delete &quot;%1&quot;.
 Are you sure?</source>
-        <translation>Ye be about to delete "%1".
+        <translation>Ye be about to scuttle &quot;%1&quot;.
 Be ye sure?</translation>
     </message>
     <message>
@@ -15440,7 +15440,7 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="+220"/>
         <source>Deletes selected skin</source>
-        <translation>Deletes selected skin</translation>
+        <translation>Scuttles selected skin</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+516"/>
@@ -15449,8 +15449,8 @@ Be ye sure?</translation>
     </message>
     <message>
         <location line="-102"/>
-        <source>Unable to download the skin: '%1'.</source>
-        <translation>Unable to plunder the skin: '%1'.</translation>
+        <source>Unable to download the skin: &apos;%1&apos;.</source>
+        <translation>Unable to plunder the skin: &apos;%1&apos;.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="+8"/>
@@ -15460,7 +15460,7 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-41"/>
         <source>Can not delete skin that is in use.</source>
-        <translation>Can not delete skin that be in use.</translation>
+        <translation>Can not scuttle skin that be in use.</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -15481,12 +15481,12 @@ Be ye sure?</translation>
     <message>
         <location line="-8"/>
         <source>Could not copy the skin into the skins folder.</source>
-        <translation>Could not copy the skin into the skins chest, by Davy Jones' locker.</translation>
+        <translation>Could not copy the skin into the skins chest, by Davy Jones&apos; locker.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>The downloaded image is not a valid skin.</source>
-        <translation>The plundered image be not a valid skin, me hearty.</translation>
+        <translation>The plundered image be not a valid skin.</translation>
     </message>
     <message>
         <location line="+325"/>
@@ -15529,13 +15529,13 @@ Be ye sure?</translation>
     </message>
     <message>
         <location line="-49"/>
-        <source>%1's cape</source>
-        <translation>%1's cape</translation>
+        <source>%1&apos;s cape</source>
+        <translation>%1&apos;s cape</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Select Cape Texture</source>
-        <translation>Select Cape Texture</translation>
+        <translation>Pick Cape Texture</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -15547,7 +15547,7 @@ Be ye sure?</translation>
     <message>
         <location line="-27"/>
         <source>The selected file is not a valid image.</source>
-        <translation>The selected scroll be not a valid image.</translation>
+        <translation>The selected file be not a valid image.</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -15557,7 +15557,7 @@ Be ye sure?</translation>
     <message>
         <location line="+0"/>
         <source>URL of a cape PNG image:</source>
-        <translation>URL o' a cape PNG image:</translation>
+        <translation>URL o&apos; a cape PNG image:</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -15576,8 +15576,8 @@ Be ye sure?</translation>
     </message>
     <message>
         <location line="+79"/>
-        <source>Skins for this account are managed on your authentication provider's website.</source>
-        <translation>Skins fer this account be managed on yer authentication provider's website.</translation>
+        <source>Skins for this account are managed on your authentication provider&apos;s website.</source>
+        <translation>Skins fer this account be managed on yer authentication provider&apos;s website.</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -15592,7 +15592,7 @@ Be ye sure?</translation>
     <message>
         <location line="+1"/>
         <source>Skin saved for singleplayer. Note: other players in multiplayer will not see your skin unless the server has CustomSkinLoader installed.</source>
-        <translation>Skin saved fer singleplayer. Note: other players in multiplayer will not see yer skin unless the server has CustomSkinLoader installed.</translation>
+        <translation>Skin saved fer singleplayer. Note: other sailors in multiplayer will not see yer skin unless the server has CustomSkinLoader installed.</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -15660,15 +15660,15 @@ Be ye sure?</translation>
     </message>
     <message>
         <location line="+226"/>
-        <source>Unable to find the skin for '%1'
+        <source>Unable to find the skin for &apos;%1&apos;
  because: %2.</source>
-        <translation>Unable to find the skin fer '%1'
+        <translation>Unable to find the skin fer &apos;%1&apos;
  because: %2.</translation>
     </message>
     <message>
         <location line="-661"/>
         <source>Select Skin Texture</source>
-        <translation>Select Skin Texture</translation>
+        <translation>Pick Skin Texture</translation>
     </message>
     <message>
         <location line="+492"/>
@@ -15678,7 +15678,7 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="+236"/>
         <source>&amp;Delete Skin</source>
-        <translation>&amp;Delete Skin</translation>
+        <translation>&amp;Scuttle Skin</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+31"/>
@@ -15745,7 +15745,7 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-388"/>
         <source>Selected file is not a valid skin</source>
-        <translation>Selected scroll be not a valid skin</translation>
+        <translation>Selected file be not a valid skin</translation>
     </message>
     <message>
         <location line="+576"/>
@@ -15763,7 +15763,7 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/minecraft/skins/SkinUpload.cpp" line="+66"/>
         <source>Uploading skin</source>
-        <translation>Uploadin' skin</translation>
+        <translation>Uploadin&apos; skin</translation>
     </message>
 </context>
 <context>
@@ -15771,22 +15771,22 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/ui/widgets/SplashScreen.cpp" line="+273"/>
         <source>Loading icons…</source>
-        <translation>Loadin' icons…</translation>
+        <translation>Loadin&apos; icons…</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Loading instances…</source>
-        <translation>Loadin' ships…</translation>
+        <translation>Loadin&apos; ships…</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Loading accounts…</source>
-        <translation>Loadin' accounts…</translation>
+        <translation>Loadin&apos; accounts…</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Almost ready…</source>
-        <translation>Almost ready…</translation>
+        <translation>Almost ready to sail…</translation>
     </message>
 </context>
 <context>
@@ -15856,18 +15856,18 @@ Be ye sure?</translation>
         <location line="-72"/>
         <source>Downloading modpack:
 %1</source>
-        <translation>Plunderin' modpack:
+        <translation>Plunderin&apos; modpack:
 %1</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Extracting modpack</source>
-        <translation>Extractin' modpack</translation>
+        <translation>Unpackin&apos; modpack</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Could not extract modpack</source>
-        <translation>Could not extract modpack</translation>
+        <translation>Could not unpack modpack</translation>
     </message>
     <message>
         <location line="+36"/>
@@ -15881,18 +15881,18 @@ Be ye sure?</translation>
         <location filename="../launcher/modplatform/technic/SolderPackInstallTask.cpp" line="+87"/>
         <location line="+23"/>
         <source>Downloading modpack</source>
-        <translation>Plunderin' modpack</translation>
+        <translation>Plunderin&apos; modpack</translation>
     </message>
     <message>
         <location line="+72"/>
         <source>Failed to extract modpack</source>
-        <translation>Failed to extract modpack</translation>
+        <translation>Failed to unpack modpack</translation>
     </message>
     <message>
         <location line="-79"/>
         <source>Could not understand pack manifest:
 </source>
-        <translation>Could not understand pack manifest:
+        <translation>Could not make heads or tails o&apos; pack manifest:
 </translation>
     </message>
     <message>
@@ -15909,64 +15909,64 @@ Be ye sure?</translation>
         <location line="-147"/>
         <location line="+2"/>
         <source>Resolving modpack files</source>
-        <translation>Resolvin' modpack scrolls</translation>
+        <translation>Resolvin&apos; modpack files</translation>
     </message>
     <message>
         <location line="+66"/>
         <source>Extracting modpack</source>
-        <translation>Extractin' modpack</translation>
+        <translation>Unpackin&apos; modpack</translation>
     </message>
 </context>
 <context>
     <name>Technic::TechnicPackProcessor</name>
     <message>
         <location filename="../launcher/modplatform/technic/TechnicPackProcessor.cpp" line="+106"/>
-        <source>Invalid "forgeversion.properties"!</source>
-        <translation>Invalid "forgeversion.properties"!</translation>
+        <source>Invalid &quot;forgeversion.properties&quot;!</source>
+        <translation>Invalid &quot;forgeversion.properties&quot;!</translation>
     </message>
     <message>
         <location line="-43"/>
-        <source>Unable to open "fmlversion.properties"!</source>
-        <translation>Unable to open "fmlversion.properties", arrr!</translation>
+        <source>Unable to open &quot;fmlversion.properties&quot;!</source>
+        <translation>Unable to open &quot;fmlversion.properties&quot;, arrr!</translation>
     </message>
     <message>
         <location line="-7"/>
-        <source>Unable to open "bin/modpack.jar" file!</source>
-        <translation>Unable to open "bin/modpack.jar" scroll, arrr!</translation>
+        <source>Unable to open &quot;bin/modpack.jar&quot; file!</source>
+        <translation>Unable to open &quot;bin/modpack.jar&quot; scroll, arrr!</translation>
     </message>
     <message>
         <location line="+37"/>
-        <source>Unable to open "forgeversion.properties"</source>
-        <translation>Unable to open "forgeversion.properties"</translation>
+        <source>Unable to open &quot;forgeversion.properties&quot;</source>
+        <translation>Unable to open &quot;forgeversion.properties&quot;</translation>
     </message>
     <message>
         <location line="+102"/>
-        <source>Could not understand "version.json":
+        <source>Could not understand &quot;version.json&quot;:
 </source>
-        <translation>Could not understand "version.json":
+        <translation>Could not make heads or tails o&apos; &quot;version.json&quot;:
 </translation>
     </message>
     <message>
         <location line="-115"/>
-        <source>Could not find "version.json" inside "bin/modpack.jar", but Minecraft version is unknown</source>
-        <translation>Could not find "version.json" inside "bin/modpack.jar", but Minecraft version be unknown</translation>
+        <source>Could not find &quot;version.json&quot; inside &quot;bin/modpack.jar&quot;, but Minecraft version is unknown</source>
+        <translation>Could not find &quot;version.json&quot; inside &quot;bin/modpack.jar&quot;, but Minecraft version be unknown</translation>
     </message>
     <message>
         <location line="+59"/>
-        <source>Could not understand "version.json":
+        <source>Could not understand &quot;version.json&quot;:
 inheritsFrom is missing</source>
-        <translation>Could not understand "version.json":
-inheritsFrom be missin'</translation>
+        <translation>Could not make heads or tails o&apos; &quot;version.json&quot;:
+inheritsFrom be missin&apos;</translation>
     </message>
     <message>
         <location line="-65"/>
-        <source>Unable to open "version.json"!</source>
-        <translation>Unable to open "version.json"!</translation>
+        <source>Unable to open &quot;version.json&quot;!</source>
+        <translation>Unable to open &quot;version.json&quot;!</translation>
     </message>
     <message>
         <location line="+46"/>
-        <source>Unable to open "version.json": %1</source>
-        <translation>Unable to open "version.json": %1</translation>
+        <source>Unable to open &quot;version.json&quot;: %1</source>
+        <translation>Unable to open &quot;version.json&quot;: %1</translation>
     </message>
 </context>
 <context>
@@ -15990,7 +15990,7 @@ inheritsFrom be missin'</translation>
     <message>
         <location line="-52"/>
         <source>Search and filter...</source>
-        <translation>Scour an' filter...</translation>
+        <translation>Scour an&apos; filter...</translation>
     </message>
 </context>
 <context>
@@ -16013,12 +16013,12 @@ inheritsFrom be missin'</translation>
     <message>
         <location line="+85"/>
         <source>The date and time this texture pack was last changed (or added).</source>
-        <translation>The date an' time this texture pack was last changed (or added), savvy.</translation>
+        <translation>The date an&apos; time this texture pack was last changed (or added), savvy.</translation>
     </message>
     <message>
         <location line="-2"/>
         <source>The name of the texture pack.</source>
-        <translation>The name o' the texture pack.</translation>
+        <translation>The name o&apos; the texture pack.</translation>
     </message>
     <message>
         <location line="-83"/>
@@ -16043,12 +16043,12 @@ inheritsFrom be missin'</translation>
     <message>
         <location line="+87"/>
         <source>The source provider of the texture pack.</source>
-        <translation>The source provider o' the texture pack.</translation>
+        <translation>The source provider o&apos; the texture pack.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>The size of the texture pack.</source>
-        <translation>The size o' the texture pack.</translation>
+        <translation>The size o&apos; the texture pack.</translation>
     </message>
 </context>
 <context>
@@ -16101,8 +16101,8 @@ inheritsFrom be missin'</translation>
     </message>
     <message>
         <location line="-111"/>
-        <source>Change a texture pack's version.</source>
-        <translation>Change a texture pack's version.</translation>
+        <source>Change a texture pack&apos;s version.</source>
+        <translation>Change a texture pack&apos;s version.</translation>
     </message>
     <message>
         <location line="+109"/>
@@ -16111,13 +16111,13 @@ inheritsFrom be missin'</translation>
     </message>
     <message>
         <location line="-3"/>
-        <source>'%1' is up-to-date! :)</source>
-        <translation>'%1' be up-to-date! :)</translation>
+        <source>&apos;%1&apos; is up-to-date! :)</source>
+        <translation>&apos;%1&apos; be up-to-date! :)</translation>
     </message>
     <message>
         <location line="-102"/>
         <source>View the homepages of all selected texture packs.</source>
-        <translation>View the homepages o' all selected texture packs.</translation>
+        <translation>View the homepages o&apos; all selected texture packs.</translation>
     </message>
     <message>
         <location line="+32"/>
@@ -16130,7 +16130,7 @@ inheritsFrom be missin'</translation>
         <location line="-83"/>
         <location line="+89"/>
         <source>Warnings</source>
-        <translation>Warnings</translation>
+        <translation>Warnin&apos;s</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -16144,8 +16144,8 @@ Be ye sure?</translation>
         <source>Updating texture packs while the game is running may cause pack duplication and game crashes.
 The old files may not be deleted as they are in use.
 Are you sure you want to do this?</source>
-        <translation>Updatin' texture packs while the game be runnin' may cause pack duplication an' game crashes.
-The old scrolls may not be deleted as they be in use.
+        <translation>Updatin&apos; texture packs while the game be runnin&apos; may cause pack duplication and game crashes.
+The old files may not be deleted as they be in use.
 Be ye sure ye want to do this?</translation>
     </message>
     <message>
@@ -16179,7 +16179,7 @@ Be ye sure ye want to do this?</translation>
     <message>
         <location filename="../launcher/ui/setupwizard/ThemeWizardPage.h" line="+38"/>
         <source>Select theme and icons to use</source>
-        <translation>Select theme an' icons to use</translation>
+        <translation>Pick theme and icons to use</translation>
     </message>
     <message>
         <location line="-1"/>
@@ -16200,7 +16200,7 @@ Be ye sure ye want to do this?</translation>
     <message>
         <location filename="../launcher/translations/TranslationsModel.cpp" line="+414"/>
         <source>The native language name.</source>
-        <translation>The native language name.</translation>
+        <translation>The native tongue name.</translation>
     </message>
     <message>
         <location line="-6"/>
@@ -16226,7 +16226,7 @@ Be ye sure ye want to do this?</translation>
     <message>
         <location line="+12"/>
         <source>Completeness is the percentage of fully translated strings, not counting automatically guessed ones.</source>
-        <translation>Completeness be the percentage o' fully translated strings, not countin' automatically guessed ones, arrr.</translation>
+        <translation>Completeness be the percentage o&apos; fully translated strings, not countin&apos; automatically guessed ones.</translation>
     </message>
 </context>
 <context>
@@ -16234,22 +16234,22 @@ Be ye sure ye want to do this?</translation>
     <message>
         <location filename="../launcher/ui/dialogs/UntrustedModsDialog.ui" line="+14"/>
         <source>Easy There!</source>
-        <translation>Easy Thar!</translation>
+        <translation>Easy There, Matey!</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The modpack you are installing includes mods which are not hosted on Modrinth or CurseForge:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The modpack ye be installin' includes mods which be not hosted on Modrinth or CurseForge:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The modpack ye be installin&apos; includes mods which be not hosted on Modrinth or CurseForge:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;b&gt;Malicious mods are often distributed through links sent on platforms such as Discord.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;We strongly recommend only importing modpacks from trusted sources.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;b&gt;Malicious mods be often distributed through links sent on platforms such as Discord.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;We strongly recommend only importin' modpacks from trusted sources.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;b&gt;Malicious mods be often distributed through links sent on platforms such as Discord.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;We strongly recommend only importin&apos; modpacks from trusted sources.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>I trust this modpack and wish to proceed regardless</source>
-        <translation>I trust this modpack an' wish to proceed regardless</translation>
+        <translation>I trust this modpack an&apos; wish to proceed regardless</translation>
     </message>
 </context>
 <context>
@@ -16278,7 +16278,7 @@ Be ye sure ye want to do this?</translation>
     <message>
         <location filename="../launcher/ui/dialogs/UpdateAvailableDialog.cpp" line="-2"/>
         <source>A new version of %1 is available!</source>
-        <translation>A new version o' %1 be available, arrr!</translation>
+        <translation>A new version o&apos; %1 be available!</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -16317,7 +16317,7 @@ Be ye sure ye want to do this?</translation>
     <message>
         <location filename="../launcher/minecraft/VanillaInstanceCreationTask.cpp" line="+20"/>
         <source>Creating instance from version %1</source>
-        <translation>Creatin' ship from version %1</translation>
+        <translation>Buildin&apos; ship from version %1</translation>
     </message>
 </context>
 <context>
@@ -16326,8 +16326,8 @@ Be ye sure ye want to do this?</translation>
         <location filename="../launcher/minecraft/launch/VerifyJavaInstall.cpp" line="+79"/>
         <source>This instance is not compatible with Java version %1.
 Please switch to one of the following Java versions for this instance:</source>
-        <translation>This ship be not compatible wit' Java version %1.
-Please switch to one o' the followin' Java versions fer this ship:</translation>
+        <translation>This ship be not compatible with Java version %1.
+Please switch to one o&apos; the followin&apos; Java versions fer this ship:</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -16336,8 +16336,8 @@ Please switch to one o' the followin' Java versions fer this ship:</translation>
     </message>
     <message>
         <location line="+2"/>
-        <source>Go to instance Java settings to change your Java version or disable the Java compatibility check if you know what you're doing.</source>
-        <translation>Go to ship Java settings to change yer Java version or disable the Java compatibility check if ye know what ye be doing.</translation>
+        <source>Go to instance Java settings to change your Java version or disable the Java compatibility check if you know what you&apos;re doing.</source>
+        <translation>Go to ship Java settings to change yer Java version or disable the Java compatibility check if ye know what ye&apos;re doin&apos;.</translation>
     </message>
     <message>
         <location line="-12"/>
@@ -16349,10 +16349,10 @@ Please switch to one o' the followin' Java versions fer this ship:</translation>
     <message>
         <location line="-16"/>
         <source>Max memory allocation exceeds the supported value.
-The selected installation of Java is 32-bit and doesn't support more than 2048MiB of RAM.
+The selected installation of Java is 32-bit and doesn&apos;t support more than 2048MiB of RAM.
 The instance may not start due to this.</source>
         <translation>Max memory allocation exceeds the supported value.
-The selected installation o' Java be 32-bit an' doesn't support more than 2048MiB o' RAM.
+The selected installation o&apos; Java be 32-bit and doesn&apos;t support more than 2048MiB o&apos; RAM.
 The ship may not start due to this.</translation>
     </message>
 </context>
@@ -16394,8 +16394,8 @@ The ship may not start due to this.</translation>
     </message>
     <message>
         <location line="-13"/>
-        <source>Open the instance's .minecraft folder.</source>
-        <translation>Open the instance's .minecraft chest.</translation>
+        <source>Open the instance&apos;s .minecraft folder.</source>
+        <translation>Open the ship&apos;s .minecraft folder.</translation>
     </message>
     <message>
         <location line="-69"/>
@@ -16404,12 +16404,12 @@ The ship may not start due to this.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/VersionPage.cpp" line="-145"/>
-        <source>You are about to remove "%1".
+        <source>You are about to remove &quot;%1&quot;.
 This is permanent and will completely remove the custom component.
 
 Are you sure?</source>
-        <translation>Ye be about to remove "%1".
-This be permanent an' will completely remove the custom component.
+        <translation>Ye be about to scuttle &quot;%1&quot;.
+This be permanent and will completely remove the custom component.
 
 Be ye sure?</translation>
     </message>
@@ -16496,7 +16496,7 @@ Be ye sure?</translation>
     <message>
         <location line="+164"/>
         <source>Download the files needed to launch the instance now.</source>
-        <translation>Plunder the scrolls needed to set sail the ship now, arrr.</translation>
+        <translation>Plunder the files needed to launch the ship now.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/VersionPage.cpp" line="+35"/>
@@ -16506,7 +16506,7 @@ Be ye sure?</translation>
     <message>
         <location line="+59"/>
         <source>No intermediary mappings versions are currently available.</source>
-        <translation>No intermediary mappings versions be currently available, me hearty.</translation>
+        <translation>No intermediary mappings versions be currently available.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/VersionPage.ui" line="-19"/>
@@ -16525,19 +16525,19 @@ Be ye sure?</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/VersionPage.cpp" line="+246"/>
-        <source>You are about to revert "%1".
+        <source>You are about to revert &quot;%1&quot;.
 This is permanent and will completely revert your customizations.
 
 Are you sure?</source>
-        <translation>Ye be about to revert "%1".
-This be permanent an' will completely revert yer customizations.
+        <translation>Ye be about to revert &quot;%1&quot;.
+This be permanent and will completely revert yer customizations.
 
 Be ye sure?</translation>
     </message>
     <message>
         <location line="-307"/>
-        <source>Couldn't load the instance profile.</source>
-        <translation>Couldn't load the ship profile.</translation>
+        <source>Couldn&apos;t load the instance profile.</source>
+        <translation>Couldn&apos;t load the ship profile.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/VersionPage.ui" line="+149"/>
@@ -16546,18 +16546,18 @@ Be ye sure?</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/VersionPage.cpp" line="+136"/>
-        <source>Couldn't load or download the intermediary mappings version lists!</source>
-        <translation>Couldn't load or plunder the intermediary mappings version lists!</translation>
+        <source>Couldn&apos;t load or download the intermediary mappings version lists!</source>
+        <translation>Couldn&apos;t load or plunder the intermediary mappings version lists!</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/VersionPage.ui" line="-106"/>
         <source>Change version of the selected component.</source>
-        <translation>Change version o' the selected component, savvy.</translation>
+        <translation>Change version o&apos; the selected component.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/VersionPage.cpp" line="-175"/>
         <source>Warning: </source>
-        <translation>Warnin': </translation>
+        <translation>Warnin&apos;: </translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/VersionPage.ui" line="+29"/>
@@ -16567,7 +16567,7 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/ui/pages/instance/VersionPage.cpp" line="+106"/>
         <source>Some components could not be imported. Check logs for details</source>
-        <translation>Some components could not be imported. Check logs fer details</translation>
+        <translation>Some components could not be imported. Check logbooks fer details</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/VersionPage.ui" line="-5"/>
@@ -16577,17 +16577,17 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/ui/pages/instance/VersionPage.cpp" line="-26"/>
         <source>Select jar mods</source>
-        <translation>Select jar mods</translation>
+        <translation>Pick jar mods</translation>
     </message>
     <message>
         <location line="+205"/>
         <source>Error updating instance</source>
-        <translation>Error updatin' ship</translation>
+        <translation>Error updatin&apos; ship</translation>
     </message>
     <message>
         <location line="-195"/>
         <source>Select jar</source>
-        <translation>Select jar</translation>
+        <translation>Pick jar</translation>
     </message>
     <message>
         <location line="-123"/>
@@ -16597,7 +16597,7 @@ Be ye sure?</translation>
     <message>
         <location line="+238"/>
         <source>Cannot download Minecraft or update instances unless you have at least one account added.</source>
-        <translation>Cannot plunder Minecraft or update ships unless ye have at least one account added, me hearty.</translation>
+        <translation>Cannot plunder Minecraft or update ships unless ye have at least one account added.</translation>
     </message>
     <message>
         <location line="+140"/>
@@ -16631,8 +16631,8 @@ Be ye sure?</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/VersionPage.cpp" line="+73"/>
-        <source>Couldn't remove file</source>
-        <translation>Couldn't remove scroll</translation>
+        <source>Couldn&apos;t remove file</source>
+        <translation>Couldn&apos;t remove scroll</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/VersionPage.ui" line="-8"/>
@@ -16647,7 +16647,7 @@ Be ye sure?</translation>
     <message>
         <location line="+117"/>
         <source>Select components</source>
-        <translation>Select components</translation>
+        <translation>Pick components</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/VersionPage.ui" line="+37"/>
@@ -16662,7 +16662,7 @@ Be ye sure?</translation>
     <message>
         <location line="+61"/>
         <source>Import existing component JSON files.</source>
-        <translation>Import existin' component JSON scrolls.</translation>
+        <translation>Import existin&apos; component JSON scrolls.</translation>
     </message>
     <message>
         <location line="-64"/>
@@ -16671,8 +16671,8 @@ Be ye sure?</translation>
     </message>
     <message>
         <location line="+56"/>
-        <source>Open the instance's local libraries folder.</source>
-        <translation>Open the instance's local libraries chest, me hearty.</translation>
+        <source>Open the instance&apos;s local libraries folder.</source>
+        <translation>Open the ship&apos;s local libraries folder.</translation>
     </message>
     <message>
         <location line="-3"/>
@@ -16692,7 +16692,7 @@ Be ye sure?</translation>
     <message>
         <location line="+10"/>
         <source>Select agents</source>
-        <translation>Select agents</translation>
+        <translation>Pick agents</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/VersionPage.ui" line="-85"/>
@@ -16714,8 +16714,8 @@ Be ye sure?</translation>
     </message>
     <message>
         <location line="+19"/>
-        <source>The version's branch</source>
-        <translation>The version's branch</translation>
+        <source>The version&apos;s branch</source>
+        <translation>The version&apos;s branch</translation>
     </message>
     <message>
         <location line="+59"/>
@@ -16749,23 +16749,23 @@ Be ye sure?</translation>
     </message>
     <message>
         <location line="+4"/>
-        <source>The version's type</source>
-        <translation>The version's type</translation>
+        <source>The version&apos;s type</source>
+        <translation>The version&apos;s type</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Release date of this version</source>
-        <translation>Release date o' this version</translation>
+        <translation>Release date o&apos; this version</translation>
     </message>
     <message>
         <location line="-16"/>
         <source>The name of the version.</source>
-        <translation>The name o' the version.</translation>
+        <translation>The name o&apos; the version.</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>The alternative name of the Java version</source>
-        <translation>The alternative name o' the Java version</translation>
+        <translation>The alternative name o&apos; the Java version</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -16861,20 +16861,20 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/ui/ViewLogWindow.cpp" line="+12"/>
         <source>View Launcher Logs</source>
-        <translation>View Launcher Logs</translation>
+        <translation>View Launcher Logbooks</translation>
     </message>
     <message>
         <location line="-4"/>
         <source>Launcher Logs</source>
-        <translation>Launcher Logs</translation>
+        <translation>Launcher Logbooks</translation>
     </message>
 </context>
 <context>
     <name>WhatsNewBrowserDialog</name>
     <message>
         <location filename="../launcher/ui/dialogs/WhatsNewBrowserDialog.cpp" line="+57"/>
-        <source>What's New</source>
-        <translation>What's New</translation>
+        <source>What&apos;s New</source>
+        <translation>What&apos;s New</translation>
     </message>
     <message>
         <location line="+48"/>
@@ -16888,41 +16888,41 @@ Be ye sure?</translation>
     </message>
     <message>
         <location line="+12"/>
-        <source>What's new in %1</source>
-        <translation>What's new in %1</translation>
+        <source>What&apos;s new in %1</source>
+        <translation>What&apos;s new in %1</translation>
     </message>
     <message>
         <location line="+2"/>
-        <source>The changelog could not be read. Use "All releases" to read the release notes on GitHub.</source>
-        <translation>The changelog could not be read. Use "All releases" to read the release notes on GitHub.</translation>
+        <source>The changelog could not be read. Use &quot;All releases&quot; to read the release notes on GitHub.</source>
+        <translation>The changelog could not be read. Use &quot;All releases&quot; to read the release notes on GitHub.</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>The version this launcher is running.</source>
-        <translation>The version this launcher be runnin'.</translation>
+        <translation>The version this launcher be runnin&apos;.</translation>
     </message>
     <message>
         <location line="+13"/>
-        <source>What's new in %1 %2</source>
-        <translation>What's new in %1 %2</translation>
+        <source>What&apos;s new in %1 %2</source>
+        <translation>What&apos;s new in %1 %2</translation>
     </message>
 </context>
 <context>
     <name>WhatsNewDialog</name>
     <message>
         <location filename="../launcher/ui/dialogs/WhatsNewDialog.cpp" line="+56"/>
-        <source>What's New</source>
-        <translation>What's New</translation>
+        <source>What&apos;s New</source>
+        <translation>What&apos;s New</translation>
     </message>
     <message>
         <location line="+14"/>
-        <source>What's new in %1</source>
-        <translation>What's new in %1</translation>
+        <source>What&apos;s new in %1</source>
+        <translation>What&apos;s new in %1</translation>
     </message>
     <message>
         <location line="+1"/>
-        <source>What's new in %1 %2</source>
-        <translation>What's new in %1 %2</translation>
+        <source>What&apos;s new in %1 %2</source>
+        <translation>What&apos;s new in %1 %2</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -16931,8 +16931,8 @@ Be ye sure?</translation>
     </message>
     <message>
         <location line="+14"/>
-        <source>The release notes for this version are not stored on this computer. Use "All releases" to read them on GitHub.</source>
-        <translation>The release notes fer this version be not stored on this computer. Use "All releases" to read them on GitHub.</translation>
+        <source>The release notes for this version are not stored on this computer. Use &quot;All releases&quot; to read them on GitHub.</source>
+        <translation>The release notes fer this version be not stored on this computer. Use &quot;All releases&quot; to read &apos;em on GitHub.</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -16941,8 +16941,8 @@ Be ye sure?</translation>
     </message>
     <message>
         <location line="+2"/>
-        <source>You can always open this window again from Help &gt; What's New.</source>
-        <translation>Ye can always open this window again from Help &gt; What's New.</translation>
+        <source>You can always open this window again from Help &gt; What&apos;s New.</source>
+        <translation>Ye can always open this window again from Help &gt; What&apos;s New.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -16985,12 +16985,12 @@ Be ye sure?</translation>
     <message>
         <location line="+17"/>
         <source>Size of the world on disk.</source>
-        <translation>Size o' the world on disk.</translation>
+        <translation>Size o&apos; the world on disk.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Information and warnings about the world.</source>
-        <translation>Information an' warnings about the world.</translation>
+        <translation>Information and warnin&apos;s about the world.</translation>
     </message>
     <message>
         <location line="-83"/>
@@ -17007,7 +17007,7 @@ This world be hard linked elsewhere.</translation>
     <message>
         <location line="+16"/>
         <source>The name of the world.</source>
-        <translation>The name o' the world.</translation>
+        <translation>The name o&apos; the world.</translation>
     </message>
     <message>
         <location line="-14"/>
@@ -17017,12 +17017,12 @@ This world be hard linked elsewhere.</translation>
     <message>
         <location line="-41"/>
         <source>Warning: This world is hard linked elsewhere. Editing it will also change the original.</source>
-        <translation>Warnin': This world be hard linked elsewhere. Editin' it will also change the original.</translation>
+        <translation>Warnin&apos;: This world be hard linked elsewhere. Editin&apos; it will also change the original.</translation>
     </message>
     <message>
         <location line="+57"/>
         <source>Game mode of the world.</source>
-        <translation>Game mode o' the world.</translation>
+        <translation>Game mode o&apos; the world.</translation>
     </message>
     <message>
         <location line="-80"/>
@@ -17033,13 +17033,13 @@ This world be hard linked elsewhere.</translation>
         <location line="+18"/>
         <source>Warning: This world is symbolically linked from elsewhere. Editing it will also change the original.
 Canonical Path: %1</source>
-        <translation>Warnin': This world be symbolically linked from elsewhere. Editin' it will also change the original.
+        <translation>Warnin&apos;: This world be symbolically linked from elsewhere. Editin&apos; it will also change the original.
 Canonical Path: %1</translation>
     </message>
     <message>
         <location line="+64"/>
         <source>Date and time the world was last played.</source>
-        <translation>Date an' time the world was last played.</translation>
+        <translation>Date an&apos; time the world was last played.</translation>
     </message>
 </context>
 <context>
@@ -17146,13 +17146,13 @@ Ye can set it up in the global settings.</translation>
         <location filename="../launcher/ui/pages/instance/WorldListPage.cpp" line="+219"/>
         <source>Changing a world while Minecraft is running is potentially unsafe.
 Do you wish to proceed?</source>
-        <translation>Changin' a world while Minecraft be runnin' be potentially unsafe.
+        <translation>Changin&apos; a world while Minecraft be runnin&apos; be potentially unsafe.
 Do ye wish to proceed?</translation>
     </message>
     <message>
         <location line="-20"/>
         <source>Select a Minecraft world zip</source>
-        <translation>Select a Minecraft world zip</translation>
+        <translation>Pick a Minecraft world zip</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/WorldListPage.ui" line="-13"/>
@@ -17203,11 +17203,11 @@ It may be necessary to reinstall it.</translation>
     </message>
     <message>
         <location line="-120"/>
-        <source>You are about to delete "%1".
+        <source>You are about to delete &quot;%1&quot;.
 The world may be gone forever (A LONG TIME).
 
 Are you sure?</source>
-        <translation>Ye be about to delete "%1".
+        <translation>Ye be about to scuttle &quot;%1&quot;.
 The world may be gone forever (A LONG TIME).
 
 Be ye sure?</translation>
@@ -17230,19 +17230,19 @@ Be ye sure?</translation>
         <source>XSTS authentication ended with unrecognized error(s):
 
 %1</source>
-        <translation>XSTS authentication ended wit' unrecognized error(s):
+        <translation>XSTS authentication ended wit&apos; unrecognized error(s):
 
 %1</translation>
     </message>
     <message>
         <location line="-27"/>
         <source>This Microsoft account requires proof of age to play. Please login to %1 to provide proof of age.</source>
-        <translation>This Microsoft account requires proof o' age to play. Please login to %1 to provide proof o' age.</translation>
+        <translation>This Microsoft account requires proof o&apos; age to play. Please login to %1 to provide proof o&apos; age.</translation>
     </message>
     <message>
         <location line="+22"/>
-        <source>This Microsoft account has not accepted Xbox's Terms of Service. Please login and accept them.</source>
-        <translation>This Microsoft account has not accepted Xbox's Terms o' Service. Please login an' accept them.</translation>
+        <source>This Microsoft account has not accepted Xbox&apos;s Terms of Service. Please login and accept them.</source>
+        <translation>This Microsoft account has not accepted Xbox&apos;s Terms o&apos; Service. Please login and accept &apos;em.</translation>
     </message>
     <message>
         <location line="-41"/>
@@ -17257,12 +17257,12 @@ Be ye sure?</translation>
     <message>
         <location line="+43"/>
         <source>XErr element is missing from %1 authorization error response.</source>
-        <translation>XErr element be missin' from %1 authorization error response, me hearty.</translation>
+        <translation>XErr element be missin&apos; from %1 authorization error response.</translation>
     </message>
     <message>
         <location line="+12"/>
-        <source>Xbox Live is not available in your country. You've been blocked.</source>
-        <translation>Xbox Live be not available in yer country. Ye've been blocked.</translation>
+        <source>Xbox Live is not available in your country. You&apos;ve been blocked.</source>
+        <translation>Xbox Live be not available in yer country. Ye&apos;ve been blocked.</translation>
     </message>
     <message>
         <location line="-31"/>
@@ -17277,7 +17277,7 @@ Be ye sure?</translation>
     <message>
         <location line="+79"/>
         <source>This Microsoft account is currently restricted and your guardian has not given you permission to play online. Login to %1 and have your guardian change your permissions.</source>
-        <translation>This Microsoft account be currently restricted an' yer guardian has not given ye permission to play online. Login to %1 an' have yer guardian change yer permissions.</translation>
+        <translation>This Microsoft account be currently restricted and yer guardian has not given ye permission to play online. Login to %1 and have yer guardian change yer permissions.</translation>
     </message>
     <message>
         <location line="-48"/>
@@ -17289,34 +17289,34 @@ Be ye sure?</translation>
         <source>This Microsoft account is underaged and is not linked to a family.
 
 Please set up your account according to %1.</source>
-        <translation>This Microsoft account be underaged an' be not linked to a family.
+        <translation>This Microsoft account be underaged and be not linked to a family.
 
-Please set up yer account accordin' to %1.</translation>
+Please set up yer account accordin&apos; to %1.</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>This Microsoft account was banned by Xbox for violating one or more Community Standards for Xbox and is unable to be used.</source>
-        <translation>This Microsoft account was banned by Xbox fer violatin' one or more Community Standards fer Xbox an' be unable to be used, me hearty.</translation>
+        <translation>This Microsoft account was banned by Xbox fer violatin&apos; one or more Community Standards fer Xbox and be unable to be used.</translation>
     </message>
     <message>
         <location line="-125"/>
         <source>Getting authorization to access %1 services.</source>
-        <translation>Gettin' authorization to access %1 services, savvy.</translation>
+        <translation>Gettin&apos; authorization to access %1 services.</translation>
     </message>
     <message>
         <location line="+60"/>
         <source>Could not parse authorization response for access to %1 services.</source>
-        <translation>Could not parse authorization response fer access to %1 services, matey.</translation>
+        <translation>Could not parse authorization response fer access to %1 services.</translation>
     </message>
     <message>
         <location line="+61"/>
         <source>This Microsoft account has reached its limit for playtime. This Microsoft account has been blocked from logging in.</source>
-        <translation>This Microsoft account has reached its limit fer playtime. This Microsoft account has been blocked from loggin' in.</translation>
+        <translation>This Microsoft account has reached its limit fer playtime. This Microsoft account has been blocked from loggin&apos; in.</translation>
     </message>
     <message>
         <location line="-55"/>
         <source>Server has changed %1 authorization user hash in the reply. Something is wrong.</source>
-        <translation>Server has changed %1 authorization user hash in the reply. Something be wrong.</translation>
+        <translation>Server has changed %1 authorization user hash in the reply. Somethin&apos; be wrong.</translation>
     </message>
 </context>
 <context>
@@ -17324,7 +17324,7 @@ Please set up yer account accordin' to %1.</translation>
     <message>
         <location filename="../launcher/minecraft/auth/steps/XboxUserStep.cpp" line="+71"/>
         <source>Xbox user authentication response could not be understood.</source>
-        <translation>Xbox user authentication response could not be understood, by Davy Jones' locker.</translation>
+        <translation>Xbox user authentication response could not be understood, by Davy Jones&apos; locker.</translation>
     </message>
     <message>
         <location line="-11"/>
@@ -17340,7 +17340,7 @@ Please set up yer account accordin' to %1.</translation>
     <message>
         <location line="-61"/>
         <source>Logging in as an Xbox user.</source>
-        <translation>Loggin' in as an Xbox user.</translation>
+        <translation>Loggin&apos; in as an Xbox user.</translation>
     </message>
 </context>
 </TS>
