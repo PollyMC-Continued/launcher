@@ -282,7 +282,7 @@
     <message>
         <location line="+214"/>
         <source>Close</source>
-        <translation>Close</translation>
+        <translation>Drop Anchor</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/AboutDialog.cpp" line="+19"/>
@@ -447,7 +447,7 @@
     <message>
         <location line="+5"/>
         <source>&amp;Refresh</source>
-        <translation>&amp;Refresh</translation>
+        <translation>&amp;Swab the Deck</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -509,7 +509,7 @@ Ye can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to set 
     <message>
         <location line="+32"/>
         <source>No Microsoft Authentication client ID was set.</source>
-        <translation>No Microsoft Authentication client ID was set.</translation>
+        <translation>No Microsoft Authentication client ID was set, savvy.</translation>
     </message>
     <message>
         <location line="+81"/>
@@ -573,7 +573,7 @@ The account UUID stays the same, so yer singleplayer progress and yer chosen ski
         <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+60"/>
         <location line="+10"/>
         <source>Open Folder</source>
-        <translation>Open Folder</translation>
+        <translation>Open Chest</translation>
     </message>
     <message>
         <location line="-23"/>
@@ -613,12 +613,12 @@ The account UUID stays the same, so yer singleplayer progress and yer chosen ski
     <message>
         <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-217"/>
         <source>View widget themes folder.</source>
-        <translation>View widget themes folder.</translation>
+        <translation>View widget themes chest.</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>View icon themes folder.</source>
-        <translation>View icon themes folder.</translation>
+        <translation>View icon themes chest.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+5"/>
@@ -703,7 +703,7 @@ The account UUID stays the same, so yer singleplayer progress and yer chosen ski
     <message>
         <location line="-1841"/>
         <source>Could not create data folder</source>
-        <translation>Could not create data folder</translation>
+        <translation>Could not create data chest</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -717,7 +717,7 @@ Check that ye have permission to create folders there. The launcher cannot set s
     <message>
         <location line="+7"/>
         <source>Could not open data folder</source>
-        <translation>Could not open data folder</translation>
+        <translation>Could not open data chest</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1015,7 +1015,7 @@ Copy &apos;em into this portable chest? This will move yer accounts, settings, a
     <message>
         <location line="+13"/>
         <source>Search and filter...</source>
-        <translation>Search and filter...</translation>
+        <translation>Scour an&apos; filter...</translation>
     </message>
 </context>
 <context>
@@ -1149,7 +1149,7 @@ Copy &apos;em into this portable chest? This will move yer accounts, settings, a
     <message>
         <location line="+9"/>
         <source>Server URL must start with http:// or https://</source>
-        <translation>Server URL must start with http:// or https://</translation>
+        <translation>Server URL must start wit&apos; http:// or https://</translation>
     </message>
 </context>
 <context>
@@ -1187,7 +1187,7 @@ Copy &apos;em into this portable chest? This will move yer accounts, settings, a
     <message>
         <location line="+9"/>
         <source>Auth server did not return an access token.</source>
-        <translation>Auth server did not return an access token.</translation>
+        <translation>Auth server did not return an access token, by Davy Jones&apos; locker.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -1197,7 +1197,7 @@ Copy &apos;em into this portable chest? This will move yer accounts, settings, a
     <message>
         <location line="+7"/>
         <source>Auth server returned an incomplete profile.</source>
-        <translation>Auth server returned an incomplete profile.</translation>
+        <translation>Auth server returned an incomplete profile, arrr.</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -1337,7 +1337,7 @@ Copy &apos;em into this portable chest? This will move yer accounts, settings, a
     <message>
         <location line="-126"/>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Abandon Ship</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/BlockedModsDialog.ui" line="+77"/>
@@ -1352,7 +1352,7 @@ Copy &apos;em into this portable chest? This will move yer accounts, settings, a
     <message>
         <location filename="../launcher/ui/dialogs/BlockedModsDialog.ui" line="+23"/>
         <source>Watched Folders</source>
-        <translation>Watched Folders</translation>
+        <translation>Watched Chests</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/BlockedModsDialog.cpp" line="-19"/>
@@ -1372,7 +1372,7 @@ Copy &apos;em into this portable chest? This will move yer accounts, settings, a
     <message>
         <location filename="../launcher/ui/dialogs/BlockedModsDialog.ui" line="+79"/>
         <source>Add Download Folder</source>
-        <translation>Add Download Folder</translation>
+        <translation>Add Plunder Chest</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/BlockedModsDialog.cpp" line="-22"/>
@@ -1448,7 +1448,7 @@ Copy &apos;em into this portable chest? This will move yer accounts, settings, a
     <message>
         <location line="+7"/>
         <source>Remove</source>
-        <translation>Remove</translation>
+        <translation>Cast Overboard</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -1545,12 +1545,12 @@ Copy &apos;em into this portable chest? This will move yer accounts, settings, a
     <message>
         <location line="+14"/>
         <source>Branches: with this step selected, Add Step appends to the then branch; with an &apos;else:&apos; row selected, Add Step appends to the else branch.</source>
-        <translation>Branches: with this step selected, Add Step appends to the then branch; with an &apos;else:&apos; row selected, Add Step appends to the else branch.</translation>
+        <translation>Branches: wit&apos; this step selected, Add Step appends to the then branch; wit&apos; an &apos;else:&apos; row selected, Add Step appends to the else branch, matey.</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Save</source>
-        <translation>Save</translation>
+        <translation>Stow</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -1598,7 +1598,7 @@ Copy &apos;em into this portable chest? This will move yer accounts, settings, a
         <location line="-39"/>
         <location line="+53"/>
         <source>Bot scripts (*.json);;All files (*)</source>
-        <translation>Bot scripts (*.json);;All files (*)</translation>
+        <translation>Bot scripts (*.json);;All scrolls (*)</translation>
     </message>
     <message>
         <location line="-48"/>
@@ -1670,12 +1670,12 @@ Copy &apos;em into this portable chest? This will move yer accounts, settings, a
     <message>
         <location line="+14"/>
         <source>My Reports (%1 new)</source>
-        <translation>My Reports (%1 new)</translation>
+        <translation>Me Reports (%1 new)</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>My Reports</source>
-        <translation>My Reports</translation>
+        <translation>Me Reports</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1750,7 +1750,7 @@ Copy &apos;em into this portable chest? This will move yer accounts, settings, a
     <message>
         <location line="+1"/>
         <source>Remove</source>
-        <translation>Remove</translation>
+        <translation>Cast Overboard</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -1930,7 +1930,7 @@ Send it again anyway?</translation>
     <message>
         <location line="+23"/>
         <source>Too many reports, please try again later.</source>
-        <translation>Too many reports, please try again later.</translation>
+        <translation>Too many reports, please try again later, by Davy Jones&apos; locker.</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -1989,12 +1989,12 @@ This launcher will tell ye when the crew has an update. Ye can also check any ti
     <message>
         <location line="+3"/>
         <source>View My Reports</source>
-        <translation>View My Reports</translation>
+        <translation>View Me Reports</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Close</source>
-        <translation>Close</translation>
+        <translation>Drop Anchor</translation>
     </message>
 </context>
 <context>
@@ -2038,7 +2038,7 @@ This launcher will tell ye when the crew has an update. Ye can also check any ti
     <message>
         <location line="+6"/>
         <source>Close</source>
-        <translation>Close</translation>
+        <translation>Drop Anchor</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -2066,7 +2066,7 @@ Skipped: %4</translation>
         <location line="+20"/>
         <location line="+128"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation>Blunder</translation>
     </message>
     <message>
         <location line="-128"/>
@@ -2200,7 +2200,7 @@ Ships skipped: %5</translation>
     <message>
         <location line="+4"/>
         <source>Search</source>
-        <translation>Search</translation>
+        <translation>Scour</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -2232,7 +2232,7 @@ Ships skipped: %5</translation>
     <message>
         <location line="-329"/>
         <source>Close</source>
-        <translation>Close</translation>
+        <translation>Drop Anchor</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -2402,7 +2402,7 @@ Ships skipped: %5</translation>
     <message>
         <location filename="../launcher/ui/dialogs/ChooseOfflineNameDialog.cpp" line="-1"/>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Abandon Ship</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/ChooseOfflineNameDialog.ui" line="+17"/>
@@ -2654,7 +2654,7 @@ Ships skipped: %5</translation>
     <message>
         <location line="-4"/>
         <source>Please wait...</source>
-        <translation>Please wait...</translation>
+        <translation>Hold fast...</translation>
     </message>
 </context>
 <context>
@@ -2677,7 +2677,7 @@ Ships skipped: %5</translation>
     <message>
         <location line="+159"/>
         <source>Symbolic and Hard Link Options</source>
-        <translation>Symbolic and Hard Link Options</translation>
+        <translation>Symbolic an&apos; Hard Link Options</translation>
     </message>
     <message>
         <location line="-89"/>
@@ -2707,12 +2707,12 @@ Ships skipped: %5</translation>
     <message>
         <location filename="../launcher/ui/dialogs/CopyInstanceDialog.ui" line="-10"/>
         <source>Link files recursively</source>
-        <translation>Link files recursively</translation>
+        <translation>Link scrolls recursively</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/CopyInstanceDialog.cpp" line="+30"/>
         <source>On Windows, symbolic links may require admin permission to create.</source>
-        <translation>On Windows, symbolic links may require admin permission to create.</translation>
+        <translation>On Windows, symbolic links may require admin permission to create, arrr.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/CopyInstanceDialog.ui" line="-185"/>
@@ -2742,7 +2742,7 @@ Ships skipped: %5</translation>
     <message>
         <location filename="../launcher/ui/dialogs/CopyInstanceDialog.cpp" line="+9"/>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Abandon Ship</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/CopyInstanceDialog.ui" line="-27"/>
@@ -2768,7 +2768,7 @@ Ships skipped: %5</translation>
     <message>
         <location line="+17"/>
         <source>Copy the in-game options like FOV, max framerate, etc.</source>
-        <translation>Copy the in-game options like FOV, max framerate, etc.</translation>
+        <translation>Copy the in-game options like FOV, max framerate, etc, arrr.</translation>
     </message>
     <message>
         <location line="-33"/>
@@ -2902,7 +2902,7 @@ Ships skipped: %5</translation>
     <message>
         <location filename="../launcher/minecraft/launch/CreateGameFolders.cpp" line="+14"/>
         <source>Couldn&apos;t create the main game folder</source>
-        <translation>Couldn&apos;t create the main game folder</translation>
+        <translation>Couldn&apos;t create the main game chest</translation>
     </message>
 </context>
 <context>
@@ -3016,12 +3016,12 @@ Ships skipped: %5</translation>
     <message>
         <location filename="../launcher/ui/dialogs/CreateShortcutDialog.ui" line="+62"/>
         <source>Use a different account than the default specified.</source>
-        <translation>Use a different account than the default specified.</translation>
+        <translation>Use a different account than the default specified, matey.</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Specify a world or server to automatically join on launch.</source>
-        <translation>Specify a world or server to automatically join on launch.</translation>
+        <translation>Specify a world or server to automatically join on set sail.</translation>
     </message>
 </context>
 <context>
@@ -3113,7 +3113,7 @@ Ships skipped: %5</translation>
         <location line="+53"/>
         <location line="+124"/>
         <source>Refresh</source>
-        <translation>Refresh</translation>
+        <translation>Swab the Deck</translation>
     </message>
     <message>
         <location line="-147"/>
@@ -3161,7 +3161,7 @@ Ships skipped: %5</translation>
     <message>
         <location line="+21"/>
         <source>Some paths could not be copied!</source>
-        <translation>Some paths could not be copied!</translation>
+        <translation>Some paths could not be copied, arrr!</translation>
     </message>
     <message>
         <location line="-52"/>
@@ -3204,7 +3204,7 @@ Ships skipped: %5</translation>
     <message>
         <location line="+7"/>
         <source>The date and time this data pack was last changed (or added).</source>
-        <translation>The date and time this data pack was last changed (or added).</translation>
+        <translation>The date an&apos; time this data pack was last changed (or added), savvy.</translation>
     </message>
     <message>
         <location line="-5"/>
@@ -3250,7 +3250,7 @@ Ships skipped: %5</translation>
         <location line="+57"/>
         <location line="+21"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation>Blunder</translation>
     </message>
     <message>
         <location line="-219"/>
@@ -3385,7 +3385,7 @@ Be ye sure?</translation>
     <message>
         <location line="+1"/>
         <source>Make the language and Java setup prompts eligible to appear again.</source>
-        <translation>Make the language and Java setup prompts eligible to appear again.</translation>
+        <translation>Make the language an&apos; Java setup prompts eligible to appear again, savvy.</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -3414,7 +3414,7 @@ Be ye sure?</translation>
     <message>
         <location line="+1"/>
         <source>Allow the GitHub star reminder to be shown again.</source>
-        <translation>Allow the GitHub star reminder to be shown again.</translation>
+        <translation>Allow the GitHub star reminder to be shown again, by Davy Jones&apos; locker.</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -3424,18 +3424,18 @@ Be ye sure?</translation>
     <message>
         <location line="+1"/>
         <source>Show a temporary preview; this does not change startup behavior.</source>
-        <translation>Show a temporary preview; this does not change startup behavior.</translation>
+        <translation>Show a temporary preview; this does not change startup behavior, by Davy Jones&apos; locker.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Open logs folder</source>
-        <translation>Open logs folder</translation>
+        <translation>Open logs chest</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Could not open the logs folder:
 %1</source>
-        <translation>Could not open the logs folder:
+        <translation>Could not open the logs chest:
 %1</translation>
     </message>
     <message>
@@ -3499,7 +3499,7 @@ Be ye sure?</translation>
     <message>
         <location line="+8"/>
         <source>This platform&apos;s updater does not support the update UI preview.</source>
-        <translation>This platform&apos;s updater does not support the update UI preview.</translation>
+        <translation>This platform&apos;s updater does not support the update UI preview, arrr.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -3559,7 +3559,7 @@ Be ye sure?</translation>
     <message>
         <location line="+0"/>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Abandon Ship</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -3779,7 +3779,7 @@ Turn software renderin&apos; off or try again with a workin&apos; Internet conne
     <message>
         <location filename="../launcher/ui/widgets/EnvironmentVariables.ui" line="+50"/>
         <source>&amp;Add</source>
-        <translation>&amp;Add</translation>
+        <translation>&amp;Hoist</translation>
     </message>
     <message>
         <location line="-36"/>
@@ -3809,7 +3809,7 @@ Turn software renderin&apos; off or try again with a workin&apos; Internet conne
     <message>
         <location line="+37"/>
         <source>&amp;Remove</source>
-        <translation>&amp;Remove</translation>
+        <translation>&amp;Cast Overboard</translation>
     </message>
 </context>
 <context>
@@ -3828,7 +3828,7 @@ Turn software renderin&apos; off or try again with a workin&apos; Internet conne
         <location line="-12"/>
         <location line="+8"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation>Blunder</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/ExportInstanceDialog.ui" line="+14"/>
@@ -3838,7 +3838,7 @@ Turn software renderin&apos; off or try again with a workin&apos; Internet conne
     <message>
         <location filename="../launcher/ui/dialogs/ExportInstanceDialog.cpp" line="-69"/>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Abandon Ship</translation>
     </message>
     <message>
         <location line="+49"/>
@@ -3876,7 +3876,7 @@ Turn software renderin&apos; off or try again with a workin&apos; Internet conne
     <message>
         <location line="-8"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation>Blunder</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -3891,7 +3891,7 @@ Turn software renderin&apos; off or try again with a workin&apos; Internet conne
     <message>
         <location filename="../launcher/ui/dialogs/ExportPackDialog.ui" line="+129"/>
         <source>&amp;Files</source>
-        <translation>&amp;Files</translation>
+        <translation>&amp;Scrolls</translation>
     </message>
     <message>
         <location line="-152"/>
@@ -3901,7 +3901,7 @@ Turn software renderin&apos; off or try again with a workin&apos; Internet conne
     <message>
         <location filename="../launcher/ui/dialogs/ExportPackDialog.cpp" line="+72"/>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Abandon Ship</translation>
     </message>
     <message>
         <location line="+45"/>
@@ -3937,7 +3937,7 @@ Turn software renderin&apos; off or try again with a workin&apos; Internet conne
     <message>
         <location filename="../launcher/ui/dialogs/ExportPackDialog.ui" line="+74"/>
         <source>&amp;Mark disabled files as optional</source>
-        <translation>&amp;Mark disabled files as optional</translation>
+        <translation>&amp;Mark disabled scrolls as optional</translation>
     </message>
     <message>
         <location line="-148"/>
@@ -3986,7 +3986,7 @@ Turn software renderin&apos; off or try again with a workin&apos; Internet conne
     <message>
         <location filename="../launcher/ui/dialogs/ExportToModListDialog.cpp" line="+170"/>
         <source>File</source>
-        <translation>File</translation>
+        <translation>Scroll</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/ExportToModListDialog.ui" line="-194"/>
@@ -4001,13 +4001,13 @@ Turn software renderin&apos; off or try again with a workin&apos; Internet conne
     <message>
         <location filename="../launcher/ui/dialogs/ExportToModListDialog.cpp" line="-100"/>
         <source>Save</source>
-        <translation>Save</translation>
+        <translation>Stow</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/ExportToModListDialog.ui" line="+79"/>
         <location line="+28"/>
         <source>Filename</source>
-        <translation>Filename</translation>
+        <translation>Scroll name</translation>
     </message>
     <message>
         <location line="-55"/>
@@ -4032,7 +4032,7 @@ Turn software renderin&apos; off or try again with a workin&apos; Internet conne
     <message>
         <location filename="../launcher/ui/dialogs/ExportToModListDialog.cpp" line="-1"/>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Abandon Ship</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/ExportToModListDialog.ui" line="-26"/>
@@ -4155,7 +4155,7 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/ui/pages/instance/ExternalResourcesPage.ui" line="-43"/>
         <source>Open the &apos;config&apos; folder in the system file manager.</source>
-        <translation>Open the &apos;config&apos; folder in the system file manager.</translation>
+        <translation>Open the &apos;config&apos; chest in the system scroll manager.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="+77"/>
@@ -4165,7 +4165,7 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/ui/pages/instance/ExternalResourcesPage.ui" line="-77"/>
         <source>Search</source>
-        <translation>Search</translation>
+        <translation>Scour</translation>
     </message>
     <message>
         <location line="+107"/>
@@ -4221,7 +4221,7 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/ui/pages/instance/ExternalResourcesPage.ui" line="-112"/>
         <source>&amp;Add File</source>
-        <translation>&amp;Add File</translation>
+        <translation>&amp;Add Scroll</translation>
     </message>
     <message>
         <location line="+123"/>
@@ -4241,7 +4241,7 @@ Be ye sure?</translation>
     <message>
         <location line="-22"/>
         <source>&amp;Remove</source>
-        <translation>&amp;Remove</translation>
+        <translation>&amp;Cast Overboard</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/ExternalResourcesPage.cpp" line="-116"/>
@@ -4277,12 +4277,12 @@ Be ye sure?</translation>
     <message>
         <location line="-77"/>
         <source>View &amp;Folder</source>
-        <translation>View &amp;Folder</translation>
+        <translation>View &amp;Chest</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Open the folder in the system file manager.</source>
-        <translation>Open the folder in the system file manager.</translation>
+        <translation>Open the chest in the system scroll manager.</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -4319,7 +4319,7 @@ Be ye sure?</translation>
         <location line="+21"/>
         <location line="+12"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation>Blunder</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/global/ExternalToolsPage.h" line="+53"/>
@@ -4339,7 +4339,7 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/ui/pages/global/ExternalToolsPage.cpp" line="-106"/>
         <source>JProfiler Folder</source>
-        <translation>JProfiler Folder</translation>
+        <translation>JProfiler Chest</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-171"/>
@@ -4362,7 +4362,7 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/ui/pages/global/ExternalToolsPage.cpp" line="-27"/>
         <source>MCEdit Folder</source>
-        <translation>MCEdit Folder</translation>
+        <translation>MCEdit Chest</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-94"/>
@@ -4385,7 +4385,7 @@ Be ye sure?</translation>
     <message>
         <location line="-102"/>
         <source>Used to edit component JSON files.</source>
-        <translation>Used to edit component JSON files.</translation>
+        <translation>Used to edit component JSON scrolls.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/global/ExternalToolsPage.cpp" line="+50"/>
@@ -4426,7 +4426,7 @@ Be ye sure?</translation>
     <message>
         <location line="+47"/>
         <source>The file chosen does not seem to be an executable</source>
-        <translation>The file chosen does not seem to be an executable</translation>
+        <translation>The scroll chosen does not seem to be an executable</translation>
     </message>
     <message>
         <location line="-77"/>
@@ -4546,7 +4546,7 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/ui/pages/modplatform/import_ftb/ImportFTBPage.ui" line="-10"/>
         <source>Search and filter...</source>
-        <translation>Search and filter...</translation>
+        <translation>Scour an&apos; filter...</translation>
     </message>
     <message>
         <location line="-15"/>
@@ -4657,7 +4657,7 @@ Be ye sure?</translation>
     <message>
         <location line="-412"/>
         <source>Could not check the old files</source>
-        <translation>Could not check the old files</translation>
+        <translation>Could not check the old scrolls</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -4772,7 +4772,7 @@ Do ye want to continue anyway?</translation>
     <message>
         <location line="-404"/>
         <source>No index file.</source>
-        <translation>No index file.</translation>
+        <translation>No index scroll.</translation>
     </message>
     <message>
         <location line="+58"/>
@@ -4783,7 +4783,7 @@ Do ye want to continue anyway?</translation>
         <location line="+72"/>
         <source>Could not rename the overrides folder:
 </source>
-        <translation>Could not rename the overrides folder:
+        <translation>Could not rename the overrides chest:
 </translation>
     </message>
     <message>
@@ -4812,7 +4812,7 @@ Do ye want to continue anyway?</translation>
     <message>
         <location line="+0"/>
         <source>Choose update file</source>
-        <translation>Choose update file</translation>
+        <translation>Choose update scroll</translation>
     </message>
     <message>
         <location line="-62"/>
@@ -4874,7 +4874,7 @@ Do ye want to continue anyway?</translation>
     <message>
         <location line="-83"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation>Blunder</translation>
     </message>
     <message>
         <location line="-120"/>
@@ -4945,7 +4945,7 @@ Do ye want to continue anyway?</translation>
     <message>
         <location filename="../launcher/ui/pages/modplatform/flame/FlamePage.ui" line="+7"/>
         <source>Search and filter...</source>
-        <translation>Search and filter...</translation>
+        <translation>Scour an&apos; filter...</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/modplatform/flame/FlamePage.cpp" line="+2"/>
@@ -4994,7 +4994,7 @@ Do ye want to continue anyway?</translation>
     <message>
         <location line="+15"/>
         <source>Search and filter...</source>
-        <translation>Search and filter...</translation>
+        <translation>Scour an&apos; filter...</translation>
     </message>
 </context>
 <context>
@@ -5134,17 +5134,17 @@ Do ye want to continue anyway?</translation>
     <message>
         <location line="-41"/>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Abandon Ship</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Open Folder</source>
-        <translation>Open Folder</translation>
+        <translation>Open Chest</translation>
     </message>
     <message>
         <location line="-48"/>
         <source>Search...</source>
-        <translation>Search...</translation>
+        <translation>Scour...</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/IconPickerDialog.ui" line="+14"/>
@@ -5187,12 +5187,12 @@ Do ye want to continue anyway?</translation>
         <location line="+13"/>
         <location line="+18"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation>Blunder</translation>
     </message>
     <message>
         <location line="+39"/>
         <source>Supported files</source>
-        <translation>Supported files</translation>
+        <translation>Supported scrolls</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/modplatform/ImportPage.ui" line="+98"/>
@@ -5247,7 +5247,7 @@ Do ye want to continue anyway?</translation>
     <message>
         <location filename="../launcher/ui/pages/modplatform/ImportPage.ui" line="-20"/>
         <source>- Modrinth modpacks (ZIP and mrpack)</source>
-        <translation>- Modrinth modpacks (ZIP and mrpack)</translation>
+        <translation>- Modrinth modpacks (ZIP an&apos; mrpack)</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/modplatform/ImportPage.cpp" line="+42"/>
@@ -5266,7 +5266,7 @@ Do ye want to continue anyway?</translation>
     <message>
         <location line="-3"/>
         <source>File: %1</source>
-        <translation>File: %1</translation>
+        <translation>Scroll: %1</translation>
     </message>
     <message>
         <location line="-1"/>
@@ -5276,7 +5276,7 @@ Do ye want to continue anyway?</translation>
     <message>
         <location line="+3"/>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Abandon Ship</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/ImportResourceDialog.ui" line="+20"/>
@@ -5346,7 +5346,7 @@ Do ye want to continue anyway?</translation>
     <message>
         <location line="-42"/>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Abandon Ship</translation>
     </message>
     <message>
         <location line="+32"/>
@@ -5356,7 +5356,7 @@ Do ye want to continue anyway?</translation>
     <message>
         <location line="-39"/>
         <source>&amp;Refresh</source>
-        <translation>&amp;Refresh</translation>
+        <translation>&amp;Swab the Deck</translation>
     </message>
     <message>
         <location line="+43"/>
@@ -5483,7 +5483,7 @@ Switch Java in the ship&apos;s Java settings, or turn off the compatibility chec
     <message>
         <location line="+39"/>
         <source>Broken mod files (%1)</source>
-        <translation>Broken mod files (%1)</translation>
+        <translation>Broken mod scrolls (%1)</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -5504,7 +5504,7 @@ Delete or re-plunder &apos;em (a fresh plunder o&apos; the same version be usual
     <message>
         <location line="-67"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation>Blunder</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -5620,7 +5620,7 @@ If the game complains about duplicate or incompatible mods, remove or disable th
     <message>
         <location line="+1"/>
         <source>Open Mods Folder</source>
-        <translation>Open Mods Folder</translation>
+        <translation>Open Mods Chest</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -5630,7 +5630,7 @@ If the game complains about duplicate or incompatible mods, remove or disable th
     <message>
         <location line="+1"/>
         <source>Close</source>
-        <translation>Close</translation>
+        <translation>Drop Anchor</translation>
     </message>
     <message>
         <location line="+129"/>
@@ -5720,13 +5720,13 @@ They may still work, but if the game crashes, update or remove &apos;em first.</
     <message>
         <location line="+44"/>
         <source>Could not open the supplied modpack zip file.</source>
-        <translation>Could not open the supplied modpack zip file.</translation>
+        <translation>Could not open the supplied modpack zip scroll.</translation>
     </message>
     <message>
         <location line="+4"/>
         <location line="+78"/>
         <source>The modpack archive does not contain a recognized modpack type.</source>
-        <translation>The modpack archive does not contain a recognized modpack type.</translation>
+        <translation>The modpack archive does not contain a recognized modpack type, me hearty.</translation>
     </message>
     <message>
         <location line="-75"/>
@@ -5804,7 +5804,7 @@ They may still work, but if the game crashes, update or remove &apos;em first.</
     <message>
         <location line="+9"/>
         <source>Close</source>
-        <translation>Close</translation>
+        <translation>Drop Anchor</translation>
     </message>
     <message>
         <location line="-16"/>
@@ -5819,7 +5819,7 @@ They may still work, but if the game crashes, update or remove &apos;em first.</
     <message>
         <location line="-10"/>
         <source>&amp;Launch</source>
-        <translation>&amp;Launch</translation>
+        <translation>&amp;Set Sail</translation>
     </message>
     <message>
         <location line="-32"/>
@@ -5837,7 +5837,7 @@ They may still work, but if the game crashes, update or remove &apos;em first.</
     <message>
         <location filename="../launcher/InstanceTemplateTask.cpp" line="+271"/>
         <source>The template folder %1 does not exist.</source>
-        <translation>The template folder %1 does not exist.</translation>
+        <translation>The template chest %1 does not exist.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -5847,12 +5847,12 @@ They may still work, but if the game crashes, update or remove &apos;em first.</
     <message>
         <location line="+19"/>
         <source>Template folder copy failed.</source>
-        <translation>Template folder copy failed.</translation>
+        <translation>Template chest copy failed.</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Template folder copy has been aborted.</source>
-        <translation>Template folder copy has been aborted.</translation>
+        <translation>Template chest copy has been aborted.</translation>
     </message>
 </context>
 <context>
@@ -5891,12 +5891,12 @@ They may still work, but if the game crashes, update or remove &apos;em first.</
     <message>
         <location line="+41"/>
         <source>No files were found in the supplied zip file.</source>
-        <translation>No files were found in the supplied zip file.</translation>
+        <translation>No scrolls were found in the supplied zip scroll.</translation>
     </message>
     <message>
         <location line="-5"/>
         <source>Unable to open supplied zip file.</source>
-        <translation>Unable to open supplied zip file.</translation>
+        <translation>Unable to open supplied zip scroll.</translation>
     </message>
     <message>
         <location line="-4"/>
@@ -5915,7 +5915,7 @@ They may still work, but if the game crashes, update or remove &apos;em first.</
         <location line="-17"/>
         <location line="+12"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation>Blunder</translation>
     </message>
     <message>
         <location line="-13"/>
@@ -5925,7 +5925,7 @@ They may still work, but if the game crashes, update or remove &apos;em first.</
     <message>
         <location line="-105"/>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Abandon Ship</translation>
     </message>
     <message>
         <location line="+64"/>
@@ -5951,7 +5951,7 @@ They may still work, but if the game crashes, update or remove &apos;em first.</
     <message>
         <location line="-129"/>
         <source>&amp;Refresh</source>
-        <translation>&amp;Refresh</translation>
+        <translation>&amp;Swab the Deck</translation>
     </message>
     <message>
         <location line="+84"/>
@@ -6023,7 +6023,7 @@ They may still work, but if the game crashes, update or remove &apos;em first.</
     <message>
         <location line="+15"/>
         <source>Remove</source>
-        <translation>Remove</translation>
+        <translation>Cast Overboard</translation>
     </message>
     <message>
         <location line="-7"/>
@@ -6038,7 +6038,7 @@ They may still work, but if the game crashes, update or remove &apos;em first.</
     <message>
         <location filename="../launcher/ui/pages/global/JavaPage.ui" line="+27"/>
         <source>Refresh</source>
-        <translation>Refresh</translation>
+        <translation>Swab the Deck</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/global/JavaPage.cpp" line="+1"/>
@@ -6055,7 +6055,7 @@ Be ye sure?</translation>
     <message>
         <location line="+1"/>
         <source>Couldn&apos;t load the managed Java list!</source>
-        <translation>Couldn&apos;t load the managed Java list!</translation>
+        <translation>Couldn&apos;t load the managed Java list, arrr!</translation>
     </message>
 </context>
 <context>
@@ -6426,7 +6426,7 @@ Ye can change the Java version in the settings later.
     <message>
         <location line="-27"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation>Blunder</translation>
     </message>
     <message>
         <location line="-249"/>
@@ -6446,7 +6446,7 @@ Ye can change the Java version in the settings later.
     <message>
         <location line="+87"/>
         <source>&apos;%1&apos; has expired and needs to be reauthenticated</source>
-        <translation>&apos;%1&apos; has expired and needs to be reauthenticated</translation>
+        <translation>&apos;%1&apos; has expired an&apos; needs to be reauthenticated</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -6470,7 +6470,7 @@ Ye can change the Java version in the settings later.
     <message>
         <location line="-30"/>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Abandon Ship</translation>
     </message>
     <message>
         <location line="+153"/>
@@ -6538,7 +6538,7 @@ Recent Minecraft versions need a workin&apos; OpenGL driver. Without one, the ga
     <message>
         <location line="+1"/>
         <source>Launch Anyway</source>
-        <translation>Launch Anyway</translation>
+        <translation>Set sail Anyway</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -6616,7 +6616,7 @@ Ye need to purchase the game first to play the full version.</translation>
     <message>
         <location line="+13"/>
         <source>&amp;Launch</source>
-        <translation>&amp;Launch</translation>
+        <translation>&amp;Set Sail</translation>
     </message>
     <message>
         <location line="-276"/>
@@ -6726,7 +6726,7 @@ Ye may have to fix yer mods because the game be still loggin&apos; to files and 
     <message>
         <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+152"/>
         <source>Icons Folder</source>
-        <translation>Icons Folder</translation>
+        <translation>Icons Chest</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+90"/>
@@ -6751,7 +6751,7 @@ Ye may have to fix yer mods because the game be still loggin&apos; to files and 
     <message>
         <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+42"/>
         <source>Skins Folder</source>
-        <translation>Skins Folder</translation>
+        <translation>Skins Chest</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="-190"/>
@@ -6761,12 +6761,12 @@ Ye may have to fix yer mods because the game be still loggin&apos; to files and 
     <message>
         <location line="-362"/>
         <source>Never rename the folder</source>
-        <translation>Never rename the folder</translation>
+        <translation>Never rename the chest</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="-20"/>
         <source>Downloads Folder</source>
-        <translation>Downloads Folder</translation>
+        <translation>Plunders Chest</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+131"/>
@@ -6801,7 +6801,7 @@ Ye may have to fix yer mods because the game be still loggin&apos; to files and 
     <message>
         <location line="+429"/>
         <source>Mods and Modpacks</source>
-        <translation>Mods and Modpacks</translation>
+        <translation>Mods an&apos; Modpacks</translation>
     </message>
     <message>
         <location line="+219"/>
@@ -6811,7 +6811,7 @@ Ye may have to fix yer mods because the game be still loggin&apos; to files and 
     <message>
         <location line="-572"/>
         <source>Always rename the folder</source>
-        <translation>Always rename the folder</translation>
+        <translation>Always rename the chest</translation>
     </message>
     <message>
         <location line="-43"/>
@@ -6911,12 +6911,12 @@ Ye may have to fix yer mods because the game be still loggin&apos; to files and 
     <message>
         <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="-11"/>
         <source>Mods Folder</source>
-        <translation>Mods Folder</translation>
+        <translation>Mods Chest</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Java Folder</source>
-        <translation>Java Folder</translation>
+        <translation>Java Chest</translation>
     </message>
     <message>
         <location line="+116"/>
@@ -6946,12 +6946,12 @@ Ye may have to fix yer mods because the game be still loggin&apos; to files and 
     <message>
         <location line="-105"/>
         <source>&amp;Downloads:</source>
-        <translation>&amp;Downloads:</translation>
+        <translation>&amp;Plunders:</translation>
     </message>
     <message>
         <location line="-146"/>
         <source>On Launch</source>
-        <translation>On Launch</translation>
+        <translation>On Set sail</translation>
     </message>
     <message>
         <location line="-16"/>
@@ -6966,7 +6966,7 @@ Ye may have to fix yer mods because the game be still loggin&apos; to files and 
     <message>
         <location line="-157"/>
         <source>Detect and show mod incompatibilities (experimental)</source>
-        <translation>Detect and show mod incompatibilities (experimental)</translation>
+        <translation>Detect an&apos; show mod incompatibilities (experimental)</translation>
     </message>
     <message>
         <location line="+70"/>
@@ -6976,7 +6976,7 @@ Ye may have to fix yer mods because the game be still loggin&apos; to files and 
     <message>
         <location line="-347"/>
         <source>Set to 0 to only check on launch</source>
-        <translation>Set to 0 to only check on launch</translation>
+        <translation>Set to 0 to only check on set sail</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="-162"/>
@@ -6991,7 +6991,7 @@ Ye may have to fix yer mods because the game be still loggin&apos; to files and 
     <message>
         <location line="+17"/>
         <source>Automatically detect, install, and update mod dependencies.</source>
-        <translation>Automatically detect, install, and update mod dependencies.</translation>
+        <translation>Automatically detect, install, an&apos; update mod dependencies.</translation>
     </message>
     <message>
         <location line="-363"/>
@@ -7006,7 +7006,7 @@ Ye may have to fix yer mods because the game be still loggin&apos; to files and 
     <message>
         <location line="-651"/>
         <source>&amp;By last launched</source>
-        <translation>&amp;By last launched</translation>
+        <translation>&amp;By last set sail</translation>
     </message>
     <message>
         <location line="+353"/>
@@ -7046,12 +7046,12 @@ Ye may have to fix yer mods because the game be still loggin&apos; to files and 
     <message>
         <location line="-10"/>
         <source>&amp;Replace toolbar with menubar</source>
-        <translation>&amp;Replace toolbar with menubar</translation>
+        <translation>&amp;Replace toolbar wit&apos; menubar</translation>
     </message>
     <message>
         <location line="+182"/>
         <source>Folders</source>
-        <translation>Folders</translation>
+        <translation>Chests</translation>
     </message>
     <message>
         <location line="-33"/>
@@ -7143,7 +7143,7 @@ Grantin&apos; %1 access to it via Flatseal be recommended.</translation>
         <location line="+130"/>
         <source>Could not launch Minecraft: %1</source>
         <extracomment>Error message displayed if instace can&apos;t start</extracomment>
-        <translation>Could not launch Minecraft: %1</translation>
+        <translation>Could not set sail Minecraft: %1</translation>
     </message>
 </context>
 <context>
@@ -7246,7 +7246,7 @@ Please try again.</translation>
     <message>
         <location line="+125"/>
         <source>No installation method found!</source>
-        <translation>No installation method found!</translation>
+        <translation>No installation method found, arrr!</translation>
     </message>
     <message>
         <location line="-70"/>
@@ -7269,7 +7269,7 @@ Please try again.</translation>
     <message>
         <location filename="../launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="+209"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation>Blunder</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -7341,7 +7341,7 @@ Should it be removed now?</translation>
     <message>
         <location line="-105"/>
         <source>Search and filter...</source>
-        <translation>Search and filter...</translation>
+        <translation>Scour an&apos; filter...</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="+15"/>
@@ -7455,7 +7455,7 @@ Ye&apos;ll have to correct this problem by hand.</translation>
     <message>
         <location line="+14"/>
         <source>Search</source>
-        <translation>Search</translation>
+        <translation>Scour</translation>
     </message>
     <message>
         <location line="-55"/>
@@ -7496,12 +7496,12 @@ Ye&apos;ll have to correct this problem by hand.</translation>
         <location line="-5"/>
         <source>Process exited with code %1.</source>
         <extracomment>Message displayed on instance exit</extracomment>
-        <translation>Process exited with code %1.</translation>
+        <translation>Process exited wit&apos; code %1.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Process crashed with exitcode %1.</source>
-        <translation>Process crashed with exitcode %1.</translation>
+        <translation>Process crashed wit&apos; exitcode %1.</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -7547,7 +7547,7 @@ Ye&apos;ll have to correct this problem by hand.</translation>
     <message>
         <location filename="../launcher/archive/ExportToZipTask.cpp" line="+40"/>
         <source>Could not create file</source>
-        <translation>Could not create file</translation>
+        <translation>Could not create scroll</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -7557,7 +7557,7 @@ Ye&apos;ll have to correct this problem by hand.</translation>
     <message>
         <location line="+20"/>
         <source>Could not read and compress %1</source>
-        <translation>Could not read and compress %1</translation>
+        <translation>Could not read an&apos; compress %1</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -7567,7 +7567,7 @@ Ye&apos;ll have to correct this problem by hand.</translation>
     <message>
         <location line="-35"/>
         <source>Folder doesn&apos;t exist</source>
-        <translation>Folder doesn&apos;t exist</translation>
+        <translation>Chest doesn&apos;t exist</translation>
     </message>
 </context>
 <context>
@@ -7575,7 +7575,7 @@ Ye&apos;ll have to correct this problem by hand.</translation>
     <message>
         <location filename="../launcher/archive/ExtractZipTask.cpp" line="+143"/>
         <source>Failed to parse file %1</source>
-        <translation>Failed to parse file %1</translation>
+        <translation>Failed to parse scroll %1</translation>
     </message>
     <message>
         <location line="-20"/>
@@ -7595,7 +7595,7 @@ Ye&apos;ll have to correct this problem by hand.</translation>
     <message>
         <location line="+20"/>
         <source>Failed to enumerate files in archive</source>
-        <translation>Failed to enumerate files in archive</translation>
+        <translation>Failed to enumerate scrolls in archive</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -7667,7 +7667,7 @@ Ye&apos;ll have to correct this problem by hand.</translation>
     <message>
         <location filename="../launcher/ui/dialogs/MSALoginDialog.cpp" line="+77"/>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Abandon Ship</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/MSALoginDialog.ui" line="-332"/>
@@ -7683,7 +7683,7 @@ Ye&apos;ll have to correct this problem by hand.</translation>
     <message>
         <location line="+97"/>
         <source>Sign in with Microsoft</source>
-        <translation>Sign in with Microsoft</translation>
+        <translation>Sign in wit&apos; Microsoft</translation>
     </message>
     <message>
         <location line="+243"/>
@@ -7693,13 +7693,13 @@ Ye&apos;ll have to correct this problem by hand.</translation>
     <message>
         <location filename="../launcher/ui/dialogs/MSALoginDialog.cpp" line="+130"/>
         <source>Open %1 or scan the QR and enter the above code if needed.</source>
-        <translation>Open %1 or scan the QR and enter the above code if needed.</translation>
+        <translation>Open %1 or scan the QR an&apos; enter the above code if needed, by Davy Jones&apos; locker.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/MSALoginDialog.ui" line="-307"/>
         <location line="+165"/>
         <source>Please wait...</source>
-        <translation>Please wait...</translation>
+        <translation>Hold fast...</translation>
     </message>
 </context>
 <context>
@@ -7712,7 +7712,7 @@ Ye&apos;ll have to correct this problem by hand.</translation>
     <message>
         <location line="+30"/>
         <source>Microsoft user authentication failed - client identification has changed.</source>
-        <translation>Microsoft user authentication failed - client identification has changed.</translation>
+        <translation>Microsoft user authentication failed - client identification has changed, savvy.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -7765,7 +7765,7 @@ Ye&apos;ll have to correct this problem by hand.</translation>
     <message>
         <location line="-30"/>
         <source>&amp;File</source>
-        <translation>&amp;File</translation>
+        <translation>&amp;Scroll</translation>
     </message>
     <message>
         <location line="+80"/>
@@ -7820,7 +7820,7 @@ Ye&apos;ll have to correct this problem by hand.</translation>
     <message>
         <location line="+19"/>
         <source>&amp;Quick Launch</source>
-        <translation>&amp;Quick Launch</translation>
+        <translation>&amp;Quick Set sail</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -7890,7 +7890,7 @@ Ye&apos;ll have to correct this problem by hand.</translation>
     <message>
         <location line="+91"/>
         <source>Switch the launcher&apos;s look between light, dark and other themes.</source>
-        <translation>Switch the launcher&apos;s look between light, dark and other themes.</translation>
+        <translation>Switch the launcher&apos;s look &apos;tween light, dark an&apos; other themes.</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -7925,7 +7925,7 @@ Ye&apos;ll have to correct this problem by hand.</translation>
     <message>
         <location line="+14"/>
         <source>Choose which account to play with.</source>
-        <translation>Choose which account to play with.</translation>
+        <translation>Choose which account to play wit&apos;.</translation>
     </message>
     <message>
         <location line="+41"/>
@@ -7956,7 +7956,7 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/ui/MainWindow.ui" line="+714"/>
         <source>Open the icon theme folder in a file browser.</source>
-        <translation>Open the icon theme folder in a file browser.</translation>
+        <translation>Open the icon theme chest in a scroll browser, arrr.</translation>
     </message>
     <message>
         <location line="-401"/>
@@ -7979,7 +7979,7 @@ Be ye sure?</translation>
         <location line="+37"/>
         <location line="+428"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation>Blunder</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.ui" line="-461"/>
@@ -7989,7 +7989,7 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/ui/MainWindow.cpp" line="-464"/>
         <source>Invalid import link: URL must be http(s).</source>
-        <translation>Invalid import link: URL must be http(s).</translation>
+        <translation>Invalid import link: URL must be http(s), matey.</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -8076,7 +8076,7 @@ Be ye sure?</translation>
         <location line="+5"/>
         <location line="+4"/>
         <source>Quick Launch</source>
-        <translation>Quick Launch</translation>
+        <translation>Quick Set sail</translation>
     </message>
     <message>
         <location line="-9"/>
@@ -8159,7 +8159,7 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/ui/MainWindow.ui" line="+127"/>
         <source>Open the bug tracker to report a bug with %1.</source>
-        <translation>Open the bug tracker to report a bug with %1.</translation>
+        <translation>Open the bug tracker to report a bug wit&apos; %1, me hearty.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.cpp" line="-782"/>
@@ -8212,7 +8212,7 @@ URL:
     <message>
         <location line="-19"/>
         <source>Open the central mods folder in a file browser.</source>
-        <translation>Open the central mods folder in a file browser.</translation>
+        <translation>Open the central mods chest in a scroll browser, arrr.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.cpp" line="+9"/>
@@ -8317,7 +8317,7 @@ URL:
     <message>
         <location line="+180"/>
         <source>Open the skins folder in a file browser.</source>
-        <translation>Open the skins folder in a file browser.</translation>
+        <translation>Open the skins chest in a scroll browser.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.cpp" line="+147"/>
@@ -8369,12 +8369,12 @@ Please build a new ship before attemptin&apos; to install this resource again.</
     <message>
         <location line="+324"/>
         <source>Get help with %1 or Minecraft.</source>
-        <translation>Get help with %1 or Minecraft.</translation>
+        <translation>Get help wit&apos; %1 or Minecraft.</translation>
     </message>
     <message>
         <location line="-213"/>
         <source>Open the launcher&apos;s root folder in a file browser.</source>
-        <translation>Open the launcher&apos;s root folder in a file browser.</translation>
+        <translation>Open the launcher&apos;s root chest in a scroll browser, arrr.</translation>
     </message>
     <message>
         <location line="+96"/>
@@ -8546,7 +8546,7 @@ Please build a new ship before attemptin&apos; to install this resource again.</
     <message>
         <location line="+141"/>
         <source>&amp;Folder</source>
-        <translation>&amp;Folder</translation>
+        <translation>&amp;Chest</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.cpp" line="+397"/>
@@ -8561,7 +8561,7 @@ Please build a new ship before attemptin&apos; to install this resource again.</
     <message>
         <location line="-332"/>
         <source>&amp;Launch</source>
-        <translation>&amp;Launch</translation>
+        <translation>&amp;Set Sail</translation>
     </message>
     <message>
         <location line="+232"/>
@@ -8623,7 +8623,7 @@ Please build a new ship before attemptin&apos; to install this resource again.</
         <location filename="../launcher/ui/MainWindow.cpp" line="-860"/>
         <location line="+136"/>
         <source>My Reports</source>
-        <translation>My Reports</translation>
+        <translation>Me Reports</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -8638,7 +8638,7 @@ Please build a new ship before attemptin&apos; to install this resource again.</
     <message>
         <location line="+81"/>
         <source>Open the widget themes folder in a file browser.</source>
-        <translation>Open the widget themes folder in a file browser.</translation>
+        <translation>Open the widget themes chest in a scroll browser, by Davy Jones&apos; locker.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.cpp" line="+913"/>
@@ -8709,7 +8709,7 @@ To clear the metadata cache by hand, press Folders -&gt; View Launcher Root Fold
     <message>
         <location line="+654"/>
         <source>Folders</source>
-        <translation>Folders</translation>
+        <translation>Chests</translation>
     </message>
     <message>
         <location filename="../launcher/ui/MainWindow.cpp" line="+367"/>
@@ -8850,7 +8850,7 @@ Please check yer trashbin to restore &apos;em by hand.</translation>
     <message>
         <location line="-13"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation>Blunder</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -8959,7 +8959,7 @@ Make sure ye also trust the URL.
     <message>
         <location line="+123"/>
         <source>Update From File</source>
-        <translation>Update From File</translation>
+        <translation>Update From Scroll</translation>
     </message>
     <message>
         <location line="-35"/>
@@ -9042,7 +9042,7 @@ Make sure ye also trust the URL.
     <message>
         <location line="-816"/>
         <source>Launch &amp;Offline</source>
-        <translation>Launch &amp;Offline</translation>
+        <translation>Set sail &amp;Offline</translation>
     </message>
     <message>
         <location line="+756"/>
@@ -9057,7 +9057,7 @@ Make sure ye also trust the URL.
     <message>
         <location line="-753"/>
         <source>&amp;Launch</source>
-        <translation>&amp;Launch</translation>
+        <translation>&amp;Set Sail</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -9087,7 +9087,7 @@ Make sure ye also trust the URL.
     <message>
         <location line="-1"/>
         <source>Launch &amp;Demo</source>
-        <translation>Launch &amp;Demo</translation>
+        <translation>Set sail &amp;Demo</translation>
     </message>
 </context>
 <context>
@@ -9315,7 +9315,7 @@ It be most likely ye will need to change the path - please refer to the mod&apos
         <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+135"/>
         <location line="+7"/>
         <source>Path to %1 library file</source>
-        <translation>Path to %1 library file</translation>
+        <translation>Path to %1 library scroll</translation>
     </message>
     <message>
         <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="-309"/>
@@ -9425,7 +9425,7 @@ It be most likely ye will need to change the path - please refer to the mod&apos
     <message>
         <location line="-235"/>
         <source>Folder Path</source>
-        <translation>Folder Path</translation>
+        <translation>Chest Path</translation>
     </message>
     <message>
         <location line="+193"/>
@@ -9537,7 +9537,7 @@ Keep only one (usually the newest) and delete or disable the others.</translatio
     <message>
         <location line="+28"/>
         <source>%1 conflicts with %2</source>
-        <translation>%1 conflicts with %2</translation>
+        <translation>%1 conflicts wit&apos; %2</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -9742,7 +9742,7 @@ Update or replace the dependency with a version inside that range.</translation>
     <message>
         <location filename="../launcher/minecraft/mod/ModFolderModel.cpp" line="+101"/>
         <source>File</source>
-        <translation>File</translation>
+        <translation>Scroll</translation>
     </message>
     <message>
         <location line="-32"/>
@@ -9838,7 +9838,7 @@ Update or replace the dependency with a version inside that range.</translation>
     <message>
         <location line="-369"/>
         <source>Folder</source>
-        <translation>Folder</translation>
+        <translation>Chest</translation>
     </message>
     <message>
         <location line="+103"/>
@@ -9891,7 +9891,7 @@ Ignorin&apos; &apos;em may break the game.</translation>
     <message>
         <location line="+4"/>
         <source>The date and time this mod was last changed (or added).</source>
-        <translation>The date and time this mod was last changed (or added).</translation>
+        <translation>The date an&apos; time this mod was last changed (or added), arrr.</translation>
     </message>
     <message numerus="yes">
         <location line="+272"/>
@@ -10018,7 +10018,7 @@ Ignorin&apos; &apos;em may break the game.</translation>
         <location line="+61"/>
         <location line="+101"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation>Blunder</translation>
     </message>
     <message>
         <location line="-306"/>
@@ -10160,7 +10160,7 @@ Be ye sure?</translation>
     <message>
         <location line="-16"/>
         <source>The mod updater was aborted!</source>
-        <translation>The mod updater was aborted!</translation>
+        <translation>The mod updater was aborted, arrr!</translation>
     </message>
     <message>
         <location line="-135"/>
@@ -10185,7 +10185,7 @@ Be ye sure ye want to do this?</translation>
     <message>
         <location filename="../launcher/minecraft/launch/ModMinecraftJar.cpp" line="+59"/>
         <source>Couldn&apos;t remove stale jar file: %1</source>
-        <translation>Couldn&apos;t remove stale jar file: %1</translation>
+        <translation>Couldn&apos;t remove stale jar scroll: %1</translation>
     </message>
     <message>
         <location line="-6"/>
@@ -10195,7 +10195,7 @@ Be ye sure ye want to do this?</translation>
     <message>
         <location line="+20"/>
         <source>Failed to create the custom Minecraft jar file.</source>
-        <translation>Failed to create the custom Minecraft jar file.</translation>
+        <translation>Failed to create the custom Minecraft jar scroll, me hearty.</translation>
     </message>
 </context>
 <context>
@@ -10213,7 +10213,7 @@ Be ye sure ye want to do this?</translation>
     <message>
         <location line="+153"/>
         <source>Language model files</source>
-        <translation>Language model files</translation>
+        <translation>Language model scrolls</translation>
     </message>
 </context>
 <context>
@@ -10222,7 +10222,7 @@ Be ye sure ye want to do this?</translation>
         <location filename="../launcher/ui/pages/modplatform/modrinth/ModrinthModel.cpp" line="+329"/>
         <location line="+3"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation>Blunder</translation>
     </message>
     <message>
         <location line="-3"/>
@@ -10235,7 +10235,7 @@ Be ye sure ye want to do this?</translation>
 Please update %1!</source>
         <extracomment>%1 refers to the launcher itself</extracomment>
         <translation>API version too old!
-Please update %1!</translation>
+Please update %1, arrr!</translation>
     </message>
 </context>
 <context>
@@ -10297,7 +10297,7 @@ Please update %1!</translation>
         <location line="-235"/>
         <source>Could not rename the client overrides folder:
 </source>
-        <translation>Could not rename the client overrides folder:
+        <translation>Could not rename the client overrides chest:
 </translation>
     </message>
     <message>
@@ -10314,7 +10314,7 @@ Please update %1!</translation>
     <message>
         <location line="-202"/>
         <source>No index file.</source>
-        <translation>No index file.</translation>
+        <translation>No index scroll.</translation>
     </message>
     <message>
         <location line="-29"/>
@@ -10346,7 +10346,7 @@ Please update %1!</translation>
         <location line="+45"/>
         <source>Could not rename the overrides folder:
 </source>
-        <translation>Could not rename the overrides folder:
+        <translation>Could not rename the overrides chest:
 </translation>
     </message>
     <message>
@@ -10377,7 +10377,7 @@ Please update %1!</translation>
     <message>
         <location line="+67"/>
         <source>Choose update file</source>
-        <translation>Choose update file</translation>
+        <translation>Choose update scroll</translation>
     </message>
     <message>
         <location line="-86"/>
@@ -10434,7 +10434,7 @@ Please update %1!</translation>
         <location line="-106"/>
         <location line="+65"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation>Blunder</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/modplatform/modrinth/ModrinthPage.ui" line="+79"/>
@@ -10509,7 +10509,7 @@ Please update %1!</translation>
     <message>
         <location filename="../launcher/ui/pages/modplatform/modrinth/ModrinthPage.ui" line="+7"/>
         <source>Search and filter...</source>
-        <translation>Search and filter...</translation>
+        <translation>Scour an&apos; filter...</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/modplatform/modrinth/ModrinthPage.cpp" line="-194"/>
@@ -10536,7 +10536,7 @@ Please update %1!</translation>
         <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+162"/>
         <location line="+4"/>
         <source>My Reports</source>
-        <translation>My Reports</translation>
+        <translation>Me Reports</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -10562,7 +10562,7 @@ Please update %1!</translation>
     <message>
         <location line="-24"/>
         <source>Close</source>
-        <translation>Close</translation>
+        <translation>Drop Anchor</translation>
     </message>
     <message>
         <location line="+25"/>
@@ -10657,7 +10657,7 @@ Please update %1!</translation>
     <message>
         <location line="+5"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation>Blunder</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/NetworkJobFailedDialog.cpp" line="+72"/>
@@ -10702,7 +10702,7 @@ Please update %1!</translation>
     <message>
         <location line="+9"/>
         <source>Retry with a different temp folder…</source>
-        <translation>Retry with a different temp folder…</translation>
+        <translation>Retry wit&apos; a different temp chest…</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -10775,7 +10775,7 @@ Please update %1!</translation>
     <message>
         <location filename="../launcher/ui/dialogs/NewComponentDialog.cpp" line="-1"/>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Abandon Ship</translation>
     </message>
 </context>
 <context>
@@ -10809,7 +10809,7 @@ Please update %1!</translation>
     <message>
         <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="+28"/>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Abandon Ship</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/NewInstanceDialog.ui" line="-17"/>
@@ -10872,7 +10872,7 @@ Please update %1!</translation>
     <message>
         <location line="+1"/>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Abandon Ship</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -10894,7 +10894,7 @@ Please update %1!</translation>
         <location line="+54"/>
         <location line="+72"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation>Blunder</translation>
     </message>
     <message>
         <location line="-69"/>
@@ -10922,7 +10922,7 @@ This cannot be undone.</translation>
         <location line="+13"/>
         <source>Could not delete the template folder:
 %1</source>
-        <translation>Could not delete the template folder:
+        <translation>Could not delete the template chest:
 %1</translation>
     </message>
 </context>
@@ -10946,7 +10946,7 @@ This cannot be undone.</translation>
     <message>
         <location line="+65"/>
         <source>Close</source>
-        <translation>Close</translation>
+        <translation>Drop Anchor</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/NewsDialog.cpp" line="+60"/>
@@ -11009,7 +11009,7 @@ This cannot be undone.</translation>
     <message>
         <location line="-1"/>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Abandon Ship</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/modplatform/OptionalModDialog.ui" line="+64"/>
@@ -11054,7 +11054,7 @@ This cannot be undone.</translation>
         <location line="+138"/>
         <location line="+41"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation>Blunder</translation>
     </message>
     <message>
         <location line="+47"/>
@@ -11111,13 +11111,13 @@ This cannot be undone.</translation>
     <message>
         <location line="+57"/>
         <source>Search</source>
-        <translation>Search</translation>
+        <translation>Scour</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/OtherLogsPage.cpp" line="+135"/>
         <source>Couldn&apos;t delete some files:
 %1</source>
-        <translation>Couldn&apos;t delete some files:
+        <translation>Couldn&apos;t delete some scrolls:
 %1</translation>
     </message>
     <message>
@@ -11168,7 +11168,7 @@ This cannot be undone.</translation>
     <message>
         <location filename="../launcher/ui/pages/instance/OtherLogsPage.cpp" line="+43"/>
         <source>Couldn&apos;t delete some files!</source>
-        <translation>Couldn&apos;t delete some files!</translation>
+        <translation>Couldn&apos;t delete some scrolls, arrr!</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/OtherLogsPage.ui" line="+87"/>
@@ -11239,13 +11239,13 @@ Be ye sure?</translation>
         <location filename="../launcher/ui/widgets/PageContainer.cpp" line="+388"/>
         <location line="+44"/>
         <source>Search settings…</source>
-        <translation>Search settings…</translation>
+        <translation>Scour settings…</translation>
     </message>
     <message>
         <location line="-43"/>
         <location line="+44"/>
         <source>Search all settings (Ctrl+F). Several words narrow the results down.</source>
-        <translation>Search all settings (Ctrl+F). Several words narrow the results down.</translation>
+        <translation>Scour all settings (Ctrl+F). Several words narrow the results down.</translation>
     </message>
     <message>
         <location line="+297"/>
@@ -11273,7 +11273,7 @@ Be ye sure?</translation>
     <message>
         <location line="-1"/>
         <source>&amp;Cancel</source>
-        <translation>&amp;Cancel</translation>
+        <translation>&amp;Abandon Ship</translation>
     </message>
 </context>
 <context>
@@ -11319,12 +11319,12 @@ Be ye sure?</translation>
     <message>
         <location line="+1"/>
         <source>Last launched:</source>
-        <translation>Last launched:</translation>
+        <translation>Last set sail:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Launch count:</source>
-        <translation>Launch count:</translation>
+        <translation>Set sail count:</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -11364,7 +11364,7 @@ Be ye sure?</translation>
     <message>
         <location line="+1"/>
         <source>Launch the game to see live statistics.</source>
-        <translation>Launch the game to see live statistics.</translation>
+        <translation>Set sail the game to see live statistics.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -11650,7 +11650,7 @@ Reason: %1.</translation>
     <message>
         <location line="+16"/>
         <source>The updater did not finish within 60 seconds.</source>
-        <translation>The updater did not finish within 60 seconds.</translation>
+        <translation>The updater did not finish within 60 seconds, arrr.</translation>
     </message>
     <message>
         <location line="+43"/>
@@ -11665,7 +11665,7 @@ Reason: %1.</translation>
     <message>
         <location line="+8"/>
         <source>The updater did not report any release to show.</source>
-        <translation>The updater did not report any release to show.</translation>
+        <translation>The updater did not report any release to show, arrr.</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -11702,7 +11702,7 @@ Reason: %1.</translation>
         <location line="+1"/>
         <source>The updater exited with an unknown condition.
 Exit Code: %1</source>
-        <translation>The updater exited with an unknown condition.
+        <translation>The updater exited wit&apos; an unknown condition.
 Exit Code: %1</translation>
     </message>
     <message>
@@ -11747,7 +11747,7 @@ The launcher will close, update, and start again.</translation>
     <message>
         <location line="+0"/>
         <source>directory</source>
-        <translation>directory</translation>
+        <translation>chest</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -11812,7 +11812,7 @@ The launcher will close, update, and start again.</translation>
     <message>
         <location line="+1"/>
         <source>Allow the updater to downgrade to previous versions.</source>
-        <translation>Allow the updater to downgrade to previous versions.</translation>
+        <translation>Allow the updater to downgrade to previous versions, by Davy Jones&apos; locker.</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -12060,7 +12060,7 @@ Updater log: %7</translation>
     <message>
         <location line="+2"/>
         <source>Failed to launch &apos;%1&apos; %2</source>
-        <translation>Failed to launch &apos;%1&apos; %2</translation>
+        <translation>Failed to set sail &apos;%1&apos; %2</translation>
     </message>
     <message>
         <location line="+50"/>
@@ -12135,7 +12135,7 @@ Updater log: %7</translation>
         <source>Post-Launch command failed with code %1.
 
 </source>
-        <translation>Post-Launch command failed with code %1.
+        <translation>Post-Launch command failed wit&apos; code %1.
 
 </translation>
     </message>
@@ -12161,7 +12161,7 @@ Updater log: %7</translation>
         <source>Pre-Launch command failed with code %1.
 
 </source>
-        <translation>Pre-Launch command failed with code %1.
+        <translation>Pre-Launch command failed wit&apos; code %1.
 
 </translation>
     </message>
@@ -12181,7 +12181,7 @@ Updater log: %7</translation>
     <message>
         <location filename="../launcher/ui/dialogs/ProfileSelectDialog.cpp" line="-1"/>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Abandon Ship</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/ProfileSelectDialog.ui" line="+12"/>
@@ -12214,7 +12214,7 @@ Updater log: %7</translation>
     <message>
         <location line="-4"/>
         <source>Minecraft profile with name %1 already exists.</source>
-        <translation>Minecraft profile with name %1 already exists.</translation>
+        <translation>Minecraft profile wit&apos; name %1 already exists.</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -12224,7 +12224,7 @@ Updater log: %7</translation>
     <message>
         <location line="-117"/>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Abandon Ship</translation>
     </message>
     <message>
         <location line="+50"/>
@@ -12283,7 +12283,7 @@ Choose yer name carefully:</translation>
     <message>
         <location line="-23"/>
         <source>Please wait...</source>
-        <translation>Please wait...</translation>
+        <translation>Hold fast...</translation>
     </message>
 </context>
 <context>
@@ -12344,7 +12344,7 @@ Choose yer name carefully:</translation>
     <message>
         <location line="+23"/>
         <source>&amp;Address and Port</source>
-        <translation>&amp;Address and Port</translation>
+        <translation>&amp;Address an&apos; Port</translation>
     </message>
     <message>
         <location line="+63"/>
@@ -12392,7 +12392,7 @@ Choose yer name carefully:</translation>
     <message>
         <location filename="../launcher/minecraft/PackProfile.cpp" line="-406"/>
         <source>Components file %1 doesn&apos;t exist. This should never happen.</source>
-        <translation>Components file %1 doesn&apos;t exist. This should never happen.</translation>
+        <translation>Components scroll %1 doesn&apos;t exist. This should never happen.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -12407,7 +12407,7 @@ Choose yer name carefully:</translation>
     <message>
         <location line="+20"/>
         <source>Could not parse %1: bad file format</source>
-        <translation>Could not parse %1: bad file format</translation>
+        <translation>Could not parse %1: bad scroll format</translation>
     </message>
     <message>
         <location filename="../launcher/ui/themes/DarkTheme.cpp" line="+51"/>
@@ -12477,7 +12477,7 @@ Proceed with truncation?</translation>
     <message>
         <location filename="../launcher/minecraft/PackProfile.cpp" line="-8"/>
         <source>Invalid component file version, expected %1</source>
-        <translation>Invalid component file version, expected %1</translation>
+        <translation>Invalid component scroll version, expected %1</translation>
     </message>
     <message>
         <location filename="../launcher/ui/GuiUtil.cpp" line="+32"/>
@@ -12528,7 +12528,7 @@ Proceed with truncation?</translation>
     <message>
         <location filename="../launcher/minecraft/OneSixVersionFormat.cpp" line="+122"/>
         <source>The component&apos;s &apos;uid&apos; contains illegal characters! This can cause security issues.</source>
-        <translation>The component&apos;s &apos;uid&apos; contains illegal characters! This can cause security issues.</translation>
+        <translation>The component&apos;s &apos;uid&apos; contains illegal characters! This can cause security issues, matey.</translation>
     </message>
     <message>
         <location filename="../launcher/modplatform/flame/FlameAPI.cpp" line="+167"/>
@@ -12572,7 +12572,7 @@ Only the ship name will be changed. The folder will keep its current name.</tran
     <message>
         <location filename="../launcher/minecraft/ProfileUtils.cpp" line="+115"/>
         <source>Unable to open the version file %1: %2.</source>
-        <translation>Unable to open the version file %1: %2.</translation>
+        <translation>Unable to open the version scroll %1: %2.</translation>
     </message>
     <message>
         <location filename="../launcher/minecraft/ShortcutUtils.cpp" line="-131"/>
@@ -12588,12 +12588,12 @@ Only the ship name will be changed. The folder will keep its current name.</tran
     <message>
         <location filename="../launcher/minecraft/OneSixVersionFormat.cpp" line="+155"/>
         <source>Version file contains unsupported element &apos;-minecraftArguments&apos;</source>
-        <translation>Version file contains unsupported element &apos;-minecraftArguments&apos;</translation>
+        <translation>Version scroll contains unsupported element &apos;-minecraftArguments&apos;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Version file contains unsupported element &apos;+minecraftArguments&apos;</source>
-        <translation>Version file contains unsupported element &apos;+minecraftArguments&apos;</translation>
+        <translation>Version scroll contains unsupported element &apos;+minecraftArguments&apos;</translation>
     </message>
     <message>
         <location filename="../launcher/InstanceTask.cpp" line="+89"/>
@@ -12626,7 +12626,7 @@ Only the ship name will be changed. The folder will keep its current name.</tran
     <message>
         <location filename="../launcher/ui/dialogs/AboutDialog.cpp" line="+1"/>
         <source>With special thanks to</source>
-        <translation>With special thanks to</translation>
+        <translation>Wit&apos; special thanks to</translation>
     </message>
     <message numerus="yes">
         <location filename="../launcher/InstanceDirUpdate.cpp" line="+49"/>
@@ -12745,7 +12745,7 @@ Would ye like to remove those existing saves as part o&apos; this update?</trans
     <message>
         <location filename="../launcher/minecraft/OneSixVersionFormat.cpp" line="-9"/>
         <source>Version file contains unsupported element &apos;-libraries&apos;</source>
-        <translation>Version file contains unsupported element &apos;-libraries&apos;</translation>
+        <translation>Version scroll contains unsupported element &apos;-libraries&apos;</translation>
     </message>
     <message>
         <location filename="../launcher/tools/JProfiler.cpp" line="+56"/>
@@ -12832,7 +12832,7 @@ New name: %2</translation>
     <message>
         <location filename="../launcher/minecraft/ProfileUtils.cpp" line="+18"/>
         <source>Unable to process the version file %1: %2 at line %3 column %4.</source>
-        <translation>Unable to process the version file %1: %2 at line %3 column %4.</translation>
+        <translation>Unable to process the version scroll %1: %2 at line %3 column %4, me hearty.</translation>
     </message>
     <message>
         <location filename="../launcher/modplatform/ModIndex.h" line="+145"/>
@@ -12896,7 +12896,7 @@ NOTE: Make sure ye made a backup o&apos; yer important ship booty before updatin
     <message>
         <location filename="../launcher/minecraft/OneSixVersionFormat.cpp" line="+83"/>
         <source>Version file contains unsupported element &apos;-tweakers&apos;</source>
-        <translation>Version file contains unsupported element &apos;-tweakers&apos;</translation>
+        <translation>Version scroll contains unsupported element &apos;-tweakers&apos;</translation>
     </message>
     <message>
         <location filename="../launcher/modplatform/flame/FlameAPI.cpp" line="-3"/>
@@ -12911,7 +12911,7 @@ NOTE: Make sure ye made a backup o&apos; yer important ship booty before updatin
     <message>
         <location line="-8"/>
         <source>Similar modpack was found!</source>
-        <translation>Similar modpack was found!</translation>
+        <translation>Similar modpack was found, arrr!</translation>
     </message>
     <message>
         <location filename="../launcher/ui/GuiUtil.cpp" line="-34"/>
@@ -12958,7 +12958,7 @@ NOTE: Make sure ye made a backup o&apos; yer important ship booty before updatin
     <message>
         <location line="+11"/>
         <source>Couldn&apos;t find applications folder?!</source>
-        <translation>Couldn&apos;t find applications folder?!</translation>
+        <translation>Couldn&apos;t find applications chest?!</translation>
     </message>
     <message>
         <location line="-80"/>
@@ -13020,7 +13020,7 @@ This message will be displayed until ye remove this from the JVM arguments.</tra
     <message>
         <location filename="../launcher/minecraft/OneSixVersionFormat.cpp" line="-6"/>
         <source>Version file contains unsupported element &apos;tweakers&apos;</source>
-        <translation>Version file contains unsupported element &apos;tweakers&apos;</translation>
+        <translation>Version scroll contains unsupported element &apos;tweakers&apos;</translation>
     </message>
     <message>
         <location filename="../launcher/minecraft/ShortcutUtils.cpp" line="+98"/>
@@ -13244,7 +13244,7 @@ Error message: %3</translation>
     <message>
         <location filename="../launcher/minecraft/ProfileUtils.cpp" line="-55"/>
         <source>Invalid order file version, expected %1</source>
-        <translation>Invalid order file version, expected %1</translation>
+        <translation>Invalid order scroll version, expected %1</translation>
     </message>
     <message>
         <location filename="../launcher/ui/themes/SystemTheme.cpp" line="-4"/>
@@ -13306,12 +13306,12 @@ New name: %2</translation>
     <message>
         <location line="+0"/>
         <source>The star reminder schedule has been reset.</source>
-        <translation>The star reminder schedule has been reset.</translation>
+        <translation>The star reminder schedule has been reset, savvy.</translation>
     </message>
     <message>
         <location filename="../launcher/net/BugReportUpload.cpp" line="+51"/>
         <source>Too many reports, please try again later.</source>
-        <translation>Too many reports, please try again later.</translation>
+        <translation>Too many reports, please try again later, by Davy Jones&apos; locker.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -13321,7 +13321,7 @@ New name: %2</translation>
     <message>
         <location line="+5"/>
         <source>The report server returned an unexpected response.</source>
-        <translation>The report server returned an unexpected response.</translation>
+        <translation>The report server returned an unexpected response, by Davy Jones&apos; locker.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/CustomMessageBox.cpp" line="+55"/>
@@ -13554,17 +13554,17 @@ New name: %2</translation>
     <message>
         <location line="+4"/>
         <source>Could not create the folder %1.</source>
-        <translation>Could not create the folder %1.</translation>
+        <translation>Could not create the chest %1.</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>The Mesa archive does not contain a 64-bit opengl32.dll.</source>
-        <translation>The Mesa archive does not contain a 64-bit opengl32.dll.</translation>
+        <translation>The Mesa archive does not contain a 64-bit opengl32.dll, savvy.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Could not open %1 inside the Mesa archive.</source>
-        <translation>Could not open %1 inside the Mesa archive.</translation>
+        <translation>Could not open %1 inside the Mesa archive, savvy.</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -13648,7 +13648,7 @@ New name: %2</translation>
     <message>
         <location line="-15"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation>Blunder</translation>
     </message>
     <message>
         <location line="-98"/>
@@ -13680,7 +13680,7 @@ Be ye sure ye want to close this dialog?</translation>
     <message>
         <location line="-80"/>
         <source>Review and confirm</source>
-        <translation>Review and confirm</translation>
+        <translation>Review an&apos; confirm</translation>
     </message>
     <message>
         <location line="+115"/>
@@ -13717,7 +13717,7 @@ Be ye sure ye want to close this dialog?</translation>
         <location line="+190"/>
         <location line="+7"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation>Blunder</translation>
     </message>
     <message>
         <location line="-191"/>
@@ -13744,7 +13744,7 @@ Be ye sure ye want to close this dialog?</translation>
         <source>API version too old!
 Please update %1!</source>
         <translation>API version too old!
-Please update %1!</translation>
+Please update %1, arrr!</translation>
     </message>
 </context>
 <context>
@@ -13837,7 +13837,7 @@ Please update %1!</translation>
     <message>
         <location line="+320"/>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Abandon Ship</translation>
     </message>
     <message>
         <location line="-222"/>
@@ -13994,7 +13994,7 @@ The author likely blocked third-party launchers.</translation>
     <message>
         <location line="-95"/>
         <source>The date and time this resource was last changed (or added).</source>
-        <translation>The date and time this resource was last changed (or added).</translation>
+        <translation>The date an&apos; time this resource was last changed (or added), me hearty.</translation>
     </message>
     <message>
         <location filename="../launcher/minecraft/mod/ResourceFolderModel.h" line="+0"/>
@@ -14081,7 +14081,7 @@ Warnin&apos;: This resource be hard linked elsewhere. Editin&apos; it will also 
     <message>
         <location line="+100"/>
         <source>The date and time this resource pack was last changed (or added).</source>
-        <translation>The date and time this resource pack was last changed (or added).</translation>
+        <translation>The date an&apos; time this resource pack was last changed (or added), savvy.</translation>
     </message>
     <message>
         <location line="-100"/>
@@ -14151,7 +14151,7 @@ Warnin&apos;: This resource be hard linked elsewhere. Editin&apos; it will also 
         <location line="+47"/>
         <location line="+57"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation>Blunder</translation>
     </message>
     <message>
         <location line="-198"/>
@@ -14283,7 +14283,7 @@ Be ye sure ye want to do this?</translation>
         <location line="+17"/>
         <location line="+58"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation>Blunder</translation>
     </message>
     <message>
         <location line="-358"/>
@@ -14313,7 +14313,7 @@ Be ye sure ye want to do this?</translation>
     <message>
         <location line="-20"/>
         <source>Mod was disabled as it may be already installed.</source>
-        <translation>Mod was disabled as it may be already installed.</translation>
+        <translation>Mod was disabled as it may be already installed, savvy.</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -14390,12 +14390,12 @@ Be ye sure ye want to do this?</translation>
     <message>
         <location line="-254"/>
         <source>Mod name: %1&lt;br&gt;File name: %2&lt;br&gt;Reason: %3&lt;br&gt;&lt;br&gt;</source>
-        <translation>Mod name: %1&lt;br&gt;File name: %2&lt;br&gt;Reason: %3&lt;br&gt;&lt;br&gt;</translation>
+        <translation>Mod name: %1&lt;br&gt;Scroll name: %2&lt;br&gt;Reason: %3&lt;br&gt;&lt;br&gt;</translation>
     </message>
     <message>
         <location line="-22"/>
         <source>Only resources with a check will be updated!</source>
-        <translation>Only resources with a check will be updated!</translation>
+        <translation>Only resources wit&apos; a check will be updated!</translation>
     </message>
     <message>
         <location line="+72"/>
@@ -14451,12 +14451,12 @@ Be ye sure ye want to do this?</translation>
     <message>
         <location line="-99"/>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Abandon Ship</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Filename: %1</source>
-        <translation>Filename: %1</translation>
+        <translation>Scroll name: %1</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/ReviewMessageBox.ui" line="+54"/>
@@ -14471,7 +14471,7 @@ Be ye sure ye want to do this?</translation>
     <message>
         <location line="-54"/>
         <source>Mod was disabled as it may be already installed.</source>
-        <translation>Mod was disabled as it may be already installed.</translation>
+        <translation>Mod was disabled as it may be already installed, savvy.</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -14554,7 +14554,7 @@ Be ye sure ye want to do this?</translation>
     <message>
         <location line="+1"/>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Abandon Ship</translation>
     </message>
     <message>
         <location line="+54"/>
@@ -14586,7 +14586,7 @@ Do ye want to overwrite it?</translation>
     <message>
         <location line="+6"/>
         <source>Could not create the templates folder: %1</source>
-        <translation>Could not create the templates folder: %1</translation>
+        <translation>Could not create the templates chest: %1</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -14601,7 +14601,7 @@ Do ye want to overwrite it?</translation>
     <message>
         <location line="+2"/>
         <source>Could not remove the existing template: %1</source>
-        <translation>Could not remove the existing template: %1</translation>
+        <translation>Could not remove the existin&apos; template: %1</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -14611,7 +14611,7 @@ Do ye want to overwrite it?</translation>
     <message>
         <location line="+19"/>
         <source>Template folder copy failed.</source>
-        <translation>Template folder copy failed.</translation>
+        <translation>Template chest copy failed.</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -14621,7 +14621,7 @@ Do ye want to overwrite it?</translation>
     <message>
         <location line="+11"/>
         <source>Template folder copy has been aborted.</source>
-        <translation>Template folder copy has been aborted.</translation>
+        <translation>Template chest copy has been aborted.</translation>
     </message>
 </context>
 <context>
@@ -14640,7 +14640,7 @@ Do ye want to overwrite it?</translation>
     <message>
         <location filename="../launcher/ui/pages/instance/ScreenshotsPage.ui" line="+85"/>
         <source>View Folder</source>
-        <translation>View Folder</translation>
+        <translation>View Chest</translation>
     </message>
     <message>
         <location line="-10"/>
@@ -14695,7 +14695,7 @@ Be ye sure?</translation>
         <location line="+48"/>
         <location line="+3"/>
         <source>Copy File(s)</source>
-        <translation>Copy File(s)</translation>
+        <translation>Copy Scroll(s)</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/ScreenshotsPage.cpp" line="-6"/>
@@ -14778,7 +14778,7 @@ Be ye sure?</translation>
     <message>
         <location line="-1"/>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Abandon Ship</translation>
     </message>
 </context>
 <context>
@@ -14823,7 +14823,7 @@ Currently installed version: %1</translation>
     <message>
         <location line="+12"/>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Abandon Ship</translation>
     </message>
     <message>
         <location filename="../launcher/updater/pollymcupdater/SelectReleaseDialog.ui" line="+23"/>
@@ -14877,7 +14877,7 @@ Currently installed version: %1</translation>
     <message>
         <location filename="../launcher/ui/pages/instance/ServersPage.ui" line="+161"/>
         <source>Add</source>
-        <translation>Add</translation>
+        <translation>Hoist</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -14902,7 +14902,7 @@ Currently installed version: %1</translation>
     <message>
         <location line="-5"/>
         <source>Remove</source>
-        <translation>Remove</translation>
+        <translation>Cast Overboard</translation>
     </message>
     <message>
         <location line="-33"/>
@@ -14917,12 +14917,12 @@ Currently installed version: %1</translation>
     <message>
         <location line="+101"/>
         <source>Join on launch</source>
-        <translation>Join on launch</translation>
+        <translation>Join on set sail</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Refresh</source>
-        <translation>Refresh</translation>
+        <translation>Swab the Deck</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/ServersPage.cpp" line="+482"/>
@@ -14976,7 +14976,7 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/ui/setupwizard/SetupWizard.cpp" line="+32"/>
         <source>&amp;Refresh</source>
-        <translation>&amp;Refresh</translation>
+        <translation>&amp;Swab the Deck</translation>
     </message>
     <message>
         <location line="-1"/>
@@ -15032,7 +15032,7 @@ Be ye sure?</translation>
         <location line="+47"/>
         <location line="+57"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation>Blunder</translation>
     </message>
     <message>
         <location line="-169"/>
@@ -15082,7 +15082,7 @@ Be ye sure ye want to do this?</translation>
     <message>
         <location line="-4"/>
         <source>The shader pack updater was aborted!</source>
-        <translation>The shader pack updater was aborted!</translation>
+        <translation>The shader pack updater was aborted, arrr!</translation>
     </message>
     <message>
         <location line="-66"/>
@@ -15145,7 +15145,7 @@ Be ye sure?</translation>
     <message>
         <location line="+10"/>
         <source>Search</source>
-        <translation>Search</translation>
+        <translation>Scour</translation>
     </message>
     <message>
         <location line="+73"/>
@@ -15156,7 +15156,7 @@ Be ye sure?</translation>
     <message>
         <location line="+29"/>
         <source>Close</source>
-        <translation>Close</translation>
+        <translation>Drop Anchor</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -15288,22 +15288,22 @@ Be ye sure?</translation>
     <message>
         <location line="+2"/>
         <source>Skin images must be 64x64 or 64x32 pixel PNG files.</source>
-        <translation>Skin images must be 64x64 or 64x32 pixel PNG files.</translation>
+        <translation>Skin images must be 64x64 or 64x32 pixel PNG scrolls, savvy.</translation>
     </message>
     <message>
         <location line="-4"/>
         <source>Not a file.</source>
-        <translation>Not a file.</translation>
+        <translation>Not a scroll.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Unable to copy file</source>
-        <translation>Unable to copy file</translation>
+        <translation>Unable to copy scroll</translation>
     </message>
     <message>
         <location line="-10"/>
         <source>File doesn&apos;t exist.</source>
-        <translation>File doesn&apos;t exist.</translation>
+        <translation>Scroll doesn&apos;t exist.</translation>
     </message>
     <message>
         <location line="-3"/>
@@ -15373,7 +15373,7 @@ Be ye sure?</translation>
     <message>
         <location line="+7"/>
         <source>Import from file...</source>
-        <translation>Import from file...</translation>
+        <translation>Import from scroll...</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -15408,7 +15408,7 @@ Be ye sure?</translation>
     <message>
         <location line="+7"/>
         <source>Import file...</source>
-        <translation>Import file...</translation>
+        <translation>Import scroll...</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -15418,7 +15418,7 @@ Be ye sure?</translation>
     <message>
         <location line="+3"/>
         <source>Browse and use skins published online</source>
-        <translation>Browse and use skins published online</translation>
+        <translation>Browse an&apos; use skins published online</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+329"/>
@@ -15481,7 +15481,7 @@ Be ye sure?</translation>
     <message>
         <location line="-8"/>
         <source>Could not copy the skin into the skins folder.</source>
-        <translation>Could not copy the skin into the skins folder.</translation>
+        <translation>Could not copy the skin into the skins chest, by Davy Jones&apos; locker.</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -15498,17 +15498,17 @@ Be ye sure?</translation>
         <location line="-166"/>
         <location line="+159"/>
         <source>Failed to create skins directory!</source>
-        <translation>Failed to create skins directory!</translation>
+        <translation>Failed to create skins chest!</translation>
     </message>
     <message>
         <location line="-432"/>
         <source>Open skins folder</source>
-        <translation>Open skins folder</translation>
+        <translation>Open skins chest</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Close</source>
-        <translation>Close</translation>
+        <translation>Drop Anchor</translation>
     </message>
     <message>
         <location line="+269"/>
@@ -15519,7 +15519,7 @@ Be ye sure?</translation>
     <message>
         <location line="+0"/>
         <source>Failed to save cape file!</source>
-        <translation>Failed to save cape file!</translation>
+        <translation>Failed to save cape scroll!</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -15582,7 +15582,7 @@ Be ye sure?</translation>
     <message>
         <location line="+19"/>
         <source>Failed to copy skin file!</source>
-        <translation>Failed to copy skin file!</translation>
+        <translation>Failed to copy skin scroll!</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -15602,7 +15602,7 @@ Be ye sure?</translation>
     <message>
         <location line="+134"/>
         <source>Skin images must be 64x64 or 64x32 pixel PNG files.</source>
-        <translation>Skin images must be 64x64 or 64x32 pixel PNG files.</translation>
+        <translation>Skin images must be 64x64 or 64x32 pixel PNG scrolls, savvy.</translation>
     </message>
     <message>
         <location line="+40"/>
@@ -15730,7 +15730,7 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-92"/>
         <source>Skin file does not exist!</source>
-        <translation>Skin file does not exist!</translation>
+        <translation>Skin scroll does not exist!</translation>
     </message>
     <message>
         <location line="+55"/>
@@ -15927,12 +15927,12 @@ Be ye sure?</translation>
     <message>
         <location line="-43"/>
         <source>Unable to open &quot;fmlversion.properties&quot;!</source>
-        <translation>Unable to open &quot;fmlversion.properties&quot;!</translation>
+        <translation>Unable to open &quot;fmlversion.properties&quot;, arrr!</translation>
     </message>
     <message>
         <location line="-7"/>
         <source>Unable to open &quot;bin/modpack.jar&quot; file!</source>
-        <translation>Unable to open &quot;bin/modpack.jar&quot; file!</translation>
+        <translation>Unable to open &quot;bin/modpack.jar&quot; scroll, arrr!</translation>
     </message>
     <message>
         <location line="+37"/>
@@ -15980,7 +15980,7 @@ inheritsFrom be missin&apos;</translation>
         <location line="-18"/>
         <location line="+53"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation>Blunder</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/modplatform/technic/TechnicPage.ui" line="+69"/>
@@ -15990,7 +15990,7 @@ inheritsFrom be missin&apos;</translation>
     <message>
         <location line="-52"/>
         <source>Search and filter...</source>
-        <translation>Search and filter...</translation>
+        <translation>Scour an&apos; filter...</translation>
     </message>
 </context>
 <context>
@@ -16013,7 +16013,7 @@ inheritsFrom be missin&apos;</translation>
     <message>
         <location line="+85"/>
         <source>The date and time this texture pack was last changed (or added).</source>
-        <translation>The date and time this texture pack was last changed (or added).</translation>
+        <translation>The date an&apos; time this texture pack was last changed (or added), savvy.</translation>
     </message>
     <message>
         <location line="-2"/>
@@ -16071,7 +16071,7 @@ inheritsFrom be missin&apos;</translation>
         <location line="+47"/>
         <location line="+57"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation>Blunder</translation>
     </message>
     <message>
         <location line="-104"/>
@@ -16249,7 +16249,7 @@ Be ye sure ye want to do this?</translation>
     <message>
         <location line="+7"/>
         <source>I trust this modpack and wish to proceed regardless</source>
-        <translation>I trust this modpack and wish to proceed regardless</translation>
+        <translation>I trust this modpack an&apos; wish to proceed regardless</translation>
     </message>
 </context>
 <context>
@@ -16294,7 +16294,7 @@ Be ye sure ye want to do this?</translation>
     <message>
         <location line="+1"/>
         <source>Close</source>
-        <translation>Close</translation>
+        <translation>Drop Anchor</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/UpdateAvailableDialog.ui" line="+29"/>
@@ -16385,7 +16385,7 @@ The ship may not start due to this.</translation>
         <location line="+10"/>
         <location line="+65"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation>Blunder</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/VersionPage.ui" line="+85"/>
@@ -16481,7 +16481,7 @@ Be ye sure?</translation>
     <message>
         <location line="-69"/>
         <source>Remove</source>
-        <translation>Remove</translation>
+        <translation>Cast Overboard</translation>
     </message>
     <message>
         <location line="+24"/>
@@ -16491,7 +16491,7 @@ Be ye sure?</translation>
     <message>
         <location line="-108"/>
         <source>Search</source>
-        <translation>Search</translation>
+        <translation>Scour</translation>
     </message>
     <message>
         <location line="+164"/>
@@ -16632,12 +16632,12 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/ui/pages/instance/VersionPage.cpp" line="+73"/>
         <source>Couldn&apos;t remove file</source>
-        <translation>Couldn&apos;t remove file</translation>
+        <translation>Couldn&apos;t remove scroll</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/VersionPage.ui" line="-8"/>
         <source>Revert the selected component to default.</source>
-        <translation>Revert the selected component to default.</translation>
+        <translation>Revert the selected component to default, arrr.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/VersionPage.cpp" line="-88"/>
@@ -16657,12 +16657,12 @@ Be ye sure?</translation>
     <message>
         <location line="-21"/>
         <source>Add a mod into the Minecraft jar file.</source>
-        <translation>Add a mod into the Minecraft jar file.</translation>
+        <translation>Add a mod into the Minecraft jar scroll.</translation>
     </message>
     <message>
         <location line="+61"/>
         <source>Import existing component JSON files.</source>
-        <translation>Import existing component JSON files.</translation>
+        <translation>Import existin&apos; component JSON scrolls.</translation>
     </message>
     <message>
         <location line="-64"/>
@@ -16828,12 +16828,12 @@ Be ye sure?</translation>
     <message>
         <location line="-28"/>
         <source>Cancel</source>
-        <translation>Cancel</translation>
+        <translation>Abandon Ship</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>&amp;Refresh</source>
-        <translation>&amp;Refresh</translation>
+        <translation>&amp;Swab the Deck</translation>
     </message>
 </context>
 <context>
@@ -16841,12 +16841,12 @@ Be ye sure?</translation>
     <message>
         <location filename="../launcher/ui/widgets/VersionSelectWidget.cpp" line="+154"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation>Blunder</translation>
     </message>
     <message>
         <location line="-118"/>
         <source>Search</source>
-        <translation>Search</translation>
+        <translation>Scour</translation>
     </message>
     <message>
         <location line="+118"/>
@@ -16884,7 +16884,7 @@ Be ye sure?</translation>
     <message>
         <location line="+7"/>
         <source>Close</source>
-        <translation>Close</translation>
+        <translation>Drop Anchor</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -17039,7 +17039,7 @@ Canonical Path: %1</translation>
     <message>
         <location line="+64"/>
         <source>Date and time the world was last played.</source>
-        <translation>Date and time the world was last played.</translation>
+        <translation>Date an&apos; time the world was last played.</translation>
     </message>
 </context>
 <context>
@@ -17047,7 +17047,7 @@ Canonical Path: %1</translation>
     <message>
         <location filename="../launcher/ui/pages/instance/WorldListPage.ui" line="+101"/>
         <source>Add</source>
-        <translation>Add</translation>
+        <translation>Hoist</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -17083,7 +17083,7 @@ Canonical Path: %1</translation>
     <message>
         <location line="-13"/>
         <source>View Folder</source>
-        <translation>View Folder</translation>
+        <translation>View Chest</translation>
     </message>
     <message>
         <location line="-20"/>
@@ -17140,7 +17140,7 @@ Ye can set it up in the global settings.</translation>
     <message>
         <location line="+18"/>
         <source>Remove world icon to make the game re-generate it on next load.</source>
-        <translation>Remove world icon to make the game re-generate it on next load.</translation>
+        <translation>Remove world icon to make the game re-generate it on next load, savvy.</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/WorldListPage.cpp" line="+219"/>
@@ -17157,7 +17157,7 @@ Do ye wish to proceed?</translation>
     <message>
         <location filename="../launcher/ui/pages/instance/WorldListPage.ui" line="-13"/>
         <source>Refresh</source>
-        <translation>Refresh</translation>
+        <translation>Swab the Deck</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/WorldListPage.cpp" line="+63"/>
@@ -17177,7 +17177,7 @@ Do ye wish to proceed?</translation>
     <message>
         <location line="+248"/>
         <source>Minecraft World Zip File</source>
-        <translation>Minecraft World Zip File</translation>
+        <translation>Minecraft World Zip Scroll</translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/instance/WorldListPage.ui" line="+10"/>
@@ -17230,7 +17230,7 @@ Be ye sure?</translation>
         <source>XSTS authentication ended with unrecognized error(s):
 
 %1</source>
-        <translation>XSTS authentication ended with unrecognized error(s):
+        <translation>XSTS authentication ended wit&apos; unrecognized error(s):
 
 %1</translation>
     </message>
@@ -17324,7 +17324,7 @@ Please set up yer account accordin&apos; to %1.</translation>
     <message>
         <location filename="../launcher/minecraft/auth/steps/XboxUserStep.cpp" line="+71"/>
         <source>Xbox user authentication response could not be understood.</source>
-        <translation>Xbox user authentication response could not be understood.</translation>
+        <translation>Xbox user authentication response could not be understood, by Davy Jones&apos; locker.</translation>
     </message>
     <message>
         <location line="-11"/>
