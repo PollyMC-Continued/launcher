@@ -4,98 +4,108 @@
 <context>
     <name>APIPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+233"/>
+        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+545"/>
         <source>&amp;Microsoft Authentication</source>
         <translation>Fíordheimhniú &amp;Microsoft</translation>
     </message>
     <message>
-        <location line="-66"/>
+        <location line="-186"/>
         <source>Legacy FML Libraries Server</source>
         <translation>Freastalaí Leabharlanna FML Seanchéada</translation>
     </message>
     <message>
-        <location line="+208"/>
+        <location line="+343"/>
         <source>Note: you probably don&apos;t need to set this if CurseForge already works.</source>
         <translation>Nóta: Ni caitheann tú and rud sin a dheanamh dá tá curseforge ag feidhmú.</translation>
     </message>
     <message>
-        <location line="-331"/>
+        <location line="-658"/>
         <source>&amp;Pastebin Service</source>
         <translation>Seirbhís &amp;Pastebin</translation>
     </message>
     <message>
-        <location line="+215"/>
+        <location line="+520"/>
         <source>Note: you probably don&apos;t need to set this if logging in via Microsoft Authentication already works.</source>
         <translation>Nóta: níl ort an ceann seo a shocrú má oibríonn logáil isteach ar Fhíordheimhniú Microsoft cheana.</translation>
     </message>
     <message>
-        <location line="-58"/>
+        <location line="-129"/>
         <source>User Agent</source>
         <translation>Gníomhaire Úsáideora</translation>
     </message>
     <message>
-        <location line="+184"/>
+        <location line="+368"/>
         <source>Enable fallback to Modrinth for blocked mods</source>
         <translation>Cumasaigh cúltaca chuig Modrinth le haghaidh mods blocáilte</translation>
     </message>
     <message>
-        <location line="-158"/>
+        <location line="-300"/>
         <source>&amp;API Keys</source>
         <translation>Eochracha &amp;API</translation>
     </message>
     <message>
-        <location line="-124"/>
+        <location line="-292"/>
         <source>Meta&amp;data Server</source>
         <translation>&amp;Freastalaí Meiteashonraí</translation>
     </message>
     <message>
-        <location line="+185"/>
+        <location line="+403"/>
         <source>Mod&amp;rinth</source>
         <translation>Mod&amp;rinth</translation>
     </message>
     <message>
-        <location line="-238"/>
+        <location line="-511"/>
         <source>Paste Service &amp;Type</source>
         <translation>&amp;Seirbhís Greamaigh Cineál</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+79"/>
         <source>Note: you probably want to change or clear the Base URL after changing the paste service type.</source>
         <translation>Nóta: is dócha go mhaith leat an URL bonn a athrú no a ghlanadh, tar éis an cineál seirbhíse greamaithe a athrú.</translation>
     </message>
     <message>
-        <location line="-20"/>
+        <location line="-10"/>
         <source>Base &amp;URL</source>
         <translation>Bonn &amp;URL</translation>
     </message>
     <message>
-        <location line="+240"/>
+        <location line="-59"/>
+        <source>Where &quot;Upload Log&quot; sends the game log.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+539"/>
         <source>Use None</source>
         <translation>Ná húsáid ceann ar bith</translation>
     </message>
     <message>
-        <location line="+36"/>
+        <location line="+31"/>
         <source>&amp;CurseForge</source>
         <translation>&amp;CurseForge</translation>
     </message>
     <message>
-        <location line="+79"/>
+        <location line="+76"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: you only need to set this to access private data.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Nóta: níl ort ach é seo a shocrú chun rochtain a fháil ar shonraí príobháideacha.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-17"/>
+        <location line="+51"/>
+        <source>Downloads blocked CurseForge mods from Modrinth instead.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-61"/>
         <source>&amp;Technic</source>
         <translation>&amp;Technic</translation>
     </message>
     <message>
-        <location line="-328"/>
-        <location line="+45"/>
-        <location line="+32"/>
-        <location line="+50"/>
-        <location line="+45"/>
-        <location line="+116"/>
-        <location line="+50"/>
+        <location line="-554"/>
+        <location line="+77"/>
+        <location line="+74"/>
+        <location line="+144"/>
+        <location line="+93"/>
+        <location line="+135"/>
+        <location line="+54"/>
         <source>Use Default</source>
         <translation>Úsáid Réamhshocrú</translation>
     </message>
@@ -104,7 +114,7 @@
         <translation type="vanished">Athnuachan ar an seoladh</translation>
     </message>
     <message>
-        <location line="-309"/>
+        <location line="-519"/>
         <source>You can set this to a third-party metadata server to use patched libraries or other hacks.</source>
         <translation>Is féidir leat é seo a shocrú chuig freastalaí meiteashonraí tríú páirtí chun leabharlanna paisteáilte nó hacks eile a úsáid.</translation>
     </message>
@@ -114,27 +124,32 @@
         <translation>Seirbhísí</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+32"/>
+        <location line="+3"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+74"/>
         <source>You can set this to another server if you have problems with downloading assets.</source>
         <translation>Is féidir leat é seo a shocrú chuig freastalaí eile má bhíonn fadhbanna agat le sócmhainní a íoslódáil.</translation>
     </message>
     <message>
-        <location line="-6"/>
+        <location line="-42"/>
         <source>Assets Server</source>
         <translation>Freastalaí Sócmhainní</translation>
     </message>
     <message>
-        <location line="+79"/>
+        <location line="+192"/>
         <source>Enter a custom User Agent here. The special string $LAUNCHER_VER will be replaced with the version of the launcher.</source>
         <translation>Cúir isteach User Agent saincheaptha anseo. Athrófar an teaghrán speisialta $LAUNCHER_VER leis an leagan den launcher.</translation>
     </message>
     <message>
-        <location line="+103"/>
+        <location line="+156"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: you only need to set this to access private data. Read the &lt;a href=&quot;https://docs.modrinth.com/api/#authentication&quot;&gt;documentation&lt;/a&gt; for more information.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Nóta: ní gá duit é seo a shocrú ach chun rochtain a fháil ar shonraí príobháideacha. Léigh an &lt;a href=&quot;https://docs.modrinth.com/api/#authentication&quot;&gt;doiciméadú&lt;/a&gt; le haghaidh tuilleadh eolais.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-144"/>
+        <location line="-232"/>
         <source>You can set this to another server if you have problems with downloading legacy FML libraries (Minecraft 1.5.2 and earlier).</source>
         <translation>Is féidir leat é seo a shocrú chuig freastalaí eile má bhíonn fadhbanna agat le leabharlanna FML oidhreachta (Minecraft 1.5.2 agus níos luaithe) a íoslódáil.</translation>
     </message>
@@ -454,7 +469,7 @@
         <translation type="vanished">Earráid</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+96"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+203"/>
         <source>Add &amp;Offline</source>
         <translation>&amp;Cuir As Líne leis</translation>
     </message>
@@ -524,12 +539,17 @@ Más duine nua thú anseo, is féidir leat an cnaipe &quot;Cuir Microsoft leis&q
         <translation>Cuntais</translation>
     </message>
     <message>
+        <location line="+10"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="-44"/>
         <source>&amp;No Default</source>
         <translation>Ga&amp;n Réamhshocrú</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+106"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+128"/>
         <source>Context menu</source>
         <translation>Roghchlár comhthéacs</translation>
     </message>
@@ -544,7 +564,7 @@ Más duine nua thú anseo, is féidir leat an cnaipe &quot;Cuir Microsoft leis&q
         <translation>&amp;Cuir Microsoft leis</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+65"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+58"/>
         <source>Do you really want to delete this account?</source>
         <translation>An bhfuil tú cinnte gur mhaith leat an cuntas seo a scriosadh?</translation>
     </message>
@@ -554,7 +574,7 @@ Más duine nua thú anseo, is féidir leat an cnaipe &quot;Cuir Microsoft leis&q
         <translation>Cuir isteach an t-ainm úsáideora atá uait le do chuntas as líne a chur leis.</translation>
     </message>
     <message>
-        <location line="-86"/>
+        <location line="-83"/>
         <source>Welcome!
 You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get started.</source>
         <translation>Fáilte!
@@ -566,7 +586,7 @@ Is féidir leat cuntas Microsoft, offline, nó Yggdrasil (authlib-injector) a ch
         <translation>Níor socraíodh aon aitheantóir cliant Microsoft Fíordheimhnithe.</translation>
     </message>
     <message>
-        <location line="+81"/>
+        <location line="+78"/>
         <source>Remove account?</source>
         <translation>An bhfuil fonn ort an cuntas a bhaint?</translation>
     </message>
@@ -608,6 +628,104 @@ The account UUID stays the same, so your singleplayer progress and your selected
     </message>
 </context>
 <context>
+    <name>AdvancedPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/AdvancedPage.ui" line="+53"/>
+        <source>Tasks</source>
+        <translation type="unfinished">Tascanna</translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>Concurrent &amp;Task Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How many background tasks may run at the same time.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>Concurrent &amp;Download Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How many files may download at the same time.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>&amp;Retry Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How often a failed task is tried again before it gives up.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>Seconds to wait until the requests are terminated</source>
+        <translation type="unfinished">Soicindí le fanacht go dtí go mbeidh deireadh leis na hiarratais</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>HTTP &amp;Timeout:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Seconds to wait until a network request is terminated.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+49"/>
+        <source>s</source>
+        <translation type="unfinished">s</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Console</source>
+        <translation type="unfinished">Consól</translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>Log History &amp;Limit:</source>
+        <translation type="unfinished">Stair Logála &amp; Teorainn:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Lines kept before the oldest ones are dropped.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+49"/>
+        <source> lines</source>
+        <translation type="unfinished"> línte</translation>
+    </message>
+    <message>
+        <location line="+43"/>
+        <source>&amp;Stop logging when log overflows</source>
+        <translation type="unfinished">&amp;Stop ag logáil nuair a sceitheann loga</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Old lines are not dropped; no new ones are written.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/AdvancedPage.h" line="+53"/>
+        <source>Tasks and console</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>AllVersionProxyModel</name>
     <message>
         <location filename="../launcher/ui/widgets/ModFilterWidget.cpp" line="+90"/>
@@ -621,6 +739,11 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <location filename="../launcher/ui/pages/global/AppearancePage.h" line="+54"/>
         <source>Appearance</source>
         <translation>An Chuma</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -638,8 +761,8 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Féach ar fhillteán na bpacáistí cat.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+60"/>
-        <location line="+10"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+237"/>
+        <location line="+105"/>
         <source>Open Folder</source>
         <translation>Fillteán Oscailte</translation>
     </message>
@@ -648,24 +771,17 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Teimhneach</translation>
     </message>
     <message>
-        <location line="-23"/>
-        <source>Appearance:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+62"/>
+        <location line="+50"/>
         <source>Reload All</source>
         <translation>Athlódáil Uile</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Theme:</source>
-        <translation>Téama:</translation>
+        <translation type="vanished">Téama:</translation>
     </message>
     <message>
-        <location line="+33"/>
         <source>Launcher Font:</source>
-        <translation>Cló an lainseálaí:</translation>
+        <translation type="vanished">Cló an lainseálaí:</translation>
     </message>
     <message>
         <source>Cat Opacity</source>
@@ -676,12 +792,12 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Paca &amp;Cait:</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+264"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+269"/>
         <source>[INFO] A harmless message...</source>
         <translation>[EOLAS] Teachtaireacht gan dochar...</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+125"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+301"/>
         <source>Preview</source>
         <translation>Réamhamharc</translation>
     </message>
@@ -691,14 +807,75 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation>[EARRÁID] Earráid taibhsiúil!</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-217"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-670"/>
+        <source>Look</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+62"/>
+        <source>&amp;Appearance:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Light, dark, or whatever the operating system uses.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+85"/>
+        <source>&amp;Theme:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The colours and shapes of the whole launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
         <source>View widget themes folder.</source>
         <translation>Féach ar an bhfillteán téamaí giuirléidí.</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+61"/>
+        <source>The icon set used for buttons and lists.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
         <source>View icon themes folder.</source>
         <translation>Féach ar fhillteán téamaí deilbhíní.</translation>
+    </message>
+    <message>
+        <location line="+66"/>
+        <source>Fonts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>&amp;Launcher Font:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The font used everywhere in the launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+65"/>
+        <location line="+132"/>
+        <source> pt</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-75"/>
+        <source>Console Fo&amp;nt:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The font used in the game console.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Cat Scaling</source>
@@ -718,7 +895,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Sín</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+59"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-321"/>
         <source>&amp;Icons:</source>
         <translation>De&amp;ilbhíní:</translation>
     </message>
@@ -728,12 +905,11 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation>[DÍFHABHTÚ] Teachtaireacht dífhabhtúcháin faoi rún...</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+85"/>
         <source>Console Font:</source>
-        <translation>Cló Consóil:</translation>
+        <translation type="vanished">Cló Consóil:</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="-97"/>
+        <location line="-97"/>
         <source>Windows-native themes follow your Windows appearance setting. To change light/dark, use Settings &gt; Personalization &gt; Colors in Windows.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -770,7 +946,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Nuashonrú Rathúil</translation>
     </message>
     <message>
-        <location filename="../launcher/Application.cpp" line="+1365"/>
+        <location filename="../launcher/Application.cpp" line="+1379"/>
         <source>Incompatible system configuration</source>
         <translation>Cumraíocht córais neamh-chomhoiriúnach</translation>
     </message>
@@ -810,12 +986,12 @@ Seiceáil log nuashonraithe Prism Launcher ag:
 le haghaidh sonraí faoin iarracht nuashonraithe dheireanach.</translation>
     </message>
     <message>
-        <location line="-1721"/>
+        <location line="-1731"/>
         <source>Cannot display this log since the log length surpassed %1 lines.</source>
         <translation>Ní féidir a thaispeáint an loga seo toisc gur sháraigh fad an loga %1 líne.</translation>
     </message>
     <message>
-        <location line="+1543"/>
+        <location line="+1553"/>
         <source>It looks like you used %1 on %2 before. Do you want to migrate your data to the new location of %3?</source>
         <translation>Is cosúil gur úsáid tú %1 ar %2 roimhe seo. Ar mhaith leat do chuid sonraí a aistriú go dtí an suíomh nua %3?</translation>
     </message>
@@ -882,7 +1058,7 @@ Seiceáil an logchomhad nuashonraithe PollyMC-Continued ag:
 le haghaidh sonraí.</translation>
     </message>
     <message>
-        <location line="-1841"/>
+        <location line="-1851"/>
         <source>Could not create data folder</source>
         <translation type="unfinished"></translation>
     </message>
@@ -918,7 +1094,7 @@ Check that you have write permission for the data folder at %2. The launcher can
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+531"/>
+        <location line="+541"/>
         <source>Loading icons…</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1044,7 +1220,7 @@ Cóipeáil iad go dtí an fillteán iniompartha seo? Aistreofar do chuntais, do 
         <translation type="vanished">Nuashonrú Ar Siúl</translation>
     </message>
     <message>
-        <location line="-1440"/>
+        <location line="-1450"/>
         <source>Settings</source>
         <translation>Socruithe</translation>
     </message>
@@ -1075,7 +1251,7 @@ le haghaidh sonraí faoin iarracht nuashonraithe dheireanach.
 Chun an glasáil seo a scriosadh agus leanúint ar aghaidh, roghnaigh &quot;Neamhaird a dhéanamh&quot; thíos.</translation>
     </message>
     <message>
-        <location line="+1284"/>
+        <location line="+1294"/>
         <source>Old data from %1 was found, but you already have existing data for %2. Sadly you will need to migrate yourself. Do you want to be reminded of the pending data migration next time you start %2?</source>
         <translation>Fuarthas seanshonraí ó %1, ach tá sonraí agat cheana féin do %2. Ar an drochuair, beidh ort aistriú tú féin. Ar mhaith leat meabhrúchán a fháil faoin aistriú sonraí atá ar feitheamh an chéad uair eile a thosóidh tú %2?</translation>
     </message>
@@ -1212,6 +1388,11 @@ Chun an glasáil seo a scriosadh agus leanúint ar aghaidh, roghnaigh &quot;Neam
         <location line="+13"/>
         <source>Search and filter...</source>
         <translation>Cuardaigh agus scagadh...</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/atlauncher/AtlPage.h" line="+59"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -3284,6 +3465,11 @@ Instances skipped: %5</source>
         <translation>Saincheaptha</translation>
     </message>
     <message>
+        <location line="+1"/>
+        <source>Create</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/modplatform/CustomPage.ui" line="+114"/>
         <source>Fabric</source>
         <translation>Fabric</translation>
@@ -3825,6 +4011,25 @@ An bhfuil tú cinnte?</translation>
     <message>
         <location filename="../launcher/ui/pages/global/DeveloperPage.h" line="+11"/>
         <source>Developer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>DiskSpaceTask</name>
+    <message>
+        <location filename="../launcher/minecraft/update/DiskSpaceTask.cpp" line="+16"/>
+        <source>Checking free disk space...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>Not enough disk space on %1: only %2 MiB are free, but the game needs more than that to download its files.
+Free up some space on that drive (or move the launcher data folder to a bigger one) and launch again.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -4536,21 +4741,21 @@ An bhfuil tú cinnte?</translation>
 <context>
     <name>ExternalToolsPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.cpp" line="+121"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.cpp" line="+125"/>
         <location line="+29"/>
         <location line="+33"/>
         <source>OK</source>
         <translation>Ceart go leor</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="+150"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="+247"/>
         <source>Profilers are accessible through the Launch dropdown menu.</source>
         <translation>Is féidir rochtain a fháil ar phróifíleoirí tríd an roghchlár anuas Seoladh.</translation>
     </message>
     <message>
-        <location line="-23"/>
-        <location line="+79"/>
-        <location line="+60"/>
+        <location line="-56"/>
+        <location line="+137"/>
+        <location line="+84"/>
         <source>Check</source>
         <translation>Seiceáil</translation>
     </message>
@@ -4570,12 +4775,17 @@ An bhfuil tú cinnte?</translation>
         <translation>Uirlisí</translation>
     </message>
     <message>
+        <location line="+10"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/global/ExternalToolsPage.cpp" line="+26"/>
         <source>Invalid</source>
         <translation>Neamhbhailí</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-30"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-20"/>
         <source>&amp;VisualVM</source>
         <translation>&amp;VisualVM</translation>
     </message>
@@ -4585,10 +4795,10 @@ An bhfuil tú cinnte?</translation>
         <translation>Fillteán JProfiler</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-171"/>
-        <location line="+47"/>
-        <location line="+79"/>
-        <location line="+60"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-275"/>
+        <location line="+81"/>
+        <location line="+137"/>
+        <location line="+84"/>
         <source>Browse</source>
         <translation>Brabhsáil</translation>
     </message>
@@ -4598,7 +4808,7 @@ An bhfuil tú cinnte?</translation>
         <translation>Eagarthóir Téacs</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-107"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-193"/>
         <source>&amp;Profilers</source>
         <translation>&amp;Próifíleoir</translation>
     </message>
@@ -4608,7 +4818,7 @@ An bhfuil tú cinnte?</translation>
         <translation>Fillteán MCEdit</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-94"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-129"/>
         <source>&amp;Text Editor</source>
         <translation>Eagarthóir &amp;Téacs</translation>
     </message>
@@ -4621,12 +4831,12 @@ An bhfuil tú cinnte?</translation>
 %1</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="+126"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="+211"/>
         <source>J&amp;Profiler</source>
         <translation>J&amp;Profiler</translation>
     </message>
     <message>
-        <location line="-102"/>
+        <location line="-182"/>
         <source>Used to edit component JSON files.</source>
         <translation>Úsáidte chun comhaid JSON comhpháirte a chur in eagar.</translation>
     </message>
@@ -4644,7 +4854,7 @@ An bhfuil tú cinnte?</translation>
         <translation>Is cosúil go bhfuil socrú JProfiler ceart go leor</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="+23"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="+45"/>
         <source>&amp;MCEdit</source>
         <translation>&amp;MCEdit</translation>
     </message>
@@ -4657,7 +4867,7 @@ An bhfuil tú cinnte?</translation>
 %1</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-53"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-127"/>
         <source>&amp;Editors</source>
         <translation>&amp;Eagarthóirí</translation>
     </message>
@@ -4793,6 +5003,11 @@ An bhfuil tú cinnte?</translation>
         <location filename="../launcher/ui/pages/modplatform/import_ftb/ImportFTBPage.h" line="+43"/>
         <source>FTB App Import</source>
         <translation>Iompórtáil Aip FTB</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/modplatform/import_ftb/ImportFTBPage.ui" line="-10"/>
@@ -5222,6 +5437,195 @@ Do you want to continue anyway?</source>
         <source>Sort by Last Updated</source>
         <translation>Sórtáil de réir nuashonrú is deireanaí</translation>
     </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/flame/FlamePage.h" line="+63"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>FoldersPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.ui" line="+53"/>
+        <source>Locations</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>I&amp;nstances:</source>
+        <translation type="unfinished">Á&amp;isc:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Every instance gets its own folder in here.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
+        <location line="+86"/>
+        <location line="+86"/>
+        <location line="+89"/>
+        <location line="+86"/>
+        <location line="+86"/>
+        <source>Browse</source>
+        <translation type="unfinished">Brabhsáil</translation>
+    </message>
+    <message>
+        <location line="-385"/>
+        <source>&amp;Mods:</source>
+        <translation type="unfinished">&amp;Leasuithe:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>The mods folder new instances start with.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Downloads:</source>
+        <translation type="unfinished">Íosló&amp;dálacha:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where downloaded files are collected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Auto Java Download:</source>
+        <translation type="unfinished">&amp;Íoslódáil Uathoibríoch Java:</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Folder where PollyMC-Continued stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
+        <translation type="unfinished">Fillteán ina stóráiltear leaganacha Java íoslódáilte go huathoibríoch ag PollyMC-Continued. Ná socraigh é seo go leor le do shuiteáil Java córais.</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where auto-downloaded Java versions go.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Icons:</source>
+        <translation type="unfinished">De&amp;ilbhíní:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Custom icons shown in the instance list.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Skins:</source>
+        <translation type="unfinished">&amp;Cultacha:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where downloaded account skins are cached.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+35"/>
+        <source>Downloads folder behavior</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>When enabled, in addition to the downloads folder, its sub folders will also be searched when looking for resources (e.g. when looking for blocked mods on CurseForge).</source>
+        <translation type="unfinished">Nuair a bheidh sé cumasaithe, chomh maith leis an bhfillteán íoslódálacha, déanfar cuardach ar a fho-fhillteáin freisin agus acmhainní á lorg (e.g. agus mods blocáilte á lorg ar CurseForge).</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Check &amp;subfolders for blocked mods</source>
+        <translation type="unfinished">Seiceáil &amp;fofhillteáin le haghaidh mods blocáilte</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Also searches subfolders of the downloads folder when looking for blocked mods.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>When enabled, it will move blocked resources instead of copying them.</source>
+        <translation type="unfinished">Nuair a bheidh sé cumasaithe, bogfaidh sé acmhainní blocáilte in ionad iad a chóipeáil.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Move blocked mods instead of copying them</source>
+        <translation type="unfinished">Bog modhanna blocáilte in ionad iad a chóipeáil</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Moves blocked mods out of the downloads folder instead of copying them.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.cpp" line="+75"/>
+        <source>Instance Folder</source>
+        <translation type="unfinished">Fillteán Áisc</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>You&apos;re trying to specify an instance folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
+        <translation type="unfinished">Tá tú ag iarraidh fillteán samplach a shonrú a bhfuil &apos;!&apos; amháin ar a laghad ina chonair. Is eol go mbíonn fadhbanna ag baint le Java, más amhlaidh atá, ní thosóidh do chásanna (is dócha)!</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Do you really want to use this path? Selecting &quot;No&quot; will close this and not alter your instance path.</source>
+        <translation type="unfinished">An bhfuil tú cinnte gur mian leat an cosán seo a úsáid? Má roghnaíonn tú &quot;Níl&quot;, dúnfar é seo agus ní athrófar do chosán samplach.</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>You&apos;re trying to specify an instance folder which was granted temporarily via Flatpak.
+This is known to cause problems. After a restart the launcher might break, because it will no longer have access to that directory.
+
+Granting %1 access to it via Flatseal is recommended.</source>
+        <translation type="unfinished">Tá tú ag iarraidh fillteán samplach a shonrú a deonaíodh go sealadach trí Flatpak.
+Is eol go mbíonn fadhbanna mar thoradh air seo. Tar éis atosaithe, d&apos;fhéadfadh an lainseálaí briseadh, mar ní bheidh rochtain aige ar an eolaire sin a thuilleadh.
+
+Moltar rochtain a thabhairt do %1 air trí Flatseal.</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Do you want to proceed anyway?</source>
+        <translation type="unfinished">Ar mhaith leat ar aghaidh a leanúint ar aon nós?</translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Icons Folder</source>
+        <translation type="unfinished">Fillteán Deilbhíní</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Mods Folder</source>
+        <translation type="unfinished">Fillteán Mods</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Downloads Folder</source>
+        <translation type="unfinished">Fillteán Íoslódálacha</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Java Folder</source>
+        <translation type="unfinished">Fillteán Java</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Skins Folder</source>
+        <translation type="unfinished">Fillteán Craicne</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.h" line="+53"/>
+        <source>Folders</source>
+        <translation type="unfinished">Fillteáin</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>FoldersTask</name>
@@ -5265,6 +5669,11 @@ Do you want to continue anyway?</source>
         <location line="+15"/>
         <source>Search and filter...</source>
         <translation>Cuardaigh agus scagaire...</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/ftb/FtbPage.h" line="+61"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -5516,6 +5925,11 @@ Do you want to continue anyway?</source>
         <location filename="../launcher/ui/pages/modplatform/ImportPage.h" line="+55"/>
         <source>Import</source>
         <translation>Iompórtáil</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Create</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>- Prism Launcher, PolyMC or MultiMC exported instances (ZIP)</source>
@@ -6184,6 +6598,89 @@ They may still work, but if the game crashes, update or remove them first.</sour
     </message>
 </context>
 <context>
+    <name>InstancesPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/InstancesPage.ui" line="+53"/>
+        <source>Sort instances by</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>By &amp;name</source>
+        <translation type="unfinished">De réir ai&amp;nm</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>From A to Z.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>&amp;By last launched</source>
+        <translation type="unfinished">&amp;De réir lainse is deireanaí</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The one you played most recently comes first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>By &amp;time played</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The one with the most hours played comes first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
+        <source>When you rename an instance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>Ask what to do</source>
+        <translation type="unfinished">Fiafraigh cad atá le déanamh</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Choose each time whether the folder is renamed too.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>Always rename the folder</source>
+        <translation type="unfinished">Athainmnigh an fillteán i gcónaí</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The instance&apos;s folder on disk follows its new name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>Never rename the folder</source>
+        <translation type="unfinished">Ná hathainmnigh an fillteán riamh</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Only the display name changes. The folder keeps its name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/InstancesPage.h" line="+53"/>
+        <source>Instances</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>InstantiateTemplateTask</name>
     <message>
         <location filename="../launcher/InstanceTemplateTask.cpp" line="+271"/>
@@ -6367,6 +6864,11 @@ They may still work, but if the game crashes, update or remove them first.</sour
         <translation>Java</translation>
     </message>
     <message>
+        <location line="+3"/>
+        <source>Minecraft</source>
+        <translation type="unfinished">Minecraft</translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/global/JavaPage.ui" line="+80"/>
         <source>Installations</source>
         <translation>Suiteálacha</translation>
@@ -6417,63 +6919,98 @@ An bhfuil tú cinnte?</translation>
         <translation>Foirm</translation>
     </message>
     <message>
-        <location line="+61"/>
+        <location line="+342"/>
         <source>Test S&amp;ettings</source>
         <translation>Tástáil Socruith&amp;e</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.cpp" line="+279"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.cpp" line="+286"/>
         <source>Confirm Selection</source>
         <translation>Deimhnigh Roghnú</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="+164"/>
         <source>(-Xms)</source>
-        <translation>(-Xms)</translation>
+        <translation type="vanished">(-Xms)</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>(-Xmx)</source>
-        <translation>(-Xmx)</translation>
+        <translation type="vanished">(-Xmx)</translation>
     </message>
     <message>
-        <location line="-71"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="+98"/>
+        <location line="+46"/>
         <source>The amount of memory Minecraft is started with.</source>
         <translation>An méid cuimhne a úsáidtear le haghaidh Minecraft.</translation>
     </message>
     <message>
-        <location line="-18"/>
+        <location line="-56"/>
         <source>M&amp;inimum Memory Usage:</source>
         <translation>Úsá&amp;id Íosta Cuimhne:</translation>
     </message>
     <message>
-        <location line="-14"/>
+        <location line="-65"/>
         <source>Memor&amp;y</source>
         <translation>&amp;Cuimhne</translation>
     </message>
     <message>
-        <location line="+81"/>
+        <location line="+216"/>
+        <location line="+46"/>
         <source>The maximum amount of memory Minecraft is allowed to use.</source>
         <translation>An méid uasta cuimhne atá ceadaithe do Minecraft a úsáid.</translation>
     </message>
     <message>
-        <location line="-143"/>
+        <location line="-342"/>
         <source>Auto-download &amp;Mojang Java</source>
         <translation>Uath-íoslódáil Java &amp;Mojang</translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location line="-201"/>
+        <source>The Java binary the game is started with.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>Starts the game even if the Java version does not match what the instance asks for.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+37"/>
         <source>If enabled, the launcher won&apos;t prompt you to choose a Java version if one is not found on startup.</source>
         <translation>Más cumasaithe é, ní iarrfaidh an lainseálaí ort leagan Java a roghnú mura bhfuil ceann le fáil ag an am tosaithe.</translation>
     </message>
     <message>
-        <location line="+144"/>
+        <location line="+10"/>
+        <source>Does not ask for a Java version when none is found yet.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
+        <source>Picks a fitting Java from the installed ones when needed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+47"/>
+        <source>Downloads the Java build recommended by Mojang when needed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+420"/>
         <source>&amp;PermGen Size:</source>
         <translation>Méid &amp;PermGen:</translation>
     </message>
     <message>
-        <location line="+51"/>
+        <location line="+124"/>
         <source>Warn when there is not enough free memory</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Compares your choices with the memory installed in this computer.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>Passed to the JVM of every instance, in addition to the memory settings above.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -6482,12 +7019,13 @@ An bhfuil tú cinnte?</translation>
         <translation>Aimsigh inrite Java</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="+20"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="-27"/>
         <source>Java Argumen&amp;ts</source>
         <translation>Argóin&amp;tí Java</translation>
     </message>
     <message>
-        <location line="-53"/>
+        <location line="-153"/>
+        <location line="+46"/>
         <source>The amount of memory available to store loaded Java classes.</source>
         <translation>An méid cuimhne atá ar fáil chun ranganna Java luchtaithe a stóráil.</translation>
     </message>
@@ -6496,37 +7034,37 @@ An bhfuil tú cinnte?</translation>
         <translation type="vanished">Rabhadh nuair nach bhfuil dóthain cuimhne ar fáil</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+91"/>
         <source>Memory Notice</source>
         <translation>Fógra Cuimhne</translation>
     </message>
     <message>
-        <location line="-107"/>
+        <location line="-288"/>
         <source>Ma&amp;ximum Memory Usage:</source>
         <translation>&amp;Úsáid Uasta Cuimhne:</translation>
     </message>
     <message>
-        <location line="-128"/>
+        <location line="-289"/>
         <source>Automatically downloads and selects the Java build recommended by Mojang.</source>
         <translation>Íoslódálann agus roghnaíonn sé go huathoibríoch an leagan Java atá molta ag Mojang.</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="-208"/>
         <source>Java &amp;Executable</source>
         <translation>Inrit&amp;e Java</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+70"/>
         <source>If enabled, the launcher will not check if an instance is compatible with the selected Java version.</source>
         <translation>Má tá sé cumasaithe, ní dhéanfaidh an lainseálaí seiceáil an bhfuil sampla comhoiriúnach leis an leagan Java roghnaithe.</translation>
     </message>
     <message>
-        <location line="-107"/>
+        <location line="-135"/>
         <source>Java Insta&amp;llation</source>
         <translation>Suiteái&amp;l Java</translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+104"/>
         <source>&amp;Browse</source>
         <translation>&amp;Brabhsáil</translation>
     </message>
@@ -6541,17 +7079,16 @@ An bhfuil tú cinnte?</translation>
         <translation>Roghnaigh leagan Java</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="-9"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="+132"/>
         <source>Auto-&amp;detect Java version</source>
         <translation>&amp;Uathaimsigh leagan Java</translation>
     </message>
     <message>
-        <location line="+302"/>
         <source>(-XX:PermSize)</source>
-        <translation>(-XX:Méid Buan)</translation>
+        <translation type="vanished">(-XX:Méid Buan)</translation>
     </message>
     <message>
-        <location line="-255"/>
+        <location line="+111"/>
         <source>Open Java &amp;Downloader</source>
         <translation>Oscail Íosló&amp;dálaí Java</translation>
     </message>
@@ -6565,7 +7102,7 @@ Ní thacaíonn an suiteáil seo le níos mó ná 2048MiB RAM.
 Déan cinnte go bhfuil an luach cuimhne uasta níos ísle.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="+74"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="-155"/>
         <source>Skip Java setup prompt on startup</source>
         <translation>Seachain leid thusála Java ag an am tosaithe</translation>
     </message>
@@ -6580,7 +7117,7 @@ Déan cinnte go bhfuil an luach cuimhne uasta níos ísle.</translation>
         <translation>Tá do leithdháileadh uasta cuimhne i gcóngar chumais cuimhne do chórais.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="-23"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="-47"/>
         <source>Skip Java compatibility checks</source>
         <translation>Seiceáil comhoiriúnachta Java tharainn</translation>
     </message>
@@ -6737,20 +7274,69 @@ Is féidir leat an leagan Java a athrú sna socruithe tamall amach anseo.
         <source>Language</source>
         <translation>Teanga</translation>
     </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>LanguageSelectionWidget</name>
     <message>
-        <location filename="../launcher/ui/widgets/LanguageSelectionWidget.cpp" line="+92"/>
         <source>Don&apos;t see your language or the quality is poor?&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;Help us with translations!&lt;/a&gt;</source>
-        <translation>Ní fheiceann tú do theanga nó caighdeáin ísle atá ann?&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;Cuidigí linn le haistriúcháin!&lt;/a&gt;</translation>
+        <translation type="vanished">Ní fheiceann tú do theanga nó caighdeáin ísle atá ann?&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;Cuidigí linn le haistriúcháin!&lt;/a&gt;</translation>
     </message>
     <message>
         <source>Use system locales</source>
         <translation type="vanished">Úsáaidh logchórais an chórais</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location filename="../launcher/ui/widgets/LanguageSelectionWidget.cpp" line="+411"/>
+        <source>Don&apos;t see your language or the quality is poor?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Help translate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Search languages...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>All</source>
+        <translation type="unfinished">Gach</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Complete</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Needs work</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Show every language</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Languages that are 95% translated or more</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Languages below 95% translated</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+85"/>
         <source>Language picked automatically from your region (%1). Not right? Choose another one above.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6760,7 +7346,7 @@ Is féidir leat an leagan Java a athrú sna socruithe tamall amach anseo.
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-22"/>
+        <location line="-101"/>
         <source>Use system regional standards</source>
         <translation>Úsáid caighdeáin réigiúnacha an chórais</translation>
     </message>
@@ -7072,33 +7658,28 @@ B’fhéidir go mbeidh ort do mhodhanna a shocrú mar tá an cluiche fós ag log
 <context>
     <name>LauncherPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+680"/>
         <source>s</source>
-        <translation>s</translation>
+        <translation type="vanished">s</translation>
     </message>
     <message>
         <source>Add</source>
         <translation type="vanished">Cuir leis</translation>
     </message>
     <message>
-        <location line="-126"/>
         <source>Suggest to update an existing instance during modpack installation</source>
-        <translation>Moltar sampla atá ann cheana a nuashonrú le linn suiteáil modpack</translation>
+        <translation type="vanished">Moltar sampla atá ann cheana a nuashonrú le linn suiteáil modpack</translation>
     </message>
     <message>
-        <location line="-20"/>
         <source>Install dependencies automatically</source>
-        <translation>Suiteáil spleáchais go huathoibríoch</translation>
+        <translation type="vanished">Suiteáil spleáchais go huathoibríoch</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+152"/>
         <source>Icons Folder</source>
-        <translation>Fillteán Deilbhíní</translation>
+        <translation type="vanished">Fillteán Deilbhíní</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+90"/>
         <source>Tasks</source>
-        <translation>Tascanna</translation>
+        <translation type="vanished">Tascanna</translation>
     </message>
     <message>
         <source>Instance Creation</source>
@@ -7109,109 +7690,88 @@ B’fhéidir go mbeidh ort do mhodhanna a shocrú mar tá an cluiche fós ag log
         <translation type="vanished">Fillteán Breise</translation>
     </message>
     <message>
-        <location line="-123"/>
         <source>When enabled, it will move blocked resources instead of copying them.</source>
-        <translation>Nuair a bheidh sé cumasaithe, bogfaidh sé acmhainní blocáilte in ionad iad a chóipeáil.</translation>
+        <translation type="vanished">Nuair a bheidh sé cumasaithe, bogfaidh sé acmhainní blocáilte in ionad iad a chóipeáil.</translation>
     </message>
     <message>
-        <location line="+78"/>
         <source>Log History &amp;Limit:</source>
-        <translation>Stair Logála &amp; Teorainn:</translation>
+        <translation type="vanished">Stair Logála &amp; Teorainn:</translation>
     </message>
     <message>
-        <location line="+115"/>
         <source>Concurrent Download Limit:</source>
-        <translation>Teorainn Íoslódála Comhuaineach:</translation>
+        <translation type="vanished">Teorainn Íoslódála Comhuaineach:</translation>
     </message>
     <message>
         <source>Folder where Prism Launcher stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
         <translation type="vanished">Fillteán ina stórálann Prism Launcher leaganacha Java a íoslódáladh go huathoibríoch. NÁ socraigh é seo ar do shuiteáil Java córais.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+42"/>
         <source>Skins Folder</source>
-        <translation>Fillteán Craicne</translation>
+        <translation type="vanished">Fillteán Craicne</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="-190"/>
         <source>Move blocked mods instead of copying them</source>
-        <translation>Bog modhanna blocáilte in ionad iad a chóipeáil</translation>
+        <translation type="vanished">Bog modhanna blocáilte in ionad iad a chóipeáil</translation>
     </message>
     <message>
-        <location line="-362"/>
         <source>Never rename the folder</source>
-        <translation>Ná hathainmnigh an fillteán riamh</translation>
+        <translation type="vanished">Ná hathainmnigh an fillteán riamh</translation>
     </message>
     <message>
         <source>This directory has already been added.</source>
         <translation type="vanished">Tá an t-eolaire seo curtha leis cheana féin.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="-20"/>
         <source>Downloads Folder</source>
-        <translation>Fillteán Íoslódálacha</translation>
+        <translation type="vanished">Fillteán Íoslódálacha</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+131"/>
+        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+194"/>
         <source> hours</source>
         <translation> uaireanta</translation>
     </message>
     <message>
-        <location line="+322"/>
         <source> lines</source>
-        <translation> línte</translation>
+        <translation type="vanished"> línte</translation>
     </message>
     <message>
-        <location line="-54"/>
         <source>Currently this just shows mods which are not marked as compatible with the current Minecraft version.</source>
-        <translation>Faoi láthair ní thaispeánann sé seo ach mods nach bhfuil marcáilte mar chomhoiriúnach leis an leagan reatha de Minecraft.</translation>
+        <translation type="vanished">Faoi láthair ní thaispeánann sé seo ach mods nach bhfuil marcáilte mar chomhoiriúnach leis an leagan reatha de Minecraft.</translation>
     </message>
     <message>
-        <location line="+146"/>
         <source>Retry Limit:</source>
-        <translation>Teorainn Athiarrachta:</translation>
+        <translation type="vanished">Teorainn Athiarrachta:</translation>
     </message>
     <message>
-        <location line="-288"/>
         <source>&amp;Mods:</source>
-        <translation>&amp;Leasuithe:</translation>
+        <translation type="vanished">&amp;Leasuithe:</translation>
     </message>
     <message>
-        <location line="-343"/>
         <source>User Interface</source>
-        <translation>Comhéadan Úsáideora</translation>
+        <translation type="vanished">Comhéadan Úsáideora</translation>
     </message>
     <message>
         <source>Downloads required game files while creating the instance. Disable this to skip the initial download and fetch files when the instance is launched instead.</source>
         <translation type="vanished">Íoslódálann sé comhaid chluiche riachtanacha agus an sampla á chruthú. Díchumasaigh é seo chun an íoslódáil tosaigh a scipeáil agus comhaid a fháil nuair a sheoltar an sampla ina ionad.</translation>
     </message>
     <message>
-        <location line="+429"/>
         <source>Mods and Modpacks</source>
-        <translation>Modanna agus Modpacks</translation>
+        <translation type="vanished">Modanna agus Modpacks</translation>
     </message>
     <message>
-        <location line="+219"/>
         <source>HTTP Timeout:</source>
-        <translation>Am Teorann HTTP:</translation>
+        <translation type="vanished">Am Teorann HTTP:</translation>
     </message>
     <message>
-        <location line="-572"/>
         <source>Always rename the folder</source>
-        <translation>Athainmnigh an fillteán i gcónaí</translation>
+        <translation type="vanished">Athainmnigh an fillteán i gcónaí</translation>
     </message>
     <message>
-        <location line="-43"/>
-        <source>By &amp;time played</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+26"/>
         <source>Instance Renaming</source>
-        <translation>Athainmniú Cás</translation>
+        <translation type="vanished">Athainmniú Cás</translation>
     </message>
     <message>
-        <location line="+81"/>
+        <location line="-77"/>
         <source>Update behavior</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7256,17 +7816,47 @@ B’fhéidir go mbeidh ort do mhodhanna a shocrú mar tá an cluiche fós ag log
         <translation>Níl nuashonruithe ar fáil le haghaidh tógálaí macOS fós: tá siad ag teastáil ó aip sínithe agus ó fhoirm nuashonraithe sínithe nach dtugann an tionscadal iad faoi láthair.</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="-166"/>
         <source>Auto-launch last played instance on startup</source>
         <translation>Lancú an sampla is déanaí go huathoibríoch ag am tosaithe</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-6"/>
+        <source>Startup and closing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Opens your most recently played instance as soon as the launcher starts.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
         <source>Minimize to system tray instead of closing</source>
         <translation>Íoslaghdaigh chuig an bosca córais in áit dhúnadh</translation>
     </message>
     <message>
         <location line="+7"/>
+        <source>Keeps the launcher running in the background when you close its window.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+155"/>
+        <source>Interface</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>The menubar is friendlier for keyboard-driven use.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Integrations</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>When enabled, the launcher shares the name of your running instance with Discord Rich Presence. Turning this off hides launcher activity from your Discord status.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7276,67 +7866,58 @@ B’fhéidir go mbeidh ort do mhodhanna a shocrú mar tá an cluiche fós ag log
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+29"/>
-        <source>Folder where PollyMC-Continued stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
-        <translation>Fillteán ina stóráiltear leaganacha Java íoslódáilte go huathoibríoch ag PollyMC-Continued. Ná socraigh é seo go leor le do shuiteáil Java córais.</translation>
-    </message>
-    <message>
-        <location line="+122"/>
-        <source>Check &amp;subfolders for blocked mods</source>
-        <translation>Seiceáil &amp;fofhillteáin le haghaidh mods blocáilte</translation>
-    </message>
-    <message>
-        <location line="-132"/>
-        <location line="+20"/>
-        <location line="+27"/>
-        <location line="+33"/>
         <location line="+7"/>
-        <location line="+10"/>
+        <source>Shares the name of your running instance as your Discord activity.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Folder where PollyMC-Continued stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
+        <translation type="vanished">Fillteán ina stóráiltear leaganacha Java íoslódáilte go huathoibríoch ag PollyMC-Continued. Ná socraigh é seo go leor le do shuiteáil Java córais.</translation>
+    </message>
+    <message>
+        <source>Check &amp;subfolders for blocked mods</source>
+        <translation type="vanished">Seiceáil &amp;fofhillteáin le haghaidh mods blocáilte</translation>
+    </message>
+    <message>
         <source>Browse</source>
-        <translation>Brabhsáil</translation>
+        <translation type="vanished">Brabhsáil</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="-11"/>
         <source>Mods Folder</source>
-        <translation>Fillteán Mods</translation>
+        <translation type="vanished">Fillteán Mods</translation>
     </message>
     <message>
-        <location line="+21"/>
         <source>Java Folder</source>
-        <translation>Fillteán Java</translation>
+        <translation type="vanished">Fillteán Java</translation>
     </message>
     <message>
-        <location line="+116"/>
+        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+133"/>
         <source>Updates are mandatory: the launcher checks at startup and every 30 minutes.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+32"/>
         <source>When enabled, in addition to the downloads folder, its sub folders will also be searched when looking for resources (e.g. when looking for blocked mods on CurseForge).</source>
-        <translation>Nuair a bheidh sé cumasaithe, chomh maith leis an bhfillteán íoslódálacha, déanfar cuardach ar a fho-fhillteáin freisin agus acmhainní á lorg (e.g. agus mods blocáilte á lorg ar CurseForge).</translation>
+        <translation type="vanished">Nuair a bheidh sé cumasaithe, chomh maith leis an bhfillteán íoslódálacha, déanfar cuardach ar a fho-fhillteáin freisin agus acmhainní á lorg (e.g. agus mods blocáilte á lorg ar CurseForge).</translation>
     </message>
     <message>
-        <location line="-215"/>
+        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="-92"/>
         <source>Every </source>
         <translation>Gach </translation>
     </message>
     <message>
-        <location line="-214"/>
         <source>Instance Sorting</source>
-        <translation>Sórtáil Cásanna</translation>
+        <translation type="vanished">Sórtáil Cásanna</translation>
     </message>
     <message>
-        <location line="+459"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Disabling mod metadata may also disable some QoL features, such as mod updating!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Rabhadh&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: D’fhéadfadh sé go gcuirfí roinnt gnéithe QoL ar ceal freisin, amhail nuashonrú mod!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Rabhadh&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: D’fhéadfadh sé go gcuirfí roinnt gnéithe QoL ar ceal freisin, amhail nuashonrú mod!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-105"/>
         <source>&amp;Downloads:</source>
-        <translation>Íosló&amp;dálacha:</translation>
+        <translation type="vanished">Íosló&amp;dálacha:</translation>
     </message>
     <message>
-        <location line="-146"/>
+        <location line="-6"/>
         <source>On Launch</source>
         <translation>Ar an Seoladh</translation>
     </message>
@@ -7350,171 +7931,153 @@ B’fhéidir go mbeidh ort do mhodhanna a shocrú mar tá an cluiche fós ag log
         <translation type="vanished">Bain</translation>
     </message>
     <message>
-        <location line="+447"/>
         <source>Seconds to wait until the requests are terminated</source>
-        <translation>Soicindí le fanacht go dtí go mbeidh deireadh leis na hiarratais</translation>
+        <translation type="vanished">Soicindí le fanacht go dtí go mbeidh deireadh leis na hiarratais</translation>
     </message>
     <message>
-        <location line="-157"/>
         <source>Detect and show mod incompatibilities (experimental)</source>
-        <translation>Neamh-chomhoiriúnachtaí mod a bhrath agus a thaispeáint (turgnamhach)</translation>
+        <translation type="vanished">Neamh-chomhoiriúnachtaí mod a bhrath agus a thaispeáint (turgnamhach)</translation>
     </message>
     <message>
-        <location line="+70"/>
         <source>&amp;Stop logging when log overflows</source>
-        <translation>&amp;Stop ag logáil nuair a sceitheann loga</translation>
+        <translation type="vanished">&amp;Stop ag logáil nuair a sceitheann loga</translation>
     </message>
     <message>
         <source>Download game files during instance creation</source>
         <translation type="vanished">Íoslódáil comhaid cluiche le linn chruthú samplaí</translation>
     </message>
     <message>
-        <location line="-347"/>
+        <location line="+13"/>
         <source>Set to 0 to only check on launch</source>
         <translation>Socraigh go 0 le seiceáil ar an seoladh amháin</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="-162"/>
         <source>Do you want to proceed anyway?</source>
-        <translation>Ar mhaith leat ar aghaidh a leanúint ar aon nós?</translation>
+        <translation type="vanished">Ar mhaith leat ar aghaidh a leanúint ar aon nós?</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+247"/>
         <source>Keep track of mod metadata</source>
-        <translation>Coinnigh súil ar mheiteashonraí an mhodha</translation>
+        <translation type="vanished">Coinnigh súil ar mheiteashonraí an mhodha</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Automatically detect, install, and update mod dependencies.</source>
-        <translation>Braith, suiteáil agus nuashonraigh spleáchais mod go huathoibríoch.</translation>
+        <translation type="vanished">Braith, suiteáil agus nuashonraigh spleáchais mod go huathoibríoch.</translation>
     </message>
     <message>
-        <location line="-363"/>
+        <location line="+59"/>
         <source>The menubar is more friendly for keyboard-driven interaction.</source>
         <translation>Tá an barra roghchláir níos cairdiúla le haghaidh idirghníomhaíochta le méarchlár.</translation>
     </message>
     <message>
-        <location line="+562"/>
         <source>Concurrent Task Limit:</source>
-        <translation>Teorainn Tascanna Comhuaineacha:</translation>
+        <translation type="vanished">Teorainn Tascanna Comhuaineacha:</translation>
     </message>
     <message>
-        <location line="-651"/>
         <source>&amp;By last launched</source>
-        <translation>&amp;De réir lainse is deireanaí</translation>
+        <translation type="vanished">&amp;De réir lainse is deireanaí</translation>
     </message>
     <message>
-        <location line="+353"/>
         <source>I&amp;nstances:</source>
-        <translation>Á&amp;isc:</translation>
+        <translation type="vanished">Á&amp;isc:</translation>
     </message>
     <message>
-        <location line="+132"/>
         <source>Console</source>
-        <translation>Consól</translation>
+        <translation type="vanished">Consól</translation>
     </message>
     <message>
-        <location line="-13"/>
         <source>When creating a new modpack instance, suggest updating an existing instance instead.</source>
-        <translation>Agus cás nua modpack á chruthú, mol duit cás atá ann cheana a nuashonrú ina ionad.</translation>
+        <translation type="vanished">Agus cás nua modpack á chruthú, mol duit cás atá ann cheana a nuashonrú ina ionad.</translation>
     </message>
     <message>
         <source>This is already your primary instance directory.</source>
         <translation type="vanished">Seo é do phríomh-eolaire samplach cheana féin.</translation>
     </message>
     <message>
-        <location line="-79"/>
         <source>&amp;Icons:</source>
-        <translation>De&amp;ilbhíní:</translation>
+        <translation type="vanished">De&amp;ilbhíní:</translation>
     </message>
     <message>
-        <location line="-403"/>
         <source>By &amp;name</source>
-        <translation>De réir ai&amp;nm</translation>
+        <translation type="vanished">De réir ai&amp;nm</translation>
     </message>
     <message>
         <source>Additional instance directories</source>
         <translation type="vanished">Eolairí samplaí breise</translation>
     </message>
     <message>
-        <location line="+320"/>
         <source>&amp;Skins:</source>
-        <translation>&amp;Cultacha:</translation>
+        <translation type="vanished">&amp;Cultacha:</translation>
     </message>
     <message>
         <source>Duplicate directory</source>
         <translation type="vanished">Eolaire dúblach</translation>
     </message>
     <message>
-        <location line="-208"/>
+        <location line="-145"/>
         <source>Updater</source>
         <translation>Nuashonraitheoir</translation>
     </message>
     <message>
-        <location line="-10"/>
+        <location line="+148"/>
         <source>&amp;Replace toolbar with menubar</source>
         <translation>&amp;In ionad barra uirlisí leis an mbarra roghchláir</translation>
     </message>
     <message>
-        <location line="+182"/>
         <source>Folders</source>
-        <translation>Fillteáin</translation>
+        <translation type="vanished">Fillteáin</translation>
     </message>
     <message>
         <source>By total time &amp;played</source>
         <translation type="vanished">De réir an ama iomláin a &amp;imríodh</translation>
     </message>
     <message>
-        <location line="-33"/>
         <location filename="../launcher/ui/pages/global/LauncherPage.h" line="+59"/>
         <source>General</source>
         <translation>Ginearálta</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="-16"/>
-        <source>Do you really want to use this path? Selecting &quot;No&quot; will close this and not alter your instance path.</source>
-        <translation>An bhfuil tú cinnte gur mian leat an cosán seo a úsáid? Má roghnaíonn tú &quot;Níl&quot;, dúnfar é seo agus ní athrófar do chosán samplach.</translation>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="-133"/>
+        <source>Do you really want to use this path? Selecting &quot;No&quot; will close this and not alter your instance path.</source>
+        <translation type="vanished">An bhfuil tú cinnte gur mian leat an cosán seo a úsáid? Má roghnaíonn tú &quot;Níl&quot;, dúnfar é seo agus ní athrófar do chosán samplach.</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="-142"/>
         <source>Check for updates automatically</source>
         <translation>Seiceáil le haghaidh nuashonruithe go huathoibríoch</translation>
     </message>
     <message>
-        <location line="+182"/>
         <source>&amp;Auto Java Download:</source>
-        <translation>&amp;Íoslódáil Uathoibríoch Java:</translation>
+        <translation type="vanished">&amp;Íoslódáil Uathoibríoch Java:</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+9"/>
         <source>You&apos;re trying to specify an instance folder which was granted temporarily via Flatpak.
 This is known to cause problems. After a restart the launcher might break, because it will no longer have access to that directory.
 
 Granting %1 access to it via Flatseal is recommended.</source>
-        <translation>Tá tú ag iarraidh fillteán samplach a shonrú a deonaíodh go sealadach trí Flatpak.
+        <translation type="vanished">Tá tú ag iarraidh fillteán samplach a shonrú a deonaíodh go sealadach trí Flatpak.
 Is eol go mbíonn fadhbanna mar thoradh air seo. Tar éis atosaithe, d&apos;fhéadfadh an lainseálaí briseadh, mar ní bheidh rochtain aige ar an eolaire sin a thuilleadh.
 
 Moltar rochtain a thabhairt do %1 air trí Flatseal.</translation>
     </message>
     <message>
-        <location line="-22"/>
         <source>Instance Folder</source>
-        <translation>Fillteán Áisc</translation>
+        <translation type="vanished">Fillteán Áisc</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>You&apos;re trying to specify an instance folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
-        <translation>Tá tú ag iarraidh fillteán samplach a shonrú a bhfuil &apos;!&apos; amháin ar a laghad ina chonair. Is eol go mbíonn fadhbanna ag baint le Java, más amhlaidh atá, ní thosóidh do chásanna (is dócha)!</translation>
+        <translation type="vanished">Tá tú ag iarraidh fillteán samplach a shonrú a bhfuil &apos;!&apos; amháin ar a laghad ina chonair. Is eol go mbíonn fadhbanna ag baint le Java, más amhlaidh atá, ní thosóidh do chásanna (is dócha)!</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+142"/>
         <source>Store version information provided by mod providers (like Modrinth or CurseForge) for mods.</source>
-        <translation>Stóráil faisnéis leagan arna soláthar ag soláthraithe mod (cosúil le Modrinth nó CurseForge) le haghaidh mods.</translation>
+        <translation type="vanished">Stóráil faisnéis leagan arna soláthar ag soláthraithe mod (cosúil le Modrinth nó CurseForge) le haghaidh mods.</translation>
     </message>
     <message>
-        <location line="-389"/>
         <source>Ask what to do</source>
-        <translation>Fiafraigh cad atá le déanamh</translation>
+        <translation type="vanished">Fiafraigh cad atá le déanamh</translation>
     </message>
 </context>
 <context>
@@ -7763,6 +8326,11 @@ Ar cheart é a bhaint anois?</translation>
         <location filename="../launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="+15"/>
         <source>Are you sure you want to remove pack %1?</source>
         <translation>An bhfuil tú cinnte gur mian leat pacáiste %1 a bhaint?</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/legacy_ftb/Page.h" line="+66"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -9520,7 +10088,7 @@ Déan cinnte go bhfuil muinín agat as an URL freisin.
 <context>
     <name>MinecraftInstance</name>
     <message>
-        <location filename="../launcher/minecraft/MinecraftInstance.cpp" line="+1070"/>
+        <location filename="../launcher/minecraft/MinecraftInstance.cpp" line="+1071"/>
         <source>&lt;ACCESS TOKEN&gt;</source>
         <translation>&lt;CEADCHOMHARTHA ROCHTANA&gt;</translation>
     </message>
@@ -9599,6 +10167,7 @@ Déan cinnte go bhfuil muinín agat as an URL freisin.
     <name>MinecraftPage</name>
     <message>
         <location filename="../launcher/ui/pages/global/MinecraftPage.h" line="+54"/>
+        <location line="+3"/>
         <source>Minecraft</source>
         <translation>Minecraft</translation>
     </message>
@@ -9635,12 +10204,12 @@ Déan cinnte go bhfuil muinín agat as an URL freisin.
 <context>
     <name>MinecraftSettingsWidget</name>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+189"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+263"/>
         <source>×</source>
         <translation>×</translation>
     </message>
     <message>
-        <location line="+389"/>
+        <location line="+557"/>
         <source>Java</source>
         <translation>Java</translation>
     </message>
@@ -9660,17 +10229,17 @@ Déan cinnte go bhfuil muinín agat as an URL freisin.
         <translation>Quilt</translation>
     </message>
     <message>
-        <location line="-406"/>
+        <location line="-611"/>
         <source>Start Minecraft maximized</source>
         <translation>Tosaigh Minecraft uasmhéadaithe</translation>
     </message>
     <message>
-        <location line="+724"/>
+        <location line="+1028"/>
         <source>Custom Commands</source>
         <translation>Orduithe Oiriúnaithe</translation>
     </message>
     <message>
-        <location line="-738"/>
+        <location line="-1018"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: The maximized option may not be fully supported on all Minecraft versions.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Rabhadh&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Seans nach dtacaítear go hiomlán leis an rogha uasmhéadaithe ar gach leagan de Minecraft.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -9679,17 +10248,17 @@ Déan cinnte go bhfuil muinín agat as an URL freisin.
         <translation type="vanished">Úsáid suiteáil chórais SDL</translation>
     </message>
     <message>
-        <location line="+270"/>
+        <location line="+403"/>
         <source>Always show durations in &amp;hours</source>
         <translation>Taispeáin fad ama i &amp;uair an chloig i gcónaí</translation>
     </message>
     <message>
-        <location line="+403"/>
+        <location line="+541"/>
         <source>Enable MangoHud</source>
         <translation>Cumasaigh MangoHud</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+60"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+80"/>
         <source>Custom</source>
         <translation>Saincheaptha</translation>
     </message>
@@ -9699,17 +10268,17 @@ Déan cinnte go bhfuil muinín agat as an URL freisin.
         <translation>Réamhshocruithe réimse tapa</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+25"/>
         <source>&amp;Record time playing this instance</source>
         <translation>&amp;Taifead an t-am ag imirt an tsamhail seo</translation>
     </message>
     <message>
-        <location line="+158"/>
+        <location line="+172"/>
         <source>Sets Windows&apos; GPU preference for this Java installation to High performance. Affects every app using the same javaw.exe.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="-582"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="-896"/>
         <source>&amp;Window Size:</source>
         <translation>&amp;Méid Fuinneoige:</translation>
     </message>
@@ -9719,99 +10288,99 @@ Déan cinnte go bhfuil muinín agat as an URL freisin.
         <translation>Roghnaigh Fillteán Pacáistí Sonraí Domhanda</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+91"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+256"/>
         <source>Allows installing data packs across all worlds if an applicable mod is installed.
 It is most likely you will need to change the path - please refer to the mod&apos;s website.</source>
         <translation>Ceadaíonn sé pacáistí sonraí a shuiteáil ar fud na ndomhan uile má tá mod infheidhme suiteáilte.
 Is dóichí go mbeidh ort an cosán a athrú - féach ar shuíomh Gréasáin an mhod le do thoil.</translation>
     </message>
     <message>
-        <location line="-161"/>
+        <location line="-142"/>
         <source>When the game window opens, hide the launcher</source>
         <translation>Nuair a osclaíonn fuinneog an chluiche, cuir an lainseálaí i bhfolach</translation>
     </message>
     <message>
-        <location line="+557"/>
+        <location line="+660"/>
         <source>&amp;GLFW library path:</source>
         <translation>Cosán leabharlainne &amp;GLFW:</translation>
     </message>
     <message>
-        <location line="-224"/>
+        <location line="-302"/>
         <source>Server address:</source>
         <translation>Seoladh freastalaithe:</translation>
     </message>
     <message>
-        <location line="-220"/>
+        <location line="-294"/>
         <source>&amp;Console Window</source>
         <translation>Fuinneog &amp;Consóil</translation>
     </message>
     <message>
-        <location line="+191"/>
+        <location line="+250"/>
         <source>Enable Auto-&amp;join</source>
         <translation>Cumasaigh Uath-&amp;pháirteachas</translation>
     </message>
     <message>
-        <location line="+323"/>
+        <location line="+422"/>
         <source>&amp;Performance</source>
         <translation>&amp;Feidhmíocht</translation>
     </message>
     <message>
-        <location line="-98"/>
+        <location line="-104"/>
         <source>Enable online fixes (experimental)</source>
         <translation>Cumasaigh socruithe ar líne (turgnamhach)</translation>
     </message>
     <message>
-        <location line="-606"/>
+        <location line="-908"/>
         <source>The settings here are overrides for global settings.</source>
         <translation>Is sáruithe ar shocruithe domhanda iad na socruithe anseo.</translation>
     </message>
     <message>
-        <location line="+216"/>
+        <location line="+381"/>
         <source>When the game quits, hide the console window</source>
         <translation>Nuair a scoireadh an cluiche, cuir fuinneog an chonsóil i bhfolach</translation>
     </message>
     <message>
-        <location line="+274"/>
+        <location line="+348"/>
         <source>Babric</source>
         <translation>Babric</translation>
     </message>
     <message>
-        <location line="-212"/>
+        <location line="-275"/>
         <source>Browse</source>
         <translation>Brabhsáil</translation>
     </message>
     <message>
-        <location line="+191"/>
+        <location line="+254"/>
         <source>Fabric</source>
         <translation>Fabric</translation>
     </message>
     <message>
-        <location line="+277"/>
+        <location line="+373"/>
         <source>Use Zink, a Mesa OpenGL driver that implements OpenGL on top of Vulkan. Performance may vary depending on the situation. Note: If no suitable Vulkan driver is found, software rendering will be used.</source>
         <translation>Úsáid Zink, tiománaí OpenGL Mesa a chuireann OpenGL i bhfeidhm ar bharr Vulkan. D’fhéadfadh feidhmíocht a bheith éagsúil ag brath ar an gcás. Tabhair faoi deara: Mura bhfaightear tiománaí Vulkan oiriúnach, úsáidfear rindreáil bogearraí.</translation>
     </message>
     <message>
-        <location line="-749"/>
+        <location line="-1084"/>
         <source>Open &amp;Global Settings</source>
         <translation>&amp;Oscail Socruithe Domhanda</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="-501"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="-515"/>
         <source>&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: The maximized option is not fully supported on this Minecraft version.&lt;/span&gt;</source>
         <translation>&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Rabhadh&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Ní thacaítear go hiomlán leis an rogha uasmhéadaithe ar an leagan seo de Minecraft.&lt;/span&gt;</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+573"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+827"/>
         <source>Tweaks</source>
         <translation>Coigeartuithe</translation>
     </message>
     <message>
-        <location line="-344"/>
+        <location line="-433"/>
         <source>&amp;Global Data Packs</source>
         <translation>&amp;Pacáistí Sonraí Domhanda</translation>
     </message>
     <message>
-        <location line="+278"/>
+        <location line="+352"/>
         <source>Legacy Fabric</source>
         <translation>Fabraic Oidhreachta</translation>
     </message>
@@ -9821,33 +10390,33 @@ Is dóichí go mbeidh ort an cosán a athrú - féach ar shuíomh Gréasáin an 
         <translation>Ornithe</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+135"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+149"/>
         <location line="+7"/>
         <source>Path to %1 library file</source>
         <translation>Cosán chuig comhad leabharlainne %1</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="-309"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="-383"/>
         <source>When the game is launched, show the console window</source>
         <translation>Nuair a sheoltar an cluiche, taispeáin an fhuinneog consóil</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="-75"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="-89"/>
         <source>MangoHud could not be found on your system.</source>
         <translation>Níorbh fhéidir MangoHud a aimsiú ar do chóras.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+389"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+508"/>
         <source>&amp;Legacy Tweaks</source>
         <translation>&amp;Coigeartuithe Oidhreachta</translation>
     </message>
     <message>
-        <location line="+145"/>
+        <location line="+193"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Use the discrete GPU instead of the primary GPU.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Úsáid an GPU ar leith in ionad an phríomh-GPU.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-443"/>
+        <location line="-599"/>
         <source>Game &amp;Time</source>
         <translation>Cluiche &amp; Am</translation>
     </message>
@@ -9857,57 +10426,56 @@ Is dóichí go mbeidh ort an cosán a athrú - féach ar shuíomh Gréasáin an 
         <translation>Ní raibh GameMode Feral Interactive le fáil ar do chóras.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="-129"/>
         <source>pixels</source>
-        <translation>picteilíní</translation>
+        <translation type="vanished">picteilíní</translation>
     </message>
     <message>
-        <location line="+172"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+58"/>
         <source>Override &amp;Default Account</source>
         <translation>Sáraigh &amp;Cuntas Réamhshocraithe</translation>
     </message>
     <message>
-        <location line="+390"/>
+        <location line="+528"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable MangoHud&apos;s advanced performance overlay.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Cumasaigh forleagan feidhmíochta ardleibhéil MangoHud.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-107"/>
+        <location line="-134"/>
         <source>&amp;Native Libraries</source>
         <translation>Leabharla&amp;nna Dhúchais</translation>
     </message>
     <message>
-        <location line="+130"/>
+        <location line="+163"/>
         <source>Use Zink</source>
         <translation>Úsáid sinc</translation>
     </message>
     <message>
-        <location line="-696"/>
+        <location line="-973"/>
         <source>The base game only supports resolution. In order to simulate the maximized behavior the current implementation approximates the maximum display size.</source>
         <translation>Ní thacaíonn an cluiche bunúsach ach le réiteach. Chun an t-iompar uasmhéadaithe a insamhladh, déanann an cur i bhfeidhm reatha garmheastachán ar an uasmhéid taispeána.</translation>
     </message>
     <message>
-        <location line="+295"/>
+        <location line="+443"/>
         <source>Account:</source>
         <translation>Cuntas:</translation>
     </message>
     <message>
-        <location line="+391"/>
+        <location line="+517"/>
         <source>Use discrete GPU</source>
         <translation>Úsáid GPU ar leith</translation>
     </message>
     <message>
-        <location line="-256"/>
+        <location line="-349"/>
         <source>LiteLoader</source>
         <translation>LiteLoader</translation>
     </message>
     <message>
-        <location line="-212"/>
+        <location line="-275"/>
         <source>datapacks</source>
         <translation>pacaí sonraíochta</translation>
     </message>
     <message>
-        <location line="+445"/>
+        <location line="+595"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable Feral Interactive&apos;s GameMode, to potentially improve gaming performance.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Cumasaigh Mód Cluiche Feral Interactive, mar d&apos;fhéadfadh é feidhmíocht cluichíochta a fheabhsú.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -9916,12 +10484,12 @@ Is dóichí go mbeidh ort an cosán a athrú - féach ar shuíomh Gréasáin an 
         <translation type="vanished">&amp;Comhair an t-am a bhí á imirt ag an gcás seo isteach san am iomlán a bhí á imirt</translation>
     </message>
     <message>
-        <location line="-653"/>
+        <location line="-759"/>
         <source>When the game window closes, quit the launcher</source>
         <translation>Nuair a dhúnann fuinneog an chluiche, scoir an lainseálaí</translation>
     </message>
     <message>
-        <location line="+340"/>
+        <location line="+344"/>
         <source>Singleplayer world:</source>
         <translation>Domhan aon-imreora:</translation>
     </message>
@@ -9935,77 +10503,97 @@ Is dóichí go mbeidh ort an cosán a athrú - féach ar shuíomh Gréasáin an 
         <translation>&amp;Taispeáin an t-am a bhí ag imirt an tsamhail seo</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+94"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+109"/>
         <source>BTA (Babric)</source>
         <translation>BTA (Babric)</translation>
     </message>
     <message>
-        <location line="-235"/>
+        <location line="-304"/>
         <source>Folder Path</source>
         <translation>Cosán Fillteáin</translation>
     </message>
     <message>
-        <location line="+193"/>
+        <location line="+262"/>
         <source>NeoForge</source>
         <translation>NeoForge</translation>
     </message>
     <message>
-        <location line="+264"/>
+        <location line="+351"/>
         <source>Enable Feral GameMode</source>
         <translation>Cumasaigh Mód Cluiche Feral</translation>
     </message>
     <message>
-        <location line="-708"/>
+        <location line="-1031"/>
         <source>General</source>
         <translation>Ginearálta</translation>
     </message>
     <message>
-        <location line="+198"/>
+        <location line="+360"/>
         <source>When the game crashes, show the console window</source>
         <translation>Nuair a thuairteáil an cluiche, taispeáin fuinneog an chonsóil</translation>
     </message>
     <message>
-        <location line="+475"/>
+        <location line="+618"/>
         <source>Use system installation of OpenAL</source>
         <translation>Úsáid suiteáil córais OpenAL</translation>
     </message>
     <message>
-        <location line="-241"/>
+        <location line="-325"/>
         <source>Override Mod Download &amp;Loaders</source>
         <translation>Sáraigh Íoslódálacha &amp; Luchtaitheoirí Mod</translation>
     </message>
     <message>
-        <location line="+160"/>
+        <location line="+238"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Emulates usages of old online services which are no longer operating.&lt;/p&gt;&lt;p&gt;Current fixes include: skin and online mode support.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Déanann sé aithris ar úsáidí seanseirbhísí ar líne nach bhfuil ag feidhmiú a thuilleadh.&lt;/p&gt;&lt;p&gt;I measc na socruithe reatha tá: tacaíocht don chraiceann agus don mhodh ar líne.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+74"/>
+        <location line="+77"/>
         <source>Use system installation of GLFW</source>
         <translation>Úsáid suiteáil córais GLFW</translation>
     </message>
     <message>
-        <location line="-372"/>
+        <location line="-486"/>
         <source>Show time spent &amp;playing instances</source>
         <translation>&amp;Taispeáin an t-am a caitheadh ag imirt cásanna</translation>
     </message>
     <message>
-        <location line="-264"/>
+        <location line="-422"/>
         <source>Game &amp;Window</source>
         <translation>&amp;Fuinneog Cluiche</translation>
     </message>
     <message>
-        <location line="+271"/>
+        <location line="+27"/>
+        <source>Start the game in a maximized window instead of the size below.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+71"/>
+        <source>Size of the game window, in pixels</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+94"/>
+        <source>px</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+45"/>
+        <source>Pre&amp;set</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+192"/>
         <source>&amp;Record time spent playing instances</source>
         <translation>&amp;Taifead an t-am a chaitear ag imirt cásanna</translation>
     </message>
     <message>
-        <location line="+348"/>
+        <location line="+459"/>
         <source>&amp;OpenAL library path:</source>
         <translation>Cosán leabharlainne &amp;OpenAL:</translation>
     </message>
     <message>
-        <location line="+96"/>
+        <location line="+132"/>
         <source>Runs OpenGL on the CPU (Mesa llvmpipe). Use this only if Minecraft crashes at startup because your graphics hardware or driver is too old or missing. It works on almost any PC but is slow. The renderer (about 40 MB) is downloaded once on the first launch.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -10025,7 +10613,7 @@ Is dóichí go mbeidh ort an cosán a athrú - féach ar shuíomh Gréasáin an 
         <translation>Athróga Timpeallachta</translation>
     </message>
     <message>
-        <location line="-485"/>
+        <location line="-632"/>
         <source>Show the &amp;total time played across instances</source>
         <translation>&amp;Taispeáin an t-am iomlán a imríodh trasna cásanna</translation>
     </message>
@@ -11032,6 +11620,11 @@ Nuashonraigh %1 le do thoil!</translation>
         <translation>Modrinth</translation>
     </message>
     <message>
+        <location line="+1"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/modplatform/modrinth/ModrinthPage.ui" line="-60"/>
         <source>Filter options</source>
         <translation>Roghanna scagaire</translation>
@@ -11068,6 +11661,89 @@ Nuashonraigh %1 le do thoil!</translation>
     </message>
 </context>
 <context>
+    <name>ModsPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/ModsPage.ui" line="+53"/>
+        <source>Mod management</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Store version information provided by mod providers (like Modrinth or CurseForge) for mods.</source>
+        <translation type="unfinished">Stóráil faisnéis leagan arna soláthar ag soláthraithe mod (cosúil le Modrinth nó CurseForge) le haghaidh mods.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Keep track of mod metadata</source>
+        <translation type="unfinished">Coinnigh súil ar mheiteashonraí an mhodha</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Stores version info from Modrinth and CurseForge, which mod updating relies on.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Disabling mod metadata may also disable some QoL features, such as mod updating!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Rabhadh&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: D’fhéadfadh sé go gcuirfí roinnt gnéithe QoL ar ceal freisin, amhail nuashonrú mod!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Automatically detect, install, and update mod dependencies.</source>
+        <translation type="unfinished">Braith, suiteáil agus nuashonraigh spleáchais mod go huathoibríoch.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Install dependencies automatically</source>
+        <translation type="unfinished">Suiteáil spleáchais go huathoibríoch</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Detects, installs and updates the mods that other mods need.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Currently this just shows mods which are not marked as compatible with the current Minecraft version.</source>
+        <translation type="unfinished">Faoi láthair ní thaispeánann sé seo ach mods nach bhfuil marcáilte mar chomhoiriúnach leis an leagan reatha de Minecraft.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Detect and show mod incompatibilities (experimental)</source>
+        <translation type="unfinished">Neamh-chomhoiriúnachtaí mod a bhrath agus a thaispeáint (turgnamhach)</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Flags mods that aren&apos;t marked as compatible with the instance&apos;s Minecraft version.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>When creating a new modpack instance, suggest updating an existing instance instead.</source>
+        <translation type="unfinished">Agus cás nua modpack á chruthú, mol duit cás atá ann cheana a nuashonrú ina ionad.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Suggest to update an existing instance during modpack installation</source>
+        <translation type="unfinished">Moltar sampla atá ann cheana a nuashonrú le linn suiteáil modpack</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>When you install a modpack, offers to update an existing instance of it instead.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/ModsPage.h" line="+53"/>
+        <source>Mods and modpacks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Minecraft</source>
+        <translation type="unfinished">Minecraft</translation>
+    </message>
+</context>
+<context>
     <name>MultipleOptionsTask</name>
     <message>
         <location filename="../launcher/tasks/MultipleOptionsTask.cpp" line="+60"/>
@@ -11083,7 +11759,7 @@ Nuashonraigh %1 le do thoil!</translation>
 <context>
     <name>MyReportsDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+162"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+177"/>
         <location line="+4"/>
         <source>My Reports</source>
         <translation type="unfinished"></translation>
@@ -11309,7 +11985,7 @@ Nuashonraigh %1 le do thoil!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+75"/>
+        <location line="+83"/>
         <source>This looks like a connection problem on your side, not a launcher bug. Please don&apos;t report it unless it keeps happening on a working connection.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11319,7 +11995,17 @@ Nuashonraigh %1 le do thoil!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+64"/>
+        <location line="+21"/>
+        <source>This is a problem with free space on your drive, not a launcher bug. Free up some space, then press Retry.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>Show every file that failed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+61"/>
         <source>Network error: %1</source>
         <translation type="unfinished">Earráid líonra: %1</translation>
     </message>
@@ -11378,7 +12064,7 @@ Nuashonraigh %1 le do thoil!</translation>
 <context>
     <name>NewInstanceDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="+117"/>
+        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="+116"/>
         <source>OK</source>
         <translation>Ceart go leor</translation>
     </message>
@@ -11394,7 +12080,7 @@ Nuashonraigh %1 le do thoil!</translation>
         <translation>Ásc Nua</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="-113"/>
+        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="-112"/>
         <source>No group</source>
         <translation>Gan aon ghrúpa</translation>
     </message>
@@ -11412,7 +12098,7 @@ Nuashonraigh %1 le do thoil!</translation>
         <translation type="vanished">Eolaire ar fáil</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="+28"/>
+        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="+27"/>
         <source>Cancel</source>
         <translation>Cealaigh</translation>
     </message>
@@ -11964,19 +12650,19 @@ An bhfuil tú cinnte?</translation>
         <translation type="vanished">Deireadh leis seo níos déanaí.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/PageContainer.cpp" line="+388"/>
-        <location line="+44"/>
-        <source>Search settings…</source>
+        <location filename="../launcher/ui/widgets/PageContainer.cpp" line="+450"/>
+        <location line="+165"/>
+        <source>Search Settings...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-43"/>
-        <location line="+44"/>
+        <location line="-164"/>
+        <location line="+165"/>
         <source>Search all settings (Ctrl+F). Several words narrow the results down.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+297"/>
+        <location line="+328"/>
         <source>No settings match &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11989,9 +12675,14 @@ An bhfuil tú cinnte?</translation>
 <context>
     <name>PageDialog</name>
     <message>
-        <location filename="../launcher/ui/pagedialog/PageDialog.cpp" line="+47"/>
+        <location filename="../launcher/ui/pagedialog/PageDialog.cpp" line="+106"/>
         <source>&amp;OK</source>
         <translation>&amp;Ceart go leor</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>&amp;Apply</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+2"/>
@@ -13442,17 +14133,17 @@ Roghnaigh d&apos;ainm go cúramach:</translation>
 <context>
     <name>ProxyPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+45"/>
+        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+66"/>
         <source>Type</source>
         <translation>Cineál</translation>
     </message>
     <message>
-        <location line="+39"/>
+        <location line="+195"/>
         <source>&amp;HTTP</source>
         <translation>&amp;HTTP</translation>
     </message>
     <message>
-        <location line="-20"/>
+        <location line="-100"/>
         <source>&amp;None</source>
         <translation>&amp;Níl aon cheann</translation>
     </message>
@@ -13462,47 +14153,92 @@ Roghnaigh d&apos;ainm go cúramach:</translation>
         <translation>Seachfhreastalaí</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+90"/>
+        <location line="+3"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+266"/>
         <source>Authentication</source>
         <translation>Fíordheimhniú</translation>
     </message>
     <message>
-        <location line="-122"/>
+        <location line="-377"/>
         <source>This only applies to the launcher. Minecraft does not accept proxy settings.</source>
         <translation>Ní bhaineann sé seo ach leis an lainseálaí. Ní ghlacann Minecraft le socruithe seachfhreastalaí.</translation>
     </message>
     <message>
-        <location line="+141"/>
+        <location line="+522"/>
         <source>&amp;Password:</source>
         <translation>&amp;Pasfhocal:</translation>
     </message>
     <message>
-        <location line="-122"/>
+        <location line="-464"/>
         <source>Uses your system&apos;s default proxy settings.</source>
         <translation>Úsáideann sé socruithe seachfhreastalaí réamhshocraithe do chórais.</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+13"/>
+        <source>Reads the address and port from your operating system.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+50"/>
+        <source>Connects directly; no proxy is used.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
         <source>&amp;SOCKS5</source>
         <translation>&amp;SOCKS5</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+10"/>
+        <source>Routes the launcher&apos;s traffic through a SOCKS5 server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+50"/>
+        <source>Routes the launcher&apos;s traffic through an HTTP server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
         <source>&amp;Address and Port</source>
         <translation>&amp;Seoladh agus Port</translation>
     </message>
     <message>
-        <location line="+63"/>
+        <location line="+59"/>
+        <source>Server &amp;address:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Host name or IP address and port of the proxy server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+124"/>
         <source>&amp;Username:</source>
         <translation>&amp;Ainm úsáideora:</translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location line="+10"/>
+        <source>Only needed if the proxy asks for a login.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+86"/>
+        <source>Sent to the proxy server only.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+41"/>
         <source>Note: Proxy username and password are stored in plain text inside the launcher&apos;s configuration file!</source>
         <translation>Nóta: Stóráiltear ainm úsáideora agus pasfhocal an seachfhreastalaí i ngnáththéacs taobh istigh de chomhad cumraíochta an lainseálaí!</translation>
     </message>
     <message>
-        <location line="-136"/>
+        <location line="-512"/>
         <source>Use s&amp;ystem settings</source>
         <translation>&amp;Úsáid socruithe an chórais</translation>
     </message>
@@ -14609,7 +15345,7 @@ Ainm nua: %2</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+25"/>
         <source>Waiting for a dev to check it</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14640,7 +15376,7 @@ Ainm nua: %2</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-199"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-211"/>
         <source>Fixed</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14651,7 +15387,7 @@ Ainm nua: %2</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+8"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+20"/>
         <source>Won&apos;t be fixed</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14669,6 +15405,36 @@ Ainm nua: %2</translation>
     <message>
         <location line="+2"/>
         <source>Not caused by the launcher - most likely a mod, Java or the game</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A connection problem on your side - check your internet, VPN, proxy or firewall, then try again</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Not enough free disk space - free up space on the drive the launcher uses, then try again</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Already fixed - please update the launcher to the latest version</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Blocked by antivirus software or folder permissions - add the launcher and its folder to your antivirus exclusions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A secure connection problem - check your computer&apos;s date and time, and turn off HTTPS scanning in your antivirus or proxy</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A server was down or overloaded (Mojang, Microsoft or a mod site) - please try again later</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -14708,7 +15474,7 @@ Ainm nua: %2</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-23"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-35"/>
         <source>Waiting</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14734,6 +15500,36 @@ Ainm nua: %2</translation>
     </message>
     <message>
         <location line="+4"/>
+        <source>Network</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Disk space</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Update needed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Antivirus</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Secure connection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Server down</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
         <source>Planned</source>
         <translation type="unfinished"></translation>
     </message>
@@ -17324,6 +18120,11 @@ tá inheritsFrom ar iarraidh</translation>
         <source>Search and filter...</source>
         <translation>Cuardaigh agus scagadh...</translation>
     </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/technic/TechnicPage.h" line="+63"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>TexturePackFolderModel</name>
@@ -17538,7 +18339,7 @@ An bhfuil tú cinnte gur mhaith leat é seo a dhéanamh?</translation>
 <context>
     <name>TranslationsModel</name>
     <message>
-        <location filename="../launcher/translations/TranslationsModel.cpp" line="+414"/>
+        <location filename="../launcher/translations/TranslationsModel.cpp" line="+416"/>
         <source>The native language name.</source>
         <translation>Ainm na teanga dhúchais.</translation>
     </message>

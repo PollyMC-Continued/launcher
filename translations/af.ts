@@ -4,98 +4,108 @@
 <context>
     <name>APIPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+233"/>
+        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+545"/>
         <source>&amp;Microsoft Authentication</source>
         <translation>&amp;Microsoft-Verifikasie</translation>
     </message>
     <message>
-        <location line="-66"/>
+        <location line="-186"/>
         <source>Legacy FML Libraries Server</source>
         <translation>Legacy FML-biblioteke Server</translation>
     </message>
     <message>
-        <location line="+208"/>
+        <location line="+343"/>
         <source>Note: you probably don&apos;t need to set this if CurseForge already works.</source>
         <translation>Let wel: jy hoef waarskynlik nie die te stel as CurseForge reeds werk nie.</translation>
     </message>
     <message>
-        <location line="-331"/>
+        <location line="-658"/>
         <source>&amp;Pastebin Service</source>
         <translation>&amp;&quot;Pastebin&quot; Dienste</translation>
     </message>
     <message>
-        <location line="+215"/>
+        <location line="+520"/>
         <source>Note: you probably don&apos;t need to set this if logging in via Microsoft Authentication already works.</source>
         <translation>Let wel: Jy hoef dit waarskynlik nie te stel as aanmelding via Microsoft-verifikasie reeds werk nie.</translation>
     </message>
     <message>
-        <location line="-58"/>
+        <location line="-129"/>
         <source>User Agent</source>
         <translation>Gebruiker Agent</translation>
     </message>
     <message>
-        <location line="+184"/>
+        <location line="+368"/>
         <source>Enable fallback to Modrinth for blocked mods</source>
         <translation>wysigings</translation>
     </message>
     <message>
-        <location line="-158"/>
+        <location line="-300"/>
         <source>&amp;API Keys</source>
         <translation>&amp;API Sleutels</translation>
     </message>
     <message>
-        <location line="-124"/>
+        <location line="-292"/>
         <source>Meta&amp;data Server</source>
         <translation>Meta&amp;data Bediener</translation>
     </message>
     <message>
-        <location line="+185"/>
+        <location line="+403"/>
         <source>Mod&amp;rinth</source>
         <translation>Mod&amp;rinth</translation>
     </message>
     <message>
-        <location line="-238"/>
+        <location line="-511"/>
         <source>Paste Service &amp;Type</source>
         <translation>Plakdiens &amp; Tipe</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+79"/>
         <source>Note: you probably want to change or clear the Base URL after changing the paste service type.</source>
         <translation>Neem in ag: jy sal waarskynlik die &quot;Base URL&quot; wil verander or verwyder na jy die tipe &quot;paste service&quot; verander.</translation>
     </message>
     <message>
-        <location line="-20"/>
+        <location line="-10"/>
         <source>Base &amp;URL</source>
         <translation>Basis &amp;URL</translation>
     </message>
     <message>
-        <location line="+240"/>
+        <location line="-59"/>
+        <source>Where &quot;Upload Log&quot; sends the game log.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+539"/>
         <source>Use None</source>
         <translation>Gebruik Geen</translation>
     </message>
     <message>
-        <location line="+36"/>
+        <location line="+31"/>
         <source>&amp;CurseForge</source>
         <translation>&amp;CurseForge</translation>
     </message>
     <message>
-        <location line="+79"/>
+        <location line="+76"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: you only need to set this to access private data.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Let wel: Jy hoef dit slegs te stel om toegang tot privaat data te verkry.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-17"/>
+        <location line="+51"/>
+        <source>Downloads blocked CurseForge mods from Modrinth instead.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-61"/>
         <source>&amp;Technic</source>
         <translation>&amp;Technic</translation>
     </message>
     <message>
-        <location line="-328"/>
-        <location line="+45"/>
-        <location line="+32"/>
-        <location line="+50"/>
-        <location line="+45"/>
-        <location line="+116"/>
-        <location line="+50"/>
+        <location line="-554"/>
+        <location line="+77"/>
+        <location line="+74"/>
+        <location line="+144"/>
+        <location line="+93"/>
+        <location line="+135"/>
+        <location line="+54"/>
         <source>Use Default</source>
         <translation>Gebruik Standaard</translation>
     </message>
@@ -104,7 +114,7 @@
         <translation type="vanished">Verfris op begin</translation>
     </message>
     <message>
-        <location line="-309"/>
+        <location line="-519"/>
         <source>You can set this to a third-party metadata server to use patched libraries or other hacks.</source>
         <translation>Jy kan dit op &apos;n derdeparty-metadatabediener stel om &apos;gepatchte&apos; biblioteke of ander &apos;hacks&apos; te gebruik.</translation>
     </message>
@@ -114,27 +124,32 @@
         <translation>Dienste</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+32"/>
+        <location line="+3"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+74"/>
         <source>You can set this to another server if you have problems with downloading assets.</source>
         <translation>Jy kan dié na &apos;n ander bediener stel indien jy probleme ondervind met die aflaai van bates.</translation>
     </message>
     <message>
-        <location line="-6"/>
+        <location line="-42"/>
         <source>Assets Server</source>
         <translation>Bates Bediener</translation>
     </message>
     <message>
-        <location line="+79"/>
+        <location line="+192"/>
         <source>Enter a custom User Agent here. The special string $LAUNCHER_VER will be replaced with the version of the launcher.</source>
         <translation>Voeg in &apos;n persoonlike Gebruiker Agent hier. Die spesiale string $LAUNCHER_VER sal vervang word met die weergawe van die &quot;launcher&quot;.</translation>
     </message>
     <message>
-        <location line="+103"/>
+        <location line="+156"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: you only need to set this to access private data. Read the &lt;a href=&quot;https://docs.modrinth.com/api/#authentication&quot;&gt;documentation&lt;/a&gt; for more information.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Let wel: jy hoef slegs die te stel om toegang tot private data te verkry. Lees die &lt;a href=&quot;https://docs.modrinth.com/api/#authentication&quot;&gt;dokumentasie&lt;/a&gt; vir meer inligting.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-144"/>
+        <location line="-232"/>
         <source>You can set this to another server if you have problems with downloading legacy FML libraries (Minecraft 1.5.2 and earlier).</source>
         <translation>Jy kan dit na ’n ander server stel as jy probleme ondervind met die aflaai van legacy FML-biblioteke (Minecraft 1.5.2 en vroeër).</translation>
     </message>
@@ -454,7 +469,7 @@
         <translation type="vanished">Fout</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+96"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+203"/>
         <source>Add &amp;Offline</source>
         <translation>Voeg by &amp;Vanlyn</translation>
     </message>
@@ -524,12 +539,17 @@ As jy nuut hier is kan jy die &quot;Voeg Microsoft By&quot;-knoppie kies om jou 
         <translation>Rekeninge</translation>
     </message>
     <message>
+        <location line="+10"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="-44"/>
         <source>&amp;No Default</source>
         <translation>&amp;Geen Standaard</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+106"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+128"/>
         <source>Context menu</source>
         <translation>Kontekslys</translation>
     </message>
@@ -544,7 +564,7 @@ As jy nuut hier is kan jy die &quot;Voeg Microsoft By&quot;-knoppie kies om jou 
         <translation>&amp;Voeg Microsoft By</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+65"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+58"/>
         <source>Do you really want to delete this account?</source>
         <translation>Wil jy rerig die rekening verwyder?</translation>
     </message>
@@ -554,7 +574,7 @@ As jy nuut hier is kan jy die &quot;Voeg Microsoft By&quot;-knoppie kies om jou 
         <translation>Voer asseblief jou gewenste gebruikersnaam in om jou vanlyn rekening by te voeg.</translation>
     </message>
     <message>
-        <location line="-86"/>
+        <location line="-83"/>
         <source>Welcome!
 You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get started.</source>
         <translation>Welkom!
@@ -566,7 +586,7 @@ Jy kan ’n Microsoft-, vanlyn- of Yggdrasil-(authlib-injector) rekening byvoeg 
         <translation>Geen Microsoft Outentikasie kliënt-ID was gestel nie.</translation>
     </message>
     <message>
-        <location line="+81"/>
+        <location line="+78"/>
         <source>Remove account?</source>
         <translation>Verwyder rekening?</translation>
     </message>
@@ -608,6 +628,104 @@ The account UUID stays the same, so your singleplayer progress and your selected
     </message>
 </context>
 <context>
+    <name>AdvancedPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/AdvancedPage.ui" line="+53"/>
+        <source>Tasks</source>
+        <translation type="unfinished">Take</translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>Concurrent &amp;Task Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How many background tasks may run at the same time.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>Concurrent &amp;Download Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How many files may download at the same time.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>&amp;Retry Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How often a failed task is tried again before it gives up.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>Seconds to wait until the requests are terminated</source>
+        <translation type="unfinished">Sekondes om te wag totdat die versoeke beëindig word</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>HTTP &amp;Timeout:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Seconds to wait until a network request is terminated.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+49"/>
+        <source>s</source>
+        <translation type="unfinished">s</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Console</source>
+        <translation type="unfinished">Konsole</translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>Log History &amp;Limit:</source>
+        <translation type="unfinished">Loggeskiedenis-&amp;limiet:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Lines kept before the oldest ones are dropped.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+49"/>
+        <source> lines</source>
+        <translation type="unfinished"> lyne</translation>
+    </message>
+    <message>
+        <location line="+43"/>
+        <source>&amp;Stop logging when log overflows</source>
+        <translation type="unfinished">&amp;Stop logging wanneer die log oorloop</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Old lines are not dropped; no new ones are written.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/AdvancedPage.h" line="+53"/>
+        <source>Tasks and console</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>AllVersionProxyModel</name>
     <message>
         <location filename="../launcher/ui/widgets/ModFilterWidget.cpp" line="+90"/>
@@ -621,6 +739,11 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <location filename="../launcher/ui/pages/global/AppearancePage.h" line="+54"/>
         <source>Appearance</source>
         <translation>Voorkoms</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -638,8 +761,8 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Bekyk kat pakke leêrgids.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+60"/>
-        <location line="+10"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+237"/>
+        <location line="+105"/>
         <source>Open Folder</source>
         <translation>Maak Leêgids Oop</translation>
     </message>
@@ -648,24 +771,17 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Deursigtig</translation>
     </message>
     <message>
-        <location line="-23"/>
-        <source>Appearance:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+62"/>
+        <location line="+50"/>
         <source>Reload All</source>
         <translation>Herlaai Alles</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Theme:</source>
-        <translation>Tema:</translation>
+        <translation type="vanished">Tema:</translation>
     </message>
     <message>
-        <location line="+33"/>
         <source>Launcher Font:</source>
-        <translation>Lanseerderlettertipe:</translation>
+        <translation type="vanished">Lanseerderlettertipe:</translation>
     </message>
     <message>
         <source>Cat Opacity</source>
@@ -676,12 +792,12 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">&amp;Kat Pak:</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+264"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+269"/>
         <source>[INFO] A harmless message...</source>
         <translation>[INFO] &apos;n Skadelose boodskap...</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+125"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+301"/>
         <source>Preview</source>
         <translation>Voorskou</translation>
     </message>
@@ -691,14 +807,75 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation>[FOUT] &apos;n Spookerige fout!</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-217"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-670"/>
+        <source>Look</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+62"/>
+        <source>&amp;Appearance:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Light, dark, or whatever the operating system uses.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+85"/>
+        <source>&amp;Theme:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The colours and shapes of the whole launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
         <source>View widget themes folder.</source>
         <translation>Bekyk widget tema&apos;s leêrgids.</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+61"/>
+        <source>The icon set used for buttons and lists.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
         <source>View icon themes folder.</source>
         <translation>Bekyk ikoon tema&apos;s leêrgids.</translation>
+    </message>
+    <message>
+        <location line="+66"/>
+        <source>Fonts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>&amp;Launcher Font:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The font used everywhere in the launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+65"/>
+        <location line="+132"/>
+        <source> pt</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-75"/>
+        <source>Console Fo&amp;nt:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The font used in the game console.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Cat Scaling</source>
@@ -718,7 +895,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Strek</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+59"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-321"/>
         <source>&amp;Icons:</source>
         <translation>&amp;Ikone:</translation>
     </message>
@@ -728,12 +905,11 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation>[ONTFOUTING] &apos;n Geheime ontfoutingsboodskap...</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+85"/>
         <source>Console Font:</source>
-        <translation>Konsool Lettertipe:</translation>
+        <translation type="vanished">Konsool Lettertipe:</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="-97"/>
+        <location line="-97"/>
         <source>Windows-native themes follow your Windows appearance setting. To change light/dark, use Settings &gt; Personalization &gt; Colors in Windows.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -770,7 +946,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Opdatering het geslaag</translation>
     </message>
     <message>
-        <location filename="../launcher/Application.cpp" line="+1365"/>
+        <location filename="../launcher/Application.cpp" line="+1379"/>
         <source>Incompatible system configuration</source>
         <translation>Onversoenbare stelsel-konfigurasie</translation>
     </message>
@@ -810,12 +986,12 @@ Bestudeer die Prism Launcher opdateerder-log by:
 vir besonderhede oor die laaste opdaterings-poging.</translation>
     </message>
     <message>
-        <location line="-1721"/>
+        <location line="-1731"/>
         <source>Cannot display this log since the log length surpassed %1 lines.</source>
         <translation>Kan nie hierdie log vertoon nie, aangesien die loglengte %1 reëls oorskry het.</translation>
     </message>
     <message>
-        <location line="+1543"/>
+        <location line="+1553"/>
         <source>It looks like you used %1 on %2 before. Do you want to migrate your data to the new location of %3?</source>
         <translation>Dit lyk asos jy al %1 op %2 gebruik het. Wil jy jou data migreer na die nuwe ligging van %3?</translation>
     </message>
@@ -883,7 +1059,7 @@ Kyk na die PollyMC-Continued-opdateringslogboek by:
 vir besonderhede.</translation>
     </message>
     <message>
-        <location line="-1841"/>
+        <location line="-1851"/>
         <source>Could not create data folder</source>
         <translation type="unfinished"></translation>
     </message>
@@ -919,7 +1095,7 @@ Check that you have write permission for the data folder at %2. The launcher can
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+531"/>
+        <location line="+541"/>
         <source>Loading icons…</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1043,7 +1219,7 @@ Kopieer hulle na hierdie draagbare vouer? Jou rekeninge, instellings en instansi
         <translation type="vanished">Opdatering aan die gang</translation>
     </message>
     <message>
-        <location line="-1440"/>
+        <location line="-1450"/>
         <source>Settings</source>
         <translation>instellings</translation>
     </message>
@@ -1074,7 +1250,7 @@ vir besonderhede in die laaste opdaterings poging
 Om hierdie slot te verwyder en voort te gaan, kies &quot;Ignoreer&quot; hieronder.</translation>
     </message>
     <message>
-        <location line="+1284"/>
+        <location line="+1294"/>
         <source>Old data from %1 was found, but you already have existing data for %2. Sadly you will need to migrate yourself. Do you want to be reminded of the pending data migration next time you start %2?</source>
         <translation>Ou data van %1 was gevind, maar jy het wel data vir %2. Ongelukking sal jy jouself moet migreer. Wil jy herinner word aan die hangende datamigrasie die volgende ker as jy %2 begin?</translation>
     </message>
@@ -1211,6 +1387,11 @@ Om hierdie slot te verwyder en voort te gaan, kies &quot;Ignoreer&quot; hieronde
         <location line="+13"/>
         <source>Search and filter...</source>
         <translation>Soek en filtreer...</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/atlauncher/AtlPage.h" line="+59"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -3327,6 +3508,11 @@ Instances skipped: %5</source>
         <source>Custom</source>
         <translation>Aangepas</translation>
     </message>
+    <message>
+        <location line="+1"/>
+        <source>Create</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>DataMigrationTask</name>
@@ -3786,6 +3972,25 @@ Is jy seker?</translation>
     <message>
         <location filename="../launcher/ui/pages/global/DeveloperPage.h" line="+11"/>
         <source>Developer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>DiskSpaceTask</name>
+    <message>
+        <location filename="../launcher/minecraft/update/DiskSpaceTask.cpp" line="+16"/>
+        <source>Checking free disk space...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>Not enough disk space on %1: only %2 MiB are free, but the game needs more than that to download its files.
+Free up some space on that drive (or move the launcher data folder to a bigger one) and launch again.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -4466,7 +4671,7 @@ Is jy seker jy wil dit doen?</translation>
 <context>
     <name>ExternalToolsPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.cpp" line="+101"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.cpp" line="+105"/>
         <source>JProfiler Folder</source>
         <translation>JProfiler-gids</translation>
     </message>
@@ -4562,52 +4767,52 @@ Is jy seker jy wil dit doen?</translation>
         <translation>&amp;Redigeerders</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+53"/>
         <source>&amp;Text Editor</source>
         <translation>&amp;Teksredigeerder</translation>
     </message>
     <message>
-        <location line="+15"/>
-        <location line="+47"/>
-        <location line="+79"/>
-        <location line="+60"/>
+        <location line="+20"/>
+        <location line="+81"/>
+        <location line="+137"/>
+        <location line="+84"/>
         <source>Browse</source>
         <translation>Blaai</translation>
     </message>
     <message>
-        <location line="-177"/>
+        <location line="-293"/>
         <source>Used to edit component JSON files.</source>
         <translation>Word gebruik om komponent-JSON-lêers te redigeer.</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+45"/>
         <source>&amp;MCEdit</source>
         <translation>&amp;MCEdit</translation>
     </message>
     <message>
-        <location line="+30"/>
-        <location line="+79"/>
-        <location line="+60"/>
+        <location line="+20"/>
+        <location line="+137"/>
+        <location line="+84"/>
         <source>Check</source>
         <translation>Kyk na</translation>
     </message>
     <message>
-        <location line="-122"/>
+        <location line="-186"/>
         <source>&amp;Profilers</source>
         <translation>&amp;Profileerders</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+21"/>
         <source>Profilers are accessible through the Launch dropdown menu.</source>
         <translation>Profileerders is toeganklik deur die Lanseer-aftreklys.</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+61"/>
         <source>J&amp;Profiler</source>
         <translation>J&amp;Profiler</translation>
     </message>
     <message>
-        <location line="+60"/>
+        <location line="+84"/>
         <source>&amp;VisualVM</source>
         <translation>&amp;VisualVM</translation>
     </message>
@@ -4615,6 +4820,11 @@ Is jy seker jy wil dit doen?</translation>
         <location filename="../launcher/ui/pages/global/ExternalToolsPage.h" line="+53"/>
         <source>Tools</source>
         <translation>Gereedskap</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4733,6 +4943,11 @@ Is jy seker jy wil dit doen?</translation>
         <location filename="../launcher/ui/pages/modplatform/import_ftb/ImportFTBPage.h" line="+43"/>
         <source>FTB App Import</source>
         <translation>FTB-app-invoer</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -5128,6 +5343,195 @@ Do you want to continue anyway?</source>
         <source>Search and filter...</source>
         <translation>Soek en filtreer...</translation>
     </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/flame/FlamePage.h" line="+63"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>FoldersPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.ui" line="+53"/>
+        <source>Locations</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>I&amp;nstances:</source>
+        <translation type="unfinished">I&amp;nstansies:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Every instance gets its own folder in here.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
+        <location line="+86"/>
+        <location line="+86"/>
+        <location line="+89"/>
+        <location line="+86"/>
+        <location line="+86"/>
+        <source>Browse</source>
+        <translation type="unfinished">Blaai</translation>
+    </message>
+    <message>
+        <location line="-385"/>
+        <source>&amp;Mods:</source>
+        <translation type="unfinished">&amp;Mods:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>The mods folder new instances start with.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Downloads:</source>
+        <translation type="unfinished">&amp;Aflaaie:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where downloaded files are collected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Auto Java Download:</source>
+        <translation type="unfinished">&amp;Outo-Java-aflaai:</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Folder where PollyMC-Continued stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
+        <translation type="unfinished">Gids waar PollyMC-Continued outomaties afgelaaide Java-weergawes stoor. MOET NIE dit op jou stelsel se Java-installasie stel nie.</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where auto-downloaded Java versions go.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Icons:</source>
+        <translation type="unfinished">&amp;Ikone:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Custom icons shown in the instance list.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Skins:</source>
+        <translation type="unfinished">&amp;Velle:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where downloaded account skins are cached.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+35"/>
+        <source>Downloads folder behavior</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>When enabled, in addition to the downloads folder, its sub folders will also be searched when looking for resources (e.g. when looking for blocked mods on CurseForge).</source>
+        <translation type="unfinished">Indien geaktiveer, sal die subgidse, benewens die aflaaigids, ook deursoek word wanneer na hulpbronne gesoek word (bv. wanneer na geblokkeerde mods op CurseForge gesoek word).</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Check &amp;subfolders for blocked mods</source>
+        <translation type="unfinished">Kyk in &amp;subgidse vir geblokkeerde mods</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Also searches subfolders of the downloads folder when looking for blocked mods.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>When enabled, it will move blocked resources instead of copying them.</source>
+        <translation type="unfinished">Indien geaktiveer, sal dit geblokkeerde hulpbronne skuif in plaas daarvan om hulle te kopieer.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Move blocked mods instead of copying them</source>
+        <translation type="unfinished">Skuif geblokkeerde mods in plaas van kopieer</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Moves blocked mods out of the downloads folder instead of copying them.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.cpp" line="+75"/>
+        <source>Instance Folder</source>
+        <translation type="unfinished">Instansiegids</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>You&apos;re trying to specify an instance folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
+        <translation type="unfinished">Jy probeer &apos;n instansiegids spesifiseer waarvan die pad ten minste een &apos;!&apos; bevat. Java is bekend daarvoor om probleme te veroorsaak as dit die geval is, jou instansies sal (waarskynlik) nie begin nie!</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Do you really want to use this path? Selecting &quot;No&quot; will close this and not alter your instance path.</source>
+        <translation type="unfinished">Wil jy regtig hierdie pad gebruik? Die kies van &quot;Nee&quot; sal dit toemaak en jou instansiepad nie verander nie.</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>You&apos;re trying to specify an instance folder which was granted temporarily via Flatpak.
+This is known to cause problems. After a restart the launcher might break, because it will no longer have access to that directory.
+
+Granting %1 access to it via Flatseal is recommended.</source>
+        <translation type="unfinished">Jy probeer &apos;n instansiegids spesifiseer wat tydelik via Flatpak toegestaan is.
+Dit is bekend dat dit probleme veroorsaak. Na &apos;n herbegin kan die laaier breek, want dit sal nie meer toegang tot daardie gids hê nie.
+
+Dit word aanbeveel om %1 toegang daartoe via Flatseal te gee.</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Do you want to proceed anyway?</source>
+        <translation type="unfinished">Wil jy tog voortgaan?</translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Icons Folder</source>
+        <translation type="unfinished">Ikone-gids</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Mods Folder</source>
+        <translation type="unfinished">Mods-gids</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Downloads Folder</source>
+        <translation type="unfinished">Aflaaigids</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Java Folder</source>
+        <translation type="unfinished">Java-gids</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Skins Folder</source>
+        <translation type="unfinished">Velle-gids</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.h" line="+53"/>
+        <source>Folders</source>
+        <translation type="unfinished">Gidse</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>FoldersTask</name>
@@ -5171,6 +5575,11 @@ Do you want to continue anyway?</source>
         <location line="+40"/>
         <source>Note: Many recent FTB modpacks are also available from CurseForge!</source>
         <translation>Let wel: Baie onlangse FTB-modpakkette is ook beskikbaar vanaf CurseForge!</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/ftb/FtbPage.h" line="+61"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -5434,6 +5843,11 @@ Do you want to continue anyway?</source>
         <location filename="../launcher/ui/pages/modplatform/ImportPage.h" line="+55"/>
         <source>Import</source>
         <translation>Voer in</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Create</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -6023,6 +6437,89 @@ They may still work, but if the game crashes, update or remove them first.</sour
     </message>
 </context>
 <context>
+    <name>InstancesPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/InstancesPage.ui" line="+53"/>
+        <source>Sort instances by</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>By &amp;name</source>
+        <translation type="unfinished">Per &amp;naam</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>From A to Z.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>&amp;By last launched</source>
+        <translation type="unfinished">&amp;Per laas gelanseer</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The one you played most recently comes first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>By &amp;time played</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The one with the most hours played comes first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
+        <source>When you rename an instance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>Ask what to do</source>
+        <translation type="unfinished">Vra wat om te doen</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Choose each time whether the folder is renamed too.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>Always rename the folder</source>
+        <translation type="unfinished">Hernoem altyd die gids</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The instance&apos;s folder on disk follows its new name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>Never rename the folder</source>
+        <translation type="unfinished">Hernoem nooit die gids nie</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Only the display name changes. The folder keeps its name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/InstancesPage.h" line="+53"/>
+        <source>Instances</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>InstantiateTemplateTask</name>
     <message>
         <location filename="../launcher/InstanceTemplateTask.cpp" line="+271"/>
@@ -6247,6 +6744,11 @@ Is jy seker?</translation>
         <source>Java</source>
         <translation>Java</translation>
     </message>
+    <message>
+        <location line="+3"/>
+        <source>Minecraft</source>
+        <translation type="unfinished">Minecraft</translation>
+    </message>
 </context>
 <context>
     <name>JavaSettingsWidget</name>
@@ -6261,22 +6763,47 @@ Is jy seker?</translation>
         <translation>Java-Insta&amp;llasie</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+229"/>
         <source>Auto-&amp;detect Java version</source>
         <translation>Outo-&amp;bespeur Java-weergawe</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="-132"/>
         <source>&amp;Detect</source>
         <translation>&amp;Bespeur</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-22"/>
+        <source>The Java binary the game is started with.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+29"/>
         <source>&amp;Browse</source>
         <translation>&amp;Blaai</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+41"/>
+        <source>Starts the game even if the Java version does not match what the instance asks for.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+47"/>
+        <source>Does not ask for a Java version when none is found yet.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
+        <source>Picks a fitting Java from the installed ones when needed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+47"/>
+        <source>Downloads the Java build recommended by Mojang when needed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+50"/>
         <source>Test S&amp;ettings</source>
         <translation>Toets S&amp;tellings</translation>
     </message>
@@ -6286,7 +6813,12 @@ Is jy seker?</translation>
         <translation>Maak Java-&amp;aflaaier oop</translation>
     </message>
     <message>
-        <location line="+38"/>
+        <location line="+553"/>
+        <source>Passed to the JVM of every instance, in addition to the memory settings above.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-620"/>
         <source>Automatically downloads and selects the Java build recommended by Mojang.</source>
         <translation>Laai outomaties die Java-bou af en kies dit wat deur Mojang aanbeveel word.</translation>
     </message>
@@ -6296,7 +6828,7 @@ Is jy seker?</translation>
         <translation>Outo-aflaai &amp;Mojang-Java</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-141"/>
         <source>If enabled, the launcher will not check if an instance is compatible with the selected Java version.</source>
         <translation>Indien geaktiveer, sal die laaier nie kyk of ’n instansie versoenbaar is met die gekose Java-weergawe nie.</translation>
     </message>
@@ -6306,12 +6838,12 @@ Is jy seker?</translation>
         <translation>Slaan Java-versoenbaarheidskontroles oor</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="-73"/>
         <source>Java &amp;Executable</source>
         <translation>Java-&amp;uitvoerbare lêer</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+117"/>
         <source>If enabled, the launcher won&apos;t prompt you to choose a Java version if one is not found on startup.</source>
         <translation>Indien geaktiveer, sal die laaier jou nie vra om ’n Java-weergawe te kies as een nie by opstart gevind word nie.</translation>
     </message>
@@ -6321,72 +6853,77 @@ Is jy seker?</translation>
         <translation>Slaan Java-opstellingskennisgewing by opstart oor</translation>
     </message>
     <message>
-        <location line="+29"/>
+        <location line="+171"/>
         <source>Memor&amp;y</source>
         <translation>Gehe&amp;ue</translation>
     </message>
     <message>
-        <location line="+152"/>
         <source>(-XX:PermSize)</source>
-        <translation>(-XX:PermSize)</translation>
+        <translation type="vanished">(-XX:PermSize)</translation>
     </message>
     <message>
-        <location line="-22"/>
+        <location line="+357"/>
+        <location line="+46"/>
         <source>The amount of memory available to store loaded Java classes.</source>
         <translation>Die hoeveelheid geheue beskikbaar om gelaaide Java-klasse te stoor.</translation>
     </message>
     <message>
-        <location line="-49"/>
+        <location line="-187"/>
+        <location line="+46"/>
         <source>The maximum amount of memory Minecraft is allowed to use.</source>
         <translation>Die maksimum hoeveelheid geheue wat Minecraft mag gebruik.</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>(-Xmx)</source>
-        <translation>(-Xmx)</translation>
+        <translation type="vanished">(-Xmx)</translation>
     </message>
     <message>
-        <location line="-71"/>
+        <location line="-187"/>
+        <location line="+46"/>
         <source>The amount of memory Minecraft is started with.</source>
         <translation>Die hoeveelheid geheue waarmee Minecraft begin word.</translation>
     </message>
     <message>
-        <location line="+80"/>
+        <location line="+226"/>
         <source>&amp;PermGen Size:</source>
         <translation>&amp;PermGen-grootte:</translation>
     </message>
     <message>
-        <location line="-58"/>
         <source>(-Xms)</source>
-        <translation>(-Xms)</translation>
+        <translation type="vanished">(-Xms)</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="-141"/>
         <source>Ma&amp;ximum Memory Usage:</source>
         <translation>Ma&amp;ksimum Geheuegebruik:</translation>
     </message>
     <message>
-        <location line="-49"/>
+        <location line="-141"/>
         <source>M&amp;inimum Memory Usage:</source>
         <translation>M&amp;inimum Geheuegebruik:</translation>
     </message>
     <message>
-        <location line="+149"/>
+        <location line="+406"/>
         <source>Warn when there is not enough free memory</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+7"/>
+        <source>Compares your choices with the memory installed in this computer.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
         <source>Memory Notice</source>
         <translation>Geheuekennisgewing</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+16"/>
         <source>Java Argumen&amp;ts</source>
         <translation>Java-argumen&amp;te</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.cpp" line="+230"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.cpp" line="+237"/>
         <source>Find Java executable</source>
         <translation>Vind Java-uitvoerbare lêer</translation>
     </message>
@@ -6568,25 +7105,74 @@ Jy kan die Java-weergawe later in die instellings verander.
         <source>Language</source>
         <translation>Taal</translation>
     </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>LanguageSelectionWidget</name>
     <message>
-        <location filename="../launcher/ui/widgets/LanguageSelectionWidget.cpp" line="+92"/>
         <source>Don&apos;t see your language or the quality is poor?&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;Help us with translations!&lt;/a&gt;</source>
-        <translation>Sien jy nie jou taal of is die gehalte swak?&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;Help ons met vertalings!&lt;/a&gt;</translation>
+        <translation type="vanished">Sien jy nie jou taal of is die gehalte swak?&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;Help ons met vertalings!&lt;/a&gt;</translation>
     </message>
     <message>
         <source>Use system locales</source>
         <translation type="vanished">Gebruik stelsel-lokale</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location filename="../launcher/ui/widgets/LanguageSelectionWidget.cpp" line="+411"/>
+        <source>Don&apos;t see your language or the quality is poor?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Help translate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
         <source>Use system regional standards</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+1"/>
+        <source>Search languages...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>All</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Complete</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Needs work</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Show every language</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Languages that are 95% translated or more</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Languages below 95% translated</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+85"/>
         <source>Language picked automatically from your region (%1). Not right? Choose another one above.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6899,52 +7485,39 @@ Jy sal dalk jou mods moet regmaak, want die spel log nog steeds na lêers en mor
 <context>
     <name>LauncherPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+56"/>
         <source>User Interface</source>
-        <translation>Gebruikerskoppelvlak</translation>
+        <translation type="vanished">Gebruikerskoppelvlak</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Instance Sorting</source>
-        <translation>Instansie-sorteer</translation>
+        <translation type="vanished">Instansie-sorteer</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>By &amp;name</source>
-        <translation>Per &amp;naam</translation>
+        <translation type="vanished">Per &amp;naam</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>&amp;By last launched</source>
-        <translation>&amp;Per laas gelanseer</translation>
+        <translation type="vanished">&amp;Per laas gelanseer</translation>
     </message>
     <message>
-        <location line="+10"/>
-        <source>By &amp;time played</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+26"/>
         <source>Instance Renaming</source>
-        <translation>Instansie-hernoeming</translation>
+        <translation type="vanished">Instansie-hernoeming</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Ask what to do</source>
-        <translation>Vra wat om te doen</translation>
+        <translation type="vanished">Vra wat om te doen</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Always rename the folder</source>
-        <translation>Hernoem altyd die gids</translation>
+        <translation type="vanished">Hernoem altyd die gids</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Never rename the folder</source>
-        <translation>Hernoem nooit die gids nie</translation>
+        <translation type="vanished">Hernoem nooit die gids nie</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+247"/>
         <source>The menubar is more friendly for keyboard-driven interaction.</source>
         <translation>Die kiesbalk is meer vriendelik vir sleutelbordgedrewe interaksie.</translation>
     </message>
@@ -6954,12 +7527,27 @@ Jy sal dalk jou mods moet regmaak, want die spel log nog steeds na lêers en mor
         <translation>&amp;Vervang nutsbalk met kiesbalk</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="-148"/>
         <source>Updater</source>
         <translation>Opdaterer</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="-49"/>
+        <source>Startup and closing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Opens your most recently played instance as soon as the launcher starts.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>Keeps the launcher running in the background when you close its window.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
         <source>Check for updates automatically</source>
         <translation>Kyk outomaties vir opdaterings</translation>
     </message>
@@ -7034,23 +7622,47 @@ Jy sal dalk jou mods moet regmaak, want die spel log nog steeds na lêers en mor
         <translation>Opdaterings is nog nie vir macOS-bouwerke beskikbaar nie: hulle vereis ’n kode-ondertekende app en ’n ondertekende opdateringsvoer wat die projek tans nie verskaf nie.</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+64"/>
+        <source>Shares the name of your running instance as your Discord activity.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/global/LauncherPage.h" line="+59"/>
         <source>General</source>
         <translation>Algemeen</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="-230"/>
         <source>Auto-launch last played instance on startup</source>
         <translation>Outo-lanseer laas gespeelde instansie by opstart</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+20"/>
         <source>Minimize to system tray instead of closing</source>
         <translation>Minimaliseer na stelselbalk in plaas van toemaak</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+162"/>
+        <source>Interface</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>The menubar is friendlier for keyboard-driven use.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Integrations</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>When enabled, the launcher shares the name of your running instance with Discord Rich Presence. Turning this off hides launcher activity from your Discord status.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7060,238 +7672,189 @@ Jy sal dalk jou mods moet regmaak, want die spel log nog steeds na lêers en mor
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Folders</source>
-        <translation>Gidse</translation>
+        <translation type="vanished">Gidse</translation>
     </message>
     <message>
-        <location line="+9"/>
-        <location line="+20"/>
-        <location line="+27"/>
-        <location line="+33"/>
-        <location line="+7"/>
-        <location line="+10"/>
         <source>Browse</source>
-        <translation>Blaai</translation>
+        <translation type="vanished">Blaai</translation>
     </message>
     <message>
-        <location line="-90"/>
         <source>&amp;Auto Java Download:</source>
-        <translation>&amp;Outo-Java-aflaai:</translation>
+        <translation type="vanished">&amp;Outo-Java-aflaai:</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Folder where PollyMC-Continued stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
-        <translation>Gids waar PollyMC-Continued outomaties afgelaaide Java-weergawes stoor. MOET NIE dit op jou stelsel se Java-installasie stel nie.</translation>
+        <translation type="vanished">Gids waar PollyMC-Continued outomaties afgelaaide Java-weergawes stoor. MOET NIE dit op jou stelsel se Java-installasie stel nie.</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>&amp;Skins:</source>
-        <translation>&amp;Velle:</translation>
+        <translation type="vanished">&amp;Velle:</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>&amp;Mods:</source>
-        <translation>&amp;Mods:</translation>
+        <translation type="vanished">&amp;Mods:</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>&amp;Downloads:</source>
-        <translation>&amp;Aflaaie:</translation>
+        <translation type="vanished">&amp;Aflaaie:</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>I&amp;nstances:</source>
-        <translation>I&amp;nstansies:</translation>
+        <translation type="vanished">I&amp;nstansies:</translation>
     </message>
     <message>
-        <location line="+40"/>
         <source>&amp;Icons:</source>
-        <translation>&amp;Ikone:</translation>
+        <translation type="vanished">&amp;Ikone:</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Mods and Modpacks</source>
-        <translation>Mods en Modpakkette</translation>
+        <translation type="vanished">Mods en Modpakkette</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>When enabled, in addition to the downloads folder, its sub folders will also be searched when looking for resources (e.g. when looking for blocked mods on CurseForge).</source>
-        <translation>Indien geaktiveer, sal die subgidse, benewens die aflaaigids, ook deursoek word wanneer na hulpbronne gesoek word (bv. wanneer na geblokkeerde mods op CurseForge gesoek word).</translation>
+        <translation type="vanished">Indien geaktiveer, sal die subgidse, benewens die aflaaigids, ook deursoek word wanneer na hulpbronne gesoek word (bv. wanneer na geblokkeerde mods op CurseForge gesoek word).</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Check &amp;subfolders for blocked mods</source>
-        <translation>Kyk in &amp;subgidse vir geblokkeerde mods</translation>
+        <translation type="vanished">Kyk in &amp;subgidse vir geblokkeerde mods</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>When enabled, it will move blocked resources instead of copying them.</source>
-        <translation>Indien geaktiveer, sal dit geblokkeerde hulpbronne skuif in plaas daarvan om hulle te kopieer.</translation>
+        <translation type="vanished">Indien geaktiveer, sal dit geblokkeerde hulpbronne skuif in plaas daarvan om hulle te kopieer.</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Move blocked mods instead of copying them</source>
-        <translation>Skuif geblokkeerde mods in plaas van kopieer</translation>
+        <translation type="vanished">Skuif geblokkeerde mods in plaas van kopieer</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Store version information provided by mod providers (like Modrinth or CurseForge) for mods.</source>
-        <translation>Stoor weergawe-inligting wat deur mod-verskaffers (soos Modrinth of CurseForge) vir mods verskaf word.</translation>
+        <translation type="vanished">Stoor weergawe-inligting wat deur mod-verskaffers (soos Modrinth of CurseForge) vir mods verskaf word.</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Keep track of mod metadata</source>
-        <translation>Hou tred met mod-metadata</translation>
+        <translation type="vanished">Hou tred met mod-metadata</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Disabling mod metadata may also disable some QoL features, such as mod updating!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Waarskuwing&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Die deaktivering van mod-metadata kan ook sommige levensgehalte-funksies deaktiveer, soos mod-opdatering!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Waarskuwing&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Die deaktivering van mod-metadata kan ook sommige levensgehalte-funksies deaktiveer, soos mod-opdatering!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Automatically detect, install, and update mod dependencies.</source>
-        <translation>Bespeur, installeer en dateer mod-afhanklikhede outomaties op.</translation>
+        <translation type="vanished">Bespeur, installeer en dateer mod-afhanklikhede outomaties op.</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Install dependencies automatically</source>
-        <translation>Installeer afhanklikhede outomaties</translation>
+        <translation type="vanished">Installeer afhanklikhede outomaties</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Currently this just shows mods which are not marked as compatible with the current Minecraft version.</source>
-        <translation>Tans wys dit net mods wat nie as versoenbaar met die huidige Minecraft-weergawe gemerk is nie.</translation>
+        <translation type="vanished">Tans wys dit net mods wat nie as versoenbaar met die huidige Minecraft-weergawe gemerk is nie.</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Detect and show mod incompatibilities (experimental)</source>
-        <translation>Bespeur en wys mod-onversoenbaarhede (eksperimenteel)</translation>
+        <translation type="vanished">Bespeur en wys mod-onversoenbaarhede (eksperimenteel)</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>When creating a new modpack instance, suggest updating an existing instance instead.</source>
-        <translation>Wanneer ’n nuwe modpakkie-instansie geskep word, stel voor om ’n bestaande instansie eerder op te dateer.</translation>
+        <translation type="vanished">Wanneer ’n nuwe modpakkie-instansie geskep word, stel voor om ’n bestaande instansie eerder op te dateer.</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Suggest to update an existing instance during modpack installation</source>
-        <translation>Stel voor om ’n bestaande instansie op te dateer tydens modpakkie-installasie</translation>
+        <translation type="vanished">Stel voor om ’n bestaande instansie op te dateer tydens modpakkie-installasie</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Console</source>
-        <translation>Konsole</translation>
+        <translation type="vanished">Konsole</translation>
     </message>
     <message>
-        <location line="+15"/>
         <source>Log History &amp;Limit:</source>
-        <translation>Loggeskiedenis-&amp;limiet:</translation>
+        <translation type="vanished">Loggeskiedenis-&amp;limiet:</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source> lines</source>
-        <translation> lyne</translation>
+        <translation type="vanished"> lyne</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>&amp;Stop logging when log overflows</source>
-        <translation>&amp;Stop logging wanneer die log oorloop</translation>
+        <translation type="vanished">&amp;Stop logging wanneer die log oorloop</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Tasks</source>
-        <translation>Take</translation>
+        <translation type="vanished">Take</translation>
     </message>
     <message>
-        <location line="+56"/>
         <source>s</source>
-        <translation>s</translation>
+        <translation type="vanished">s</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Retry Limit:</source>
-        <translation>Herpogingslimiet:</translation>
+        <translation type="vanished">Herpogingslimiet:</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Concurrent Download Limit:</source>
-        <translation>Gelyktydige Aflaaailimiet:</translation>
+        <translation type="vanished">Gelyktydige Aflaaailimiet:</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Seconds to wait until the requests are terminated</source>
-        <translation>Sekondes om te wag totdat die versoeke beëindig word</translation>
+        <translation type="vanished">Sekondes om te wag totdat die versoeke beëindig word</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>HTTP Timeout:</source>
-        <translation>HTTP-tydsverloop:</translation>
+        <translation type="vanished">HTTP-tydsverloop:</translation>
     </message>
     <message>
-        <location line="+26"/>
         <source>Concurrent Task Limit:</source>
-        <translation>Gelyktydige Taaklimiet:</translation>
+        <translation type="vanished">Gelyktydige Taaklimiet:</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+109"/>
         <source>Instance Folder</source>
-        <translation>Instansiegids</translation>
+        <translation type="vanished">Instansiegids</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>You&apos;re trying to specify an instance folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
-        <translation>Jy probeer &apos;n instansiegids spesifiseer waarvan die pad ten minste een &apos;!&apos; bevat. Java is bekend daarvoor om probleme te veroorsaak as dit die geval is, jou instansies sal (waarskynlik) nie begin nie!</translation>
+        <translation type="vanished">Jy probeer &apos;n instansiegids spesifiseer waarvan die pad ten minste een &apos;!&apos; bevat. Java is bekend daarvoor om probleme te veroorsaak as dit die geval is, jou instansies sal (waarskynlik) nie begin nie!</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Do you really want to use this path? Selecting &quot;No&quot; will close this and not alter your instance path.</source>
-        <translation>Wil jy regtig hierdie pad gebruik? Die kies van &quot;Nee&quot; sal dit toemaak en jou instansiepad nie verander nie.</translation>
+        <translation type="vanished">Wil jy regtig hierdie pad gebruik? Die kies van &quot;Nee&quot; sal dit toemaak en jou instansiepad nie verander nie.</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>You&apos;re trying to specify an instance folder which was granted temporarily via Flatpak.
 This is known to cause problems. After a restart the launcher might break, because it will no longer have access to that directory.
 
 Granting %1 access to it via Flatseal is recommended.</source>
-        <translation>Jy probeer &apos;n instansiegids spesifiseer wat tydelik via Flatpak toegestaan is.
+        <translation type="vanished">Jy probeer &apos;n instansiegids spesifiseer wat tydelik via Flatpak toegestaan is.
 Dit is bekend dat dit probleme veroorsaak. Na &apos;n herbegin kan die laaier breek, want dit sal nie meer toegang tot daardie gids hê nie.
 
 Dit word aanbeveel om %1 toegang daartoe via Flatseal te gee.</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Do you want to proceed anyway?</source>
-        <translation>Wil jy tog voortgaan?</translation>
+        <translation type="vanished">Wil jy tog voortgaan?</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Icons Folder</source>
-        <translation>Ikone-gids</translation>
+        <translation type="vanished">Ikone-gids</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Mods Folder</source>
-        <translation>Mods-gids</translation>
+        <translation type="vanished">Mods-gids</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Downloads Folder</source>
-        <translation>Aflaaigids</translation>
+        <translation type="vanished">Aflaaigids</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Java Folder</source>
-        <translation>Java-gids</translation>
+        <translation type="vanished">Java-gids</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Skins Folder</source>
-        <translation>Velle-gids</translation>
+        <translation type="vanished">Velle-gids</translation>
     </message>
     <message>
-        <location line="+106"/>
+        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+133"/>
         <source>Updates are mandatory: the launcher checks at startup and every 30 minutes.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7542,6 +8105,11 @@ Moet dit nou verwyder word?</translation>
         <location line="-135"/>
         <source>Search and filter...</source>
         <translation>Soek en filtreer...</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/legacy_ftb/Page.h" line="+66"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -9260,7 +9828,7 @@ Maak seker jy vertrou ook die URL.
 <context>
     <name>MinecraftInstance</name>
     <message>
-        <location filename="../launcher/minecraft/MinecraftInstance.cpp" line="+314"/>
+        <location filename="../launcher/minecraft/MinecraftInstance.cpp" line="+315"/>
         <source>&amp;Launch</source>
         <translation>&amp;Lanseer</translation>
     </message>
@@ -9339,6 +9907,7 @@ Maak seker jy vertrou ook die URL.
     <name>MinecraftPage</name>
     <message>
         <location filename="../launcher/ui/pages/global/MinecraftPage.h" line="+54"/>
+        <location line="+3"/>
         <source>Minecraft</source>
         <translation>Minecraft</translation>
     </message>
@@ -9375,7 +9944,7 @@ Maak seker jy vertrou ook die URL.
 <context>
     <name>MinecraftSettingsWidget</name>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+29"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+32"/>
         <source>Open &amp;Global Settings</source>
         <translation>Maak &amp;Globale Instellings oop</translation>
     </message>
@@ -9385,17 +9954,22 @@ Maak seker jy vertrou ook die URL.
         <translation>Die instellings hier is oorskrywings vir globale instellings.</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+14"/>
         <source>General</source>
         <translation>Algemeen</translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location line="+60"/>
         <source>Game &amp;Window</source>
         <translation>Spel&amp;venster</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
+        <source>Start the game in a maximized window instead of the size below.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
         <source>The base game only supports resolution. In order to simulate the maximized behavior the current implementation approximates the maximum display size.</source>
         <translation>Die basisspel ondersteun slegs resolusie. Om die gemaksimeerde gedrag te simuleer, benader die huidige implementering die maksimum vertoongrootte.</translation>
     </message>
@@ -9405,42 +9979,56 @@ Maak seker jy vertrou ook die URL.
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Waarskuwing&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Die gemaksimeerde opsie word dalk nie volledig op alle Minecraft-weergawes ondersteun nie.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+58"/>
+        <source>Size of the game window, in pixels</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+94"/>
+        <source>px</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+17"/>
         <source>When the game window closes, quit the launcher</source>
         <translation>Wanneer die spelvenster toemaak, sluit die laaier af</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-179"/>
         <source>Start Minecraft maximized</source>
         <translation>Begin Minecraft gemaksimeer</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+172"/>
         <source>When the game window opens, hide the launcher</source>
         <translation>Wanneer die spelvenster oopmaak, versteek die laaier</translation>
     </message>
     <message>
-        <location line="+70"/>
+        <location line="-114"/>
         <source>&amp;Window Size:</source>
         <translation>&amp;Venstergrootte:</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+66"/>
         <source>×</source>
         <translation>×</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>pixels</source>
-        <translation>pixels</translation>
+        <translation type="vanished">pixels</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+83"/>
+        <source>Pre&amp;set</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+29"/>
         <source>&amp;Console Window</source>
         <translation>&amp;Konsolevenster</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>When the game is launched, show the console window</source>
         <translation>Wanneer die spel gelanseer word, wys die konsolevenster</translation>
     </message>
@@ -9460,19 +10048,19 @@ Maak seker jy vertrou ook die URL.
         <translation>&amp;Globale Data-pakke</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>Allows installing data packs across all worlds if an applicable mod is installed.
 It is most likely you will need to change the path - please refer to the mod&apos;s website.</source>
         <translation>Laat die installering van data-pakke oor alle wêrelde toe as ’n toepaslike mod geïnstalleer is.
 Dit is hoogs waarskynlik dat jy die pad sal moet verander - verwys asseblief na die mod se webwerf.</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+14"/>
         <source>Folder Path</source>
         <translation>Gidspad</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+15"/>
         <source>datapacks</source>
         <translation>datapakke</translation>
     </message>
@@ -9487,7 +10075,7 @@ Dit is hoogs waarskynlik dat jy die pad sal moet verander - verwys asseblief na 
         <translation>Spel&amp;tyd</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>Show time spent &amp;playing instances</source>
         <translation>Wys tyd wat aan instansies &amp;gespeel is</translation>
     </message>
@@ -9512,17 +10100,17 @@ Dit is hoogs waarskynlik dat jy die pad sal moet verander - verwys asseblief na 
         <translation>Oorskryf &amp;Standaardrekening</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>Account:</source>
         <translation>Rekening:</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+36"/>
         <source>Enable Auto-&amp;join</source>
         <translation>Aktiveer Outo-&amp;aansluit</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+37"/>
         <source>Singleplayer world:</source>
         <translation>Enkelspeler-wêreld:</translation>
     </message>
@@ -9537,7 +10125,7 @@ Dit is hoogs waarskynlik dat jy die pad sal moet verander - verwys asseblief na 
         <translation>Oorskryf Mod-aflaai-&amp;laaiers</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>NeoForge</source>
         <translation>NeoForge</translation>
     </message>
@@ -9592,17 +10180,17 @@ Dit is hoogs waarskynlik dat jy die pad sal moet verander - verwys asseblief na 
         <translation>Java</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+39"/>
         <source>Tweaks</source>
         <translation>Aanpassings</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+51"/>
         <source>&amp;Legacy Tweaks</source>
         <translation>&amp;Nalatenskapsaanpassings</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+30"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Emulates usages of old online services which are no longer operating.&lt;/p&gt;&lt;p&gt;Current fixes include: skin and online mode support.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Simuleer gebruike van ou aanlyndienste wat nie meer werk nie.&lt;/p&gt;&lt;p&gt;Huidige regstellings sluit in: vel- en aanlynmodus-ondersteuning.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -9627,12 +10215,12 @@ Dit is hoogs waarskynlik dat jy die pad sal moet verander - verwys asseblief na 
         <translation>&amp;OpenAL-biblioteekpad:</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+20"/>
         <source>Use system installation of GLFW</source>
         <translation>Gebruik stelselinstallasie van GLFW</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>Use system installation of OpenAL</source>
         <translation>Gebruik stelselinstallasie van OpenAL</translation>
     </message>
@@ -9642,7 +10230,7 @@ Dit is hoogs waarskynlik dat jy die pad sal moet verander - verwys asseblief na 
         <translation>&amp;Prestasie</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+30"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable Feral Interactive&apos;s GameMode, to potentially improve gaming performance.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Aktiveer Feral Interactive se GameMode om moontlik speelprestasie te verbeter.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -9652,7 +10240,7 @@ Dit is hoogs waarskynlik dat jy die pad sal moet verander - verwys asseblief na 
         <translation>Aktiveer Feral GameMode</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable MangoHud&apos;s advanced performance overlay.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Aktiveer MangoHud se gevorderde prestasie-oortrek.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -9662,7 +10250,7 @@ Dit is hoogs waarskynlik dat jy die pad sal moet verander - verwys asseblief na 
         <translation>Aktiveer MangoHud</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Use the discrete GPU instead of the primary GPU.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Gebruik die diskrete GPU in plaas van die primêre GPU.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -9672,7 +10260,7 @@ Dit is hoogs waarskynlik dat jy die pad sal moet verander - verwys asseblief na 
         <translation>Gebruik diskrete GPU</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>Use Zink, a Mesa OpenGL driver that implements OpenGL on top of Vulkan. Performance may vary depending on the situation. Note: If no suitable Vulkan driver is found, software rendering will be used.</source>
         <translation>Gebruik Zink, ’n Mesa OpenGL-drywer wat OpenGL bo-op Vulkan implementeer. Prestasie kan wissel na gelang van die situasie. Let wel: As geen geskikte Vulkan-drywer gevind word nie, sal sagtewarerendering gebruik word.</translation>
     </message>
@@ -9682,7 +10270,7 @@ Dit is hoogs waarskynlik dat jy die pad sal moet verander - verwys asseblief na 
         <translation>Gebruik Zink</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>Runs OpenGL on the CPU (Mesa llvmpipe). Use this only if Minecraft crashes at startup because your graphics hardware or driver is too old or missing. It works on almost any PC but is slow. The renderer (about 40 MB) is downloaded once on the first launch.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9707,7 +10295,7 @@ Dit is hoogs waarskynlik dat jy die pad sal moet verander - verwys asseblief na 
         <translation>Omgewingsveranderlikes</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+60"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+80"/>
         <source>Custom</source>
         <translation>Aangepas</translation>
     </message>
@@ -9717,7 +10305,7 @@ Dit is hoogs waarskynlik dat jy die pad sal moet verander - verwys asseblief na 
         <translation>Vinnige resolusie-voorinstellings</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+24"/>
         <source>Show time &amp;playing this instance</source>
         <translation>Wys tyd wat aan hierdie instansie &amp;gespeel is</translation>
     </message>
@@ -9742,7 +10330,7 @@ Dit is hoogs waarskynlik dat jy die pad sal moet verander - verwys asseblief na 
         <translation>MangoHud kon nie op jou stelsel gevind word nie.</translation>
     </message>
     <message>
-        <location line="+68"/>
+        <location line="+82"/>
         <location line="+7"/>
         <source>Path to %1 library file</source>
         <translation>Pad na %1-biblioteeklêer</translation>
@@ -10749,6 +11337,94 @@ Dateer %1 asseblief op!</translation>
         <source>Modrinth</source>
         <translation>Modrinth</translation>
     </message>
+    <message>
+        <location line="+1"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>ModsPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/ModsPage.ui" line="+53"/>
+        <source>Mod management</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Store version information provided by mod providers (like Modrinth or CurseForge) for mods.</source>
+        <translation type="unfinished">Stoor weergawe-inligting wat deur mod-verskaffers (soos Modrinth of CurseForge) vir mods verskaf word.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Keep track of mod metadata</source>
+        <translation type="unfinished">Hou tred met mod-metadata</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Stores version info from Modrinth and CurseForge, which mod updating relies on.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Disabling mod metadata may also disable some QoL features, such as mod updating!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Waarskuwing&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Die deaktivering van mod-metadata kan ook sommige levensgehalte-funksies deaktiveer, soos mod-opdatering!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Automatically detect, install, and update mod dependencies.</source>
+        <translation type="unfinished">Bespeur, installeer en dateer mod-afhanklikhede outomaties op.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Install dependencies automatically</source>
+        <translation type="unfinished">Installeer afhanklikhede outomaties</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Detects, installs and updates the mods that other mods need.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Currently this just shows mods which are not marked as compatible with the current Minecraft version.</source>
+        <translation type="unfinished">Tans wys dit net mods wat nie as versoenbaar met die huidige Minecraft-weergawe gemerk is nie.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Detect and show mod incompatibilities (experimental)</source>
+        <translation type="unfinished">Bespeur en wys mod-onversoenbaarhede (eksperimenteel)</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Flags mods that aren&apos;t marked as compatible with the instance&apos;s Minecraft version.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>When creating a new modpack instance, suggest updating an existing instance instead.</source>
+        <translation type="unfinished">Wanneer ’n nuwe modpakkie-instansie geskep word, stel voor om ’n bestaande instansie eerder op te dateer.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Suggest to update an existing instance during modpack installation</source>
+        <translation type="unfinished">Stel voor om ’n bestaande instansie op te dateer tydens modpakkie-installasie</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>When you install a modpack, offers to update an existing instance of it instead.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/ModsPage.h" line="+53"/>
+        <source>Mods and modpacks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Minecraft</source>
+        <translation type="unfinished">Minecraft</translation>
+    </message>
 </context>
 <context>
     <name>MultipleOptionsTask</name>
@@ -10766,7 +11442,7 @@ Dateer %1 asseblief op!</translation>
 <context>
     <name>MyReportsDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+162"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+177"/>
         <location line="+4"/>
         <source>My Reports</source>
         <translation type="unfinished"></translation>
@@ -10991,7 +11667,7 @@ Dateer %1 asseblief op!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+75"/>
+        <location line="+83"/>
         <source>This looks like a connection problem on your side, not a launcher bug. Please don&apos;t report it unless it keeps happening on a working connection.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11001,7 +11677,17 @@ Dateer %1 asseblief op!</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+64"/>
+        <location line="+21"/>
+        <source>This is a problem with free space on your drive, not a launcher bug. Free up some space, then press Retry.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>Show every file that failed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+61"/>
         <source>Network error: %1</source>
         <translation type="unfinished">Netwerkfout: %1</translation>
     </message>
@@ -11047,7 +11733,7 @@ Dateer %1 asseblief op!</translation>
         <translation>Geen groep</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+21"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
@@ -11608,19 +12294,19 @@ Is jy seker?</translation>
         <translation type="vanished">Sal later regmaak.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/PageContainer.cpp" line="+388"/>
-        <location line="+44"/>
-        <source>Search settings…</source>
+        <location filename="../launcher/ui/widgets/PageContainer.cpp" line="+450"/>
+        <location line="+165"/>
+        <source>Search Settings...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-43"/>
-        <location line="+44"/>
+        <location line="-164"/>
+        <location line="+165"/>
         <source>Search all settings (Ctrl+F). Several words narrow the results down.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+297"/>
+        <location line="+328"/>
         <source>No settings match &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11633,9 +12319,14 @@ Is jy seker?</translation>
 <context>
     <name>PageDialog</name>
     <message>
-        <location filename="../launcher/ui/pagedialog/PageDialog.cpp" line="+47"/>
+        <location filename="../launcher/ui/pagedialog/PageDialog.cpp" line="+106"/>
         <source>&amp;OK</source>
         <translation>&amp;OK</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>&amp;Apply</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+1"/>
@@ -13056,17 +13747,17 @@ Kies jou naam versigtig:</translation>
 <context>
     <name>ProxyPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+32"/>
+        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+50"/>
         <source>This only applies to the launcher. Minecraft does not accept proxy settings.</source>
         <translation>Dit geld slegs vir die laaier. Minecraft aanvaar nie proxy-instellings nie.</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+16"/>
         <source>Type</source>
         <translation>Tipe</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+42"/>
         <source>Uses your system&apos;s default proxy settings.</source>
         <translation>Gebruik jou stelsel se standaard proxy-instellings.</translation>
     </message>
@@ -13077,41 +13768,81 @@ Kies jou naam versigtig:</translation>
     </message>
     <message>
         <location line="+10"/>
+        <source>Reads the address and port from your operating system.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
         <source>&amp;None</source>
         <translation>&amp;Geen</translation>
     </message>
     <message>
         <location line="+10"/>
+        <source>Connects directly; no proxy is used.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
         <source>&amp;SOCKS5</source>
         <translation>&amp;SOCKS5</translation>
     </message>
     <message>
         <location line="+10"/>
+        <source>Routes the launcher&apos;s traffic through a SOCKS5 server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
         <source>&amp;HTTP</source>
         <translation>&amp;HTTP</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+10"/>
+        <source>Routes the launcher&apos;s traffic through an HTTP server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
         <source>&amp;Address and Port</source>
         <translation>&amp;Adres en Poort</translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+59"/>
+        <source>Server &amp;address:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Host name or IP address and port of the proxy server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+65"/>
         <source>Authentication</source>
         <translation>Outentisering</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+59"/>
         <source>&amp;Username:</source>
         <translation>&amp;Gebruikersnaam:</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+10"/>
+        <source>Only needed if the proxy asks for a login.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+76"/>
         <source>&amp;Password:</source>
         <translation>&amp;Wagwoord:</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+10"/>
+        <source>Sent to the proxy server only.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+41"/>
         <source>Note: Proxy username and password are stored in plain text inside the launcher&apos;s configuration file!</source>
         <translation>Let wel: Proxy-gebruikersnaam en -wagwoord word in gewone teks binne die laaier se konfigurasielêer gestoor!</translation>
     </message>
@@ -13119,6 +13850,11 @@ Kies jou naam versigtig:</translation>
         <location filename="../launcher/ui/pages/global/ProxyPage.h" line="+56"/>
         <source>Proxy</source>
         <translation>Proxy</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -14161,7 +14897,7 @@ Voortgaan met afkapping?</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+25"/>
         <source>Waiting for a dev to check it</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14192,7 +14928,7 @@ Voortgaan met afkapping?</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-199"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-211"/>
         <source>Fixed</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14203,7 +14939,7 @@ Voortgaan met afkapping?</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+8"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+20"/>
         <source>Won&apos;t be fixed</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14221,6 +14957,36 @@ Voortgaan met afkapping?</translation>
     <message>
         <location line="+2"/>
         <source>Not caused by the launcher - most likely a mod, Java or the game</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A connection problem on your side - check your internet, VPN, proxy or firewall, then try again</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Not enough free disk space - free up space on the drive the launcher uses, then try again</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Already fixed - please update the launcher to the latest version</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Blocked by antivirus software or folder permissions - add the launcher and its folder to your antivirus exclusions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A secure connection problem - check your computer&apos;s date and time, and turn off HTTPS scanning in your antivirus or proxy</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A server was down or overloaded (Mojang, Microsoft or a mod site) - please try again later</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -14260,7 +15026,7 @@ Voortgaan met afkapping?</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-23"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-35"/>
         <source>Waiting</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14286,6 +15052,36 @@ Voortgaan met afkapping?</translation>
     </message>
     <message>
         <location line="+4"/>
+        <source>Network</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Disk space</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Update needed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Antivirus</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Secure connection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Server down</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
         <source>Planned</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16847,6 +17643,11 @@ inheritsFrom ontbreek</translation>
         <source>Search and filter...</source>
         <translation>Soek en filtreer...</translation>
     </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/technic/TechnicPage.h" line="+63"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>TexturePackFolderModel</name>
@@ -17053,7 +17854,7 @@ Is jy seker?</translation>
 <context>
     <name>TranslationsModel</name>
     <message>
-        <location filename="../launcher/translations/TranslationsModel.cpp" line="+389"/>
+        <location filename="../launcher/translations/TranslationsModel.cpp" line="+391"/>
         <source>%1:
 %2 translated
 %3 fuzzy

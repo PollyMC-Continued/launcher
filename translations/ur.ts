@@ -4,128 +4,138 @@
 <context>
     <name>APIPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+233"/>
+        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+545"/>
         <source>&amp;Microsoft Authentication</source>
         <translation>&amp; مائکروسوفٹ لاگ ان</translation>
     </message>
     <message>
-        <location line="-189"/>
+        <location line="-501"/>
         <source>&amp;Pastebin Service</source>
         <translation>&amp; پیسٹ بن سروس</translation>
     </message>
     <message>
-        <location line="+215"/>
+        <location line="+520"/>
         <source>Note: you probably don&apos;t need to set this if logging in via Microsoft Authentication already works.</source>
         <translation>نوٹ: آپ کو یقینا اس کو لگانے کی ضرورت نہیں اگر مائکروسوفٹ کے ذریعے لاگ ان کام کر رہا ہے-</translation>
     </message>
     <message>
-        <location line="-58"/>
+        <location line="-129"/>
         <source>User Agent</source>
         <translation>‌‌‌‍‍‌یوزر ایجنٹ (user agent)</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+68"/>
         <source>&amp;API Keys</source>
         <translation>&amp; اے پی آئی کیز</translation>
     </message>
     <message>
-        <location line="+61"/>
+        <location line="+111"/>
         <source>Mod&amp;rinth</source>
         <translation>موڈ&amp;رینت (Mod&amp;rinth)</translation>
     </message>
     <message>
-        <location line="-238"/>
+        <location line="-511"/>
         <source>Paste Service &amp;Type</source>
         <translation>پیسٹ سروس &amp; ٹائپ</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+79"/>
         <source>Note: you probably want to change or clear the Base URL after changing the paste service type.</source>
         <translation>نوٹ: آپ کو یقیناً پیسٹ ٹائپ سروس کو تبدیل کرنے کے بعد بیس یو آر ایل کو تبدیل یا صاف کرنا ہوگا-</translation>
     </message>
     <message>
-        <location line="-20"/>
+        <location line="-10"/>
         <source>Base &amp;URL</source>
         <translation>بیس &amp; یو آر ایل</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="-59"/>
+        <source>Where &quot;Upload Log&quot; sends the game log.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+98"/>
         <source>Meta&amp;data Server</source>
         <translation>میٹا &amp;ڈیٹا سرور</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+42"/>
         <source>You can set this to a third-party metadata server to use patched libraries or other hacks.</source>
         <translation>آپ پیٹچ شدہ لائبریریاں یا دیگر ہیکس استعمال کرنے کے لیے اسے تھرڈ پارٹی میٹا ڈیٹا سرور پر سیٹ کر سکتے ہیں۔</translation>
     </message>
     <message>
-        <location line="+58"/>
+        <location line="+106"/>
         <source>Legacy FML Libraries Server</source>
         <translation>لیگیسی FML لائبریریز سرور</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+42"/>
         <source>You can set this to another server if you have problems with downloading legacy FML libraries (Minecraft 1.5.2 and earlier).</source>
         <translation>اگر آپ کو لیگیسی FML لائبریریز (Minecraft 1.5.2 اور اس سے پہلے کے ورژن) ڈاؤن لوڈ کرنے میں مسائل پیش آ رہے ہیں تو آپ اسے کسی دوسرے سرور پر سیٹ کر سکتے ہیں۔</translation>
     </message>
     <message>
-        <location line="+41"/>
+        <location line="+76"/>
         <source>Enter a custom User Agent here. The special string $LAUNCHER_VER will be replaced with the version of the launcher.</source>
         <translation>یہاں ایک حسب ضرورت یوزر ایجنٹ درج کریں۔ خاص اسٹرنگ $LAUNCHER_VER کو لانچر کے ورژن سے بدل دیا جائے گا۔</translation>
     </message>
     <message>
-        <location line="+96"/>
+        <location line="+175"/>
         <source>Use None</source>
         <translation>کوئی بھی استعمال نہ کریں</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+158"/>
+        <source>Downloads blocked CurseForge mods from Modrinth instead.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-177"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: you only need to set this to access private data. Read the &lt;a href=&quot;https://docs.modrinth.com/api/#authentication&quot;&gt;documentation&lt;/a&gt; for more information.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;نوٹ: آپ کو صرف نجی ڈیٹا تک رسائی کے لیے اسے سیٹ کرنے کی ضرورت ہے۔ مزید معلومات کے لیے &lt;a href=&quot;https://docs.modrinth.com/api/#authentication&quot;&gt;دستاویزات&lt;/a&gt; پڑھیں۔&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+29"/>
+        <location line="+50"/>
         <source>&amp;CurseForge</source>
         <translation>&amp; کرس فورج(CurseForge)</translation>
     </message>
     <message>
-        <location line="+29"/>
+        <location line="+19"/>
         <source>Note: you probably don&apos;t need to set this if CurseForge already works.</source>
         <translation>نوٹ: اگر CurseForge پہلے ہی کام کر رہا ہے تو آپ کو شاید اسے سیٹ کرنے کی ضرورت نہیں ہے۔</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+101"/>
         <source>Enable fallback to Modrinth for blocked mods</source>
         <translation>مسدود موڈز کے لیے Modrinth پر فال بیک فعال کریں</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="-44"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: you only need to set this to access private data.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;۔ نوٹ: آپ کو صرف اس کو خفیہ ڈیٹا کی رسائی کیلئے لگانا چاہیے- &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-17"/>
+        <location line="-10"/>
         <source>&amp;Technic</source>
         <translation>&amp; ٹیکنک(Techinic)</translation>
     </message>
     <message>
-        <location line="-328"/>
-        <location line="+45"/>
-        <location line="+32"/>
-        <location line="+50"/>
-        <location line="+45"/>
-        <location line="+116"/>
-        <location line="+50"/>
+        <location line="-554"/>
+        <location line="+77"/>
+        <location line="+74"/>
+        <location line="+144"/>
+        <location line="+93"/>
+        <location line="+135"/>
+        <location line="+54"/>
         <source>Use Default</source>
         <translation>ڈیفالٹ استعمال کریں</translation>
     </message>
     <message>
-        <location line="-277"/>
+        <location line="-445"/>
         <source>You can set this to another server if you have problems with downloading assets.</source>
         <translation>آپ اس کو دوسرے سرور پر لگا سکتے ہیں اگر آپ کو ڈاؤنلوڈانگ اسیٹس (assets) سے مسئلہ ہو-</translation>
     </message>
     <message>
-        <location line="-6"/>
+        <location line="-42"/>
         <source>Assets Server</source>
         <translation>اثاثے سرور</translation>
     </message>
@@ -133,6 +143,11 @@
         <location filename="../launcher/ui/pages/global/APIPage.h" line="+55"/>
         <source>Services</source>
         <translation>سروسز</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -410,7 +425,7 @@
 <context>
     <name>AccountListPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+70"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+177"/>
         <source>&amp;Set Default</source>
         <translation>&amp;ڈیفالٹ سیٹ کریں</translation>
     </message>
@@ -480,7 +495,7 @@
         <translation>&amp;نیچے لے جائیں</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+58"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+76"/>
         <source>Welcome!
 You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get started.</source>
         <translation>خوش آمدید!
@@ -492,12 +507,12 @@ You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get
         <translation>کوئی Microsoft توثیقی کلائنٹ ID سیٹ نہیں تھی۔</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+20"/>
         <source>Context menu</source>
         <translation>سیاق و سباق مینو</translation>
     </message>
     <message>
-        <location line="+38"/>
+        <location line="+31"/>
         <source>Please enter your desired username to add your offline account.</source>
         <translation>براہ کرم اپنا آف لائن اکاؤنٹ شامل کرنے کے لیے مطلوبہ صارف نام درج کریں۔</translation>
     </message>
@@ -550,6 +565,109 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <source>Accounts</source>
         <translation>اکاؤنٹس</translation>
     </message>
+    <message>
+        <location line="+10"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>AdvancedPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/AdvancedPage.ui" line="+53"/>
+        <source>Tasks</source>
+        <translation type="unfinished">کام</translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>Concurrent &amp;Task Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How many background tasks may run at the same time.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>Concurrent &amp;Download Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How many files may download at the same time.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>&amp;Retry Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How often a failed task is tried again before it gives up.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>Seconds to wait until the requests are terminated</source>
+        <translation type="unfinished">درخواستیں ختم ہونے تک انتظار کرنے کے سیکنڈز</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>HTTP &amp;Timeout:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Seconds to wait until a network request is terminated.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+49"/>
+        <source>s</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Console</source>
+        <translation type="unfinished">کنسول</translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>Log History &amp;Limit:</source>
+        <translation type="unfinished">لاگ ہسٹری کی &amp;حد:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Lines kept before the oldest ones are dropped.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+49"/>
+        <source> lines</source>
+        <translation type="unfinished"> سطور</translation>
+    </message>
+    <message>
+        <location line="+43"/>
+        <source>&amp;Stop logging when log overflows</source>
+        <translation type="unfinished">جب لاگ بھر جائے تو لاگنگ &amp;روک دیں</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Old lines are not dropped; no new ones are written.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/AdvancedPage.h" line="+53"/>
+        <source>Tasks and console</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>AllVersionProxyModel</name>
@@ -566,62 +684,124 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <source>Appearance</source>
         <translation>ظاہری شکل</translation>
     </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>AppearanceWidget</name>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+47"/>
         <source>Appearance:</source>
-        <translation>ظاہری شکل:</translation>
+        <translation type="vanished">ظاہری شکل:</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+23"/>
+        <source>Look</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+62"/>
+        <source>&amp;Appearance:</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+10"/>
+        <source>Light, dark, or whatever the operating system uses.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+85"/>
+        <source>&amp;Theme:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The colours and shapes of the whole launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
         <source>View widget themes folder.</source>
         <translation>ویجیٹ تھیمز کا فولڈر دیکھیں۔</translation>
     </message>
     <message>
         <location line="+3"/>
-        <location line="+10"/>
+        <location line="+105"/>
         <source>Open Folder</source>
         <translation>فولڈر کھولیں</translation>
     </message>
     <message>
-        <location line="-3"/>
+        <location line="-47"/>
+        <source>The icon set used for buttons and lists.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
         <source>View icon themes folder.</source>
         <translation>آئیکن تھیمز کا فولڈر دیکھیں۔</translation>
     </message>
     <message>
-        <location line="+42"/>
+        <location line="+53"/>
         <source>Reload All</source>
         <translation>سب دوبارہ لوڈ کریں</translation>
     </message>
     <message>
-        <location line="+7"/>
-        <source>Theme:</source>
-        <translation>تھیم:</translation>
+        <location line="+13"/>
+        <source>Fonts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>&amp;Launcher Font:</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+10"/>
+        <source>The font used everywhere in the launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+65"/>
+        <location line="+132"/>
+        <source> pt</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-75"/>
+        <source>Console Fo&amp;nt:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The font used in the game console.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Theme:</source>
+        <translation type="vanished">تھیم:</translation>
+    </message>
+    <message>
+        <location line="-321"/>
         <source>&amp;Icons:</source>
         <translation>&amp;آئیکنز:</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>Launcher Font:</source>
-        <translation>لانچر فونٹ:</translation>
+        <translation type="vanished">لانچر فونٹ:</translation>
     </message>
     <message>
-        <location line="+62"/>
         <source>Console Font:</source>
-        <translation>کنسول فونٹ:</translation>
+        <translation type="vanished">کنسول فونٹ:</translation>
     </message>
     <message>
-        <location line="+63"/>
+        <location line="+408"/>
         <source>Preview</source>
         <translation>پیش نظارہ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+169"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+174"/>
         <source>Windows-native themes follow your Windows appearance setting. To change light/dark, use Settings &gt; Personalization &gt; Colors in Windows.</source>
         <translation>Windows-native تھیمز آپ کی Windows کی ظاہری شکل کی ترتیب کی پیروی کرتے ہیں۔ لائٹ/ڈارک تبدیل کرنے کے لیے، Windows میں Settings &gt; Personalization &gt; Colors استعمال کریں۔</translation>
     </message>
@@ -674,7 +854,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
 <context>
     <name>Application</name>
     <message>
-        <location filename="../launcher/Application.cpp" line="+787"/>
+        <location filename="../launcher/Application.cpp" line="+791"/>
         <source>Cannot display this log since the log length surpassed %1 lines.</source>
         <translation>یہ لاگ ظاہر نہیں کیا جا سکتا کیونکہ لاگ کی لمبائی %1 سطور سے تجاوز کر گئی ہے۔</translation>
     </message>
@@ -726,7 +906,7 @@ Check that you have write permission for the data folder at %2. The launcher can
 چیک کریں کہ آیا آپ کو %2 پر ڈیٹا فولڈر میں لکھنے کی اجازت ہے۔ جب تک یہ ٹھیک نہیں ہوتا لانچر شروع نہیں ہو سکتا۔</translation>
     </message>
     <message>
-        <location line="+531"/>
+        <location line="+541"/>
         <source>Loading icons…</source>
         <translation>آئیکنز لوڈ ہو رہے ہیں…</translation>
     </message>
@@ -1016,6 +1196,11 @@ Copy them into this portable folder? This will move your accounts, settings, and
         <location line="+45"/>
         <source>Version selected:</source>
         <translation>منتخب کردہ ورژن:</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/atlauncher/AtlPage.h" line="+59"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -3145,6 +3330,11 @@ Instances skipped: %5</source>
         <source>Custom</source>
         <translation>حسب ضرورت</translation>
     </message>
+    <message>
+        <location line="+1"/>
+        <source>Create</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>DataMigrationTask</name>
@@ -3606,6 +3796,25 @@ Are you sure?</source>
         <location filename="../launcher/ui/pages/global/DeveloperPage.h" line="+11"/>
         <source>Developer</source>
         <translation>ڈیولپر</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>DiskSpaceTask</name>
+    <message>
+        <location filename="../launcher/minecraft/update/DiskSpaceTask.cpp" line="+16"/>
+        <source>Checking free disk space...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>Not enough disk space on %1: only %2 MiB are free, but the game needs more than that to download its files.
+Free up some space on that drive (or move the launcher data folder to a bigger one) and launch again.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4298,57 +4507,57 @@ Are you sure you want to do this?</source>
         <translation>&amp;ایڈیٹرز</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+53"/>
         <source>&amp;Text Editor</source>
         <translation>&amp;ٹیکسٹ ایڈیٹر</translation>
     </message>
     <message>
-        <location line="+15"/>
-        <location line="+47"/>
-        <location line="+79"/>
-        <location line="+60"/>
+        <location line="+20"/>
+        <location line="+81"/>
+        <location line="+137"/>
+        <location line="+84"/>
         <source>Browse</source>
         <translation>براؤز کریں</translation>
     </message>
     <message>
-        <location line="-177"/>
+        <location line="-293"/>
         <source>Used to edit component JSON files.</source>
         <translation>جزو JSON فائلیں ترمیم کرنے کے لیے استعمال ہوتا ہے۔</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+45"/>
         <source>&amp;MCEdit</source>
         <translation>&amp;MCEdit</translation>
     </message>
     <message>
-        <location line="+30"/>
-        <location line="+79"/>
-        <location line="+60"/>
+        <location line="+20"/>
+        <location line="+137"/>
+        <location line="+84"/>
         <source>Check</source>
         <translation>چیک کریں</translation>
     </message>
     <message>
-        <location line="-122"/>
+        <location line="-186"/>
         <source>&amp;Profilers</source>
         <translation>&amp;پروفائلرز</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+21"/>
         <source>Profilers are accessible through the Launch dropdown menu.</source>
         <translation>پروفائلرز لانچ ڈراپ ڈاؤن مینو کے ذریعے قابلِ رسائی ہیں۔</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+61"/>
         <source>J&amp;Profiler</source>
         <translation>J&amp;Profiler</translation>
     </message>
     <message>
-        <location line="+60"/>
+        <location line="+84"/>
         <source>&amp;VisualVM</source>
         <translation>&amp;VisualVM</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.cpp" line="+101"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.cpp" line="+105"/>
         <source>JProfiler Folder</source>
         <translation>JProfiler فولڈر</translation>
     </message>
@@ -4442,6 +4651,11 @@ Are you sure you want to do this?</source>
         <location filename="../launcher/ui/pages/global/ExternalToolsPage.h" line="+53"/>
         <source>Tools</source>
         <translation>ٹولز</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4552,6 +4766,11 @@ Are you sure you want to do this?</source>
         <location filename="../launcher/ui/pages/modplatform/import_ftb/ImportFTBPage.h" line="+43"/>
         <source>FTB App Import</source>
         <translation>FTB ایپ درآمد</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4952,6 +5171,195 @@ Do you want to continue anyway?</source>
         <source>Source code: &lt;a href=%1&gt;%1&lt;/a&gt;</source>
         <translation>سورس کوڈ: &lt;a href=%1&gt;%1&lt;/a&gt;</translation>
     </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/flame/FlamePage.h" line="+63"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>FoldersPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.ui" line="+53"/>
+        <source>Locations</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>I&amp;nstances:</source>
+        <translation type="unfinished">آ&amp;ئی نسٹینسز:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Every instance gets its own folder in here.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
+        <location line="+86"/>
+        <location line="+86"/>
+        <location line="+89"/>
+        <location line="+86"/>
+        <location line="+86"/>
+        <source>Browse</source>
+        <translation type="unfinished">براؤز کریں</translation>
+    </message>
+    <message>
+        <location line="-385"/>
+        <source>&amp;Mods:</source>
+        <translation type="unfinished">&amp;موڈز:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>The mods folder new instances start with.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Downloads:</source>
+        <translation type="unfinished">&amp;ڈاؤن لوڈز:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where downloaded files are collected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Auto Java Download:</source>
+        <translation type="unfinished">&amp;آٹو Java ڈاؤن لوڈ:</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Folder where PollyMC-Continued stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
+        <translation type="unfinished">وہ فولڈر جہاں PollyMC-Continued خودکار طور پر ڈاؤن لوڈ کیے گئے Java ورژنز کو ذخیرہ کرتا ہے۔ اسے اپنی سسٹم Java انسٹالیشن پر سیٹ نہ کریں۔</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where auto-downloaded Java versions go.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Icons:</source>
+        <translation type="unfinished">&amp;آئیکنز:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Custom icons shown in the instance list.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Skins:</source>
+        <translation type="unfinished">&amp;اسکنز:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where downloaded account skins are cached.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+35"/>
+        <source>Downloads folder behavior</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>When enabled, in addition to the downloads folder, its sub folders will also be searched when looking for resources (e.g. when looking for blocked mods on CurseForge).</source>
+        <translation type="unfinished">جب فعال ہو، تو ریسورسز تلاش کرتے وقت ڈاؤن لوڈز فولڈر کے علاوہ اس کے ذیلی فولڈرز کو بھی تلاش کیا جائے گا (مثلاً CurseForge پر مسدود موڈز تلاش کرتے وقت)۔</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Check &amp;subfolders for blocked mods</source>
+        <translation type="unfinished">مسدود موڈز کے لیے &amp;ذیلی فولڈرز چیک کریں</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Also searches subfolders of the downloads folder when looking for blocked mods.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>When enabled, it will move blocked resources instead of copying them.</source>
+        <translation type="unfinished">جب فعال ہو، تو یہ مسدود ریسورسز کو کاپی کرنے کے بجائے منتقل کرے گا۔</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Move blocked mods instead of copying them</source>
+        <translation type="unfinished">مسدود موڈز کو کاپی کرنے کے بجائے منتقل کریں</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Moves blocked mods out of the downloads folder instead of copying them.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.cpp" line="+75"/>
+        <source>Instance Folder</source>
+        <translation type="unfinished">انسٹینس فولڈر</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>You&apos;re trying to specify an instance folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
+        <translation type="unfinished">آپ ایک ایسا انسٹینس فولڈر متعین کرنے کی کوشش کر رہے ہیں جس کے پاتھ میں کم از کم ایک &apos;!&apos; ہے۔ اگر ایسا ہو تو Java مسائل پیدا کرنے کے لیے جانا جاتا ہے، آپ کے انسٹینسز (غالباً) شروع نہیں ہوں گے!</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Do you really want to use this path? Selecting &quot;No&quot; will close this and not alter your instance path.</source>
+        <translation type="unfinished">کیا آپ واقعی یہ پاتھ استعمال کرنا چاہتے ہیں؟ &quot;نہیں&quot; منتخب کرنے سے یہ بند ہو جائے گا اور آپ کا انسٹینس پاتھ تبدیل نہیں ہوگا۔</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>You&apos;re trying to specify an instance folder which was granted temporarily via Flatpak.
+This is known to cause problems. After a restart the launcher might break, because it will no longer have access to that directory.
+
+Granting %1 access to it via Flatseal is recommended.</source>
+        <translation type="unfinished">آپ ایک ایسا انسٹینس فولڈر متعین کرنے کی کوشش کر رہے ہیں جو Flatpak کے ذریعے عارضی طور پر دیا گیا تھا۔
+یہ مسائل پیدا کرنے کے لیے جانا جاتا ہے۔ دوبارہ شروع کرنے کے بعد لانچر ٹوٹ سکتا ہے، کیونکہ اسے اس ڈائریکٹری تک رسائی نہیں رہے گی۔
+
+Flatseal کے ذریعے %1 کو اس تک رسائی دینے کی سفارش کی جاتی ہے۔</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Do you want to proceed anyway?</source>
+        <translation type="unfinished">کیا آپ پھر بھی آگے بڑھنا چاہتے ہیں؟</translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Icons Folder</source>
+        <translation type="unfinished">آئیکنز فولڈر</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Mods Folder</source>
+        <translation type="unfinished">موڈز فولڈر</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Downloads Folder</source>
+        <translation type="unfinished">ڈاؤن لوڈز فولڈر</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Java Folder</source>
+        <translation type="unfinished">Java فولڈر</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Skins Folder</source>
+        <translation type="unfinished">اسکنز فولڈر</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.h" line="+53"/>
+        <source>Folders</source>
+        <translation type="unfinished">فولڈرز</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>FoldersTask</name>
@@ -4995,6 +5403,11 @@ Do you want to continue anyway?</source>
         <location line="+40"/>
         <source>Note: Many recent FTB modpacks are also available from CurseForge!</source>
         <translation>نوٹ: بہت سے حالیہ FTB موڈ پیکس CurseForge پر بھی دستیاب ہیں!</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/ftb/FtbPage.h" line="+61"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -5254,6 +5667,11 @@ Do you want to continue anyway?</source>
         <location filename="../launcher/ui/pages/modplatform/ImportPage.h" line="+55"/>
         <source>Import</source>
         <translation>درآمد کریں</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Create</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -5833,6 +6251,89 @@ They may still work, but if the game crashes, update or remove them first.</sour
     </message>
 </context>
 <context>
+    <name>InstancesPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/InstancesPage.ui" line="+53"/>
+        <source>Sort instances by</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>By &amp;name</source>
+        <translation type="unfinished">&amp;نام کے لحاظ سے</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>From A to Z.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>&amp;By last launched</source>
+        <translation type="unfinished">آخری لانچ کے &amp;لحاظ سے</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The one you played most recently comes first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>By &amp;time played</source>
+        <translation type="unfinished">کھیلنے کے &amp;وقت کے لحاظ سے</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The one with the most hours played comes first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
+        <source>When you rename an instance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>Ask what to do</source>
+        <translation type="unfinished">پوچھیں کہ کیا کرنا ہے</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Choose each time whether the folder is renamed too.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>Always rename the folder</source>
+        <translation type="unfinished">ہمیشہ فولڈر کا نام تبدیل کریں</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The instance&apos;s folder on disk follows its new name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>Never rename the folder</source>
+        <translation type="unfinished">کبھی بھی فولڈر کا نام تبدیل نہ کریں</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Only the display name changes. The folder keeps its name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/InstancesPage.h" line="+53"/>
+        <source>Instances</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>InstantiateTemplateTask</name>
     <message>
         <location filename="../launcher/InstanceTemplateTask.cpp" line="+271"/>
@@ -6057,6 +6558,11 @@ Are you sure?</source>
         <source>Java</source>
         <translation>Java</translation>
     </message>
+    <message>
+        <location line="+3"/>
+        <source>Minecraft</source>
+        <translation type="unfinished">Minecraft</translation>
+    </message>
 </context>
 <context>
     <name>JavaSettingsWidget</name>
@@ -6071,22 +6577,47 @@ Are you sure?</source>
         <translation>Java انسٹا&amp;لیشن</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+229"/>
         <source>Auto-&amp;detect Java version</source>
         <translation>Java ورژن کا خودکار &amp;پتہ لگائیں</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="-132"/>
         <source>&amp;Detect</source>
         <translation>&amp;پتہ لگائیں</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-22"/>
+        <source>The Java binary the game is started with.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+29"/>
         <source>&amp;Browse</source>
         <translation>&amp;براؤز کریں</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+41"/>
+        <source>Starts the game even if the Java version does not match what the instance asks for.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+47"/>
+        <source>Does not ask for a Java version when none is found yet.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
+        <source>Picks a fitting Java from the installed ones when needed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+47"/>
+        <source>Downloads the Java build recommended by Mojang when needed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+50"/>
         <source>Test S&amp;ettings</source>
         <translation>ترتیبات &amp;ٹیسٹ کریں</translation>
     </message>
@@ -6096,7 +6627,12 @@ Are you sure?</source>
         <translation>Java &amp;ڈاؤن لوڈر کھولیں</translation>
     </message>
     <message>
-        <location line="+38"/>
+        <location line="+553"/>
+        <source>Passed to the JVM of every instance, in addition to the memory settings above.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-620"/>
         <source>Automatically downloads and selects the Java build recommended by Mojang.</source>
         <translation>Mojang کی طرف سے تجویز کردہ Java بلڈ خودکار طور پر ڈاؤن لوڈ اور منتخب کرتا ہے۔</translation>
     </message>
@@ -6106,7 +6642,7 @@ Are you sure?</source>
         <translation>&amp;Mojang Java آٹو ڈاؤن لوڈ کریں</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-141"/>
         <source>If enabled, the launcher will not check if an instance is compatible with the selected Java version.</source>
         <translation>اگر فعال ہو، تو لانچر یہ چیک نہیں کرے گا کہ آیا کوئی انسٹینس منتخب کردہ Java ورژن کے ساتھ موافق ہے۔</translation>
     </message>
@@ -6116,12 +6652,12 @@ Are you sure?</source>
         <translation>Java مطابقت کی جانچ چھوڑیں</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="-73"/>
         <source>Java &amp;Executable</source>
         <translation>Java &amp;ایگزیکیوٹیبل</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+117"/>
         <source>If enabled, the launcher won&apos;t prompt you to choose a Java version if one is not found on startup.</source>
         <translation>اگر فعال ہو، تو اسٹارٹ اپ پر نہ ملنے کی صورت میں لانچر آپ سے Java ورژن منتخب کرنے کو نہیں کہے گا۔</translation>
     </message>
@@ -6131,72 +6667,77 @@ Are you sure?</source>
         <translation>اسٹارٹ اپ پر Java سیٹ اپ پرامپٹ چھوڑیں</translation>
     </message>
     <message>
-        <location line="+29"/>
+        <location line="+171"/>
         <source>Memor&amp;y</source>
         <translation>میمو&amp;ری</translation>
     </message>
     <message>
-        <location line="+152"/>
         <source>(-XX:PermSize)</source>
-        <translation>(-XX:PermSize)</translation>
+        <translation type="vanished">(-XX:PermSize)</translation>
     </message>
     <message>
-        <location line="-22"/>
+        <location line="+357"/>
+        <location line="+46"/>
         <source>The amount of memory available to store loaded Java classes.</source>
         <translation>لوڈ کردہ Java کلاسز کو ذخیرہ کرنے کے لیے دستیاب میموری کی مقدار۔</translation>
     </message>
     <message>
-        <location line="-49"/>
+        <location line="-187"/>
+        <location line="+46"/>
         <source>The maximum amount of memory Minecraft is allowed to use.</source>
         <translation>زیادہ سے زیادہ میموری کی مقدار جو Minecraft کو استعمال کرنے کی اجازت ہے۔</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>(-Xmx)</source>
-        <translation>(-Xmx)</translation>
+        <translation type="vanished">(-Xmx)</translation>
     </message>
     <message>
-        <location line="-71"/>
+        <location line="-187"/>
+        <location line="+46"/>
         <source>The amount of memory Minecraft is started with.</source>
         <translation>میموری کی وہ مقدار جس کے ساتھ Minecraft شروع ہوتا ہے۔</translation>
     </message>
     <message>
-        <location line="+80"/>
+        <location line="+226"/>
         <source>&amp;PermGen Size:</source>
         <translation>&amp;PermGen سائز:</translation>
     </message>
     <message>
-        <location line="-58"/>
         <source>(-Xms)</source>
-        <translation>(-Xms)</translation>
+        <translation type="vanished">(-Xms)</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="-141"/>
         <source>Ma&amp;ximum Memory Usage:</source>
         <translation>زیادہ سے &amp;زیادہ میموری کا استعمال:</translation>
     </message>
     <message>
-        <location line="-49"/>
+        <location line="-141"/>
         <source>M&amp;inimum Memory Usage:</source>
         <translation>کم از &amp;کم میموری کا استعمال:</translation>
     </message>
     <message>
-        <location line="+149"/>
+        <location line="+406"/>
         <source>Warn when there is not enough free memory</source>
         <translation>جب کافی خالی میموری نہ ہو تو تنبیہ کریں</translation>
     </message>
     <message>
         <location line="+7"/>
+        <source>Compares your choices with the memory installed in this computer.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
         <source>Memory Notice</source>
         <translation>میموری کا نوٹس</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+16"/>
         <source>Java Argumen&amp;ts</source>
         <translation>Java آرگومن&amp;ٹس</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.cpp" line="+230"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.cpp" line="+237"/>
         <source>Find Java executable</source>
         <translation>Java ایگزیکیوٹیبل تلاش کریں</translation>
     </message>
@@ -6378,21 +6919,70 @@ You can change the Java version in the settings later.
         <source>Language</source>
         <translation>زبان</translation>
     </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>LanguageSelectionWidget</name>
     <message>
-        <location filename="../launcher/ui/widgets/LanguageSelectionWidget.cpp" line="+92"/>
         <source>Don&apos;t see your language or the quality is poor?&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;Help us with translations!&lt;/a&gt;</source>
-        <translation>اپنی زبان نظر نہیں آ رہی یا معیار خراب ہے؟&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;تراجم میں ہماری مدد کریں!&lt;/a&gt;</translation>
+        <translation type="vanished">اپنی زبان نظر نہیں آ رہی یا معیار خراب ہے؟&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;تراجم میں ہماری مدد کریں!&lt;/a&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location filename="../launcher/ui/widgets/LanguageSelectionWidget.cpp" line="+411"/>
+        <source>Don&apos;t see your language or the quality is poor?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Help translate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
         <source>Use system regional standards</source>
         <translation>سسٹم کے علاقائی معیارات استعمال کریں</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+1"/>
+        <source>Search languages...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>All</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Complete</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Needs work</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Show every language</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Languages that are 95% translated or more</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Languages below 95% translated</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+85"/>
         <source>Language picked automatically from your region (%1). Not right? Choose another one above.</source>
         <translation>آپ کے علاقے (%1) سے خودکار طور پر زبان منتخب کی گئی۔ صحیح نہیں ہے؟ اوپر سے کوئی اور منتخب کریں۔</translation>
     </message>
@@ -6709,52 +7299,43 @@ You may have to fix your mods because the game is still logging to files and lik
 <context>
     <name>LauncherPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+56"/>
         <source>User Interface</source>
-        <translation>یوزر انٹرفیس</translation>
+        <translation type="vanished">یوزر انٹرفیس</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Instance Sorting</source>
-        <translation>انسٹینس کی ترتیب</translation>
+        <translation type="vanished">انسٹینس کی ترتیب</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>By &amp;name</source>
-        <translation>&amp;نام کے لحاظ سے</translation>
+        <translation type="vanished">&amp;نام کے لحاظ سے</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>&amp;By last launched</source>
-        <translation>آخری لانچ کے &amp;لحاظ سے</translation>
+        <translation type="vanished">آخری لانچ کے &amp;لحاظ سے</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>By &amp;time played</source>
-        <translation>کھیلنے کے &amp;وقت کے لحاظ سے</translation>
+        <translation type="vanished">کھیلنے کے &amp;وقت کے لحاظ سے</translation>
     </message>
     <message>
-        <location line="+26"/>
         <source>Instance Renaming</source>
-        <translation>انسٹینس کا نام تبدیل کرنا</translation>
+        <translation type="vanished">انسٹینس کا نام تبدیل کرنا</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Ask what to do</source>
-        <translation>پوچھیں کہ کیا کرنا ہے</translation>
+        <translation type="vanished">پوچھیں کہ کیا کرنا ہے</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Always rename the folder</source>
-        <translation>ہمیشہ فولڈر کا نام تبدیل کریں</translation>
+        <translation type="vanished">ہمیشہ فولڈر کا نام تبدیل کریں</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Never rename the folder</source>
-        <translation>کبھی بھی فولڈر کا نام تبدیل نہ کریں</translation>
+        <translation type="vanished">کبھی بھی فولڈر کا نام تبدیل نہ کریں</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+247"/>
         <source>The menubar is more friendly for keyboard-driven interaction.</source>
         <translation>کی بورڈ پر مبنی تعامل کے لیے مینو بار زیادہ دوستانہ ہے۔</translation>
     </message>
@@ -6764,12 +7345,27 @@ You may have to fix your mods because the game is still logging to files and lik
         <translation>ٹول بار کو مینو بار سے &amp;بدلیں</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="-148"/>
         <source>Updater</source>
         <translation>اپ ڈیٹر</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="-49"/>
+        <source>Startup and closing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Opens your most recently played instance as soon as the launcher starts.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>Keeps the launcher running in the background when you close its window.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
         <source>Check for updates automatically</source>
         <translation>اپ ڈیٹس کے لیے خودکار طور پر چیک کریں</translation>
     </message>
@@ -6844,23 +7440,47 @@ You may have to fix your mods because the game is still logging to files and lik
         <translation>macOS بلڈز کے لیے ابھی اپ ڈیٹس دستیاب نہیں ہیں: انہیں ایک کوڈ سائن شدہ ایپ اور ایک سائن شدہ اپ ڈیٹ فیڈ کی ضرورت ہوتی ہے جو پروجیکٹ فی الحال فراہم نہیں کرتا۔</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+64"/>
+        <source>Shares the name of your running instance as your Discord activity.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/global/LauncherPage.h" line="+59"/>
         <source>General</source>
         <translation>عمومی</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="-230"/>
         <source>Auto-launch last played instance on startup</source>
         <translation>اسٹارٹ اپ پر آخری بار کھیلا گیا انسٹینس خودکار طور پر لانچ کریں</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+20"/>
         <source>Minimize to system tray instead of closing</source>
         <translation>بند کرنے کے بجائے سسٹم ٹرے میں چھوٹا کریں</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+162"/>
+        <source>Interface</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>The menubar is friendlier for keyboard-driven use.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Integrations</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>When enabled, the launcher shares the name of your running instance with Discord Rich Presence. Turning this off hides launcher activity from your Discord status.</source>
         <translation>جب فعال ہو، تو لانچر آپ کے چلنے والے انسٹینس کا نام Discord Rich Presence کے ساتھ شیئر کرتا ہے۔ اسے بند کرنے سے آپ کے Discord اسٹیٹس سے لانچر کی سرگرمی چھپ جاتی ہے۔</translation>
     </message>
@@ -6870,238 +7490,189 @@ You may have to fix your mods because the game is still logging to files and lik
         <translation>Discord پر دکھائیں کہ آپ کیا کھیل رہے ہیں</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Folders</source>
-        <translation>فولڈرز</translation>
+        <translation type="vanished">فولڈرز</translation>
     </message>
     <message>
-        <location line="+9"/>
-        <location line="+20"/>
-        <location line="+27"/>
-        <location line="+33"/>
-        <location line="+7"/>
-        <location line="+10"/>
         <source>Browse</source>
-        <translation>براؤز کریں</translation>
+        <translation type="vanished">براؤز کریں</translation>
     </message>
     <message>
-        <location line="-90"/>
         <source>&amp;Auto Java Download:</source>
-        <translation>&amp;آٹو Java ڈاؤن لوڈ:</translation>
+        <translation type="vanished">&amp;آٹو Java ڈاؤن لوڈ:</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Folder where PollyMC-Continued stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
-        <translation>وہ فولڈر جہاں PollyMC-Continued خودکار طور پر ڈاؤن لوڈ کیے گئے Java ورژنز کو ذخیرہ کرتا ہے۔ اسے اپنی سسٹم Java انسٹالیشن پر سیٹ نہ کریں۔</translation>
+        <translation type="vanished">وہ فولڈر جہاں PollyMC-Continued خودکار طور پر ڈاؤن لوڈ کیے گئے Java ورژنز کو ذخیرہ کرتا ہے۔ اسے اپنی سسٹم Java انسٹالیشن پر سیٹ نہ کریں۔</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>&amp;Skins:</source>
-        <translation>&amp;اسکنز:</translation>
+        <translation type="vanished">&amp;اسکنز:</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>&amp;Mods:</source>
-        <translation>&amp;موڈز:</translation>
+        <translation type="vanished">&amp;موڈز:</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>&amp;Downloads:</source>
-        <translation>&amp;ڈاؤن لوڈز:</translation>
+        <translation type="vanished">&amp;ڈاؤن لوڈز:</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>I&amp;nstances:</source>
-        <translation>آ&amp;ئی نسٹینسز:</translation>
+        <translation type="vanished">آ&amp;ئی نسٹینسز:</translation>
     </message>
     <message>
-        <location line="+40"/>
         <source>&amp;Icons:</source>
-        <translation>&amp;آئیکنز:</translation>
+        <translation type="vanished">&amp;آئیکنز:</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Mods and Modpacks</source>
-        <translation>موڈز اور موڈ پیکس</translation>
+        <translation type="vanished">موڈز اور موڈ پیکس</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>When enabled, in addition to the downloads folder, its sub folders will also be searched when looking for resources (e.g. when looking for blocked mods on CurseForge).</source>
-        <translation>جب فعال ہو، تو ریسورسز تلاش کرتے وقت ڈاؤن لوڈز فولڈر کے علاوہ اس کے ذیلی فولڈرز کو بھی تلاش کیا جائے گا (مثلاً CurseForge پر مسدود موڈز تلاش کرتے وقت)۔</translation>
+        <translation type="vanished">جب فعال ہو، تو ریسورسز تلاش کرتے وقت ڈاؤن لوڈز فولڈر کے علاوہ اس کے ذیلی فولڈرز کو بھی تلاش کیا جائے گا (مثلاً CurseForge پر مسدود موڈز تلاش کرتے وقت)۔</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Check &amp;subfolders for blocked mods</source>
-        <translation>مسدود موڈز کے لیے &amp;ذیلی فولڈرز چیک کریں</translation>
+        <translation type="vanished">مسدود موڈز کے لیے &amp;ذیلی فولڈرز چیک کریں</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>When enabled, it will move blocked resources instead of copying them.</source>
-        <translation>جب فعال ہو، تو یہ مسدود ریسورسز کو کاپی کرنے کے بجائے منتقل کرے گا۔</translation>
+        <translation type="vanished">جب فعال ہو، تو یہ مسدود ریسورسز کو کاپی کرنے کے بجائے منتقل کرے گا۔</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Move blocked mods instead of copying them</source>
-        <translation>مسدود موڈز کو کاپی کرنے کے بجائے منتقل کریں</translation>
+        <translation type="vanished">مسدود موڈز کو کاپی کرنے کے بجائے منتقل کریں</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Store version information provided by mod providers (like Modrinth or CurseForge) for mods.</source>
-        <translation>موڈز کے لیے موڈ فراہم کنندگان (جیسے Modrinth یا CurseForge) کی طرف سے فراہم کردہ ورژن کی معلومات ذخیرہ کریں۔</translation>
+        <translation type="vanished">موڈز کے لیے موڈ فراہم کنندگان (جیسے Modrinth یا CurseForge) کی طرف سے فراہم کردہ ورژن کی معلومات ذخیرہ کریں۔</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Keep track of mod metadata</source>
-        <translation>موڈ میٹا ڈیٹا کا ٹریک رکھیں</translation>
+        <translation type="vanished">موڈ میٹا ڈیٹا کا ٹریک رکھیں</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Disabling mod metadata may also disable some QoL features, such as mod updating!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;تنبیہ&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: موڈ میٹا ڈیٹا کو غیر فعال کرنے سے کچھ QoL خصوصیات بھی غیر فعال ہو سکتی ہیں، جیسے موڈ اپ ڈیٹنگ!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;تنبیہ&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: موڈ میٹا ڈیٹا کو غیر فعال کرنے سے کچھ QoL خصوصیات بھی غیر فعال ہو سکتی ہیں، جیسے موڈ اپ ڈیٹنگ!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Automatically detect, install, and update mod dependencies.</source>
-        <translation>موڈ کے انحصار خودکار طور پر شناخت، انسٹال اور اپ ڈیٹ کریں۔</translation>
+        <translation type="vanished">موڈ کے انحصار خودکار طور پر شناخت، انسٹال اور اپ ڈیٹ کریں۔</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Install dependencies automatically</source>
-        <translation>انحصار خودکار طور پر انسٹال کریں</translation>
+        <translation type="vanished">انحصار خودکار طور پر انسٹال کریں</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Currently this just shows mods which are not marked as compatible with the current Minecraft version.</source>
-        <translation>فی الحال یہ صرف وہ موڈز دکھاتا ہے جو موجودہ Minecraft ورژن کے ساتھ موافق کے طور پر نشان زد نہیں ہیں۔</translation>
+        <translation type="vanished">فی الحال یہ صرف وہ موڈز دکھاتا ہے جو موجودہ Minecraft ورژن کے ساتھ موافق کے طور پر نشان زد نہیں ہیں۔</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Detect and show mod incompatibilities (experimental)</source>
-        <translation>موڈ کی عدم مطابقتوں کا پتہ لگائیں اور دکھائیں (تجرباتی)</translation>
+        <translation type="vanished">موڈ کی عدم مطابقتوں کا پتہ لگائیں اور دکھائیں (تجرباتی)</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>When creating a new modpack instance, suggest updating an existing instance instead.</source>
-        <translation>نیا موڈ پیک انسٹینس بناتے وقت، اس کے بجائے کسی موجودہ انسٹینس کو اپ ڈیٹ کرنے کی تجویز دیں۔</translation>
+        <translation type="vanished">نیا موڈ پیک انسٹینس بناتے وقت، اس کے بجائے کسی موجودہ انسٹینس کو اپ ڈیٹ کرنے کی تجویز دیں۔</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Suggest to update an existing instance during modpack installation</source>
-        <translation>موڈ پیک کی تنصیب کے دوران موجودہ انسٹینس کو اپ ڈیٹ کرنے کی تجویز دیں</translation>
+        <translation type="vanished">موڈ پیک کی تنصیب کے دوران موجودہ انسٹینس کو اپ ڈیٹ کرنے کی تجویز دیں</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Console</source>
-        <translation>کنسول</translation>
+        <translation type="vanished">کنسول</translation>
     </message>
     <message>
-        <location line="+15"/>
         <source>Log History &amp;Limit:</source>
-        <translation>لاگ ہسٹری کی &amp;حد:</translation>
+        <translation type="vanished">لاگ ہسٹری کی &amp;حد:</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source> lines</source>
-        <translation> سطور</translation>
+        <translation type="vanished"> سطور</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>&amp;Stop logging when log overflows</source>
-        <translation>جب لاگ بھر جائے تو لاگنگ &amp;روک دیں</translation>
+        <translation type="vanished">جب لاگ بھر جائے تو لاگنگ &amp;روک دیں</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Tasks</source>
-        <translation>کام</translation>
+        <translation type="vanished">کام</translation>
     </message>
     <message>
-        <location line="+56"/>
         <source>s</source>
-        <translation>s</translation>
+        <translation type="vanished">s</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Retry Limit:</source>
-        <translation>دوبارہ کوشش کی حد:</translation>
+        <translation type="vanished">دوبارہ کوشش کی حد:</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Concurrent Download Limit:</source>
-        <translation>بیک وقت ڈاؤن لوڈ کی حد:</translation>
+        <translation type="vanished">بیک وقت ڈاؤن لوڈ کی حد:</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Seconds to wait until the requests are terminated</source>
-        <translation>درخواستیں ختم ہونے تک انتظار کرنے کے سیکنڈز</translation>
+        <translation type="vanished">درخواستیں ختم ہونے تک انتظار کرنے کے سیکنڈز</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>HTTP Timeout:</source>
-        <translation>HTTP ٹائم آؤٹ:</translation>
+        <translation type="vanished">HTTP ٹائم آؤٹ:</translation>
     </message>
     <message>
-        <location line="+26"/>
         <source>Concurrent Task Limit:</source>
-        <translation>بیک وقت کام کی حد:</translation>
+        <translation type="vanished">بیک وقت کام کی حد:</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+109"/>
         <source>Instance Folder</source>
-        <translation>انسٹینس فولڈر</translation>
+        <translation type="vanished">انسٹینس فولڈر</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>You&apos;re trying to specify an instance folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
-        <translation>آپ ایک ایسا انسٹینس فولڈر متعین کرنے کی کوشش کر رہے ہیں جس کے پاتھ میں کم از کم ایک &apos;!&apos; ہے۔ اگر ایسا ہو تو Java مسائل پیدا کرنے کے لیے جانا جاتا ہے، آپ کے انسٹینسز (غالباً) شروع نہیں ہوں گے!</translation>
+        <translation type="vanished">آپ ایک ایسا انسٹینس فولڈر متعین کرنے کی کوشش کر رہے ہیں جس کے پاتھ میں کم از کم ایک &apos;!&apos; ہے۔ اگر ایسا ہو تو Java مسائل پیدا کرنے کے لیے جانا جاتا ہے، آپ کے انسٹینسز (غالباً) شروع نہیں ہوں گے!</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Do you really want to use this path? Selecting &quot;No&quot; will close this and not alter your instance path.</source>
-        <translation>کیا آپ واقعی یہ پاتھ استعمال کرنا چاہتے ہیں؟ &quot;نہیں&quot; منتخب کرنے سے یہ بند ہو جائے گا اور آپ کا انسٹینس پاتھ تبدیل نہیں ہوگا۔</translation>
+        <translation type="vanished">کیا آپ واقعی یہ پاتھ استعمال کرنا چاہتے ہیں؟ &quot;نہیں&quot; منتخب کرنے سے یہ بند ہو جائے گا اور آپ کا انسٹینس پاتھ تبدیل نہیں ہوگا۔</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>You&apos;re trying to specify an instance folder which was granted temporarily via Flatpak.
 This is known to cause problems. After a restart the launcher might break, because it will no longer have access to that directory.
 
 Granting %1 access to it via Flatseal is recommended.</source>
-        <translation>آپ ایک ایسا انسٹینس فولڈر متعین کرنے کی کوشش کر رہے ہیں جو Flatpak کے ذریعے عارضی طور پر دیا گیا تھا۔
+        <translation type="vanished">آپ ایک ایسا انسٹینس فولڈر متعین کرنے کی کوشش کر رہے ہیں جو Flatpak کے ذریعے عارضی طور پر دیا گیا تھا۔
 یہ مسائل پیدا کرنے کے لیے جانا جاتا ہے۔ دوبارہ شروع کرنے کے بعد لانچر ٹوٹ سکتا ہے، کیونکہ اسے اس ڈائریکٹری تک رسائی نہیں رہے گی۔
 
 Flatseal کے ذریعے %1 کو اس تک رسائی دینے کی سفارش کی جاتی ہے۔</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Do you want to proceed anyway?</source>
-        <translation>کیا آپ پھر بھی آگے بڑھنا چاہتے ہیں؟</translation>
+        <translation type="vanished">کیا آپ پھر بھی آگے بڑھنا چاہتے ہیں؟</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Icons Folder</source>
-        <translation>آئیکنز فولڈر</translation>
+        <translation type="vanished">آئیکنز فولڈر</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Mods Folder</source>
-        <translation>موڈز فولڈر</translation>
+        <translation type="vanished">موڈز فولڈر</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Downloads Folder</source>
-        <translation>ڈاؤن لوڈز فولڈر</translation>
+        <translation type="vanished">ڈاؤن لوڈز فولڈر</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Java Folder</source>
-        <translation>Java فولڈر</translation>
+        <translation type="vanished">Java فولڈر</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Skins Folder</source>
-        <translation>اسکنز فولڈر</translation>
+        <translation type="vanished">اسکنز فولڈر</translation>
     </message>
     <message>
-        <location line="+106"/>
+        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+133"/>
         <source>Updates are mandatory: the launcher checks at startup and every 30 minutes.</source>
         <translation>اپ ڈیٹس لازمی ہیں: لانچر اسٹارٹ اپ پر اور ہر 30 منٹ بعد چیک کرتا ہے۔</translation>
     </message>
@@ -7347,6 +7918,11 @@ Should it be removed now?</source>
         <location line="+0"/>
         <source>Are you sure you want to remove pack %1?</source>
         <translation>کیا آپ واقعی پیک %1 کو ہٹانا چاہتے ہیں؟</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/legacy_ftb/Page.h" line="+66"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -9015,7 +9591,7 @@ Make sure you also trust the URL.
 <context>
     <name>MinecraftInstance</name>
     <message>
-        <location filename="../launcher/minecraft/MinecraftInstance.cpp" line="+314"/>
+        <location filename="../launcher/minecraft/MinecraftInstance.cpp" line="+315"/>
         <source>&amp;Launch</source>
         <translation>&amp;لانچ کریں</translation>
     </message>
@@ -9094,6 +9670,7 @@ Make sure you also trust the URL.
     <name>MinecraftPage</name>
     <message>
         <location filename="../launcher/ui/pages/global/MinecraftPage.h" line="+54"/>
+        <location line="+3"/>
         <source>Minecraft</source>
         <translation>Minecraft</translation>
     </message>
@@ -9130,7 +9707,7 @@ Make sure you also trust the URL.
 <context>
     <name>MinecraftSettingsWidget</name>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+29"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+32"/>
         <source>Open &amp;Global Settings</source>
         <translation>&amp;عالمی ترتیبات کھولیں</translation>
     </message>
@@ -9140,17 +9717,22 @@ Make sure you also trust the URL.
         <translation>یہاں کی ترتیبات عالمی ترتیبات کے لیے اوور رائڈز ہیں۔</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+14"/>
         <source>General</source>
         <translation>عمومی</translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location line="+60"/>
         <source>Game &amp;Window</source>
         <translation>گیم &amp;ونڈو</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
+        <source>Start the game in a maximized window instead of the size below.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
         <source>The base game only supports resolution. In order to simulate the maximized behavior the current implementation approximates the maximum display size.</source>
         <translation>بنیادی گیم صرف ریزولوشن کی حمایت کرتا ہے۔ زیادہ سے زیادہ کیے گئے رویے کی نقل کرنے کے لیے موجودہ نفاذ زیادہ سے زیادہ ڈسپلے سائز کا اندازہ لگاتا ہے۔</translation>
     </message>
@@ -9160,42 +9742,56 @@ Make sure you also trust the URL.
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;تنبیہ&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: ہو سکتا ہے کہ زیادہ سے زیادہ کرنے کا اختیار تمام Minecraft ورژنز پر مکمل طور پر معاون نہ ہو۔&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+58"/>
+        <source>Size of the game window, in pixels</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+94"/>
+        <source>px</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+17"/>
         <source>When the game window closes, quit the launcher</source>
         <translation>جب گیم ونڈو بند ہو، تو لانچر بند کر دیں</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-179"/>
         <source>Start Minecraft maximized</source>
         <translation>Minecraft کو زیادہ سے زیادہ سائز میں شروع کریں</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+172"/>
         <source>When the game window opens, hide the launcher</source>
         <translation>جب گیم ونڈو کھلے، تو لانچر چھپا دیں</translation>
     </message>
     <message>
-        <location line="+70"/>
+        <location line="-114"/>
         <source>&amp;Window Size:</source>
         <translation>&amp;ونڈو کا سائز:</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+66"/>
         <source>×</source>
         <translation>×</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>pixels</source>
-        <translation>پکسلز</translation>
+        <translation type="vanished">پکسلز</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+83"/>
+        <source>Pre&amp;set</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+29"/>
         <source>&amp;Console Window</source>
         <translation>&amp;کنسول ونڈو</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>When the game is launched, show the console window</source>
         <translation>جب گیم لانچ ہو، تو کنسول ونڈو دکھائیں</translation>
     </message>
@@ -9215,19 +9811,19 @@ Make sure you also trust the URL.
         <translation>&amp;عالمی ڈیٹا پیکس</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>Allows installing data packs across all worlds if an applicable mod is installed.
 It is most likely you will need to change the path - please refer to the mod&apos;s website.</source>
         <translation>اگر کوئی قابلِ اطلاق موڈ انسٹال ہو تو تمام دنیاؤں میں ڈیٹا پیکس انسٹال کرنے کی اجازت دیتا ہے۔
 غالباً آپ کو پاتھ تبدیل کرنے کی ضرورت ہوگی - براہ کرم موڈ کی ویب سائٹ دیکھیں۔</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+14"/>
         <source>Folder Path</source>
         <translation>فولڈر کا پاتھ</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+15"/>
         <source>datapacks</source>
         <translation>datapacks</translation>
     </message>
@@ -9242,7 +9838,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>گیم کا &amp;وقت</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>Show time spent &amp;playing instances</source>
         <translation>انسٹینسز کھیلنے میں گزارا گیا &amp;وقت دکھائیں</translation>
     </message>
@@ -9267,17 +9863,17 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>&amp;ڈیفالٹ اکاؤنٹ کو اوور رائڈ کریں</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>Account:</source>
         <translation>اکاؤنٹ:</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+36"/>
         <source>Enable Auto-&amp;join</source>
         <translation>خودکار &amp;شمولیت فعال کریں</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+37"/>
         <source>Singleplayer world:</source>
         <translation>سنگل پلیئر دنیا:</translation>
     </message>
@@ -9292,7 +9888,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>موڈ ڈاؤن لوڈ &amp;لوڈرز کو اوور رائڈ کریں</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>NeoForge</source>
         <translation>NeoForge</translation>
     </message>
@@ -9347,17 +9943,17 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>Java</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+39"/>
         <source>Tweaks</source>
         <translation>ٹویکس</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+51"/>
         <source>&amp;Legacy Tweaks</source>
         <translation>&amp;لیگیسی ٹویکس</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+30"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Emulates usages of old online services which are no longer operating.&lt;/p&gt;&lt;p&gt;Current fixes include: skin and online mode support.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;پرانی آن لائن سروسز کے استعمال کی نقل کرتا ہے جو اب کام نہیں کر رہی ہیں۔&lt;/p&gt;&lt;p&gt;موجودہ اصلاحات میں شامل ہیں: اسکن اور آن لائن موڈ سپورٹ۔&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -9382,12 +9978,12 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>&amp;OpenAL لائبریری پاتھ:</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+20"/>
         <source>Use system installation of GLFW</source>
         <translation>GLFW کی سسٹم انسٹالیشن استعمال کریں</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>Use system installation of OpenAL</source>
         <translation>OpenAL کی سسٹم انسٹالیشن استعمال کریں</translation>
     </message>
@@ -9397,7 +9993,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>&amp;کارکردگی</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+30"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable Feral Interactive&apos;s GameMode, to potentially improve gaming performance.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;گیمنگ کی کارکردگی کو ممکنہ طور پر بہتر بنانے کے لیے Feral Interactive کا GameMode فعال کریں۔&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -9407,7 +10003,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>Feral GameMode فعال کریں</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable MangoHud&apos;s advanced performance overlay.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;MangoHud کا جدید کارکردگی اوورلے فعال کریں۔&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -9417,7 +10013,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>MangoHud فعال کریں</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Use the discrete GPU instead of the primary GPU.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;بنیادی GPU کے بجائے علیحدہ (discrete) GPU استعمال کریں۔&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -9427,7 +10023,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>علیحدہ GPU استعمال کریں</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>Use Zink, a Mesa OpenGL driver that implements OpenGL on top of Vulkan. Performance may vary depending on the situation. Note: If no suitable Vulkan driver is found, software rendering will be used.</source>
         <translation>Zink استعمال کریں، ایک Mesa OpenGL ڈرائیور جو Vulkan کے اوپر OpenGL کو نافذ کرتا ہے۔ صورتحال کے لحاظ سے کارکردگی مختلف ہو سکتی ہے۔ نوٹ: اگر کوئی مناسب Vulkan ڈرائیور نہیں ملا، تو سافٹ ویئر رینڈرنگ استعمال کی جائے گی۔</translation>
     </message>
@@ -9437,7 +10033,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>Zink استعمال کریں</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>Runs OpenGL on the CPU (Mesa llvmpipe). Use this only if Minecraft crashes at startup because your graphics hardware or driver is too old or missing. It works on almost any PC but is slow. The renderer (about 40 MB) is downloaded once on the first launch.</source>
         <translation>CPU (Mesa llvmpipe) پر OpenGL چلاتا ہے۔ اسے صرف اس صورت میں استعمال کریں جب Minecraft شروع ہوتے وقت کریش ہو جائے کیونکہ آپ کا گرافکس ہارڈ ویئر یا ڈرائیور بہت پرانا یا غائب ہے۔ یہ تقریباً کسی بھی PC پر کام کرتا ہے لیکن سست ہے۔ رینڈرر (تقریباً 40 MB) پہلی لانچ پر ایک بار ڈاؤن لوڈ ہوتا ہے۔</translation>
     </message>
@@ -9462,7 +10058,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>انوائرمنٹ ویری ایبلز</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+60"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+80"/>
         <source>Custom</source>
         <translation>حسب ضرورت</translation>
     </message>
@@ -9472,7 +10068,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>فوری ریزولوشن پری سیٹس</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+24"/>
         <source>Show time &amp;playing this instance</source>
         <translation>اس انسٹینس کو کھیلنے کا &amp;وقت دکھائیں</translation>
     </message>
@@ -9497,7 +10093,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>آپ کے سسٹم پر MangoHud نہیں مل سکا۔</translation>
     </message>
     <message>
-        <location line="+68"/>
+        <location line="+82"/>
         <location line="+7"/>
         <source>Path to %1 library file</source>
         <translation>%1 لائبریری فائل کا پاتھ</translation>
@@ -10516,6 +11112,94 @@ Please update %1!</source>
         <source>Modrinth</source>
         <translation>Modrinth</translation>
     </message>
+    <message>
+        <location line="+1"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>ModsPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/ModsPage.ui" line="+53"/>
+        <source>Mod management</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Store version information provided by mod providers (like Modrinth or CurseForge) for mods.</source>
+        <translation type="unfinished">موڈز کے لیے موڈ فراہم کنندگان (جیسے Modrinth یا CurseForge) کی طرف سے فراہم کردہ ورژن کی معلومات ذخیرہ کریں۔</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Keep track of mod metadata</source>
+        <translation type="unfinished">موڈ میٹا ڈیٹا کا ٹریک رکھیں</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Stores version info from Modrinth and CurseForge, which mod updating relies on.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Disabling mod metadata may also disable some QoL features, such as mod updating!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;تنبیہ&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: موڈ میٹا ڈیٹا کو غیر فعال کرنے سے کچھ QoL خصوصیات بھی غیر فعال ہو سکتی ہیں، جیسے موڈ اپ ڈیٹنگ!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Automatically detect, install, and update mod dependencies.</source>
+        <translation type="unfinished">موڈ کے انحصار خودکار طور پر شناخت، انسٹال اور اپ ڈیٹ کریں۔</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Install dependencies automatically</source>
+        <translation type="unfinished">انحصار خودکار طور پر انسٹال کریں</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Detects, installs and updates the mods that other mods need.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Currently this just shows mods which are not marked as compatible with the current Minecraft version.</source>
+        <translation type="unfinished">فی الحال یہ صرف وہ موڈز دکھاتا ہے جو موجودہ Minecraft ورژن کے ساتھ موافق کے طور پر نشان زد نہیں ہیں۔</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Detect and show mod incompatibilities (experimental)</source>
+        <translation type="unfinished">موڈ کی عدم مطابقتوں کا پتہ لگائیں اور دکھائیں (تجرباتی)</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Flags mods that aren&apos;t marked as compatible with the instance&apos;s Minecraft version.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>When creating a new modpack instance, suggest updating an existing instance instead.</source>
+        <translation type="unfinished">نیا موڈ پیک انسٹینس بناتے وقت، اس کے بجائے کسی موجودہ انسٹینس کو اپ ڈیٹ کرنے کی تجویز دیں۔</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Suggest to update an existing instance during modpack installation</source>
+        <translation type="unfinished">موڈ پیک کی تنصیب کے دوران موجودہ انسٹینس کو اپ ڈیٹ کرنے کی تجویز دیں</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>When you install a modpack, offers to update an existing instance of it instead.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/ModsPage.h" line="+53"/>
+        <source>Mods and modpacks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Minecraft</source>
+        <translation type="unfinished">Minecraft</translation>
+    </message>
 </context>
 <context>
     <name>MultipleOptionsTask</name>
@@ -10533,7 +11217,7 @@ Please update %1!</source>
 <context>
     <name>MyReportsDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+162"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+177"/>
         <location line="+4"/>
         <source>My Reports</source>
         <translation>میری رپورٹس</translation>
@@ -10730,7 +11414,7 @@ Please update %1!</source>
         <translation>ایک گائیڈ کھولتا ہے جس میں بتایا گیا ہے کہ لانچر کو اپنے اینٹی وائرس کے استثنیٰ میں کیسے شامل کریں۔</translation>
     </message>
     <message>
-        <location line="+75"/>
+        <location line="+83"/>
         <source>This looks like a connection problem on your side, not a launcher bug. Please don&apos;t report it unless it keeps happening on a working connection.</source>
         <translation>یہ آپ کی طرف سے کنکشن کا مسئلہ لگتا ہے، لانچر کا بگ نہیں۔ براہ کرم اس کی اطلاع نہ دیں جب تک کہ یہ کام کرنے والے کنکشن پر بار بار نہ ہوتا رہے۔</translation>
     </message>
@@ -10740,7 +11424,17 @@ Please update %1!</source>
         <translation>ہر ناکام ہونے والا URL دکھائیں</translation>
     </message>
     <message>
-        <location line="+64"/>
+        <location line="+21"/>
+        <source>This is a problem with free space on your drive, not a launcher bug. Free up some space, then press Retry.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>Show every file that failed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+61"/>
         <source>Network error: %1</source>
         <translation>نیٹ ورک کی خرابی: %1</translation>
     </message>
@@ -10782,7 +11476,7 @@ Please update %1!</source>
     <name>NewInstanceDialog</name>
     <message>
         <location filename="../launcher/ui/dialogs/NewInstanceDialog.ui" line="+17"/>
-        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="+208"/>
+        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="+207"/>
         <source>New Instance</source>
         <translation>نیا انسٹینس</translation>
     </message>
@@ -10797,12 +11491,12 @@ Please update %1!</source>
         <translation>&amp;نام:</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="-113"/>
+        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="-112"/>
         <source>No group</source>
         <translation>کوئی گروپ نہیں</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+21"/>
         <source>OK</source>
         <translation>ٹھیک ہے</translation>
     </message>
@@ -11236,19 +11930,23 @@ Are you sure?</source>
 <context>
     <name>PageContainer</name>
     <message>
-        <location filename="../launcher/ui/widgets/PageContainer.cpp" line="+388"/>
-        <location line="+44"/>
         <source>Search settings…</source>
-        <translation>ترتیبات تلاش کریں…</translation>
+        <translation type="vanished">ترتیبات تلاش کریں…</translation>
     </message>
     <message>
-        <location line="-43"/>
-        <location line="+44"/>
+        <location filename="../launcher/ui/widgets/PageContainer.cpp" line="+450"/>
+        <location line="+165"/>
+        <source>Search Settings...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-164"/>
+        <location line="+165"/>
         <source>Search all settings (Ctrl+F). Several words narrow the results down.</source>
         <translation>تمام ترتیبات تلاش کریں (Ctrl+F)۔ کئی الفاظ نتائج کو محدود کر دیتے ہیں۔</translation>
     </message>
     <message>
-        <location line="+297"/>
+        <location line="+328"/>
         <source>No settings match &quot;%1&quot;</source>
         <translation>&quot;%1&quot; سے کوئی ترتیبات مماثل نہیں ہیں</translation>
     </message>
@@ -11261,9 +11959,14 @@ Are you sure?</source>
 <context>
     <name>PageDialog</name>
     <message>
-        <location filename="../launcher/ui/pagedialog/PageDialog.cpp" line="+47"/>
+        <location filename="../launcher/ui/pagedialog/PageDialog.cpp" line="+106"/>
         <source>&amp;OK</source>
         <translation>&amp;ٹھیک ہے</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>&amp;Apply</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+1"/>
@@ -12297,17 +13000,17 @@ HTTP اسٹیٹس: %2</translation>
 <context>
     <name>ProxyPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+32"/>
+        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+50"/>
         <source>This only applies to the launcher. Minecraft does not accept proxy settings.</source>
         <translation>یہ صرف لانچر پر لاگو ہوتا ہے۔ Minecraft پراکسی ترتیبات قبول نہیں کرتا۔</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+16"/>
         <source>Type</source>
         <translation>قسم</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+42"/>
         <source>Uses your system&apos;s default proxy settings.</source>
         <translation>آپ کے سسٹم کی ڈیفالٹ پراکسی ترتیبات استعمال کرتا ہے۔</translation>
     </message>
@@ -12318,41 +13021,81 @@ HTTP اسٹیٹس: %2</translation>
     </message>
     <message>
         <location line="+10"/>
+        <source>Reads the address and port from your operating system.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
         <source>&amp;None</source>
         <translation>&amp;کوئی نہیں</translation>
     </message>
     <message>
         <location line="+10"/>
+        <source>Connects directly; no proxy is used.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
         <source>&amp;SOCKS5</source>
         <translation>&amp;SOCKS5</translation>
     </message>
     <message>
         <location line="+10"/>
+        <source>Routes the launcher&apos;s traffic through a SOCKS5 server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
         <source>&amp;HTTP</source>
         <translation>&amp;HTTP</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+10"/>
+        <source>Routes the launcher&apos;s traffic through an HTTP server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
         <source>&amp;Address and Port</source>
         <translation>&amp;پتہ اور پورٹ</translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+59"/>
+        <source>Server &amp;address:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Host name or IP address and port of the proxy server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+65"/>
         <source>Authentication</source>
         <translation>توثیق</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+59"/>
         <source>&amp;Username:</source>
         <translation>&amp;صارف نام:</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+10"/>
+        <source>Only needed if the proxy asks for a login.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+76"/>
         <source>&amp;Password:</source>
         <translation>&amp;پاس ورڈ:</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+10"/>
+        <source>Sent to the proxy server only.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+41"/>
         <source>Note: Proxy username and password are stored in plain text inside the launcher&apos;s configuration file!</source>
         <translation>نوٹ: پراکسی صارف نام اور پاس ورڈ لانچر کی کنفیگریشن فائل کے اندر سادہ متن میں محفوظ کیے جاتے ہیں!</translation>
     </message>
@@ -12360,6 +13103,11 @@ HTTP اسٹیٹس: %2</translation>
         <location filename="../launcher/ui/pages/global/ProxyPage.h" line="+56"/>
         <source>Proxy</source>
         <translation>پراکسی</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -13352,7 +14100,7 @@ Proceed with truncation?</source>
         <translation>آپ بہت زیادہ رپورٹس بھیج رہے ہیں۔ براہ کرم رفتار کم کریں اور تقریباً %1 میں دوبارہ کوشش کریں۔</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+25"/>
         <source>Waiting for a dev to check it</source>
         <translation>ڈیولپر کے چیک کرنے کا انتظار ہے</translation>
     </message>
@@ -13383,7 +14131,7 @@ Proceed with truncation?</source>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-199"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-211"/>
         <source>Fixed</source>
         <translation>ٹھیک کر دیا گیا</translation>
     </message>
@@ -13394,7 +14142,7 @@ Proceed with truncation?</source>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+8"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+20"/>
         <source>Won&apos;t be fixed</source>
         <translation>ٹھیک نہیں کیا جائے گا</translation>
     </message>
@@ -13413,6 +14161,36 @@ Proceed with truncation?</source>
         <location line="+2"/>
         <source>Not caused by the launcher - most likely a mod, Java or the game</source>
         <translation>لانچر کی وجہ سے نہیں - غالباً کسی موڈ، Java یا گیم کی وجہ سے</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A connection problem on your side - check your internet, VPN, proxy or firewall, then try again</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Not enough free disk space - free up space on the drive the launcher uses, then try again</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Already fixed - please update the launcher to the latest version</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Blocked by antivirus software or folder permissions - add the launcher and its folder to your antivirus exclusions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A secure connection problem - check your computer&apos;s date and time, and turn off HTTPS scanning in your antivirus or proxy</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A server was down or overloaded (Mojang, Microsoft or a mod site) - please try again later</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+2"/>
@@ -13451,7 +14229,7 @@ Proceed with truncation?</source>
         <translation>بگ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-23"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-35"/>
         <source>Waiting</source>
         <translation>منتظر</translation>
     </message>
@@ -13477,6 +14255,36 @@ Proceed with truncation?</source>
     </message>
     <message>
         <location line="+4"/>
+        <source>Network</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Disk space</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Update needed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Antivirus</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Secure connection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Server down</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
         <source>Planned</source>
         <translation>منصوبہ بند</translation>
     </message>
@@ -15992,6 +16800,11 @@ inheritsFrom غائب ہے</translation>
         <source> by </source>
         <translation> از </translation>
     </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/technic/TechnicPage.h" line="+63"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>TexturePackFolderModel</name>
@@ -16198,7 +17011,7 @@ Are you sure?</source>
 <context>
     <name>TranslationsModel</name>
     <message>
-        <location filename="../launcher/translations/TranslationsModel.cpp" line="+389"/>
+        <location filename="../launcher/translations/TranslationsModel.cpp" line="+391"/>
         <source>%1:
 %2 translated
 %3 fuzzy
