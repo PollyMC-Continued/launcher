@@ -39,7 +39,7 @@ jobs:
       skip_changelog: ${{ steps.check.outputs.skip_changelog }}
       version: ${{ steps.check.outputs.version }}
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - id: check
@@ -142,7 +142,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
 
       - name: Check for matching CHANGELOG.md section
         env:
@@ -185,7 +185,7 @@ jobs:
       run:
         shell: msys2 {0}
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
@@ -339,7 +339,7 @@ jobs:
           echo "::endgroup::"
 
       - name: Restore ccache
-        uses: actions/cache/restore@v5
+        uses: actions/cache/restore@v6
         with:
           path: .ccache
           # Unique key per run (cache entries are immutable); restore-keys warms from the latest.
@@ -363,7 +363,7 @@ jobs:
           cmake --install /tmp/cmark-0.31.2/build
           ls -la /ucrt64/bin/cmark.exe /ucrt64/lib/libcmark.dll.a /ucrt64/lib/cmake/cmark/
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -406,7 +406,7 @@ jobs:
 
       - name: Save ccache
         if: github.ref == 'refs/heads/main'
-        uses: actions/cache/save@v5
+        uses: actions/cache/save@v6
         with:
           path: .ccache
           key: ccache-windows-${{ github.run_id }}
@@ -665,7 +665,7 @@ jobs:
         id: upload
         # Non-release builds tolerate a full artifact quota; release builds must not ship without files.
         continue-on-error: ${{ needs.skip-check.outputs.skip_release == 'true' }}
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: PollyMC-Continued-Windows
           retention-days: ${{ needs.skip-check.outputs.skip_release != 'true' && 1 || 0 }}
@@ -689,7 +689,7 @@ jobs:
       CCACHE_DIR: ${{ github.workspace }}/.ccache
       CCACHE_MAXSIZE: 400M
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
@@ -715,7 +715,7 @@ jobs:
             ccache
 
       - name: Restore ccache
-        uses: actions/cache/restore@v5
+        uses: actions/cache/restore@v6
         with:
           path: ${{ env.CCACHE_DIR }}
           # Unique key per run (cache entries are immutable); restore-keys warms from the latest.
@@ -783,7 +783,7 @@ jobs:
 
       - name: Save ccache
         if: github.ref == 'refs/heads/main'
-        uses: actions/cache/save@v5
+        uses: actions/cache/save@v6
         with:
           path: ${{ env.CCACHE_DIR }}
           key: ccache-linux-deb-${{ github.run_id }}
@@ -792,7 +792,7 @@ jobs:
         id: upload_deb
         # Non-release builds tolerate a full artifact quota; release builds must not ship without files.
         continue-on-error: ${{ needs.skip-check.outputs.skip_release == 'true' }}
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: PollyMC-Continued-Linux-DEB
           retention-days: ${{ needs.skip-check.outputs.skip_release != 'true' && 1 || 0 }}
@@ -861,7 +861,7 @@ jobs:
         id: upload_tar
         # Non-release builds tolerate a full artifact quota; release builds must not ship without files.
         continue-on-error: ${{ needs.skip-check.outputs.skip_release == 'true' }}
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: PollyMC-Continued-Linux
           # Release builds only need it until the smoke test and the release job have run.
@@ -897,7 +897,7 @@ jobs:
       QT_MODULES: "qtimageformats qtnetworkauth qtwebsockets"
       QT_CACHE_KEY: "qt-6.8.3-linux_gcc_64-imgfmt-netauth-wsockets"
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
@@ -987,7 +987,7 @@ jobs:
 
       - name: Restore Qt cache
         id: qt-cache
-        uses: actions/cache/restore@v5
+        uses: actions/cache/restore@v6
         with:
           path: ${{ runner.temp }}/qt
           key: ${{ env.QT_CACHE_KEY }}
@@ -1045,7 +1045,7 @@ jobs:
       # throws the Qt download away and forces the next run to download it again.
       - name: Save Qt cache
         if: steps.qt-cache.outputs.cache-hit != 'true'
-        uses: actions/cache/save@v5
+        uses: actions/cache/save@v6
         with:
           path: ${{ runner.temp }}/qt
           key: ${{ env.QT_CACHE_KEY }}
@@ -1058,7 +1058,7 @@ jobs:
           bash scripts/fetch-onnxruntime.sh "$ORT_VERSION" manylinux_2_27_x86_64 \
             "/tmp/ort/onnxruntime-linux-x64-$ORT_VERSION" thirdparty/onnxruntime/include
       - name: Restore ccache
-        uses: actions/cache/restore@v5
+        uses: actions/cache/restore@v6
         with:
           path: ${{ env.CCACHE_DIR }}
           # Own cache namespace: different compiler and Qt than build-linux.
@@ -1102,13 +1102,13 @@ jobs:
 
       - name: Save ccache
         if: github.ref == 'refs/heads/main'
-        uses: actions/cache/save@v5
+        uses: actions/cache/save@v6
         with:
           path: ${{ env.CCACHE_DIR }}
           key: ccache-linux-appimage-${{ github.run_id }}
 
       - name: Cache linuxdeploy
-        uses: actions/cache@v5
+        uses: actions/cache@v6
         with:
           path: |
             linuxdeploy-x86_64.AppImage
@@ -1251,7 +1251,7 @@ jobs:
         id: upload
         # Non-release builds tolerate a full artifact quota; release builds must not ship without files.
         continue-on-error: ${{ needs.skip-check.outputs.skip_release == 'true' }}
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: PollyMC-Continued-AppImage
           # Release builds only need it until the smoke test and the release job have run.
@@ -1277,7 +1277,7 @@ jobs:
         shell: bash
     steps:
       - name: Download AppImage
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: PollyMC-Continued-AppImage
 
@@ -1333,7 +1333,7 @@ jobs:
       contents: read
     steps:
       - name: Download Linux artifacts
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: PollyMC-Continued-Linux
 
@@ -1414,7 +1414,7 @@ jobs:
       CCACHE_MAXSIZE: 400M
     steps:
       - name: Checkout
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
@@ -1436,7 +1436,7 @@ jobs:
           cache: true
 
       - name: Restore ccache
-        uses: actions/cache/restore@v5
+        uses: actions/cache/restore@v6
         with:
           path: ${{ env.CCACHE_DIR }}
           # Unique key per run (cache entries are immutable); restore-keys warms from the latest.
@@ -1507,7 +1507,7 @@ jobs:
 
       - name: Save ccache
         if: github.ref == 'refs/heads/main'
-        uses: actions/cache/save@v5
+        uses: actions/cache/save@v6
         with:
           path: ${{ env.CCACHE_DIR }}
           key: ccache-macos-${{ github.run_id }}
@@ -1558,7 +1558,7 @@ jobs:
         id: upload
         # Non-release builds tolerate a full artifact quota; release builds must not ship without files.
         continue-on-error: ${{ needs.skip-check.outputs.skip_release == 'true' }}
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: PollyMC-Continued-macOS
           retention-days: ${{ needs.skip-check.outputs.skip_release != 'true' && 1 || 0 }}
@@ -1586,7 +1586,7 @@ jobs:
     container: archlinux:latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
@@ -1603,7 +1603,7 @@ jobs:
             cmark jdk17-openjdk vulkan-headers
 
       - name: Restore ccache
-        uses: actions/cache/restore@v5
+        uses: actions/cache/restore@v6
         with:
           path: .ccache
           key: ccache-arch-${{ github.run_id }}
@@ -1642,7 +1642,7 @@ jobs:
 
       - name: Save ccache
         if: github.ref == 'refs/heads/main'
-        uses: actions/cache/save@v5
+        uses: actions/cache/save@v6
         with:
           path: .ccache
           key: ccache-arch-${{ github.run_id }}
@@ -1651,7 +1651,7 @@ jobs:
         id: upload
         # Non-release builds tolerate a full artifact quota; release builds must not ship without files.
         continue-on-error: ${{ needs.skip-check.outputs.skip_release == 'true' }}
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: PollyMC-Continued-Arch
           retention-days: ${{ needs.skip-check.outputs.skip_release != 'true' && 1 || 0 }}
@@ -1685,7 +1685,7 @@ jobs:
       group: release-publish
       cancel-in-progress: false
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
@@ -1731,7 +1731,7 @@ jobs:
           cat release_notes.md
 
       - name: Download build artifacts
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           pattern: PollyMC-Continued-*
           path: dist
@@ -1747,7 +1747,7 @@ jobs:
           fi
 
       - name: Publish release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           tag_name: ${{ steps.prep.outputs.tag_name }}
           # Tag the commit that was built, not whatever the branch head is by now.
