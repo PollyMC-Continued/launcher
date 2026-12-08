@@ -233,8 +233,8 @@ jobs:
           mkdir -p website/public/translation
           cp -r translations-out/. website/public/translation/
           cd website
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.name "corecommit"
+          git config user.email "corecommit@protonmail.com"
           # -f: the website repo's .gitignore lists public/translation (for local
           # dev); CI still has to commit it. -A also stages removed languages.
           git add -f -A public/translation
@@ -278,8 +278,8 @@ jobs:
         run: |
           set -euo pipefail
           cd site
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.name "corecommit"
+          git config user.email "corecommit@protonmail.com"
           git add .
           if git diff --staged --quiet; then
             echo "No changes to commit"
