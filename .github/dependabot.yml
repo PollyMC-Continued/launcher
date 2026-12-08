@@ -1,0 +1,62 @@
+version: 2
+
+updates:
+  # GitHub Actions used in .github/workflows (checkout, cache, install-qt-action, ...)
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    commit-message:
+      prefix: "ci"
+    labels:
+      - "dependencies"
+      - "ci"
+    groups:
+      actions:
+        patterns:
+          - "*"
+
+  # bot-server (Node.js: mineflayer, mineflayer-pathfinder)
+  - package-ecosystem: "npm"
+    directory: "/bot-server"
+    schedule:
+      interval: "weekly"
+    commit-message:
+      prefix: "deps(bot-server)"
+    labels:
+      - "dependencies"
+    groups:
+      npm-minor-patch:
+        update-types:
+          - "minor"
+          - "patch"
+
+  # Git submodules (libraries/libnbtplusplus)
+  - package-ecosystem: "gitsubmodule"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    commit-message:
+      prefix: "deps(submodule)"
+    labels:
+      - "dependencies"
+
+  # vcpkg baseline (vcpkg-configuration.json / vcpkg.json)
+  - package-ecosystem: "vcpkg"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    commit-message:
+      prefix: "deps(vcpkg)"
+    labels:
+      - "dependencies"
+
+  # Nix flake inputs (flake.lock)
+  - package-ecosystem: "nix"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    commit-message:
+      prefix: "deps(nix)"
+    labels:
+      - "dependencies"
