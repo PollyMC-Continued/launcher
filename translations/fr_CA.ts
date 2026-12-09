@@ -4,98 +4,108 @@
 <context>
     <name>APIPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+233"/>
+        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+545"/>
         <source>&amp;Microsoft Authentication</source>
         <translation>&amp;Authentification Microsoft</translation>
     </message>
     <message>
-        <location line="-66"/>
+        <location line="-186"/>
         <source>Legacy FML Libraries Server</source>
         <translation>Serveur des bibliothèques FML Legacy</translation>
     </message>
     <message>
-        <location line="+208"/>
+        <location line="+343"/>
         <source>Note: you probably don&apos;t need to set this if CurseForge already works.</source>
         <translation>Note : vous n&apos;avez probablement pas besoin de configurer ceci si CurseForge fonctionne déjà.</translation>
     </message>
     <message>
-        <location line="-331"/>
+        <location line="-658"/>
         <source>&amp;Pastebin Service</source>
         <translation>Service de &amp;Pastebin</translation>
     </message>
     <message>
-        <location line="+215"/>
+        <location line="+520"/>
         <source>Note: you probably don&apos;t need to set this if logging in via Microsoft Authentication already works.</source>
         <translation>Note : Vous n&apos;avez probablement pas besoin de configurer ceci si la connexion via Microsoft Authentication fonctionne déjà.</translation>
     </message>
     <message>
-        <location line="-58"/>
+        <location line="-129"/>
         <source>User Agent</source>
         <translation>Agent Utilisateur</translation>
     </message>
     <message>
-        <location line="+184"/>
+        <location line="+368"/>
         <source>Enable fallback to Modrinth for blocked mods</source>
         <translation>Activer la solution de rechange vers Modrinth pour les mods bloqués</translation>
     </message>
     <message>
-        <location line="-158"/>
+        <location line="-300"/>
         <source>&amp;API Keys</source>
         <translation>Clés &amp;API</translation>
     </message>
     <message>
-        <location line="-124"/>
+        <location line="-292"/>
         <source>Meta&amp;data Server</source>
         <translation>Serveur &amp;de métadonnées</translation>
     </message>
     <message>
-        <location line="+185"/>
+        <location line="+403"/>
         <source>Mod&amp;rinth</source>
         <translation>&amp;Modrinth</translation>
     </message>
     <message>
-        <location line="-238"/>
+        <location line="-511"/>
         <source>Paste Service &amp;Type</source>
         <translation>&amp;Type de service de collage</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+79"/>
         <source>Note: you probably want to change or clear the Base URL after changing the paste service type.</source>
         <translation>Note: Vous voudrez probablement changer ou effacer l&apos;URL de base après avoir changé le type de service de collage.</translation>
     </message>
     <message>
-        <location line="-20"/>
+        <location line="-10"/>
         <source>Base &amp;URL</source>
         <translation>Adresse &amp;URL de Base</translation>
     </message>
     <message>
-        <location line="+240"/>
+        <location line="-59"/>
+        <source>Where &quot;Upload Log&quot; sends the game log.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+539"/>
         <source>Use None</source>
         <translation>Utiliser Aucune</translation>
     </message>
     <message>
-        <location line="+36"/>
+        <location line="+31"/>
         <source>&amp;CurseForge</source>
         <translation>&amp;CurseForge</translation>
     </message>
     <message>
-        <location line="+79"/>
+        <location line="+76"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: you only need to set this to access private data.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note : vous devez seulement définir ceci pour accéder aux données privées.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-17"/>
+        <location line="+51"/>
+        <source>Downloads blocked CurseForge mods from Modrinth instead.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-61"/>
         <source>&amp;Technic</source>
         <translation>&amp;Technic</translation>
     </message>
     <message>
-        <location line="-328"/>
-        <location line="+45"/>
-        <location line="+32"/>
-        <location line="+50"/>
-        <location line="+45"/>
-        <location line="+116"/>
-        <location line="+50"/>
+        <location line="-554"/>
+        <location line="+77"/>
+        <location line="+74"/>
+        <location line="+144"/>
+        <location line="+93"/>
+        <location line="+135"/>
+        <location line="+54"/>
         <source>Use Default</source>
         <translation>Appliquer les valeurs par défaut</translation>
     </message>
@@ -104,7 +114,7 @@
         <translation type="vanished">Actualiser au lancement</translation>
     </message>
     <message>
-        <location line="-309"/>
+        <location line="-519"/>
         <source>You can set this to a third-party metadata server to use patched libraries or other hacks.</source>
         <translation>Tu peux configurer ceci vers un serveur de métadonnées tiers pour utiliser des bibliothèques patchées ou d&apos;autres astuces.</translation>
     </message>
@@ -114,27 +124,32 @@
         <translation>Services</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+32"/>
+        <location line="+3"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+74"/>
         <source>You can set this to another server if you have problems with downloading assets.</source>
         <translation>Vous pouvez changer serveurs si vous avez des problèmes en téléchargeant actifs.</translation>
     </message>
     <message>
-        <location line="-6"/>
+        <location line="-42"/>
         <source>Assets Server</source>
         <translation>Serveur d&apos;actifs</translation>
     </message>
     <message>
-        <location line="+79"/>
+        <location line="+192"/>
         <source>Enter a custom User Agent here. The special string $LAUNCHER_VER will be replaced with the version of the launcher.</source>
         <translation>Entrez un agent utilisateur personnalisé ici. La chaîne spéciale $LAUNCHER_VER sera remplacée par la version du lanceur.</translation>
     </message>
     <message>
-        <location line="+103"/>
+        <location line="+156"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: you only need to set this to access private data. Read the &lt;a href=&quot;https://docs.modrinth.com/api/#authentication&quot;&gt;documentation&lt;/a&gt; for more information.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: vous devez uniquement entrer ceci pour accéder à l&apos;information privée. Lire la &lt;a href=&quot;https://docs.modrinth.com/api/#authentication&quot;&gt;documentation&lt;/a&gt; pour plus d&apos;information.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-144"/>
+        <location line="-232"/>
         <source>You can set this to another server if you have problems with downloading legacy FML libraries (Minecraft 1.5.2 and earlier).</source>
         <translation>Vous pouvez définir ceci sur un autre serveur si vous avez des problèmes de téléchargement des bibliothèques FML Legacy (Minecraft 1.5.2 et antérieur).</translation>
     </message>
@@ -454,7 +469,7 @@
         <translation type="vanished">Erreur</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+96"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+203"/>
         <source>Add &amp;Offline</source>
         <translation>Ajouter &amp; Hors-ligne</translation>
     </message>
@@ -520,12 +535,17 @@ Si vous êtes nouveau ici, vous pouvez sélectionner le bouton « Ajouter Micros
         <translation>Comptes</translation>
     </message>
     <message>
+        <location line="+10"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="-44"/>
         <source>&amp;No Default</source>
         <translation>&amp;Aucun défaut</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+106"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+128"/>
         <source>Context menu</source>
         <translation>Menu contextuel</translation>
     </message>
@@ -540,7 +560,7 @@ Si vous êtes nouveau ici, vous pouvez sélectionner le bouton « Ajouter Micros
         <translation>&amp;Ajouter Microsoft</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+65"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+58"/>
         <source>Do you really want to delete this account?</source>
         <translation>Voulez-vous vraiment retirer ce compte ?</translation>
     </message>
@@ -550,7 +570,7 @@ Si vous êtes nouveau ici, vous pouvez sélectionner le bouton « Ajouter Micros
         <translation>Veuillez saisir votre nom d&apos;utilisateur souhaité pour ajouter un compte hors ligne.</translation>
     </message>
     <message>
-        <location line="-86"/>
+        <location line="-83"/>
         <source>Welcome!
 You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get started.</source>
         <translation type="unfinished"></translation>
@@ -561,7 +581,7 @@ You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get
         <translation>Aucun ID de client Microsoft Authentication n&apos;a été défini.</translation>
     </message>
     <message>
-        <location line="+81"/>
+        <location line="+78"/>
         <source>Remove account?</source>
         <translation>Retirer le compte ?</translation>
     </message>
@@ -603,6 +623,104 @@ The account UUID stays the same, so your singleplayer progress and your selected
     </message>
 </context>
 <context>
+    <name>AdvancedPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/AdvancedPage.ui" line="+53"/>
+        <source>Tasks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>Concurrent &amp;Task Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How many background tasks may run at the same time.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>Concurrent &amp;Download Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How many files may download at the same time.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>&amp;Retry Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How often a failed task is tried again before it gives up.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>Seconds to wait until the requests are terminated</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>HTTP &amp;Timeout:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Seconds to wait until a network request is terminated.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+49"/>
+        <source>s</source>
+        <translation type="unfinished">s</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Console</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>Log History &amp;Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Lines kept before the oldest ones are dropped.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+49"/>
+        <source> lines</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+43"/>
+        <source>&amp;Stop logging when log overflows</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Old lines are not dropped; no new ones are written.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/AdvancedPage.h" line="+53"/>
+        <source>Tasks and console</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>AllVersionProxyModel</name>
     <message>
         <location filename="../launcher/ui/widgets/ModFilterWidget.cpp" line="+90"/>
@@ -616,6 +734,11 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <location filename="../launcher/ui/pages/global/AppearancePage.h" line="+54"/>
         <source>Appearance</source>
         <translation>Apparence</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -633,8 +756,8 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Voir le dossier des paquets de chats.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+60"/>
-        <location line="+10"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+237"/>
+        <location line="+105"/>
         <source>Open Folder</source>
         <translation>Ouvrir Dossier</translation>
     </message>
@@ -643,24 +766,13 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Opaque</translation>
     </message>
     <message>
-        <location line="-23"/>
-        <source>Appearance:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+62"/>
+        <location line="+50"/>
         <source>Reload All</source>
         <translation>Recharger Tout</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Theme:</source>
-        <translation>Thème:</translation>
-    </message>
-    <message>
-        <location line="+33"/>
-        <source>Launcher Font:</source>
-        <translation type="unfinished"></translation>
+        <translation type="vanished">Thème:</translation>
     </message>
     <message>
         <source>Cat Opacity</source>
@@ -671,12 +783,12 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Paquet de chat:</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+264"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+269"/>
         <source>[INFO] A harmless message...</source>
         <translation>[INFO] Un message inoffensive...</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+125"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+301"/>
         <source>Preview</source>
         <translation>Aperçu</translation>
     </message>
@@ -686,14 +798,75 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation>[ERROR] Un erreur fantasmagorique!</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-217"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-670"/>
+        <source>Look</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+62"/>
+        <source>&amp;Appearance:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Light, dark, or whatever the operating system uses.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+85"/>
+        <source>&amp;Theme:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The colours and shapes of the whole launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
         <source>View widget themes folder.</source>
         <translation>Voir le dossier des thèmes des widgets.</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+61"/>
+        <source>The icon set used for buttons and lists.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
         <source>View icon themes folder.</source>
         <translation>Voir le dossier des thèmes des icônes.</translation>
+    </message>
+    <message>
+        <location line="+66"/>
+        <source>Fonts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>&amp;Launcher Font:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The font used everywhere in the launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+65"/>
+        <location line="+132"/>
+        <source> pt</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-75"/>
+        <source>Console Fo&amp;nt:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The font used in the game console.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Cat Scaling</source>
@@ -713,7 +886,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Étirer</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+59"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-321"/>
         <source>&amp;Icons:</source>
         <translation>&amp;Icônes:</translation>
     </message>
@@ -723,12 +896,11 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation>[DEBUG] Un message secret débogage...</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+85"/>
         <source>Console Font:</source>
-        <translation>Fonte du Console:</translation>
+        <translation type="vanished">Fonte du Console:</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="-97"/>
+        <location line="-97"/>
         <source>Windows-native themes follow your Windows appearance setting. To change light/dark, use Settings &gt; Personalization &gt; Colors in Windows.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -765,7 +937,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Mise à jour réussie</translation>
     </message>
     <message>
-        <location filename="../launcher/Application.cpp" line="+1365"/>
+        <location filename="../launcher/Application.cpp" line="+1379"/>
         <source>Incompatible system configuration</source>
         <translation>Configuration du système incompatible</translation>
     </message>
@@ -805,12 +977,12 @@ Vérifiez le journal de mise à jour du lanceur Prism à l&apos;adresse suivante
 pour davantage de détails sur la dernière tentative de mise à jour.</translation>
     </message>
     <message>
-        <location line="-1721"/>
+        <location line="-1731"/>
         <source>Cannot display this log since the log length surpassed %1 lines.</source>
         <translation>Ne peut pas afficher cette historique car l&apos;historique a passé %1 lignes.</translation>
     </message>
     <message>
-        <location line="+1543"/>
+        <location line="+1553"/>
         <source>It looks like you used %1 on %2 before. Do you want to migrate your data to the new location of %3?</source>
         <translation>Il semble que vous avez utilisé %1 sur %2 auparavant. Voulez-vous migrer vos données vers le nouvel emplacement de %3?</translation>
     </message>
@@ -824,7 +996,7 @@ pour davantage de détails sur la dernière tentative de mise à jour.</translat
         <translation type="vanished">Échec de la mise à jour</translation>
     </message>
     <message>
-        <location line="-1841"/>
+        <location line="-1851"/>
         <source>Could not create data folder</source>
         <translation type="unfinished"></translation>
     </message>
@@ -860,7 +1032,7 @@ Check that you have write permission for the data folder at %2. The launcher can
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+531"/>
+        <location line="+541"/>
         <source>Loading icons…</source>
         <translation type="unfinished"></translation>
     </message>
@@ -982,7 +1154,7 @@ Copy them into this portable folder? This will move your accounts, settings, and
         <translation type="vanished">Mise à jour en cours</translation>
     </message>
     <message>
-        <location line="-1440"/>
+        <location line="-1450"/>
         <source>Settings</source>
         <translation>Paramètres</translation>
     </message>
@@ -1013,7 +1185,7 @@ pour davantage de détails sur la dernière tentative de mise à jour.
 Pour supprimer ce verrou et continuer, sélectionnez &quot;Ignorer&quot; ci-dessous.</translation>
     </message>
     <message>
-        <location line="+1284"/>
+        <location line="+1294"/>
         <source>Old data from %1 was found, but you already have existing data for %2. Sadly you will need to migrate yourself. Do you want to be reminded of the pending data migration next time you start %2?</source>
         <translation>Des anciennes données de %1 ont été trouvées, mais vous avez déjà des données existantes pour %2. Malheureusement, vous devrez faire la migration vous-même. Se faire rappeler de la migration de données en attente la prochaine fois que vous démarrez %2?</translation>
     </message>
@@ -1150,6 +1322,11 @@ Pour supprimer ce verrou et continuer, sélectionnez &quot;Ignorer&quot; ci-dess
         <location line="+13"/>
         <source>Search and filter...</source>
         <translation>Rechercher et Filtrer...</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/atlauncher/AtlPage.h" line="+59"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -3211,6 +3388,11 @@ Instances skipped: %5</source>
         <translation>Personnalisé</translation>
     </message>
     <message>
+        <location line="+1"/>
+        <source>Create</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/modplatform/CustomPage.ui" line="+114"/>
         <source>Fabric</source>
         <translation>Fabric</translation>
@@ -3730,6 +3912,25 @@ Are you sure?</source>
     <message>
         <location filename="../launcher/ui/pages/global/DeveloperPage.h" line="+11"/>
         <source>Developer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>DiskSpaceTask</name>
+    <message>
+        <location filename="../launcher/minecraft/update/DiskSpaceTask.cpp" line="+16"/>
+        <source>Checking free disk space...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>Not enough disk space on %1: only %2 MiB are free, but the game needs more than that to download its files.
+Free up some space on that drive (or move the launcher data folder to a bigger one) and launch again.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -4400,7 +4601,7 @@ Ceci pourrait être permanent et ils seront supprimés du dossier.
 <context>
     <name>ExternalToolsPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.cpp" line="+121"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.cpp" line="+125"/>
         <location line="+29"/>
         <location line="+33"/>
         <source>OK</source>
@@ -4412,44 +4613,44 @@ Ceci pourrait être permanent et ils seront supprimés du dossier.
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+53"/>
         <source>&amp;Text Editor</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+29"/>
         <source>Used to edit component JSON files.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+45"/>
         <source>&amp;MCEdit</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+30"/>
-        <location line="+79"/>
-        <location line="+60"/>
+        <location line="+20"/>
+        <location line="+137"/>
+        <location line="+84"/>
         <source>Check</source>
         <translation>Vérifier</translation>
     </message>
     <message>
-        <location line="-122"/>
+        <location line="-186"/>
         <source>&amp;Profilers</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+21"/>
         <source>Profilers are accessible through the Launch dropdown menu.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+61"/>
         <source>J&amp;Profiler</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+60"/>
+        <location line="+84"/>
         <source>&amp;VisualVM</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4469,10 +4670,10 @@ Ceci pourrait être permanent et ils seront supprimés du dossier.
         <translation>JProfiler dossier</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-171"/>
-        <location line="+47"/>
-        <location line="+79"/>
-        <location line="+60"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-275"/>
+        <location line="+81"/>
+        <location line="+137"/>
+        <location line="+84"/>
         <source>Browse</source>
         <translation>Parcourir</translation>
     </message>
@@ -4546,6 +4747,11 @@ Ceci pourrait être permanent et ils seront supprimés du dossier.
     <message>
         <location filename="../launcher/ui/pages/global/ExternalToolsPage.h" line="+53"/>
         <source>Tools</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Advanced</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -4656,6 +4862,11 @@ Ceci pourrait être permanent et ils seront supprimés du dossier.
     <message>
         <location filename="../launcher/ui/pages/modplatform/import_ftb/ImportFTBPage.h" line="+43"/>
         <source>FTB App Import</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Modpack platforms</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -5050,6 +5261,192 @@ Do you want to continue anyway?</source>
         <source>Sort by Last Updated</source>
         <translation>Trier par dernière mise à jour</translation>
     </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/flame/FlamePage.h" line="+63"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>FoldersPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.ui" line="+53"/>
+        <source>Locations</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>I&amp;nstances:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Every instance gets its own folder in here.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
+        <location line="+86"/>
+        <location line="+86"/>
+        <location line="+89"/>
+        <location line="+86"/>
+        <location line="+86"/>
+        <source>Browse</source>
+        <translation type="unfinished">Parcourir</translation>
+    </message>
+    <message>
+        <location line="-385"/>
+        <source>&amp;Mods:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>The mods folder new instances start with.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Downloads:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where downloaded files are collected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Auto Java Download:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Folder where PollyMC-Continued stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where auto-downloaded Java versions go.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Icons:</source>
+        <translation type="unfinished">&amp;Icônes:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Custom icons shown in the instance list.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Skins:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where downloaded account skins are cached.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+35"/>
+        <source>Downloads folder behavior</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>When enabled, in addition to the downloads folder, its sub folders will also be searched when looking for resources (e.g. when looking for blocked mods on CurseForge).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Check &amp;subfolders for blocked mods</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Also searches subfolders of the downloads folder when looking for blocked mods.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>When enabled, it will move blocked resources instead of copying them.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Move blocked mods instead of copying them</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Moves blocked mods out of the downloads folder instead of copying them.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.cpp" line="+75"/>
+        <source>Instance Folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>You&apos;re trying to specify an instance folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Do you really want to use this path? Selecting &quot;No&quot; will close this and not alter your instance path.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>You&apos;re trying to specify an instance folder which was granted temporarily via Flatpak.
+This is known to cause problems. After a restart the launcher might break, because it will no longer have access to that directory.
+
+Granting %1 access to it via Flatseal is recommended.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Do you want to proceed anyway?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Icons Folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Mods Folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Downloads Folder</source>
+        <translation type="unfinished">Dossier de téléchargements</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Java Folder</source>
+        <translation type="unfinished">Dossier Java</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Skins Folder</source>
+        <translation type="unfinished">Dossier Skins</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.h" line="+53"/>
+        <source>Folders</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>FoldersTask</name>
@@ -5092,6 +5489,11 @@ Do you want to continue anyway?</source>
     <message>
         <location line="+40"/>
         <source>Note: Many recent FTB modpacks are also available from CurseForge!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/ftb/FtbPage.h" line="+61"/>
+        <source>Modpack platforms</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -5359,6 +5761,11 @@ Do you want to continue anyway?</source>
     <message>
         <location filename="../launcher/ui/pages/modplatform/ImportPage.h" line="+55"/>
         <source>Import</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Create</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -5935,6 +6342,89 @@ They may still work, but if the game crashes, update or remove them first.</sour
     </message>
 </context>
 <context>
+    <name>InstancesPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/InstancesPage.ui" line="+53"/>
+        <source>Sort instances by</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>By &amp;name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>From A to Z.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>&amp;By last launched</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The one you played most recently comes first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>By &amp;time played</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The one with the most hours played comes first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
+        <source>When you rename an instance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>Ask what to do</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Choose each time whether the folder is renamed too.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>Always rename the folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The instance&apos;s folder on disk follows its new name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>Never rename the folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Only the display name changes. The folder keeps its name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/InstancesPage.h" line="+53"/>
+        <source>Instances</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>InstantiateTemplateTask</name>
     <message>
         <location filename="../launcher/InstanceTemplateTask.cpp" line="+271"/>
@@ -6118,6 +6608,11 @@ They may still work, but if the game crashes, update or remove them first.</sour
         <translation>Java</translation>
     </message>
     <message>
+        <location line="+3"/>
+        <source>Minecraft</source>
+        <translation type="unfinished">Minecraft</translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/global/JavaPage.ui" line="+80"/>
         <source>Installations</source>
         <translation type="unfinished"></translation>
@@ -6172,22 +6667,47 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+229"/>
         <source>Auto-&amp;detect Java version</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="-132"/>
         <source>&amp;Detect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-22"/>
+        <source>The Java binary the game is started with.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+29"/>
         <source>&amp;Browse</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+41"/>
+        <source>Starts the game even if the Java version does not match what the instance asks for.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+47"/>
+        <source>Does not ask for a Java version when none is found yet.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
+        <source>Picks a fitting Java from the installed ones when needed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+47"/>
+        <source>Downloads the Java build recommended by Mojang when needed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+50"/>
         <source>Test S&amp;ettings</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6197,7 +6717,12 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+38"/>
+        <location line="+553"/>
+        <source>Passed to the JVM of every instance, in addition to the memory settings above.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-620"/>
         <source>Automatically downloads and selects the Java build recommended by Mojang.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6207,12 +6732,12 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+20"/>
+        <location line="-211"/>
         <source>Java &amp;Executable</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+117"/>
         <source>If enabled, the launcher won&apos;t prompt you to choose a Java version if one is not found on startup.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6222,72 +6747,65 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+181"/>
-        <source>(-XX:PermSize)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="-22"/>
+        <location line="+528"/>
+        <location line="+46"/>
         <source>The amount of memory available to store loaded Java classes.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-49"/>
+        <location line="-187"/>
+        <location line="+46"/>
         <source>The maximum amount of memory Minecraft is allowed to use.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+22"/>
-        <source>(-Xmx)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="-71"/>
+        <location line="-187"/>
+        <location line="+46"/>
         <source>The amount of memory Minecraft is started with.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+80"/>
+        <location line="+226"/>
         <source>&amp;PermGen Size:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-58"/>
-        <source>(-Xms)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+9"/>
+        <location line="-141"/>
         <source>Ma&amp;ximum Memory Usage:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-49"/>
+        <location line="-141"/>
         <source>M&amp;inimum Memory Usage:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+149"/>
+        <location line="+406"/>
         <source>Warn when there is not enough free memory</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+7"/>
+        <source>Compares your choices with the memory installed in this computer.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
         <source>Memory Notice</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+16"/>
         <source>Java Argumen&amp;ts</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.cpp" line="+279"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.cpp" line="+286"/>
         <source>Confirm Selection</source>
         <translation>Confirmer la sélection</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="-183"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="-510"/>
         <source>Memor&amp;y</source>
         <translation>Mémoir&amp;e</translation>
     </message>
@@ -6297,7 +6815,7 @@ Are you sure?</source>
         <translation>Trouver un Java exécutable</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="-55"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="-221"/>
         <source>If enabled, the launcher will not check if an instance is compatible with the selected Java version.</source>
         <translation>Si activé, le lanceur ne regardera pas si une instance est compatible avec la version de Java sélectionnée.</translation>
     </message>
@@ -6469,21 +6987,66 @@ You can change the Java version in the settings later.
         <source>Language</source>
         <translation>Langue</translation>
     </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>LanguageSelectionWidget</name>
     <message>
-        <location filename="../launcher/ui/widgets/LanguageSelectionWidget.cpp" line="+92"/>
-        <source>Don&apos;t see your language or the quality is poor?&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;Help us with translations!&lt;/a&gt;</source>
+        <location filename="../launcher/ui/widgets/LanguageSelectionWidget.cpp" line="+411"/>
+        <source>Don&apos;t see your language or the quality is poor?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+1"/>
+        <source>Help translate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
         <source>Use system regional standards</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+1"/>
+        <source>Search languages...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>All</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Complete</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Needs work</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Show every language</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Languages that are 95% translated or more</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Languages below 95% translated</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+85"/>
         <source>Language picked automatically from your region (%1). Not right? Choose another one above.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6786,52 +7349,7 @@ You may have to fix your mods because the game is still logging to files and lik
 <context>
     <name>LauncherPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+56"/>
-        <source>User Interface</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+6"/>
-        <source>Instance Sorting</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+7"/>
-        <source>By &amp;name</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+10"/>
-        <source>&amp;By last launched</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+10"/>
-        <source>By &amp;time played</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+26"/>
-        <source>Instance Renaming</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+7"/>
-        <source>Ask what to do</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+10"/>
-        <source>Always rename the folder</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+10"/>
-        <source>Never rename the folder</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+26"/>
+        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+247"/>
         <source>The menubar is more friendly for keyboard-driven interaction.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6841,12 +7359,27 @@ You may have to fix your mods because the game is still logging to files and lik
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="-148"/>
         <source>Updater</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="-49"/>
+        <source>Startup and closing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Opens your most recently played instance as soon as the launcher starts.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>Keeps the launcher running in the background when you close its window.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
         <source>Check for updates automatically</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6921,17 +7454,37 @@ You may have to fix your mods because the game is still logging to files and lik
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+64"/>
+        <source>Shares the name of your running instance as your Discord activity.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-230"/>
         <source>Auto-launch last played instance on startup</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+20"/>
         <source>Minimize to system tray instead of closing</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+162"/>
+        <source>Interface</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>The menubar is friendlier for keyboard-driven use.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Integrations</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>When enabled, the launcher shares the name of your running instance with Discord Rich Presence. Turning this off hides launcher activity from your Discord status.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6941,251 +7494,51 @@ You may have to fix your mods because the game is still logging to files and lik
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+10"/>
-        <source>Folders</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+16"/>
-        <source>&amp;Auto Java Download:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+3"/>
-        <source>Folder where PollyMC-Continued stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+17"/>
-        <source>&amp;Skins:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+10"/>
-        <source>&amp;Mods:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+17"/>
-        <source>&amp;Downloads:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+16"/>
-        <source>I&amp;nstances:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+53"/>
-        <source>Mods and Modpacks</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+6"/>
-        <source>When enabled, in addition to the downloads folder, its sub folders will also be searched when looking for resources (e.g. when looking for blocked mods on CurseForge).</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+3"/>
-        <source>Check &amp;subfolders for blocked mods</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+7"/>
-        <source>When enabled, it will move blocked resources instead of copying them.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+3"/>
-        <source>Move blocked mods instead of copying them</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+7"/>
-        <source>Store version information provided by mod providers (like Modrinth or CurseForge) for mods.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+3"/>
-        <source>Keep track of mod metadata</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+7"/>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Disabling mod metadata may also disable some QoL features, such as mod updating!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+10"/>
-        <source>Automatically detect, install, and update mod dependencies.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+3"/>
-        <source>Install dependencies automatically</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+7"/>
-        <source>Currently this just shows mods which are not marked as compatible with the current Minecraft version.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+3"/>
-        <source>Detect and show mod incompatibilities (experimental)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+7"/>
-        <source>When creating a new modpack instance, suggest updating an existing instance instead.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+3"/>
-        <source>Suggest to update an existing instance during modpack installation</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+10"/>
-        <source>Console</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+15"/>
-        <source>Log History &amp;Limit:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+16"/>
-        <source> lines</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+19"/>
-        <source>&amp;Stop logging when log overflows</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+10"/>
-        <source>Tasks</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+56"/>
         <source>s</source>
-        <translation>s</translation>
-    </message>
-    <message>
-        <location line="+7"/>
-        <source>Retry Limit:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+7"/>
-        <source>Concurrent Download Limit:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+7"/>
-        <source>Seconds to wait until the requests are terminated</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+3"/>
-        <source>HTTP Timeout:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+26"/>
-        <source>Concurrent Task Limit:</source>
-        <translation type="unfinished"></translation>
+        <translation type="vanished">s</translation>
     </message>
     <message>
         <source>Add</source>
         <translation type="vanished">Ajouter</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+109"/>
-        <source>Instance Folder</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+8"/>
-        <source>You&apos;re trying to specify an instance folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+5"/>
-        <source>Do you really want to use this path? Selecting &quot;No&quot; will close this and not alter your instance path.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+9"/>
-        <source>You&apos;re trying to specify an instance folder which was granted temporarily via Flatpak.
-This is known to cause problems. After a restart the launcher might break, because it will no longer have access to that directory.
-
-Granting %1 access to it via Flatseal is recommended.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+7"/>
-        <source>Do you want to proceed anyway?</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+14"/>
-        <source>Icons Folder</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+11"/>
-        <source>Mods Folder</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+31"/>
         <source>Skins Folder</source>
-        <translation>Dossier Skins</translation>
+        <translation type="vanished">Dossier Skins</translation>
     </message>
     <message>
-        <location line="+106"/>
+        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+133"/>
         <source>Updates are mandatory: the launcher checks at startup and every 30 minutes.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-126"/>
         <source>Downloads Folder</source>
-        <translation>Dossier de téléchargements</translation>
+        <translation type="vanished">Dossier de téléchargements</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="-368"/>
-        <location line="+20"/>
-        <location line="+27"/>
-        <location line="+33"/>
-        <location line="+7"/>
-        <location line="+10"/>
         <source>Browse</source>
-        <translation>Parcourir</translation>
+        <translation type="vanished">Parcourir</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+10"/>
         <source>Java Folder</source>
-        <translation>Dossier Java</translation>
+        <translation type="vanished">Dossier Java</translation>
     </message>
     <message>
         <source>Remove</source>
         <translation type="vanished">Supprimer</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+13"/>
         <source>&amp;Icons:</source>
-        <translation>&amp;Icônes:</translation>
+        <translation type="vanished">&amp;Icônes:</translation>
     </message>
     <message>
-        <location line="-152"/>
         <location filename="../launcher/ui/pages/global/LauncherPage.h" line="+59"/>
         <source>General</source>
         <translation>Général</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -7425,6 +7778,11 @@ Devrait-il être enlevé maintenant ?</translation>
         <location filename="../launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="+15"/>
         <source>Are you sure you want to remove pack %1?</source>
         <translation>Êtes-vous sûr que vous voulez enlever le pack %1 ?</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/legacy_ftb/Page.h" line="+66"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -9138,7 +9496,7 @@ Make sure you also trust the URL.
 <context>
     <name>MinecraftInstance</name>
     <message>
-        <location filename="../launcher/minecraft/MinecraftInstance.cpp" line="+1070"/>
+        <location filename="../launcher/minecraft/MinecraftInstance.cpp" line="+1071"/>
         <source>&lt;ACCESS TOKEN&gt;</source>
         <translation>&lt;JETON D&apos;ACCÈS&gt;</translation>
     </message>
@@ -9217,6 +9575,7 @@ Make sure you also trust the URL.
     <name>MinecraftPage</name>
     <message>
         <location filename="../launcher/ui/pages/global/MinecraftPage.h" line="+54"/>
+        <location line="+3"/>
         <source>Minecraft</source>
         <translation>Minecraft</translation>
     </message>
@@ -9253,7 +9612,7 @@ Make sure you also trust the URL.
 <context>
     <name>MinecraftSettingsWidget</name>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+578"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+820"/>
         <source>Java</source>
         <translation>Java</translation>
     </message>
@@ -9268,12 +9627,32 @@ Make sure you also trust the URL.
         <translation>Quilt</translation>
     </message>
     <message>
-        <location line="-406"/>
+        <location line="-611"/>
         <source>Start Minecraft maximized</source>
         <translation>Démarrer Minecraft maximisé</translation>
     </message>
     <message>
-        <location line="+686"/>
+        <location line="-3"/>
+        <source>Start the game in a maximized window instead of the size below.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+71"/>
+        <source>Size of the game window, in pixels</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+94"/>
+        <source>px</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+45"/>
+        <source>Pre&amp;set</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+783"/>
         <source>Runs OpenGL on the CPU (Mesa llvmpipe). Use this only if Minecraft crashes at startup because your graphics hardware or driver is too old or missing. It works on almost any PC but is slow. The renderer (about 40 MB) is downloaded once on the first launch.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9293,17 +9672,17 @@ Make sure you also trust the URL.
         <translation>Commandes personnalisées</translation>
     </message>
     <message>
-        <location line="-738"/>
+        <location line="-1018"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: The maximized option may not be fully supported on all Minecraft versions.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Avertissment&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt; : L&apos;option maximisée pourrait ne pas être complètement supportées sur toutes les versions de Minecraft.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+673"/>
+        <location line="+944"/>
         <source>Enable MangoHud</source>
         <translation>Activer MangoHud</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+60"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+80"/>
         <source>Custom</source>
         <translation type="unfinished">Personnalisé</translation>
     </message>
@@ -9313,12 +9692,12 @@ Make sure you also trust the URL.
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+25"/>
         <source>&amp;Record time playing this instance</source>
         <translation>&amp;Enregistrer le temps joué dans cette instance</translation>
     </message>
     <message>
-        <location line="+158"/>
+        <location line="+172"/>
         <source>Sets Windows&apos; GPU preference for this Java installation to High performance. Affects every app using the same javaw.exe.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9328,57 +9707,52 @@ Make sure you also trust the URL.
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="-319"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="-424"/>
         <source>Server address:</source>
         <translation>Adresse du serveur :</translation>
     </message>
     <message>
-        <location line="+294"/>
+        <location line="+378"/>
         <source>&amp;Performance</source>
         <translation>&amp;Performance</translation>
     </message>
     <message>
-        <location line="-704"/>
+        <location line="-1012"/>
         <source>The settings here are overrides for global settings.</source>
         <translation>Les Paramètres ici surpassent les paramètres globaux.</translation>
     </message>
     <message>
-        <location line="+53"/>
+        <location line="+111"/>
         <source>The base game only supports resolution. In order to simulate the maximized behavior the current implementation approximates the maximum display size.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+172"/>
         <source>When the game window closes, quit the launcher</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="-7"/>
         <source>When the game window opens, hide the launcher</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+70"/>
+        <location line="-114"/>
         <source>&amp;Window Size:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+66"/>
         <source>×</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+7"/>
-        <source>pixels</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+26"/>
+        <location line="+112"/>
         <source>&amp;Console Window</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>When the game is launched, show the console window</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9398,18 +9772,18 @@ Make sure you also trust the URL.
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>Allows installing data packs across all worlds if an applicable mod is installed.
 It is most likely you will need to change the path - please refer to the mod&apos;s website.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+14"/>
         <source>Folder Path</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+15"/>
         <source>datapacks</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9419,7 +9793,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>Parcourir</translation>
     </message>
     <message>
-        <location line="+34"/>
+        <location line="+49"/>
         <source>&amp;Record time spent playing instances</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9439,12 +9813,12 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+45"/>
+        <location line="+63"/>
         <source>Enable Auto-&amp;join</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+37"/>
         <source>Singleplayer world:</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9454,7 +9828,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+41"/>
         <source>Fabric</source>
         <translation>Fabric</translation>
     </message>
@@ -9484,12 +9858,12 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+73"/>
+        <location line="+118"/>
         <source>&amp;Legacy Tweaks</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+30"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Emulates usages of old online services which are no longer operating.&lt;/p&gt;&lt;p&gt;Current fixes include: skin and online mode support.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9514,43 +9888,43 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+86"/>
+        <location line="+119"/>
         <source>Use Zink, a Mesa OpenGL driver that implements OpenGL on top of Vulkan. Performance may vary depending on the situation. Note: If no suitable Vulkan driver is found, software rendering will be used.</source>
         <translation>Utiliser Zink, un driver Mesa OpenGL qui implémente OpenGL sur le dessus de Vulkan. Les performances pourraient varier dépendamment de la situation. Note : Si aucun driver Vulkan approprié n&apos;est trouvé, le logiciel de rendement sera utilisé.</translation>
     </message>
     <message>
-        <location line="-749"/>
+        <location line="-1084"/>
         <source>Open &amp;Global Settings</source>
         <translation>Ouvrir les &amp;Paramètres Globaux</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="-501"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="-515"/>
         <source>&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: The maximized option is not fully supported on this Minecraft version.&lt;/span&gt;</source>
         <translation>&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Avertissement&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt; : L&apos;option maximisée n&apos;est pas plainement supportée dans cette version de Minecraft.&lt;/span&gt;</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+573"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+827"/>
         <source>Tweaks</source>
         <translation>Ajustements</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+135"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+149"/>
         <location line="+7"/>
         <source>Path to %1 library file</source>
         <translation>Chemin au fichier de librairie %1</translation>
     </message>
     <message>
-        <location line="-75"/>
+        <location line="-89"/>
         <source>MangoHud could not be found on your system.</source>
         <translation>MangoHud ne peut pas être trouvé sur votre système.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+166"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+244"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Use the discrete GPU instead of the primary GPU.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Utiliser le GPU discret du GPU primaire.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-443"/>
+        <location line="-599"/>
         <source>Game &amp;Time</source>
         <translation>Temps de &amp;Jeu</translation>
     </message>
@@ -9560,32 +9934,32 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>Feral Interactive&apos;s GameMode n&apos;a pas pu être trouvé sur votre système.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+433"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+586"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable MangoHud&apos;s advanced performance overlay.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Activer la couche de performance avancée MangoHud&apos;s.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+29"/>
         <source>Use Zink</source>
         <translation>Utiliser Zink</translation>
     </message>
     <message>
-        <location line="-401"/>
+        <location line="-530"/>
         <source>Account:</source>
         <translation>Compte :</translation>
     </message>
     <message>
-        <location line="+391"/>
+        <location line="+517"/>
         <source>Use discrete GPU</source>
         <translation>Utiliser le GPU discret</translation>
     </message>
     <message>
-        <location line="-256"/>
+        <location line="-349"/>
         <source>LiteLoader</source>
         <translation>LiteLoader</translation>
     </message>
     <message>
-        <location line="+233"/>
+        <location line="+320"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable Feral Interactive&apos;s GameMode, to potentially improve gaming performance.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Activer Feral Interactive&apos;s GameMode pour potentiellement améliorer les performances de jeu.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -9595,42 +9969,42 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>Montrer le temps &amp;joué dans cette instance</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="-261"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="-348"/>
         <source>NeoForge</source>
         <translation>NeoForge</translation>
     </message>
     <message>
-        <location line="+264"/>
+        <location line="+351"/>
         <source>Enable Feral GameMode</source>
         <translation>Activer Feral GameMode</translation>
     </message>
     <message>
-        <location line="-708"/>
+        <location line="-1031"/>
         <source>General</source>
         <translation>Général</translation>
     </message>
     <message>
-        <location line="+673"/>
+        <location line="+978"/>
         <source>Use system installation of OpenAL</source>
         <translation>Utiliser l&apos;installation du système de OpenAL</translation>
     </message>
     <message>
-        <location line="-7"/>
+        <location line="-10"/>
         <source>Use system installation of GLFW</source>
         <translation>Utiliser l&apos;installation du système de GLFW</translation>
     </message>
     <message>
-        <location line="-372"/>
+        <location line="-486"/>
         <source>Show time spent &amp;playing instances</source>
         <translation>Montrer le temps passé &amp;à jouer les instances</translation>
     </message>
     <message>
-        <location line="-264"/>
+        <location line="-422"/>
         <source>Game &amp;Window</source>
         <translation>Fenêtre de &amp;Jeu</translation>
     </message>
     <message>
-        <location line="+763"/>
+        <location line="+1068"/>
         <source>Environment Variables</source>
         <translation>Variables d&apos;environnement</translation>
     </message>
@@ -10584,6 +10958,11 @@ Please update %1!</source>
         <translation>Modrinth</translation>
     </message>
     <message>
+        <location line="+1"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/modplatform/modrinth/ModrinthPage.ui" line="-60"/>
         <source>Filter options</source>
         <translation>Options de filtrage</translation>
@@ -10620,6 +10999,89 @@ Please update %1!</source>
     </message>
 </context>
 <context>
+    <name>ModsPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/ModsPage.ui" line="+53"/>
+        <source>Mod management</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Store version information provided by mod providers (like Modrinth or CurseForge) for mods.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Keep track of mod metadata</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Stores version info from Modrinth and CurseForge, which mod updating relies on.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Disabling mod metadata may also disable some QoL features, such as mod updating!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Automatically detect, install, and update mod dependencies.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Install dependencies automatically</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Detects, installs and updates the mods that other mods need.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Currently this just shows mods which are not marked as compatible with the current Minecraft version.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Detect and show mod incompatibilities (experimental)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Flags mods that aren&apos;t marked as compatible with the instance&apos;s Minecraft version.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>When creating a new modpack instance, suggest updating an existing instance instead.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Suggest to update an existing instance during modpack installation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>When you install a modpack, offers to update an existing instance of it instead.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/ModsPage.h" line="+53"/>
+        <source>Mods and modpacks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Minecraft</source>
+        <translation type="unfinished">Minecraft</translation>
+    </message>
+</context>
+<context>
     <name>MultipleOptionsTask</name>
     <message>
         <location filename="../launcher/tasks/MultipleOptionsTask.cpp" line="+60"/>
@@ -10635,7 +11097,7 @@ Please update %1!</source>
 <context>
     <name>MyReportsDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+162"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+177"/>
         <location line="+4"/>
         <source>My Reports</source>
         <translation type="unfinished"></translation>
@@ -10836,7 +11298,7 @@ Please update %1!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+75"/>
+        <location line="+83"/>
         <source>This looks like a connection problem on your side, not a launcher bug. Please don&apos;t report it unless it keeps happening on a working connection.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -10846,7 +11308,17 @@ Please update %1!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+64"/>
+        <location line="+21"/>
+        <source>This is a problem with free space on your drive, not a launcher bug. Free up some space, then press Retry.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>Show every file that failed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+61"/>
         <source>Network error: %1</source>
         <translation type="unfinished">Erreur Internet : %1</translation>
     </message>
@@ -10887,7 +11359,7 @@ Please update %1!</source>
 <context>
     <name>NewInstanceDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="+117"/>
+        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="+116"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
@@ -10903,7 +11375,7 @@ Please update %1!</source>
         <translation>Nouvelle Instance</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="-113"/>
+        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="-112"/>
         <source>No group</source>
         <translation>Aucun groupe</translation>
     </message>
@@ -10913,7 +11385,7 @@ Please update %1!</source>
         <translation>&amp;Nom :</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="+28"/>
+        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="+27"/>
         <source>Cancel</source>
         <translation>Annuler</translation>
     </message>
@@ -11433,19 +11905,19 @@ Are you sure?</source>
         <translation type="obsolete">Aide</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/PageContainer.cpp" line="+388"/>
-        <location line="+44"/>
-        <source>Search settings…</source>
+        <location filename="../launcher/ui/widgets/PageContainer.cpp" line="+450"/>
+        <location line="+165"/>
+        <source>Search Settings...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-43"/>
-        <location line="+44"/>
+        <location line="-164"/>
+        <location line="+165"/>
         <source>Search all settings (Ctrl+F). Several words narrow the results down.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+297"/>
+        <location line="+328"/>
         <source>No settings match &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11458,9 +11930,14 @@ Are you sure?</source>
 <context>
     <name>PageDialog</name>
     <message>
-        <location filename="../launcher/ui/pagedialog/PageDialog.cpp" line="+47"/>
+        <location filename="../launcher/ui/pagedialog/PageDialog.cpp" line="+106"/>
         <source>&amp;OK</source>
         <translation>&amp;OK</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>&amp;Apply</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+2"/>
@@ -12798,17 +13275,17 @@ Choisissez votre nom attentivement :</translation>
 <context>
     <name>ProxyPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+45"/>
+        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+66"/>
         <source>Type</source>
         <translation>Type</translation>
     </message>
     <message>
-        <location line="+39"/>
+        <location line="+195"/>
         <source>&amp;HTTP</source>
         <translation>&amp;HTTP</translation>
     </message>
     <message>
-        <location line="-20"/>
+        <location line="-100"/>
         <source>&amp;None</source>
         <translation>&amp;Aucun</translation>
     </message>
@@ -12818,47 +13295,92 @@ Choisissez votre nom attentivement :</translation>
         <translation>Proxy</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+90"/>
+        <location line="+3"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+266"/>
         <source>Authentication</source>
         <translation>Authentification</translation>
     </message>
     <message>
-        <location line="-122"/>
+        <location line="-377"/>
         <source>This only applies to the launcher. Minecraft does not accept proxy settings.</source>
         <translation>Ceci s&apos;applique seulement au launcher. Minecraft n&apos;accepte pas les paramètres proxy.</translation>
     </message>
     <message>
-        <location line="+141"/>
+        <location line="+522"/>
         <source>&amp;Password:</source>
         <translation>&amp;Mot de Passe :</translation>
     </message>
     <message>
-        <location line="-122"/>
+        <location line="-464"/>
         <source>Uses your system&apos;s default proxy settings.</source>
         <translation>Utiliser vos paramètres proxy système par défaut.</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+13"/>
+        <source>Reads the address and port from your operating system.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+50"/>
+        <source>Connects directly; no proxy is used.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
         <source>&amp;SOCKS5</source>
         <translation>&amp;SOCKS5</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+10"/>
+        <source>Routes the launcher&apos;s traffic through a SOCKS5 server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+50"/>
+        <source>Routes the launcher&apos;s traffic through an HTTP server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
         <source>&amp;Address and Port</source>
         <translation>&amp;Adresse et Port</translation>
     </message>
     <message>
-        <location line="+63"/>
+        <location line="+59"/>
+        <source>Server &amp;address:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Host name or IP address and port of the proxy server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+124"/>
         <source>&amp;Username:</source>
         <translation>&amp;Nom d&apos;Utilisateur :</translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location line="+10"/>
+        <source>Only needed if the proxy asks for a login.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+86"/>
+        <source>Sent to the proxy server only.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+41"/>
         <source>Note: Proxy username and password are stored in plain text inside the launcher&apos;s configuration file!</source>
         <translation>Note : le nom d&apos;utilisateur et le mot de passe du Proxy sont stockés en texte brut dans le fichier de configuration du launcher !</translation>
     </message>
     <message>
-        <location line="-136"/>
+        <location line="-512"/>
         <source>Use s&amp;ystem settings</source>
         <translation>Utiliser les paramètres s&amp;ystèmes</translation>
     </message>
@@ -13885,7 +14407,7 @@ Message d&apos;erreur : %3</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+25"/>
         <source>Waiting for a dev to check it</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13916,7 +14438,7 @@ Message d&apos;erreur : %3</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-199"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-211"/>
         <source>Fixed</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13927,7 +14449,7 @@ Message d&apos;erreur : %3</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+8"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+20"/>
         <source>Won&apos;t be fixed</source>
         <translation type="unfinished"></translation>
     </message>
@@ -13945,6 +14467,36 @@ Message d&apos;erreur : %3</translation>
     <message>
         <location line="+2"/>
         <source>Not caused by the launcher - most likely a mod, Java or the game</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A connection problem on your side - check your internet, VPN, proxy or firewall, then try again</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Not enough free disk space - free up space on the drive the launcher uses, then try again</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Already fixed - please update the launcher to the latest version</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Blocked by antivirus software or folder permissions - add the launcher and its folder to your antivirus exclusions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A secure connection problem - check your computer&apos;s date and time, and turn off HTTPS scanning in your antivirus or proxy</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A server was down or overloaded (Mojang, Microsoft or a mod site) - please try again later</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -13984,7 +14536,7 @@ Message d&apos;erreur : %3</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-23"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-35"/>
         <source>Waiting</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14010,6 +14562,36 @@ Message d&apos;erreur : %3</translation>
     </message>
     <message>
         <location line="+4"/>
+        <source>Network</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Disk space</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Update needed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Antivirus</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Secure connection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Server down</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
         <source>Planned</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16555,6 +17137,11 @@ inheritsFrom est manquant</translation>
         <source>Search and filter...</source>
         <translation>Rechercher et filtrer...</translation>
     </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/technic/TechnicPage.h" line="+63"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>TexturePackFolderModel</name>
@@ -16765,7 +17352,7 @@ Les anciens fichiers pourraient ne pas être supprimés puisque le jeu est en co
 <context>
     <name>TranslationsModel</name>
     <message>
-        <location filename="../launcher/translations/TranslationsModel.cpp" line="+414"/>
+        <location filename="../launcher/translations/TranslationsModel.cpp" line="+416"/>
         <source>The native language name.</source>
         <translation>Le nom dans la langue d&apos;origine.</translation>
     </message>

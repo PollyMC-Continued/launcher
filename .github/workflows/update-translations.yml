@@ -29,7 +29,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
 
       - name: Install Qt translation tools
         run: |
@@ -94,8 +94,8 @@ jobs:
             | grep -vcE '^[+-][[:space:]]*<location ' || true)
           echo "Changed non-location lines: ${changed:-0}"
           if [[ "${changed:-0}" -gt 0 ]]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git config user.name "corecommit"
+            git config user.email "corecommit@protonmail.com"
             git add translations
             git commit -m "Update translation sources"
             git pull --rebase origin "${GITHUB_REF_NAME}"

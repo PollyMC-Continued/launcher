@@ -4,98 +4,108 @@
 <context>
     <name>APIPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+233"/>
+        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+545"/>
         <source>&amp;Microsoft Authentication</source>
         <translation>ການຢືນຢັນຕົວຕົນ &amp;Microsoft</translation>
     </message>
     <message>
-        <location line="-66"/>
+        <location line="-186"/>
         <source>Legacy FML Libraries Server</source>
         <translation>ເຊີເວີຄັງສຳຮອງ FML ແບບເກົ່າ</translation>
     </message>
     <message>
-        <location line="+208"/>
+        <location line="+343"/>
         <source>Note: you probably don&apos;t need to set this if CurseForge already works.</source>
         <translation>ໝາຍເຫດ: ເຈົ້າອາດບໍ່ຈຳເປັນຕ້ອງຕັ້ງຄ່ານີ້ ຖ້າ CurseForge ໃຊ້ງານໄດ້ແລ້ວ.</translation>
     </message>
     <message>
-        <location line="-331"/>
+        <location line="-658"/>
         <source>&amp;Pastebin Service</source>
         <translation>ບໍລິການ &amp;Pastebin</translation>
     </message>
     <message>
-        <location line="+215"/>
+        <location line="+520"/>
         <source>Note: you probably don&apos;t need to set this if logging in via Microsoft Authentication already works.</source>
         <translation>ໝາຍເຫດ: ເຈົ້າອາດບໍ່ຈຳເປັນຕ້ອງຕັ້ງຄ່ານີ້ ຖ້າການເຂົ້າສູ່ລະບົບຜ່ານ Microsoft Authentication ໃຊ້ງານໄດ້ແລ້ວ.</translation>
     </message>
     <message>
-        <location line="-58"/>
+        <location line="-129"/>
         <source>User Agent</source>
         <translation>ຕົວແທນຜູ້ໃຊ້ (User Agent)</translation>
     </message>
     <message>
-        <location line="+184"/>
+        <location line="+368"/>
         <source>Enable fallback to Modrinth for blocked mods</source>
         <translation>ເປີດໃຊ້ການກັບໄປໃຊ້ Modrinth ສຳລັບມອດທີ່ຖືກບລັອກ</translation>
     </message>
     <message>
-        <location line="-158"/>
+        <location line="-300"/>
         <source>&amp;API Keys</source>
         <translation>ຄີ &amp;API</translation>
     </message>
     <message>
-        <location line="-124"/>
+        <location line="-292"/>
         <source>Meta&amp;data Server</source>
         <translation>ເຊີເວີ Meta&amp;data</translation>
     </message>
     <message>
-        <location line="+185"/>
+        <location line="+403"/>
         <source>Mod&amp;rinth</source>
         <translation>Mod&amp;rinth</translation>
     </message>
     <message>
-        <location line="-238"/>
+        <location line="-511"/>
         <source>Paste Service &amp;Type</source>
         <translation>ປະ&amp;ເພດບໍລິການ Paste</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+79"/>
         <source>Note: you probably want to change or clear the Base URL after changing the paste service type.</source>
         <translation>ໝາຍເຫດ: ເຈົ້າອາດຈະຕ້ອງການປ່ຽນ ຫຼື ລຶບ URL ພື້ນຖານ ຫຼັງຈາກປ່ຽນປະເພດບໍລິການ paste ແລ້ວ.</translation>
     </message>
     <message>
-        <location line="-20"/>
+        <location line="-10"/>
         <source>Base &amp;URL</source>
         <translation>&amp;URL ພື້ນຖານ</translation>
     </message>
     <message>
-        <location line="+240"/>
+        <location line="-59"/>
+        <source>Where &quot;Upload Log&quot; sends the game log.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+539"/>
         <source>Use None</source>
         <translation>ບໍ່ໃຊ້ເລີຍ</translation>
     </message>
     <message>
-        <location line="+36"/>
+        <location line="+31"/>
         <source>&amp;CurseForge</source>
         <translation>&amp;CurseForge</translation>
     </message>
     <message>
-        <location line="+79"/>
+        <location line="+76"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: you only need to set this to access private data.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;ໝາຍເຫດ: ເຈົ້າຈຳເປັນຕ້ອງຕັ້ງຄ່ານີ້ເພື່ອເຂົ້າເຖິງຂໍ້ມູນສ່ວນຕົວເທົ່ານັ້ນ.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-17"/>
+        <location line="+51"/>
+        <source>Downloads blocked CurseForge mods from Modrinth instead.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-61"/>
         <source>&amp;Technic</source>
         <translation>&amp;Technic</translation>
     </message>
     <message>
-        <location line="-328"/>
-        <location line="+45"/>
-        <location line="+32"/>
-        <location line="+50"/>
-        <location line="+45"/>
-        <location line="+116"/>
-        <location line="+50"/>
+        <location line="-554"/>
+        <location line="+77"/>
+        <location line="+74"/>
+        <location line="+144"/>
+        <location line="+93"/>
+        <location line="+135"/>
+        <location line="+54"/>
         <source>Use Default</source>
         <translation>ໃຊ້ຄ່າເລີ່ມຕົ້ນ</translation>
     </message>
@@ -104,7 +114,7 @@
         <translation type="vanished">ໂຫຼດໃໝ່ເມື່ອເປີດ</translation>
     </message>
     <message>
-        <location line="-309"/>
+        <location line="-519"/>
         <source>You can set this to a third-party metadata server to use patched libraries or other hacks.</source>
         <translation>ເຈົ້າສາມາດຕັ້ງຄ່ານີ້ເປັນເຊີເວີ metadata ພາຍນອກ ເພື່ອໃຊ້ຄັງສຳຮອງທີ່ຖືກດັດແກ້ (patched) ຫຼື ການປັບແຕ່ງອື່ນໆ.</translation>
     </message>
@@ -114,27 +124,32 @@
         <translation>ບໍລິການ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+32"/>
+        <location line="+3"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+74"/>
         <source>You can set this to another server if you have problems with downloading assets.</source>
         <translation>ເຈົ້າສາມາດຕັ້ງຄ່າເປັນເຊີເວີອື່ນໄດ້ ຖ້າຫາກພົບບັນຫາໃນການດາວໂຫຼດຊັບພະຍາກອນ (assets).</translation>
     </message>
     <message>
-        <location line="-6"/>
+        <location line="-42"/>
         <source>Assets Server</source>
         <translation>ເຊີເວີຊັບພະຍາກອນ (Assets)</translation>
     </message>
     <message>
-        <location line="+79"/>
+        <location line="+192"/>
         <source>Enter a custom User Agent here. The special string $LAUNCHER_VER will be replaced with the version of the launcher.</source>
         <translation>ປ້ອນ User Agent ທີ່ກຳນົດເອງຢູ່ນີ້. ຂໍ້ຄວາມພິເສດ $LAUNCHER_VER ຈະຖືກແທນທີ່ດ້ວຍເວີຊັນຂອງຕົວເປີດເກມ.</translation>
     </message>
     <message>
-        <location line="+103"/>
+        <location line="+156"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: you only need to set this to access private data. Read the &lt;a href=&quot;https://docs.modrinth.com/api/#authentication&quot;&gt;documentation&lt;/a&gt; for more information.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;ໝາຍເຫດ: ເຈົ້າຈຳເປັນຕ້ອງຕັ້ງຄ່ານີ້ເພື່ອເຂົ້າເຖິງຂໍ້ມູນສ່ວນຕົວເທົ່ານັ້ນ. ອ່ານ &lt;a href=&quot;https://docs.modrinth.com/api/#authentication&quot;&gt;ເອກະສານແນະນຳ&lt;/a&gt; ສຳລັບຂໍ້ມູນເພີ່ມເຕີມ.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-144"/>
+        <location line="-232"/>
         <source>You can set this to another server if you have problems with downloading legacy FML libraries (Minecraft 1.5.2 and earlier).</source>
         <translation>ເຈົ້າສາມາດຕັ້ງຄ່າເປັນເຊີເວີອື່ນໄດ້ ຖ້າຫາກພົບບັນຫາໃນການດາວໂຫຼດຄັງສຳຮອງ FML ແບບເກົ່າ (Minecraft 1.5.2 ແລະ ເກົ່າກວ່າ).</translation>
     </message>
@@ -454,7 +469,7 @@
         <translation type="vanished">ຂໍ້ຜິດພາດ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+96"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+203"/>
         <source>Add &amp;Offline</source>
         <translation>ເພີ່ມ &amp;ອອບລາຍ</translation>
     </message>
@@ -524,12 +539,17 @@ If you&apos;re new here, you can select the &quot;Add Microsoft&quot; button to 
         <translation>ບັນຊີ</translation>
     </message>
     <message>
+        <location line="+10"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="-44"/>
         <source>&amp;No Default</source>
         <translation>&amp;ບໍ່ມີຄ່າເລີ່ມຕົ້ນ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+106"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+128"/>
         <source>Context menu</source>
         <translation>ເມນູລັດ</translation>
     </message>
@@ -544,7 +564,7 @@ If you&apos;re new here, you can select the &quot;Add Microsoft&quot; button to 
         <translation>&amp;ເພີ່ມ Microsoft</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+65"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+58"/>
         <source>Do you really want to delete this account?</source>
         <translation>ເຈົ້າຕ້ອງການລຶບບັນຊີນີ້ແທ້ຫຼືບໍ່?</translation>
     </message>
@@ -554,7 +574,7 @@ If you&apos;re new here, you can select the &quot;Add Microsoft&quot; button to 
         <translation>ກະລຸນາປ້ອນຊື່ຜູ້ໃຊ້ທີ່ເຈົ້າຕ້ອງການ ເພື່ອເພີ່ມບັນຊີອອບລາຍ.</translation>
     </message>
     <message>
-        <location line="-86"/>
+        <location line="-83"/>
         <source>Welcome!
 You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get started.</source>
         <translation>ຍິນດີຕ້ອນຮັບ!
@@ -566,7 +586,7 @@ You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get
         <translation>ບໍ່ມີການຕັ້ງຄ່າ ID ລູກຄ້າສຳລັບ Microsoft Authentication.</translation>
     </message>
     <message>
-        <location line="+81"/>
+        <location line="+78"/>
         <source>Remove account?</source>
         <translation>ລຶບບັນຊີບໍ່?</translation>
     </message>
@@ -608,6 +628,104 @@ The account UUID stays the same, so your singleplayer progress and your selected
     </message>
 </context>
 <context>
+    <name>AdvancedPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/AdvancedPage.ui" line="+53"/>
+        <source>Tasks</source>
+        <translation type="unfinished">ວຽກງານ</translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>Concurrent &amp;Task Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How many background tasks may run at the same time.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>Concurrent &amp;Download Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How many files may download at the same time.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>&amp;Retry Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How often a failed task is tried again before it gives up.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>Seconds to wait until the requests are terminated</source>
+        <translation type="unfinished">ຈຳນວນວິນາທີທີ່ຈະລໍຖ້າກ່ອນຈະຍົກເລີກການຮ້ອງຂໍ</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>HTTP &amp;Timeout:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Seconds to wait until a network request is terminated.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+49"/>
+        <source>s</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Console</source>
+        <translation type="unfinished">ຄອນໂຊນ</translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>Log History &amp;Limit:</source>
+        <translation type="unfinished">ຂີດຈຳກັດປະຫວັດ &amp;Log:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Lines kept before the oldest ones are dropped.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+49"/>
+        <source> lines</source>
+        <translation type="unfinished"> ແຖວ</translation>
+    </message>
+    <message>
+        <location line="+43"/>
+        <source>&amp;Stop logging when log overflows</source>
+        <translation type="unfinished">&amp;ຢຸດບັນທຶກເມື່ອ log ເກີນຂີດຈຳກັດ</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Old lines are not dropped; no new ones are written.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/AdvancedPage.h" line="+53"/>
+        <source>Tasks and console</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>AllVersionProxyModel</name>
     <message>
         <location filename="../launcher/ui/widgets/ModFilterWidget.cpp" line="+90"/>
@@ -621,6 +739,11 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <location filename="../launcher/ui/pages/global/AppearancePage.h" line="+54"/>
         <source>Appearance</source>
         <translation>ຮູບລັກສະນະ</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -638,8 +761,8 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">ເບິ່ງໂຟນເດີ cat packs.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+60"/>
-        <location line="+10"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+237"/>
+        <location line="+105"/>
         <source>Open Folder</source>
         <translation>ເປີດໂຟນເດີ</translation>
     </message>
@@ -648,24 +771,17 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">ທຶບແສງ</translation>
     </message>
     <message>
-        <location line="-23"/>
-        <source>Appearance:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+62"/>
+        <location line="+50"/>
         <source>Reload All</source>
         <translation>ໂຫຼດໃໝ່ທັງໝົດ</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Theme:</source>
-        <translation>ຮູບແບບ (Theme):</translation>
+        <translation type="vanished">ຮູບແບບ (Theme):</translation>
     </message>
     <message>
-        <location line="+33"/>
         <source>Launcher Font:</source>
-        <translation>ຟອນຕົວເປີດໃຊ້:</translation>
+        <translation type="vanished">ຟອນຕົວເປີດໃຊ້:</translation>
     </message>
     <message>
         <source>Cat Opacity</source>
@@ -676,12 +792,12 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">&amp;Cat Pack:</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+264"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+269"/>
         <source>[INFO] A harmless message...</source>
         <translation>[ແຈ້ງເຕືອນ] ຂໍ້ຄວາມທົ່ວໄປ...</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+125"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+301"/>
         <source>Preview</source>
         <translation>ຕົວຢ່າງ</translation>
     </message>
@@ -691,14 +807,75 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation>[ຜິດພາດ] ພົບຂໍ້ຜິດພາດທີ່ໜ້າຢ້ານ!</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-217"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-670"/>
+        <source>Look</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+62"/>
+        <source>&amp;Appearance:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Light, dark, or whatever the operating system uses.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+85"/>
+        <source>&amp;Theme:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The colours and shapes of the whole launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
         <source>View widget themes folder.</source>
         <translation>ເບິ່ງໂຟນເດີຮູບແບບ widget.</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+61"/>
+        <source>The icon set used for buttons and lists.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
         <source>View icon themes folder.</source>
         <translation>ເບິ່ງໂຟນເດີຮູບແບບໄອຄອນ.</translation>
+    </message>
+    <message>
+        <location line="+66"/>
+        <source>Fonts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>&amp;Launcher Font:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The font used everywhere in the launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+65"/>
+        <location line="+132"/>
+        <source> pt</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-75"/>
+        <source>Console Fo&amp;nt:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The font used in the game console.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Cat Scaling</source>
@@ -718,7 +895,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">ຢືດ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+59"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-321"/>
         <source>&amp;Icons:</source>
         <translation>&amp;ໄອຄອນ:</translation>
     </message>
@@ -728,12 +905,11 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation>[ດີບັກ] ຂໍ້ຄວາມລັບສຳລັບການກວດສອບ...</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+85"/>
         <source>Console Font:</source>
-        <translation>ຟອນຄອນໂຊນ (Console Font):</translation>
+        <translation type="vanished">ຟອນຄອນໂຊນ (Console Font):</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="-97"/>
+        <location line="-97"/>
         <source>Windows-native themes follow your Windows appearance setting. To change light/dark, use Settings &gt; Personalization &gt; Colors in Windows.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -770,7 +946,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">ອັບເດດສຳເລັດແລ້ວ</translation>
     </message>
     <message>
-        <location filename="../launcher/Application.cpp" line="+1365"/>
+        <location filename="../launcher/Application.cpp" line="+1379"/>
         <source>Incompatible system configuration</source>
         <translation>ການກຳນົດຄ່າລະບົບບໍ່ເຂົ້າກັນ</translation>
     </message>
@@ -810,12 +986,12 @@ for details on the last update attempt.</source>
 ສຳລັບລາຍລະອຽດ.</translation>
     </message>
     <message>
-        <location line="-1721"/>
+        <location line="-1731"/>
         <source>Cannot display this log since the log length surpassed %1 lines.</source>
         <translation>ບໍ່ສາມາດສະແດງບັນທຶກ (log) ນີ້ໄດ້ ເນື່ອງຈາກຄວາມຍາວເກີນ %1 ແຖວ.</translation>
     </message>
     <message>
-        <location line="+1543"/>
+        <location line="+1553"/>
         <source>It looks like you used %1 on %2 before. Do you want to migrate your data to the new location of %3?</source>
         <translation>ເບິ່ງຄືວ່າເຈົ້າເຄີຍໃຊ້ %1 ໃນ %2 ມາກ່ອນ. ເຈົ້າຕ້ອງການຍ້າຍຂໍ້ມູນໄປຍັງຕຳແໜ່ງໃໝ່ຂອງ %3 ຫຼື ບໍ່?</translation>
     </message>
@@ -883,7 +1059,7 @@ for details.</source>
 ສຳລັບລາຍລະອຽດ.</translation>
     </message>
     <message>
-        <location line="-1841"/>
+        <location line="-1851"/>
         <source>Could not create data folder</source>
         <translation type="unfinished"></translation>
     </message>
@@ -919,7 +1095,7 @@ Check that you have write permission for the data folder at %2. The launcher can
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+531"/>
+        <location line="+541"/>
         <source>Loading icons…</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1043,7 +1219,7 @@ Copy them into this portable folder? This will move your accounts, settings, and
         <translation type="vanished">ກຳລັງດຳເນີນການອັບເດດ</translation>
     </message>
     <message>
-        <location line="-1440"/>
+        <location line="-1450"/>
         <source>Settings</source>
         <translation>ການຕັ້ງຄ່າ</translation>
     </message>
@@ -1074,7 +1250,7 @@ To delete this lock and proceed select &quot;Ignore&quot; below.</source>
 ເພື່ອລຶບການລັອກນີ້ ແລະ ດຳເນີນການຕໍ່ ໃຫ້ເລືອກ &quot;ຂ້າມ&quot; ຢູ່ລຸ່ມນີ້.</translation>
     </message>
     <message>
-        <location line="+1284"/>
+        <location line="+1294"/>
         <source>Old data from %1 was found, but you already have existing data for %2. Sadly you will need to migrate yourself. Do you want to be reminded of the pending data migration next time you start %2?</source>
         <translation>ພົບຂໍ້ມູນເກົ່າຈາກ %1, ແຕ່ເຈົ້າມີຂໍ້ມູນຂອງ %2 ຢູ່ແລ້ວ. ເຈົ້າຈຳເປັນຕ້ອງຍ້າຍຂໍ້ມູນດ້ວຍຕົນເອງ. ເຈົ້າຕ້ອງການໃຫ້ແຈ້ງເຕືອນການຍ້າຍຂໍ້ມູນອີກຄັ້ງໃນຄັ້ງຕໍ່ໄປທີ່ເປີດ %2 ຫຼື ບໍ່?</translation>
     </message>
@@ -1211,6 +1387,11 @@ To delete this lock and proceed select &quot;Ignore&quot; below.</source>
         <location line="+13"/>
         <source>Search and filter...</source>
         <translation>ຄົ້ນຫາ ແລະ ກັ່ນຕອງ...</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/atlauncher/AtlPage.h" line="+59"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -3272,6 +3453,11 @@ Instances skipped: %5</source>
         <translation>ກຳນົດເອງ</translation>
     </message>
     <message>
+        <location line="+1"/>
+        <source>Create</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/modplatform/CustomPage.ui" line="+114"/>
         <source>Fabric</source>
         <translation>Fabric</translation>
@@ -3790,6 +3976,25 @@ Are you sure?</source>
     <message>
         <location filename="../launcher/ui/pages/global/DeveloperPage.h" line="+11"/>
         <source>Developer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>DiskSpaceTask</name>
+    <message>
+        <location filename="../launcher/minecraft/update/DiskSpaceTask.cpp" line="+16"/>
+        <source>Checking free disk space...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>Not enough disk space on %1: only %2 MiB are free, but the game needs more than that to download its files.
+Free up some space on that drive (or move the launcher data folder to a bigger one) and launch again.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -4501,21 +4706,21 @@ Are you sure?</source>
 <context>
     <name>ExternalToolsPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.cpp" line="+121"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.cpp" line="+125"/>
         <location line="+29"/>
         <location line="+33"/>
         <source>OK</source>
         <translation>ຕົກລົງ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="+150"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="+247"/>
         <source>Profilers are accessible through the Launch dropdown menu.</source>
         <translation>ສາມາດເຂົ້າເຖິງເຄື່ອງມືວິເຄາະປະສິດທິພາບໄດ້ຜ່ານເມນູເລື່ອນລົງຂອງການເປີດເກມ.</translation>
     </message>
     <message>
-        <location line="-23"/>
-        <location line="+79"/>
-        <location line="+60"/>
+        <location line="-56"/>
+        <location line="+137"/>
+        <location line="+84"/>
         <source>Check</source>
         <translation>ກວດສອບ</translation>
     </message>
@@ -4535,12 +4740,17 @@ Are you sure?</source>
         <translation>ເຄື່ອງມື</translation>
     </message>
     <message>
+        <location line="+10"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/global/ExternalToolsPage.cpp" line="+26"/>
         <source>Invalid</source>
         <translation>ບໍ່ຖືກຕ້ອງ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-30"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-20"/>
         <source>&amp;VisualVM</source>
         <translation>&amp;VisualVM</translation>
     </message>
@@ -4550,10 +4760,10 @@ Are you sure?</source>
         <translation>ໂຟນເດີ JProfiler</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-171"/>
-        <location line="+47"/>
-        <location line="+79"/>
-        <location line="+60"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-275"/>
+        <location line="+81"/>
+        <location line="+137"/>
+        <location line="+84"/>
         <source>Browse</source>
         <translation>ເລືອກເບິ່ງ</translation>
     </message>
@@ -4563,7 +4773,7 @@ Are you sure?</source>
         <translation>ເຄື່ອງມືແກ້ໄຂຂໍ້ຄວາມ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-107"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-193"/>
         <source>&amp;Profilers</source>
         <translation>&amp;ເຄື່ອງມືວິເຄາະປະສິດທິພາບ</translation>
     </message>
@@ -4573,7 +4783,7 @@ Are you sure?</source>
         <translation>ໂຟນເດີ MCEdit</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-94"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-129"/>
         <source>&amp;Text Editor</source>
         <translation>&amp;ເຄື່ອງມືແກ້ໄຂຂໍ້ຄວາມ</translation>
     </message>
@@ -4586,12 +4796,12 @@ Are you sure?</source>
 %1</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="+126"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="+211"/>
         <source>J&amp;Profiler</source>
         <translation>&amp;JProfiler</translation>
     </message>
     <message>
-        <location line="-102"/>
+        <location line="-182"/>
         <source>Used to edit component JSON files.</source>
         <translation>ໃຊ້ສຳລັບແກ້ໄຂໄຟລ໌ JSON ຂອງສ່ວນປະກອບ.</translation>
     </message>
@@ -4609,7 +4819,7 @@ Are you sure?</source>
         <translation>ການຕັ້ງຄ່າ JProfiler ເບິ່ງຄືວ່າຮຽບຮ້ອຍດີ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="+23"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="+45"/>
         <source>&amp;MCEdit</source>
         <translation>&amp;MCEdit</translation>
     </message>
@@ -4622,7 +4832,7 @@ Are you sure?</source>
 %1</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-53"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-127"/>
         <source>&amp;Editors</source>
         <translation>&amp;ເຄື່ອງມືແກ້ໄຂ</translation>
     </message>
@@ -4758,6 +4968,11 @@ Are you sure?</source>
         <location filename="../launcher/ui/pages/modplatform/import_ftb/ImportFTBPage.h" line="+43"/>
         <source>FTB App Import</source>
         <translation>ນຳເຂົ້າຈາກແອັບ FTB</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/modplatform/import_ftb/ImportFTBPage.ui" line="-10"/>
@@ -5175,6 +5390,195 @@ Do you want to continue anyway?</source>
         <source>Sort by Last Updated</source>
         <translation>ຮຽງຕາມການອັບເດດຫຼ້າສຸດ</translation>
     </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/flame/FlamePage.h" line="+63"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>FoldersPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.ui" line="+53"/>
+        <source>Locations</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>I&amp;nstances:</source>
+        <translation type="unfinished">&amp;ອິນສະແຕນຊ໌:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Every instance gets its own folder in here.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
+        <location line="+86"/>
+        <location line="+86"/>
+        <location line="+89"/>
+        <location line="+86"/>
+        <location line="+86"/>
+        <source>Browse</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-385"/>
+        <source>&amp;Mods:</source>
+        <translation type="unfinished">&amp;ມອດ:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>The mods folder new instances start with.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Downloads:</source>
+        <translation type="unfinished">&amp;ການດາວໂຫຼດ:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where downloaded files are collected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Auto Java Download:</source>
+        <translation type="unfinished">&amp;ດາວໂຫຼດ Java ອັດຕະໂນມັດ:</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Folder where PollyMC-Continued stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
+        <translation type="unfinished">ໂຟນເດີທີ່ PollyMC-Continued ເກັບເວີຊັນ Java ທີ່ດາວໂຫຼດອັດຕະໂນມັດ. ຫ້າມຕັ້ງອັນນີ້ໃສ່ການຕິດຕັ້ງ Java ຂອງລະບົບ.</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where auto-downloaded Java versions go.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Icons:</source>
+        <translation type="unfinished">&amp;ໄອຄອນ:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Custom icons shown in the instance list.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Skins:</source>
+        <translation type="unfinished">&amp;ສະກິນ:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where downloaded account skins are cached.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+35"/>
+        <source>Downloads folder behavior</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>When enabled, in addition to the downloads folder, its sub folders will also be searched when looking for resources (e.g. when looking for blocked mods on CurseForge).</source>
+        <translation type="unfinished">ຫາກເປີດໃຊ້, ລະບົບຈະຄົ້ນຫາໃນໂຟນເດີຍ່ອຍພ້ອມກັບໂຟນເດີດາວໂຫຼດ ເມື່ອຊອກຫາຊັບພະຍາກອນ (ເຊັ່ນ: ເມື່ອຊອກຫາຊັບພະຍາກອນທີ່ຖືກບລັອກໃນ CurseForge).</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Check &amp;subfolders for blocked mods</source>
+        <translation type="unfinished">&amp;ກວດສອບໂຟນເດີຍ່ອຍສຳລັບມອດທີ່ຖືກບລັອກ</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Also searches subfolders of the downloads folder when looking for blocked mods.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>When enabled, it will move blocked resources instead of copying them.</source>
+        <translation type="unfinished">ຫາກເປີດໃຊ້, ລະບົບຈະຍ້າຍຊັບພະຍາກອນທີ່ຖືກບລັອກແທນການຄັດລອກ.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Move blocked mods instead of copying them</source>
+        <translation type="unfinished">ຍ້າຍມອດທີ່ຖືກບລັອກແທນການຄັດລອກ</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Moves blocked mods out of the downloads folder instead of copying them.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.cpp" line="+75"/>
+        <source>Instance Folder</source>
+        <translation type="unfinished">ໂຟນເດີອິນສະແຕນຊ໌</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>You&apos;re trying to specify an instance folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
+        <translation type="unfinished">ທ່ານກຳລັງລະບຸໂຟນເດີອິນສະແຕນຊ໌ທີ່ມີເຄື່ອງໝາຍ &apos;!&apos; ໃນເສັ້ນທາງ. ນີ້ອາດເຮັດໃຫ້ Java ມີບັນຫາ ແລະ ອິນສະແຕນຊ໌ຂອງທ່ານອາດຈະບໍ່ສາມາດເລີ່ມໄດ້!</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Do you really want to use this path? Selecting &quot;No&quot; will close this and not alter your instance path.</source>
+        <translation type="unfinished">ທ່ານຕ້ອງການໃຊ້ເສັ້ນທາງນີ້ແທ້ບໍ? ຫາກເລືອກ &quot;ບໍ່&quot; ຈະເປັນການຍົກເລີກ ແລະ ບໍ່ມີການປ່ຽນແປງເສັ້ນທາງ.</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>You&apos;re trying to specify an instance folder which was granted temporarily via Flatpak.
+This is known to cause problems. After a restart the launcher might break, because it will no longer have access to that directory.
+
+Granting %1 access to it via Flatseal is recommended.</source>
+        <translation type="unfinished">ທ່ານກຳລັງລະບຸໂຟນເດີອິນສະແຕນຊ໌ທີ່ໄດ້ຮັບສິດຊົ່ວຄາວຜ່ານ Flatpak.
+ນີ້ອາດເຮັດໃຫ້ເກີດບັນຫາ ຫຼັງຈາກເລີ່ມລະບົບໃໝ່ລັນເຊີອາດຈະໃຊ້ງານບໍ່ໄດ້ ເພາະບໍ່ມີສິດເຂົ້າເຖິງໄດເຣັກທໍຣີນັ້ນອີກຕໍ່ໄປ.
+
+ແນະນຳໃຫ້ໃຫ້ສິດການເຂົ້າເຖິງ %1 ຜ່ານ Flatseal.</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Do you want to proceed anyway?</source>
+        <translation type="unfinished">ທ່ານຕ້ອງການດຳເນີນການຕໍ່ບໍ່?</translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Icons Folder</source>
+        <translation type="unfinished">ໂຟນເດີໄອຄອນ</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Mods Folder</source>
+        <translation type="unfinished">ໂຟນເດີມອດ</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Downloads Folder</source>
+        <translation type="unfinished">ໂຟນເດີດາວໂຫຼດ</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Java Folder</source>
+        <translation type="unfinished">ໂຟນເດີ Java</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Skins Folder</source>
+        <translation type="unfinished">ໂຟນເດີສະກິນ</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.h" line="+53"/>
+        <source>Folders</source>
+        <translation type="unfinished">ໂຟນເດີ</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>FoldersTask</name>
@@ -5218,6 +5622,11 @@ Do you want to continue anyway?</source>
         <location line="+15"/>
         <source>Search and filter...</source>
         <translation>ຄົ້ນຫາ ແລະ ກັ່ນຕອງ...</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/ftb/FtbPage.h" line="+61"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -5445,6 +5854,11 @@ Do you want to continue anyway?</source>
         <location filename="../launcher/ui/pages/modplatform/ImportPage.h" line="+55"/>
         <source>Import</source>
         <translation>ນຳເຂົ້າ</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Create</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>- Prism Launcher, PolyMC or MultiMC exported instances (ZIP)</source>
@@ -6086,6 +6500,89 @@ They may still work, but if the game crashes, update or remove them first.</sour
     </message>
 </context>
 <context>
+    <name>InstancesPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/InstancesPage.ui" line="+53"/>
+        <source>Sort instances by</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>By &amp;name</source>
+        <translation type="unfinished">&amp;ຕາມຊື່</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>From A to Z.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>&amp;By last launched</source>
+        <translation type="unfinished">&amp;ຕາມການເປີດໃຊ້ຫຼ້າສຸດ</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The one you played most recently comes first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>By &amp;time played</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The one with the most hours played comes first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
+        <source>When you rename an instance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>Ask what to do</source>
+        <translation type="unfinished">ຖາມວ່າຈະໃຫ້ເຮັດແນວໃດ</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Choose each time whether the folder is renamed too.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>Always rename the folder</source>
+        <translation type="unfinished">ປ່ຽນຊື່ໂຟນເດີສະເໝີ</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The instance&apos;s folder on disk follows its new name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>Never rename the folder</source>
+        <translation type="unfinished">ບໍ່ຕ້ອງປ່ຽນຊື່ໂຟນເດີຈັກເທື່ອ</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Only the display name changes. The folder keeps its name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/InstancesPage.h" line="+53"/>
+        <source>Instances</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>InstantiateTemplateTask</name>
     <message>
         <location filename="../launcher/InstanceTemplateTask.cpp" line="+271"/>
@@ -6269,6 +6766,11 @@ They may still work, but if the game crashes, update or remove them first.</sour
         <translation>Java</translation>
     </message>
     <message>
+        <location line="+3"/>
+        <source>Minecraft</source>
+        <translation type="unfinished">Minecraft</translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/global/JavaPage.ui" line="+80"/>
         <source>Installations</source>
         <translation>ການຕິດຕັ້ງ</translation>
@@ -6319,63 +6821,98 @@ Are you sure?</source>
         <translation>ຟອມ</translation>
     </message>
     <message>
-        <location line="+61"/>
+        <location line="+342"/>
         <source>Test S&amp;ettings</source>
         <translation>&amp;ທົດສອບການຕັ້ງຄ່າ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.cpp" line="+279"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.cpp" line="+286"/>
         <source>Confirm Selection</source>
         <translation>ຢືນຢັນການເລືອກ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="+164"/>
         <source>(-Xms)</source>
-        <translation>(-Xms)</translation>
+        <translation type="vanished">(-Xms)</translation>
     </message>
     <message>
-        <location line="+49"/>
         <source>(-Xmx)</source>
-        <translation>(-Xmx)</translation>
+        <translation type="vanished">(-Xmx)</translation>
     </message>
     <message>
-        <location line="-71"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="+98"/>
+        <location line="+46"/>
         <source>The amount of memory Minecraft is started with.</source>
         <translation>ຈຳນວນໜ່ວຍຄວາມຈຳທີ່ Minecraft ໃຊ້ໃນຕອນເລີ່ມຕົ້ນ.</translation>
     </message>
     <message>
-        <location line="-18"/>
+        <location line="-56"/>
         <source>M&amp;inimum Memory Usage:</source>
         <translation>&amp;ການໃຊ້ໜ່ວຍຄວາມຈຳຕ່ຳສຸດ:</translation>
     </message>
     <message>
-        <location line="-14"/>
+        <location line="-65"/>
         <source>Memor&amp;y</source>
         <translation>&amp;ໜ່ວຍຄວາມຈຳ</translation>
     </message>
     <message>
-        <location line="+81"/>
+        <location line="+216"/>
+        <location line="+46"/>
         <source>The maximum amount of memory Minecraft is allowed to use.</source>
         <translation>ຈຳນວນໜ່ວຍຄວາມຈຳສູງສຸດທີ່ Minecraft ໄດ້ຮັບອະນຸຍາດໃຫ້ໃຊ້.</translation>
     </message>
     <message>
-        <location line="-143"/>
+        <location line="-342"/>
         <source>Auto-download &amp;Mojang Java</source>
         <translation>ດາວໂຫຼດ Java ຂອງ &amp;Mojang ອັດຕະໂນມັດ</translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location line="-201"/>
+        <source>The Java binary the game is started with.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>Starts the game even if the Java version does not match what the instance asks for.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+37"/>
         <source>If enabled, the launcher won&apos;t prompt you to choose a Java version if one is not found on startup.</source>
         <translation>ຫາກເປີດໃຊ້, ລັນເຊີຈະບໍ່ຖາມໃຫ້ທ່ານເລືອກເວີຊັນ Java ຫາກບໍ່ພົບໃນຕອນເລີ່ມຕົ້ນ.</translation>
     </message>
     <message>
-        <location line="+144"/>
+        <location line="+10"/>
+        <source>Does not ask for a Java version when none is found yet.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
+        <source>Picks a fitting Java from the installed ones when needed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+47"/>
+        <source>Downloads the Java build recommended by Mojang when needed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+420"/>
         <source>&amp;PermGen Size:</source>
         <translation>ຂະໜາດ &amp;PermGen:</translation>
     </message>
     <message>
-        <location line="+51"/>
+        <location line="+124"/>
         <source>Warn when there is not enough free memory</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Compares your choices with the memory installed in this computer.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>Passed to the JVM of every instance, in addition to the memory settings above.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -6384,12 +6921,13 @@ Are you sure?</source>
         <translation>ຄົ້ນຫາໄຟລ໌ເຮັດວຽກຂອງ Java</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="+20"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="-27"/>
         <source>Java Argumen&amp;ts</source>
         <translation>&amp;ອາຄິວເມັນຂອງ Java</translation>
     </message>
     <message>
-        <location line="-53"/>
+        <location line="-153"/>
+        <location line="+46"/>
         <source>The amount of memory available to store loaded Java classes.</source>
         <translation>ຈຳນວນໜ່ວຍຄວາມຈຳທີ່ໃຊ້ສຳລັບເກັບຂໍ້ມູນ Java classes ທີ່ໂຫຼດມາ.</translation>
     </message>
@@ -6398,37 +6936,37 @@ Are you sure?</source>
         <translation type="vanished">ເຕືອນເມື່ອມີໜ່ວຍຄວາມຈຳບໍ່ພຽງພໍ</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+91"/>
         <source>Memory Notice</source>
         <translation>ການແຈ້ງເຕືອນໜ່ວຍຄວາມຈຳ</translation>
     </message>
     <message>
-        <location line="-107"/>
+        <location line="-288"/>
         <source>Ma&amp;ximum Memory Usage:</source>
         <translation>&amp;ການໃຊ້ໜ່ວຍຄວາມຈຳສູງສຸດ:</translation>
     </message>
     <message>
-        <location line="-128"/>
+        <location line="-289"/>
         <source>Automatically downloads and selects the Java build recommended by Mojang.</source>
         <translation>ດາວໂຫຼດ ແລະ ເລືອກເວີຊັນ Java ທີ່ Mojang ແນະນຳໂດຍອັດຕະໂນມັດ.</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="-208"/>
         <source>Java &amp;Executable</source>
         <translation>&amp;ໄຟລ໌ເຮັດວຽກຂອງ Java</translation>
     </message>
     <message>
-        <location line="-13"/>
+        <location line="+70"/>
         <source>If enabled, the launcher will not check if an instance is compatible with the selected Java version.</source>
         <translation>ຫາກເປີດໃຊ້, ລັນເຊີຈະບໍ່ກວດສອບວ່າອິນສະແຕນຊ໌ເຂົ້າກັນໄດ້ກັບເວີຊັນ Java ທີ່ເລືອກຫຼືບໍ່.</translation>
     </message>
     <message>
-        <location line="-107"/>
+        <location line="-135"/>
         <source>Java Insta&amp;llation</source>
         <translation>&amp;ການຕິດຕັ້ງ Java</translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+104"/>
         <source>&amp;Browse</source>
         <translation>&amp;ເລືອກເບິ່ງ</translation>
     </message>
@@ -6443,17 +6981,16 @@ Are you sure?</source>
         <translation>ເລືອກເວີຊັນ Java</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="-9"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="+132"/>
         <source>Auto-&amp;detect Java version</source>
         <translation>&amp;ກວດຫາເວີຊັນ Java ອັດຕະໂນມັດ</translation>
     </message>
     <message>
-        <location line="+302"/>
         <source>(-XX:PermSize)</source>
-        <translation>(-XX:PermSize)</translation>
+        <translation type="vanished">(-XX:PermSize)</translation>
     </message>
     <message>
-        <location line="-255"/>
+        <location line="+111"/>
         <source>Open Java &amp;Downloader</source>
         <translation>&amp;ເປີດຕົວດາວໂຫຼດ Java</translation>
     </message>
@@ -6467,7 +7004,7 @@ Please make sure that the maximum memory value is lower.</source>
 ກະລຸນາກວດສອບໃຫ້ແນ່ໃຈວ່າຄ່າໜ່ວຍຄວາມຈຳສູງສຸດນັ້ນຕ່ຳກວ່າຄ່ານີ້.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="+74"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="-155"/>
         <source>Skip Java setup prompt on startup</source>
         <translation>ຂ້າມການແຈ້ງເຕືອນຕັ້ງຄ່າ Java ເມື່ອເລີ່ມຕົ້ນ</translation>
     </message>
@@ -6482,7 +7019,7 @@ Please make sure that the maximum memory value is lower.</source>
         <translation>ການກຳນົດໜ່ວຍຄວາມຈຳສູງສຸດຂອງທ່ານໃກ້ຈະເຕັມຄວາມຈຳຂອງລະບົບ.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="-23"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="-47"/>
         <source>Skip Java compatibility checks</source>
         <translation>ຂ້າມການກວດສອບຄວາມເຂົ້າກັນໄດ້ຂອງ Java</translation>
     </message>
@@ -6639,25 +7176,74 @@ You can change the Java version in the settings later.
         <source>Language</source>
         <translation>ພາສາ</translation>
     </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>LanguageSelectionWidget</name>
     <message>
-        <location filename="../launcher/ui/widgets/LanguageSelectionWidget.cpp" line="+92"/>
         <source>Don&apos;t see your language or the quality is poor?&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;Help us with translations!&lt;/a&gt;</source>
-        <translation>ບໍ່ເຫັນພາສາຂອງທ່ານ ຫຼື ຄຸນນະພາບການແປບໍ່ດີບໍ?&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;ຊ່ວຍພວກເຮົາແປພາສາໄດ້ທີ່ນີ້!&lt;/a&gt;</translation>
+        <translation type="vanished">ບໍ່ເຫັນພາສາຂອງທ່ານ ຫຼື ຄຸນນະພາບການແປບໍ່ດີບໍ?&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;ຊ່ວຍພວກເຮົາແປພາສາໄດ້ທີ່ນີ້!&lt;/a&gt;</translation>
     </message>
     <message>
         <source>Use system locales</source>
         <translation type="vanished">ໃຊ້ locales ຂອງລະບົບ</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location filename="../launcher/ui/widgets/LanguageSelectionWidget.cpp" line="+411"/>
+        <source>Don&apos;t see your language or the quality is poor?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Help translate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
         <source>Use system regional standards</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+1"/>
+        <source>Search languages...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>All</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Complete</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Needs work</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Show every language</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Languages that are 95% translated or more</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Languages below 95% translated</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+85"/>
         <source>Language picked automatically from your region (%1). Not right? Choose another one above.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6972,110 +7558,88 @@ You may have to fix your mods because the game is still logging to files and lik
 <context>
     <name>LauncherPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+680"/>
         <source>s</source>
-        <translation>ວິນາທີ</translation>
+        <translation type="vanished">ວິນາທີ</translation>
     </message>
     <message>
         <source>Add</source>
         <translation type="vanished">ເພີ່ມ</translation>
     </message>
     <message>
-        <location line="-126"/>
         <source>Suggest to update an existing instance during modpack installation</source>
-        <translation>ແນະນຳໃຫ້ອັບເດດອິນສະແຕນຊ໌ທີ່ມີຢູ່ແລ້ວໃນລະຫວ່າງການຕິດຕັ້ງມອດແພັກ</translation>
+        <translation type="vanished">ແນະນຳໃຫ້ອັບເດດອິນສະແຕນຊ໌ທີ່ມີຢູ່ແລ້ວໃນລະຫວ່າງການຕິດຕັ້ງມອດແພັກ</translation>
     </message>
     <message>
-        <location line="-20"/>
         <source>Install dependencies automatically</source>
-        <translation>ຕິດຕັ້ງສ່ວນປະກອບທີ່ຈຳເປັນອັດຕະໂນມັດ</translation>
+        <translation type="vanished">ຕິດຕັ້ງສ່ວນປະກອບທີ່ຈຳເປັນອັດຕະໂນມັດ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+152"/>
         <source>Icons Folder</source>
-        <translation>ໂຟນເດີໄອຄອນ</translation>
+        <translation type="vanished">ໂຟນເດີໄອຄອນ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+90"/>
         <source>Tasks</source>
-        <translation>ວຽກງານ</translation>
+        <translation type="vanished">ວຽກງານ</translation>
     </message>
     <message>
-        <location line="-123"/>
         <source>When enabled, it will move blocked resources instead of copying them.</source>
-        <translation>ຫາກເປີດໃຊ້, ລະບົບຈະຍ້າຍຊັບພະຍາກອນທີ່ຖືກບລັອກແທນການຄັດລອກ.</translation>
+        <translation type="vanished">ຫາກເປີດໃຊ້, ລະບົບຈະຍ້າຍຊັບພະຍາກອນທີ່ຖືກບລັອກແທນການຄັດລອກ.</translation>
     </message>
     <message>
-        <location line="+78"/>
         <source>Log History &amp;Limit:</source>
-        <translation>ຂີດຈຳກັດປະຫວັດ &amp;Log:</translation>
+        <translation type="vanished">ຂີດຈຳກັດປະຫວັດ &amp;Log:</translation>
     </message>
     <message>
-        <location line="+115"/>
         <source>Concurrent Download Limit:</source>
-        <translation>ຂີດຈຳກັດການດາວໂຫຼດພ້ອມກັນ:</translation>
+        <translation type="vanished">ຂີດຈຳກັດການດາວໂຫຼດພ້ອມກັນ:</translation>
     </message>
     <message>
         <source>Folder where Prism Launcher stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
         <translation type="vanished">ໂຟນເດີທີ່ Prism Launcher ໃຊ້ເກັບ Java ທີ່ດາວໂຫຼດມາອັດຕະໂນມັດ. ຫ້າມກຳນົດເປັນໂຟນເດີດຽວກັບ Java ຂອງລະບົບ.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+42"/>
         <source>Skins Folder</source>
-        <translation>ໂຟນເດີສະກິນ</translation>
+        <translation type="vanished">ໂຟນເດີສະກິນ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="-190"/>
         <source>Move blocked mods instead of copying them</source>
-        <translation>ຍ້າຍມອດທີ່ຖືກບລັອກແທນການຄັດລອກ</translation>
+        <translation type="vanished">ຍ້າຍມອດທີ່ຖືກບລັອກແທນການຄັດລອກ</translation>
     </message>
     <message>
-        <location line="-362"/>
         <source>Never rename the folder</source>
-        <translation>ບໍ່ຕ້ອງປ່ຽນຊື່ໂຟນເດີຈັກເທື່ອ</translation>
+        <translation type="vanished">ບໍ່ຕ້ອງປ່ຽນຊື່ໂຟນເດີຈັກເທື່ອ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="-20"/>
         <source>Downloads Folder</source>
-        <translation>ໂຟນເດີດາວໂຫຼດ</translation>
+        <translation type="vanished">ໂຟນເດີດາວໂຫຼດ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+131"/>
+        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+194"/>
         <source> hours</source>
         <translation> ຊົ່ວໂມງ</translation>
     </message>
     <message>
-        <location line="+322"/>
         <source> lines</source>
-        <translation> ແຖວ</translation>
+        <translation type="vanished"> ແຖວ</translation>
     </message>
     <message>
-        <location line="-54"/>
         <source>Currently this just shows mods which are not marked as compatible with the current Minecraft version.</source>
-        <translation>ໃນປັດຈຸບັນນີ້ຈະສະແດງສະເພາະມອດທີ່ບໍ່ຮອງຮັບກັບເວີຊັນ Minecraft ທີ່ກຳລັງໃຊ້ຢູ່.</translation>
+        <translation type="vanished">ໃນປັດຈຸບັນນີ້ຈະສະແດງສະເພາະມອດທີ່ບໍ່ຮອງຮັບກັບເວີຊັນ Minecraft ທີ່ກຳລັງໃຊ້ຢູ່.</translation>
     </message>
     <message>
-        <location line="+146"/>
         <source>Retry Limit:</source>
-        <translation>ຂີດຈຳກັດການລອງໃໝ່:</translation>
+        <translation type="vanished">ຂີດຈຳກັດການລອງໃໝ່:</translation>
     </message>
     <message>
-        <location line="-288"/>
         <source>&amp;Mods:</source>
-        <translation>&amp;ມອດ:</translation>
+        <translation type="vanished">&amp;ມອດ:</translation>
     </message>
     <message>
-        <location line="-343"/>
         <source>User Interface</source>
-        <translation>ສ່ວນຕິດຕໍ່ຜູ້ໃຊ້</translation>
+        <translation type="vanished">ສ່ວນຕິດຕໍ່ຜູ້ໃຊ້</translation>
     </message>
     <message>
-        <location line="+33"/>
-        <source>By &amp;time played</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+107"/>
+        <location line="-77"/>
         <source>Update behavior</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7120,17 +7684,47 @@ You may have to fix your mods because the game is still logging to files and lik
         <translation>ຍັງບໍ່ມີການອັບເດດສຳລັບ macOS builds ເທື່ອ: ພວກມັນຕ້ອງການແອັບທີ່ມີລາຍເຊັນ ແລະ ຟີດການອັບເດດທີ່ມີລາຍເຊັນ ເຊິ່ງໂປຣເຈັກຍັງບໍ່ໄດ້ສະໜອງ.</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="-166"/>
         <source>Auto-launch last played instance on startup</source>
         <translation>ເປີດ instance ທີ່ຫຼິ້ນຄັ້ງສຸດທ້າຍອັດຕະໂນມັດເມື່ອເລີ່ມຕົ້ນ</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-6"/>
+        <source>Startup and closing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Opens your most recently played instance as soon as the launcher starts.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
         <source>Minimize to system tray instead of closing</source>
         <translation>ຍ່ອຍໄປໃສ່ system tray ແທນການປິດ</translation>
     </message>
     <message>
         <location line="+7"/>
+        <source>Keeps the launcher running in the background when you close its window.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+155"/>
+        <source>Interface</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>The menubar is friendlier for keyboard-driven use.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Integrations</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>When enabled, the launcher shares the name of your running instance with Discord Rich Presence. Turning this off hides launcher activity from your Discord status.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7140,87 +7734,74 @@ You may have to fix your mods because the game is still logging to files and lik
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+29"/>
-        <source>Folder where PollyMC-Continued stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
-        <translation>ໂຟນເດີທີ່ PollyMC-Continued ເກັບເວີຊັນ Java ທີ່ດາວໂຫຼດອັດຕະໂນມັດ. ຫ້າມຕັ້ງອັນນີ້ໃສ່ການຕິດຕັ້ງ Java ຂອງລະບົບ.</translation>
-    </message>
-    <message>
-        <location line="+113"/>
-        <source>Mods and Modpacks</source>
-        <translation>ມອດ ແລະ ມອດແພັກ</translation>
-    </message>
-    <message>
-        <location line="+219"/>
-        <source>HTTP Timeout:</source>
-        <translation>ໝົດເວລາ HTTP:</translation>
-    </message>
-    <message>
-        <location line="-572"/>
-        <source>Always rename the folder</source>
-        <translation>ປ່ຽນຊື່ໂຟນເດີສະເໝີ</translation>
-    </message>
-    <message>
-        <location line="-17"/>
-        <source>Instance Renaming</source>
-        <translation>ການປ່ຽນຊື່ອິນສະແຕນຊ໌</translation>
-    </message>
-    <message>
-        <location line="+379"/>
-        <source>Check &amp;subfolders for blocked mods</source>
-        <translation>&amp;ກວດສອບໂຟນເດີຍ່ອຍສຳລັບມອດທີ່ຖືກບລັອກ</translation>
-    </message>
-    <message>
-        <location line="-132"/>
-        <location line="+20"/>
-        <location line="+27"/>
-        <location line="+33"/>
         <location line="+7"/>
-        <location line="+10"/>
+        <source>Shares the name of your running instance as your Discord activity.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Folder where PollyMC-Continued stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
+        <translation type="vanished">ໂຟນເດີທີ່ PollyMC-Continued ເກັບເວີຊັນ Java ທີ່ດາວໂຫຼດອັດຕະໂນມັດ. ຫ້າມຕັ້ງອັນນີ້ໃສ່ການຕິດຕັ້ງ Java ຂອງລະບົບ.</translation>
+    </message>
+    <message>
+        <source>Mods and Modpacks</source>
+        <translation type="vanished">ມອດ ແລະ ມອດແພັກ</translation>
+    </message>
+    <message>
+        <source>HTTP Timeout:</source>
+        <translation type="vanished">ໝົດເວລາ HTTP:</translation>
+    </message>
+    <message>
+        <source>Always rename the folder</source>
+        <translation type="vanished">ປ່ຽນຊື່ໂຟນເດີສະເໝີ</translation>
+    </message>
+    <message>
+        <source>Instance Renaming</source>
+        <translation type="vanished">ການປ່ຽນຊື່ອິນສະແຕນຊ໌</translation>
+    </message>
+    <message>
+        <source>Check &amp;subfolders for blocked mods</source>
+        <translation type="vanished">&amp;ກວດສອບໂຟນເດີຍ່ອຍສຳລັບມອດທີ່ຖືກບລັອກ</translation>
+    </message>
+    <message>
         <source>Browse</source>
-        <translation>ເລືອກເບິ່ງ</translation>
+        <translation type="vanished">ເລືອກເບິ່ງ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="-11"/>
         <source>Mods Folder</source>
-        <translation>ໂຟນເດີມອດ</translation>
+        <translation type="vanished">ໂຟນເດີມອດ</translation>
     </message>
     <message>
-        <location line="+21"/>
         <source>Java Folder</source>
-        <translation>ໂຟນເດີ Java</translation>
+        <translation type="vanished">ໂຟນເດີ Java</translation>
     </message>
     <message>
-        <location line="+116"/>
+        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+133"/>
         <source>Updates are mandatory: the launcher checks at startup and every 30 minutes.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+32"/>
         <source>When enabled, in addition to the downloads folder, its sub folders will also be searched when looking for resources (e.g. when looking for blocked mods on CurseForge).</source>
-        <translation>ຫາກເປີດໃຊ້, ລະບົບຈະຄົ້ນຫາໃນໂຟນເດີຍ່ອຍພ້ອມກັບໂຟນເດີດາວໂຫຼດ ເມື່ອຊອກຫາຊັບພະຍາກອນ (ເຊັ່ນ: ເມື່ອຊອກຫາຊັບພະຍາກອນທີ່ຖືກບລັອກໃນ CurseForge).</translation>
+        <translation type="vanished">ຫາກເປີດໃຊ້, ລະບົບຈະຄົ້ນຫາໃນໂຟນເດີຍ່ອຍພ້ອມກັບໂຟນເດີດາວໂຫຼດ ເມື່ອຊອກຫາຊັບພະຍາກອນ (ເຊັ່ນ: ເມື່ອຊອກຫາຊັບພະຍາກອນທີ່ຖືກບລັອກໃນ CurseForge).</translation>
     </message>
     <message>
-        <location line="-215"/>
+        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="-92"/>
         <source>Every </source>
         <translation>ທຸກໆ </translation>
     </message>
     <message>
-        <location line="-214"/>
         <source>Instance Sorting</source>
-        <translation>ການຮຽງລຳດັບອິນສະແຕນຊ໌</translation>
+        <translation type="vanished">ການຮຽງລຳດັບອິນສະແຕນຊ໌</translation>
     </message>
     <message>
-        <location line="+459"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Disabling mod metadata may also disable some QoL features, such as mod updating!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;ຄຳເຕືອນ&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: ການປິດໃຊ້ງານ metadata ຂອງມອດອາດຈະເຮັດໃຫ້ຟີເຈີບາງຢ່າງໃຊ້ງານບໍ່ໄດ້ ເຊັ່ນ ການອັບເດດມອດ!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;ຄຳເຕືອນ&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: ການປິດໃຊ້ງານ metadata ຂອງມອດອາດຈະເຮັດໃຫ້ຟີເຈີບາງຢ່າງໃຊ້ງານບໍ່ໄດ້ ເຊັ່ນ ການອັບເດດມອດ!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-105"/>
         <source>&amp;Downloads:</source>
-        <translation>&amp;ການດາວໂຫຼດ:</translation>
+        <translation type="vanished">&amp;ການດາວໂຫຼດ:</translation>
     </message>
     <message>
-        <location line="-146"/>
+        <location line="-6"/>
         <source>On Launch</source>
         <translation>ເມື່ອເປີດ</translation>
     </message>
@@ -7230,151 +7811,133 @@ You may have to fix your mods because the game is still logging to files and lik
         <translation>ຖີ່ປານໃດ?</translation>
     </message>
     <message>
-        <location line="+447"/>
         <source>Seconds to wait until the requests are terminated</source>
-        <translation>ຈຳນວນວິນາທີທີ່ຈະລໍຖ້າກ່ອນຈະຍົກເລີກການຮ້ອງຂໍ</translation>
+        <translation type="vanished">ຈຳນວນວິນາທີທີ່ຈະລໍຖ້າກ່ອນຈະຍົກເລີກການຮ້ອງຂໍ</translation>
     </message>
     <message>
-        <location line="-157"/>
         <source>Detect and show mod incompatibilities (experimental)</source>
-        <translation>ກວດຫາ ແລະ ສະແດງມອດທີ່ບໍ່ເຂົ້າກັນ (ທົດລອງ)</translation>
+        <translation type="vanished">ກວດຫາ ແລະ ສະແດງມອດທີ່ບໍ່ເຂົ້າກັນ (ທົດລອງ)</translation>
     </message>
     <message>
-        <location line="+70"/>
         <source>&amp;Stop logging when log overflows</source>
-        <translation>&amp;ຢຸດບັນທຶກເມື່ອ log ເກີນຂີດຈຳກັດ</translation>
+        <translation type="vanished">&amp;ຢຸດບັນທຶກເມື່ອ log ເກີນຂີດຈຳກັດ</translation>
     </message>
     <message>
-        <location line="-347"/>
+        <location line="+13"/>
         <source>Set to 0 to only check on launch</source>
         <translation>ກຳນົດເປັນ 0 ເພື່ອກວດສອບສະເພາະຕອນເປີດລັນເຊີ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="-162"/>
         <source>Do you want to proceed anyway?</source>
-        <translation>ທ່ານຕ້ອງການດຳເນີນການຕໍ່ບໍ່?</translation>
+        <translation type="vanished">ທ່ານຕ້ອງການດຳເນີນການຕໍ່ບໍ່?</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+247"/>
         <source>Keep track of mod metadata</source>
-        <translation>ຕິດຕາມຂໍ້ມູນ metadata ຂອງມອດ</translation>
+        <translation type="vanished">ຕິດຕາມຂໍ້ມູນ metadata ຂອງມອດ</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>Automatically detect, install, and update mod dependencies.</source>
-        <translation>ກວດຫາ, ຕິດຕັ້ງ ແລະ ອັບເດດສ່ວນປະກອບທີ່ຈຳເປັນຂອງມອດໂດຍອັດຕະໂນມັດ.</translation>
+        <translation type="vanished">ກວດຫາ, ຕິດຕັ້ງ ແລະ ອັບເດດສ່ວນປະກອບທີ່ຈຳເປັນຂອງມອດໂດຍອັດຕະໂນມັດ.</translation>
     </message>
     <message>
-        <location line="-363"/>
+        <location line="+59"/>
         <source>The menubar is more friendly for keyboard-driven interaction.</source>
         <translation>ແຖບເມນູຈະສະດວກກວ່າສຳລັບການໃຊ້ງານຜ່ານຄີບອດ.</translation>
     </message>
     <message>
-        <location line="+562"/>
         <source>Concurrent Task Limit:</source>
-        <translation>ຂີດຈຳກັດວຽກງານພ້ອມກັນ:</translation>
+        <translation type="vanished">ຂີດຈຳກັດວຽກງານພ້ອມກັນ:</translation>
     </message>
     <message>
-        <location line="-651"/>
         <source>&amp;By last launched</source>
-        <translation>&amp;ຕາມການເປີດໃຊ້ຫຼ້າສຸດ</translation>
+        <translation type="vanished">&amp;ຕາມການເປີດໃຊ້ຫຼ້າສຸດ</translation>
     </message>
     <message>
-        <location line="+353"/>
         <source>I&amp;nstances:</source>
-        <translation>&amp;ອິນສະແຕນຊ໌:</translation>
+        <translation type="vanished">&amp;ອິນສະແຕນຊ໌:</translation>
     </message>
     <message>
-        <location line="+132"/>
         <source>Console</source>
-        <translation>ຄອນໂຊນ</translation>
+        <translation type="vanished">ຄອນໂຊນ</translation>
     </message>
     <message>
-        <location line="-13"/>
         <source>When creating a new modpack instance, suggest updating an existing instance instead.</source>
-        <translation>ເມື່ອສ້າງອິນສະແຕນຊ໌ມອດແພັກໃໝ່, ໃຫ້ແນະນຳການອັບເດດອິນສະແຕນຊ໌ທີ່ມີຢູ່ແລ້ວແທນ.</translation>
+        <translation type="vanished">ເມື່ອສ້າງອິນສະແຕນຊ໌ມອດແພັກໃໝ່, ໃຫ້ແນະນຳການອັບເດດອິນສະແຕນຊ໌ທີ່ມີຢູ່ແລ້ວແທນ.</translation>
     </message>
     <message>
-        <location line="-79"/>
         <source>&amp;Icons:</source>
-        <translation>&amp;ໄອຄອນ:</translation>
+        <translation type="vanished">&amp;ໄອຄອນ:</translation>
     </message>
     <message>
-        <location line="-403"/>
         <source>By &amp;name</source>
-        <translation>&amp;ຕາມຊື່</translation>
+        <translation type="vanished">&amp;ຕາມຊື່</translation>
     </message>
     <message>
-        <location line="+320"/>
         <source>&amp;Skins:</source>
-        <translation>&amp;ສະກິນ:</translation>
+        <translation type="vanished">&amp;ສະກິນ:</translation>
     </message>
     <message>
-        <location line="-208"/>
+        <location line="-145"/>
         <source>Updater</source>
         <translation>ຕົວອັບເດດ</translation>
     </message>
     <message>
-        <location line="-10"/>
+        <location line="+148"/>
         <source>&amp;Replace toolbar with menubar</source>
         <translation>&amp;ປ່ຽນແຖບເຄື່ອງມືເປັນແຖບເມນູ</translation>
     </message>
     <message>
-        <location line="+182"/>
         <source>Folders</source>
-        <translation>ໂຟນເດີ</translation>
+        <translation type="vanished">ໂຟນເດີ</translation>
     </message>
     <message>
-        <location line="-33"/>
         <location filename="../launcher/ui/pages/global/LauncherPage.h" line="+59"/>
         <source>General</source>
         <translation>ທົ່ວໄປ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="-16"/>
-        <source>Do you really want to use this path? Selecting &quot;No&quot; will close this and not alter your instance path.</source>
-        <translation>ທ່ານຕ້ອງການໃຊ້ເສັ້ນທາງນີ້ແທ້ບໍ? ຫາກເລືອກ &quot;ບໍ່&quot; ຈະເປັນການຍົກເລີກ ແລະ ບໍ່ມີການປ່ຽນແປງເສັ້ນທາງ.</translation>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="-133"/>
+        <source>Do you really want to use this path? Selecting &quot;No&quot; will close this and not alter your instance path.</source>
+        <translation type="vanished">ທ່ານຕ້ອງການໃຊ້ເສັ້ນທາງນີ້ແທ້ບໍ? ຫາກເລືອກ &quot;ບໍ່&quot; ຈະເປັນການຍົກເລີກ ແລະ ບໍ່ມີການປ່ຽນແປງເສັ້ນທາງ.</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="-142"/>
         <source>Check for updates automatically</source>
         <translation>ກວດສອບການອັບເດດອັດຕະໂນມັດ</translation>
     </message>
     <message>
-        <location line="+182"/>
         <source>&amp;Auto Java Download:</source>
-        <translation>&amp;ດາວໂຫຼດ Java ອັດຕະໂນມັດ:</translation>
+        <translation type="vanished">&amp;ດາວໂຫຼດ Java ອັດຕະໂນມັດ:</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+9"/>
         <source>You&apos;re trying to specify an instance folder which was granted temporarily via Flatpak.
 This is known to cause problems. After a restart the launcher might break, because it will no longer have access to that directory.
 
 Granting %1 access to it via Flatseal is recommended.</source>
-        <translation>ທ່ານກຳລັງລະບຸໂຟນເດີອິນສະແຕນຊ໌ທີ່ໄດ້ຮັບສິດຊົ່ວຄາວຜ່ານ Flatpak.
+        <translation type="vanished">ທ່ານກຳລັງລະບຸໂຟນເດີອິນສະແຕນຊ໌ທີ່ໄດ້ຮັບສິດຊົ່ວຄາວຜ່ານ Flatpak.
 ນີ້ອາດເຮັດໃຫ້ເກີດບັນຫາ ຫຼັງຈາກເລີ່ມລະບົບໃໝ່ລັນເຊີອາດຈະໃຊ້ງານບໍ່ໄດ້ ເພາະບໍ່ມີສິດເຂົ້າເຖິງໄດເຣັກທໍຣີນັ້ນອີກຕໍ່ໄປ.
 
 ແນະນຳໃຫ້ໃຫ້ສິດການເຂົ້າເຖິງ %1 ຜ່ານ Flatseal.</translation>
     </message>
     <message>
-        <location line="-22"/>
         <source>Instance Folder</source>
-        <translation>ໂຟນເດີອິນສະແຕນຊ໌</translation>
+        <translation type="vanished">ໂຟນເດີອິນສະແຕນຊ໌</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>You&apos;re trying to specify an instance folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
-        <translation>ທ່ານກຳລັງລະບຸໂຟນເດີອິນສະແຕນຊ໌ທີ່ມີເຄື່ອງໝາຍ &apos;!&apos; ໃນເສັ້ນທາງ. ນີ້ອາດເຮັດໃຫ້ Java ມີບັນຫາ ແລະ ອິນສະແຕນຊ໌ຂອງທ່ານອາດຈະບໍ່ສາມາດເລີ່ມໄດ້!</translation>
+        <translation type="vanished">ທ່ານກຳລັງລະບຸໂຟນເດີອິນສະແຕນຊ໌ທີ່ມີເຄື່ອງໝາຍ &apos;!&apos; ໃນເສັ້ນທາງ. ນີ້ອາດເຮັດໃຫ້ Java ມີບັນຫາ ແລະ ອິນສະແຕນຊ໌ຂອງທ່ານອາດຈະບໍ່ສາມາດເລີ່ມໄດ້!</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+142"/>
         <source>Store version information provided by mod providers (like Modrinth or CurseForge) for mods.</source>
-        <translation>ເກັບຂໍ້ມູນເວີຊັນທີ່ໄດ້ມາຈາກຜູ້ໃຫ້ບໍລິການມອດ (ເຊັ່ນ Modrinth ຫຼື CurseForge).</translation>
+        <translation type="vanished">ເກັບຂໍ້ມູນເວີຊັນທີ່ໄດ້ມາຈາກຜູ້ໃຫ້ບໍລິການມອດ (ເຊັ່ນ Modrinth ຫຼື CurseForge).</translation>
     </message>
     <message>
-        <location line="-389"/>
         <source>Ask what to do</source>
-        <translation>ຖາມວ່າຈະໃຫ້ເຮັດແນວໃດ</translation>
+        <translation type="vanished">ຖາມວ່າຈະໃຫ້ເຮັດແນວໃດ</translation>
     </message>
 </context>
 <context>
@@ -7623,6 +8186,11 @@ Should it be removed now?</source>
         <location filename="../launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="+15"/>
         <source>Are you sure you want to remove pack %1?</source>
         <translation>ທ່ານແນ່ໃຈບໍ່ວ່າຕ້ອງການລຶບແພັກ %1?</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/legacy_ftb/Page.h" line="+66"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -9379,7 +9947,7 @@ Make sure you also trust the URL.
 <context>
     <name>MinecraftInstance</name>
     <message>
-        <location filename="../launcher/minecraft/MinecraftInstance.cpp" line="+1070"/>
+        <location filename="../launcher/minecraft/MinecraftInstance.cpp" line="+1071"/>
         <source>&lt;ACCESS TOKEN&gt;</source>
         <translation>&lt;ACCESS TOKEN&gt;</translation>
     </message>
@@ -9458,6 +10026,7 @@ Make sure you also trust the URL.
     <name>MinecraftPage</name>
     <message>
         <location filename="../launcher/ui/pages/global/MinecraftPage.h" line="+54"/>
+        <location line="+3"/>
         <source>Minecraft</source>
         <translation>Minecraft</translation>
     </message>
@@ -9494,12 +10063,12 @@ Make sure you also trust the URL.
 <context>
     <name>MinecraftSettingsWidget</name>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+189"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+263"/>
         <source>×</source>
         <translation>×</translation>
     </message>
     <message>
-        <location line="+389"/>
+        <location line="+557"/>
         <source>Java</source>
         <translation>Java</translation>
     </message>
@@ -9519,32 +10088,32 @@ Make sure you also trust the URL.
         <translation>Quilt</translation>
     </message>
     <message>
-        <location line="-406"/>
+        <location line="-611"/>
         <source>Start Minecraft maximized</source>
         <translation>ເປີດ Minecraft ແບບເຕັມຈໍ</translation>
     </message>
     <message>
-        <location line="+724"/>
+        <location line="+1028"/>
         <source>Custom Commands</source>
         <translation>ຄຳສັ່ງກຳນົດເອງ</translation>
     </message>
     <message>
-        <location line="-738"/>
+        <location line="-1018"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: The maximized option may not be fully supported on all Minecraft versions.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;ຄຳເຕືອນ&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: ຕົວເລືອກເຕັມຈໍອາດຈະບໍ່ຮອງຮັບຢ່າງສົມບູນໃນທຸກເວີຊັນຂອງ Minecraft.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+270"/>
+        <location line="+403"/>
         <source>Always show durations in &amp;hours</source>
         <translation>ສະແດງໄລຍະເວລາເປັນຊົ່ວໂມງສະເໝີ (&amp;H)</translation>
     </message>
     <message>
-        <location line="+403"/>
+        <location line="+541"/>
         <source>Enable MangoHud</source>
         <translation>ເປີດໃຊ້ MangoHud</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+60"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+80"/>
         <source>Custom</source>
         <translation>ກຳນົດເອງ</translation>
     </message>
@@ -9554,17 +10123,17 @@ Make sure you also trust the URL.
         <translation>presets ຄວາມລະອຽດໄວ</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+25"/>
         <source>&amp;Record time playing this instance</source>
         <translation>ບັນທຶກເວລາຫຼິ້ນຕົວຢ່າງນີ້ (&amp;R)</translation>
     </message>
     <message>
-        <location line="+158"/>
+        <location line="+172"/>
         <source>Sets Windows&apos; GPU preference for this Java installation to High performance. Affects every app using the same javaw.exe.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="-582"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="-896"/>
         <source>&amp;Window Size:</source>
         <translation>ຂະໜາດໜ້າຕ່າງ: (&amp;W)</translation>
     </message>
@@ -9574,99 +10143,99 @@ Make sure you also trust the URL.
         <translation>ເລືອກໂຟນເດີດາຕ້າແພັກທົ່ວໄປ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+91"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+256"/>
         <source>Allows installing data packs across all worlds if an applicable mod is installed.
 It is most likely you will need to change the path - please refer to the mod&apos;s website.</source>
         <translation>ອະນຸຍາດໃຫ້ຕິດຕັ້ງດາຕ້າແພັກໃນທຸກໂລກຫາກມີການຕິດຕັ້ງ mod ທີ່ກ່ຽວຂ້ອງ.
 ສ່ວນຫຼາຍທ່ານອາດຈະຕ້ອງປ່ຽນເສັ້ນທາງ - ກະລຸນາອ້າງອີງເຖິງເວັບໄຊຂອງ mod.</translation>
     </message>
     <message>
-        <location line="-161"/>
+        <location line="-142"/>
         <source>When the game window opens, hide the launcher</source>
         <translation>ເມື່ອໜ້າຕ່າງເກມເປີດ, ໃຫ້ເຊື່ອງ launcher ໄວ້</translation>
     </message>
     <message>
-        <location line="+557"/>
+        <location line="+660"/>
         <source>&amp;GLFW library path:</source>
         <translation>ເສັ້ນທາງໄລບຣາຣີ GLFW: (&amp;G)</translation>
     </message>
     <message>
-        <location line="-224"/>
+        <location line="-302"/>
         <source>Server address:</source>
         <translation>ທີ່ຢູ່ເຊີບເວີ:</translation>
     </message>
     <message>
-        <location line="-220"/>
+        <location line="-294"/>
         <source>&amp;Console Window</source>
         <translation>ໜ້າຕ່າງຄອນໂຊລ (&amp;C)</translation>
     </message>
     <message>
-        <location line="+191"/>
+        <location line="+250"/>
         <source>Enable Auto-&amp;join</source>
         <translation>ເປີດໃຊ້ການເຂົ້າຮ່ວມອັດຕະໂນມັດ (&amp;J)</translation>
     </message>
     <message>
-        <location line="+323"/>
+        <location line="+422"/>
         <source>&amp;Performance</source>
         <translation>ປະສິດທິພາບ (&amp;P)</translation>
     </message>
     <message>
-        <location line="-98"/>
+        <location line="-104"/>
         <source>Enable online fixes (experimental)</source>
         <translation>ເປີດໃຊ້ການແກ້ໄຂອອນລາຍ (ທົດລອງ)</translation>
     </message>
     <message>
-        <location line="-606"/>
+        <location line="-908"/>
         <source>The settings here are overrides for global settings.</source>
         <translation>ການຕັ້ງຄ່າຢູ່ບ່ອນນີ້ຈະແທນທີ່ການຕັ້ງຄ່າທົ່ວໄປ.</translation>
     </message>
     <message>
-        <location line="+216"/>
+        <location line="+381"/>
         <source>When the game quits, hide the console window</source>
         <translation>ເມື່ອປິດເກມ, ໃຫ້ເຊື່ອງໜ້າຕ່າງຄອນໂຊລ</translation>
     </message>
     <message>
-        <location line="+274"/>
+        <location line="+348"/>
         <source>Babric</source>
         <translation>Babric</translation>
     </message>
     <message>
-        <location line="-212"/>
+        <location line="-275"/>
         <source>Browse</source>
         <translation>ເລືອກຫາ</translation>
     </message>
     <message>
-        <location line="+191"/>
+        <location line="+254"/>
         <source>Fabric</source>
         <translation>Fabric</translation>
     </message>
     <message>
-        <location line="+277"/>
+        <location line="+373"/>
         <source>Use Zink, a Mesa OpenGL driver that implements OpenGL on top of Vulkan. Performance may vary depending on the situation. Note: If no suitable Vulkan driver is found, software rendering will be used.</source>
         <translation>ໃຊ້ Zink, ເຊິ່ງເປັນໄດຣເວີ Mesa OpenGL ທີ່ໃຊ້ OpenGL ເທິງ Vulkan. ປະສິດທິພາບອາດແຕກຕ່າງກັນຂຶ້ນກັບສະຖານະການ. ໝາຍເຫດ: ຖ້າບໍ່ພົບໄດຣເວີ Vulkan ທີ່ເໝາະສົມ, ລະບົບຈະໃຊ້ການປະມວນຜົນຜ່ານຊອບແວ.</translation>
     </message>
     <message>
-        <location line="-749"/>
+        <location line="-1084"/>
         <source>Open &amp;Global Settings</source>
         <translation>ເປີດການຕັ້ງຄ່າທົ່ວໄປ (&amp;G)</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="-501"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="-515"/>
         <source>&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: The maximized option is not fully supported on this Minecraft version.&lt;/span&gt;</source>
         <translation>&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;ຄຳເຕືອນ&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: ຕົວເລືອກເຕັມຈໍບໍ່ໄດ້ຮັບການຮອງຮັບຢ່າງສົມບູນໃນ Minecraft ເວີຊັນນີ້.&lt;/span&gt;</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+573"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+827"/>
         <source>Tweaks</source>
         <translation>ການປັບແຕ່ງ (Tweaks)</translation>
     </message>
     <message>
-        <location line="-344"/>
+        <location line="-433"/>
         <source>&amp;Global Data Packs</source>
         <translation>ດາຕ້າແພັກ (Data Packs) ທົ່ວໄປ (&amp;G)</translation>
     </message>
     <message>
-        <location line="+278"/>
+        <location line="+352"/>
         <source>Legacy Fabric</source>
         <translation>Legacy Fabric</translation>
     </message>
@@ -9676,33 +10245,33 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>Ornithe</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+135"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+149"/>
         <location line="+7"/>
         <source>Path to %1 library file</source>
         <translation>ເສັ້ນທາງໄປຫາໄຟລ໌ໄລບຣາຣີ %1</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="-309"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="-383"/>
         <source>When the game is launched, show the console window</source>
         <translation>ເມື່ອເປີດເກມ, ໃຫ້ສະແດງໜ້າຕ່າງຄອນໂຊລ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="-75"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="-89"/>
         <source>MangoHud could not be found on your system.</source>
         <translation>ບໍ່ພົບ MangoHud ໃນລະບົບຂອງທ່ານ.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+389"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+508"/>
         <source>&amp;Legacy Tweaks</source>
         <translation>ການປັບແຕ່ງແບບເກົ່າ (&amp;L)</translation>
     </message>
     <message>
-        <location line="+145"/>
+        <location line="+193"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Use the discrete GPU instead of the primary GPU.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;ໃຊ້ GPU ແຍກແທນທີ່ຈະເປັນ GPU ຫຼັກ.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-443"/>
+        <location line="-599"/>
         <source>Game &amp;Time</source>
         <translation>ເວລາຫຼິ້ນເກມ (&amp;T)</translation>
     </message>
@@ -9712,67 +10281,66 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>ບໍ່ພົບ GameMode ຂອງ Feral Interactive ໃນລະບົບຂອງທ່ານ.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="-129"/>
         <source>pixels</source>
-        <translation>ພິກເຊວ</translation>
+        <translation type="vanished">ພິກເຊວ</translation>
     </message>
     <message>
-        <location line="+172"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+58"/>
         <source>Override &amp;Default Account</source>
         <translation>ແທນທີ່ບັນຊີເລີ່ມຕົ້ນ (&amp;D)</translation>
     </message>
     <message>
-        <location line="+390"/>
+        <location line="+528"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable MangoHud&apos;s advanced performance overlay.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;ເປີດໃຊ້ໜ້າຈໍສະແດງປະສິດທິພາບຂັ້ນສູງຂອງ MangoHud.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-107"/>
+        <location line="-134"/>
         <source>&amp;Native Libraries</source>
         <translation>ໄລບຣາຣີລະບົບ (Native) (&amp;N)</translation>
     </message>
     <message>
-        <location line="+130"/>
+        <location line="+163"/>
         <source>Use Zink</source>
         <translation>ໃຊ້ Zink</translation>
     </message>
     <message>
-        <location line="-696"/>
+        <location line="-973"/>
         <source>The base game only supports resolution. In order to simulate the maximized behavior the current implementation approximates the maximum display size.</source>
         <translation>ເກມພື້ນຖານຮອງຮັບພຽງແຕ່ຄວາມລະອຽດ. ເພື່ອຈຳລອງພຶດຕິກຳການຂະຫຍາຍເຕັມຈໍ, ການເຮັດວຽກໃນປັດຈຸບັນຈະປະມານຂະໜາດຈໍສະແດງຜົນສູງສຸດ.</translation>
     </message>
     <message>
-        <location line="+295"/>
+        <location line="+443"/>
         <source>Account:</source>
         <translation>ບັນຊີ:</translation>
     </message>
     <message>
-        <location line="+391"/>
+        <location line="+517"/>
         <source>Use discrete GPU</source>
         <translation>ໃຊ້ GPU ແຍກ</translation>
     </message>
     <message>
-        <location line="-256"/>
+        <location line="-349"/>
         <source>LiteLoader</source>
         <translation>LiteLoader</translation>
     </message>
     <message>
-        <location line="-212"/>
+        <location line="-275"/>
         <source>datapacks</source>
         <translation>datapacks</translation>
     </message>
     <message>
-        <location line="+445"/>
+        <location line="+595"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable Feral Interactive&apos;s GameMode, to potentially improve gaming performance.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;ເປີດໃຊ້ GameMode ຂອງ Feral Interactive ເພື່ອປັບປຸງປະສິດທິພາບການຫຼິ້ນເກມ.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-653"/>
+        <location line="-759"/>
         <source>When the game window closes, quit the launcher</source>
         <translation>ເມື່ອໜ້າຕ່າງເກມປິດ, ໃຫ້ປິດ launcher ພ້ອມ</translation>
     </message>
     <message>
-        <location line="+340"/>
+        <location line="+344"/>
         <source>Singleplayer world:</source>
         <translation>ໂລກຫຼິ້ນຄົນດຽວ:</translation>
     </message>
@@ -9782,77 +10350,97 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>ສະແດງເວລາຫຼິ້ນຕົວຢ່າງນີ້ (&amp;P)</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+94"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+109"/>
         <source>BTA (Babric)</source>
         <translation>BTA (Babric)</translation>
     </message>
     <message>
-        <location line="-235"/>
+        <location line="-304"/>
         <source>Folder Path</source>
         <translation>ເສັ້ນທາງໂຟນເດີ</translation>
     </message>
     <message>
-        <location line="+193"/>
+        <location line="+262"/>
         <source>NeoForge</source>
         <translation>NeoForge</translation>
     </message>
     <message>
-        <location line="+264"/>
+        <location line="+351"/>
         <source>Enable Feral GameMode</source>
         <translation>ເປີດໃຊ້ Feral GameMode</translation>
     </message>
     <message>
-        <location line="-708"/>
+        <location line="-1031"/>
         <source>General</source>
         <translation>ທົ່ວໄປ</translation>
     </message>
     <message>
-        <location line="+198"/>
+        <location line="+360"/>
         <source>When the game crashes, show the console window</source>
         <translation>ເມື່ອເກມຂັດຂ້ອງ, ໃຫ້ສະແດງໜ້າຕ່າງຄອນໂຊລ</translation>
     </message>
     <message>
-        <location line="+475"/>
+        <location line="+618"/>
         <source>Use system installation of OpenAL</source>
         <translation>ໃຊ້ການຕິດຕັ້ງ OpenAL ຂອງລະບົບ</translation>
     </message>
     <message>
-        <location line="-241"/>
+        <location line="-325"/>
         <source>Override Mod Download &amp;Loaders</source>
         <translation>ແທນທີ່ຕົວດາວໂຫຼດ mod &amp; Loaders</translation>
     </message>
     <message>
-        <location line="+160"/>
+        <location line="+238"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Emulates usages of old online services which are no longer operating.&lt;/p&gt;&lt;p&gt;Current fixes include: skin and online mode support.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;ຈຳລອງການນຳໃຊ້ບໍລິການອອນລາຍເກົ່າທີ່ບໍ່ໄດ້ໃຫ້ບໍລິການແລ້ວ.&lt;/p&gt;&lt;p&gt;ການແກ້ໄຂປັດຈຸບັນປະກອບມີ: ຮອງຮັບສະກິນ ແລະ ໂໝດອອນລາຍ.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+74"/>
+        <location line="+77"/>
         <source>Use system installation of GLFW</source>
         <translation>ໃຊ້ການຕິດຕັ້ງ GLFW ຂອງລະບົບ</translation>
     </message>
     <message>
-        <location line="-372"/>
+        <location line="-486"/>
         <source>Show time spent &amp;playing instances</source>
         <translation>ສະແດງເວລາທີ່ໃຊ້ຫຼິ້ນຕົວຢ່າງ (&amp;P)</translation>
     </message>
     <message>
-        <location line="-264"/>
+        <location line="-422"/>
         <source>Game &amp;Window</source>
         <translation>ໜ້າຕ່າງເກມ (&amp;W)</translation>
     </message>
     <message>
-        <location line="+271"/>
+        <location line="+27"/>
+        <source>Start the game in a maximized window instead of the size below.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+71"/>
+        <source>Size of the game window, in pixels</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+94"/>
+        <source>px</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+45"/>
+        <source>Pre&amp;set</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+192"/>
         <source>&amp;Record time spent playing instances</source>
         <translation>ບັນທຶກເວລາທີ່ໃຊ້ຫຼິ້ນຕົວຢ່າງ (&amp;R)</translation>
     </message>
     <message>
-        <location line="+348"/>
+        <location line="+459"/>
         <source>&amp;OpenAL library path:</source>
         <translation>ເສັ້ນທາງໄລບຣາຣີ OpenAL: (&amp;O)</translation>
     </message>
     <message>
-        <location line="+96"/>
+        <location line="+132"/>
         <source>Runs OpenGL on the CPU (Mesa llvmpipe). Use this only if Minecraft crashes at startup because your graphics hardware or driver is too old or missing. It works on almost any PC but is slow. The renderer (about 40 MB) is downloaded once on the first launch.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9872,7 +10460,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>ຕົວແປສະພາບແວດລ້ອມ</translation>
     </message>
     <message>
-        <location line="-485"/>
+        <location line="-632"/>
         <source>Show the &amp;total time played across instances</source>
         <translation>ສະແດງເວລາຫຼິ້ນທັງໝົດໃນທຸກຕົວຢ່າງ (&amp;T)</translation>
     </message>
@@ -10850,6 +11438,11 @@ Please update %1!</source>
         <translation>Modrinth</translation>
     </message>
     <message>
+        <location line="+1"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/modplatform/modrinth/ModrinthPage.ui" line="-60"/>
         <source>Filter options</source>
         <translation>ຕົວເລືອກການກັ່ນຕອງ</translation>
@@ -10886,6 +11479,89 @@ Please update %1!</source>
     </message>
 </context>
 <context>
+    <name>ModsPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/ModsPage.ui" line="+53"/>
+        <source>Mod management</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Store version information provided by mod providers (like Modrinth or CurseForge) for mods.</source>
+        <translation type="unfinished">ເກັບຂໍ້ມູນເວີຊັນທີ່ໄດ້ມາຈາກຜູ້ໃຫ້ບໍລິການມອດ (ເຊັ່ນ Modrinth ຫຼື CurseForge).</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Keep track of mod metadata</source>
+        <translation type="unfinished">ຕິດຕາມຂໍ້ມູນ metadata ຂອງມອດ</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Stores version info from Modrinth and CurseForge, which mod updating relies on.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Disabling mod metadata may also disable some QoL features, such as mod updating!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;ຄຳເຕືອນ&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: ການປິດໃຊ້ງານ metadata ຂອງມອດອາດຈະເຮັດໃຫ້ຟີເຈີບາງຢ່າງໃຊ້ງານບໍ່ໄດ້ ເຊັ່ນ ການອັບເດດມອດ!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Automatically detect, install, and update mod dependencies.</source>
+        <translation type="unfinished">ກວດຫາ, ຕິດຕັ້ງ ແລະ ອັບເດດສ່ວນປະກອບທີ່ຈຳເປັນຂອງມອດໂດຍອັດຕະໂນມັດ.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Install dependencies automatically</source>
+        <translation type="unfinished">ຕິດຕັ້ງສ່ວນປະກອບທີ່ຈຳເປັນອັດຕະໂນມັດ</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Detects, installs and updates the mods that other mods need.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Currently this just shows mods which are not marked as compatible with the current Minecraft version.</source>
+        <translation type="unfinished">ໃນປັດຈຸບັນນີ້ຈະສະແດງສະເພາະມອດທີ່ບໍ່ຮອງຮັບກັບເວີຊັນ Minecraft ທີ່ກຳລັງໃຊ້ຢູ່.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Detect and show mod incompatibilities (experimental)</source>
+        <translation type="unfinished">ກວດຫາ ແລະ ສະແດງມອດທີ່ບໍ່ເຂົ້າກັນ (ທົດລອງ)</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Flags mods that aren&apos;t marked as compatible with the instance&apos;s Minecraft version.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>When creating a new modpack instance, suggest updating an existing instance instead.</source>
+        <translation type="unfinished">ເມື່ອສ້າງອິນສະແຕນຊ໌ມອດແພັກໃໝ່, ໃຫ້ແນະນຳການອັບເດດອິນສະແຕນຊ໌ທີ່ມີຢູ່ແລ້ວແທນ.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Suggest to update an existing instance during modpack installation</source>
+        <translation type="unfinished">ແນະນຳໃຫ້ອັບເດດອິນສະແຕນຊ໌ທີ່ມີຢູ່ແລ້ວໃນລະຫວ່າງການຕິດຕັ້ງມອດແພັກ</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>When you install a modpack, offers to update an existing instance of it instead.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/ModsPage.h" line="+53"/>
+        <source>Mods and modpacks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Minecraft</source>
+        <translation type="unfinished">Minecraft</translation>
+    </message>
+</context>
+<context>
     <name>MultipleOptionsTask</name>
     <message>
         <location filename="../launcher/tasks/MultipleOptionsTask.cpp" line="+60"/>
@@ -10901,7 +11577,7 @@ Please update %1!</source>
 <context>
     <name>MyReportsDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+162"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+177"/>
         <location line="+4"/>
         <source>My Reports</source>
         <translation type="unfinished"></translation>
@@ -11122,7 +11798,7 @@ Please update %1!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+75"/>
+        <location line="+83"/>
         <source>This looks like a connection problem on your side, not a launcher bug. Please don&apos;t report it unless it keeps happening on a working connection.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11132,7 +11808,17 @@ Please update %1!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+64"/>
+        <location line="+21"/>
+        <source>This is a problem with free space on your drive, not a launcher bug. Free up some space, then press Retry.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>Show every file that failed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+61"/>
         <source>Network error: %1</source>
         <translation type="unfinished">ເຄືອຂ່າຍຜິດພາດ: %1</translation>
     </message>
@@ -11191,7 +11877,7 @@ Please update %1!</source>
 <context>
     <name>NewInstanceDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="+117"/>
+        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="+116"/>
         <source>OK</source>
         <translation>ຕົກລົງ</translation>
     </message>
@@ -11207,7 +11893,7 @@ Please update %1!</source>
         <translation>ອິນສະແຕນສ໌ໃໝ່</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="-113"/>
+        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="-112"/>
         <source>No group</source>
         <translation>ບໍ່ມີກຸ່ມ</translation>
     </message>
@@ -11217,7 +11903,7 @@ Please update %1!</source>
         <translation>ຊື່ (&amp;N):</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="+28"/>
+        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="+27"/>
         <source>Cancel</source>
         <translation>ຍົກເລີກ</translation>
     </message>
@@ -11731,19 +12417,19 @@ Are you sure?</source>
         <translation type="vanished">ຈະແກ້ໄຂພາຍຫຼັງ.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/PageContainer.cpp" line="+388"/>
-        <location line="+44"/>
-        <source>Search settings…</source>
+        <location filename="../launcher/ui/widgets/PageContainer.cpp" line="+450"/>
+        <location line="+165"/>
+        <source>Search Settings...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-43"/>
-        <location line="+44"/>
+        <location line="-164"/>
+        <location line="+165"/>
         <source>Search all settings (Ctrl+F). Several words narrow the results down.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+297"/>
+        <location line="+328"/>
         <source>No settings match &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11756,9 +12442,14 @@ Are you sure?</source>
 <context>
     <name>PageDialog</name>
     <message>
-        <location filename="../launcher/ui/pagedialog/PageDialog.cpp" line="+47"/>
+        <location filename="../launcher/ui/pagedialog/PageDialog.cpp" line="+106"/>
         <source>&amp;OK</source>
         <translation>ຕົກລົງ (&amp;O)</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>&amp;Apply</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+2"/>
@@ -13209,17 +13900,17 @@ Choose your name carefully:</source>
 <context>
     <name>ProxyPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+45"/>
+        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+66"/>
         <source>Type</source>
         <translation>ປະເພດ</translation>
     </message>
     <message>
-        <location line="+39"/>
+        <location line="+195"/>
         <source>&amp;HTTP</source>
         <translation>&amp;HTTP</translation>
     </message>
     <message>
-        <location line="-20"/>
+        <location line="-100"/>
         <source>&amp;None</source>
         <translation>ບໍ່ມີ (&amp;N)</translation>
     </message>
@@ -13229,47 +13920,92 @@ Choose your name carefully:</source>
         <translation>ພຣັອກຊີ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+90"/>
+        <location line="+3"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+266"/>
         <source>Authentication</source>
         <translation>ການຢືນຢັນຕົວຕົນ</translation>
     </message>
     <message>
-        <location line="-122"/>
+        <location line="-377"/>
         <source>This only applies to the launcher. Minecraft does not accept proxy settings.</source>
         <translation>ນີ້ນຳໃຊ້ໄດ້ສະເພາະກັບ launcher ເທົ່ານັ້ນ. Minecraft ບໍ່ຮັບການຕັ້ງຄ່າພຣັອກຊີ.</translation>
     </message>
     <message>
-        <location line="+141"/>
+        <location line="+522"/>
         <source>&amp;Password:</source>
         <translation>ລະຫັດຜ່ານ (&amp;P):</translation>
     </message>
     <message>
-        <location line="-122"/>
+        <location line="-464"/>
         <source>Uses your system&apos;s default proxy settings.</source>
         <translation>ໃຊ້ການຕັ້ງຄ່າພຣັອກຊີເລີ່ມຕົ້ນຂອງລະບົບ.</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+13"/>
+        <source>Reads the address and port from your operating system.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+50"/>
+        <source>Connects directly; no proxy is used.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
         <source>&amp;SOCKS5</source>
         <translation>&amp;SOCKS5</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+10"/>
+        <source>Routes the launcher&apos;s traffic through a SOCKS5 server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+50"/>
+        <source>Routes the launcher&apos;s traffic through an HTTP server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
         <source>&amp;Address and Port</source>
         <translation>ທີ່ຢູ່ ແລະ ພອດ (&amp;A)</translation>
     </message>
     <message>
-        <location line="+63"/>
+        <location line="+59"/>
+        <source>Server &amp;address:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Host name or IP address and port of the proxy server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+124"/>
         <source>&amp;Username:</source>
         <translation>ຊື່ຜູ້ໃຊ້ (&amp;U):</translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location line="+10"/>
+        <source>Only needed if the proxy asks for a login.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+86"/>
+        <source>Sent to the proxy server only.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+41"/>
         <source>Note: Proxy username and password are stored in plain text inside the launcher&apos;s configuration file!</source>
         <translation>ໝາຍເຫດ: ຊື່ຜູ້ໃຊ້ ແລະ ລະຫັດຜ່ານຂອງພຣັອກຊີຈະຖືກບັນທຶກເປັນຂໍ້ຄວາມທຳມະດາໃນໄຟລ໌ຕັ້ງຄ່າຂອງ launcher!</translation>
     </message>
     <message>
-        <location line="-136"/>
+        <location line="-512"/>
         <source>Use s&amp;ystem settings</source>
         <translation>ໃຊ້ການຕັ້ງຄ່າລະບົບ (&amp;Y)</translation>
     </message>
@@ -14362,7 +15098,7 @@ New name: %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+25"/>
         <source>Waiting for a dev to check it</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14393,7 +15129,7 @@ New name: %2</source>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-199"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-211"/>
         <source>Fixed</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14404,7 +15140,7 @@ New name: %2</source>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+8"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+20"/>
         <source>Won&apos;t be fixed</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14422,6 +15158,36 @@ New name: %2</source>
     <message>
         <location line="+2"/>
         <source>Not caused by the launcher - most likely a mod, Java or the game</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A connection problem on your side - check your internet, VPN, proxy or firewall, then try again</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Not enough free disk space - free up space on the drive the launcher uses, then try again</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Already fixed - please update the launcher to the latest version</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Blocked by antivirus software or folder permissions - add the launcher and its folder to your antivirus exclusions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A secure connection problem - check your computer&apos;s date and time, and turn off HTTPS scanning in your antivirus or proxy</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A server was down or overloaded (Mojang, Microsoft or a mod site) - please try again later</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -14461,7 +15227,7 @@ New name: %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-23"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-35"/>
         <source>Waiting</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14487,6 +15253,36 @@ New name: %2</source>
     </message>
     <message>
         <location line="+4"/>
+        <source>Network</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Disk space</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Update needed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Antivirus</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Secure connection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Server down</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
         <source>Planned</source>
         <translation type="unfinished"></translation>
     </message>
@@ -17056,6 +17852,11 @@ inheritsFrom is missing</source>
         <source>Search and filter...</source>
         <translation>ຄົ້ນຫາ ແລະ ກັ່ນຕອງ...</translation>
     </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/technic/TechnicPage.h" line="+63"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>TexturePackFolderModel</name>
@@ -17262,7 +18063,7 @@ Are you sure you want to do this?</source>
 <context>
     <name>TranslationsModel</name>
     <message>
-        <location filename="../launcher/translations/TranslationsModel.cpp" line="+414"/>
+        <location filename="../launcher/translations/TranslationsModel.cpp" line="+416"/>
         <source>The native language name.</source>
         <translation>ຊື່ພາສາທ້ອງຖິ່ນ.</translation>
     </message>

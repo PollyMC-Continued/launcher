@@ -4,118 +4,128 @@
 <context>
     <name>APIPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+233"/>
+        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+545"/>
         <source>&amp;Microsoft Authentication</source>
         <translation>&amp;Microsoft 認証</translation>
     </message>
     <message>
-        <location line="+142"/>
+        <location line="+157"/>
         <source>Note: you probably don&apos;t need to set this if CurseForge already works.</source>
         <translation>注意: 正常二CurseForge稼働摺時、汝不必要設定之。</translation>
     </message>
     <message>
-        <location line="-331"/>
+        <location line="-658"/>
         <source>&amp;Pastebin Service</source>
         <translation>網際貼付板の服務 (&amp;P)</translation>
     </message>
     <message>
-        <location line="+215"/>
+        <location line="+520"/>
         <source>Note: you probably don&apos;t need to set this if logging in via Microsoft Authentication already works.</source>
         <translation>注意: 既にMicrosoft認証により登入可能の場合は，おそらくこれを設定する必要はありません。</translation>
     </message>
     <message>
-        <location line="-58"/>
+        <location line="-129"/>
         <source>User Agent</source>
         <translation>使用者代理</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+68"/>
         <source>&amp;API Keys</source>
         <translation>&amp;API 鍵</translation>
     </message>
     <message>
-        <location line="-124"/>
+        <location line="-292"/>
         <source>Meta&amp;data Server</source>
         <translation>上位数元の伺伝器 (&amp;D)</translation>
     </message>
     <message>
-        <location line="+185"/>
+        <location line="+403"/>
         <source>Mod&amp;rinth</source>
         <translation>&amp;Modrinth</translation>
     </message>
     <message>
-        <location line="-238"/>
+        <location line="-511"/>
         <source>Paste Service &amp;Type</source>
         <translation>貼付板服務の提供先 (&amp;T)</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+79"/>
         <source>Note: you probably want to change or clear the Base URL after changing the paste service type.</source>
         <translation>注意: 貼付板服務の提供先を変更した後，根網址も変更する可能性があります。</translation>
     </message>
     <message>
-        <location line="-20"/>
+        <location line="-10"/>
         <source>Base &amp;URL</source>
         <translation>提供先の根網址 (&amp;U)</translation>
     </message>
     <message>
-        <location line="+65"/>
+        <location line="-59"/>
+        <source>Where &quot;Upload Log&quot; sends the game log.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+172"/>
         <source>Assets Server</source>
         <translation>アセットサーバー</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+42"/>
         <source>You can set this to another server if you have problems with downloading assets.</source>
         <translation>アセットのダウンロードに問題がある場合は、別のサーバーを設定できます。</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+32"/>
         <source>Legacy FML Libraries Server</source>
         <translation>レガシーFMLライブラリサーバー</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+42"/>
         <source>You can set this to another server if you have problems with downloading legacy FML libraries (Minecraft 1.5.2 and earlier).</source>
         <translation>レガシーFMLライブラリ（Minecraft 1.5.2以前）のダウンロードに問題がある場合は、別のサーバーを設定できます。</translation>
     </message>
     <message>
-        <location line="+137"/>
+        <location line="+251"/>
         <source>Use None</source>
         <translation>不使用</translation>
     </message>
     <message>
-        <location line="+36"/>
+        <location line="+31"/>
         <source>&amp;CurseForge</source>
         <translation>&amp;CurseForge</translation>
     </message>
     <message>
-        <location line="+39"/>
+        <location line="+120"/>
         <source>Enable fallback to Modrinth for blocked mods</source>
         <translation>ブロックされたModに対してModrinthへのフォールバックを有効にする</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+7"/>
+        <source>Downloads blocked CurseForge mods from Modrinth instead.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-51"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: you only need to set this to access private data.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;注意: 汝必要此之設定秘密出ー他二悪瀬洲摺時&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-17"/>
+        <location line="-10"/>
         <source>&amp;Technic</source>
         <translation>&amp;Technic</translation>
     </message>
     <message>
-        <location line="-328"/>
-        <location line="+45"/>
-        <location line="+32"/>
-        <location line="+50"/>
-        <location line="+45"/>
-        <location line="+116"/>
-        <location line="+50"/>
+        <location line="-554"/>
+        <location line="+77"/>
+        <location line="+74"/>
+        <location line="+144"/>
+        <location line="+93"/>
+        <location line="+135"/>
+        <location line="+54"/>
         <source>Use Default</source>
         <translation>使用既定</translation>
     </message>
     <message>
-        <location line="-309"/>
+        <location line="-519"/>
         <source>You can set this to a third-party metadata server to use patched libraries or other hacks.</source>
         <translation>汝是乎三者乃目他出ー他鯖二設定、汝可能八適用文庫＆他乃泊。</translation>
     </message>
@@ -125,12 +135,17 @@
         <translation>奉仕</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+105"/>
+        <location line="+3"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+224"/>
         <source>Enter a custom User Agent here. The special string $LAUNCHER_VER will be replaced with the version of the launcher.</source>
         <translation>ここに特定の使用者代理を入力してください。変数文字列&quot;$LAUNCHER_VER&quot;は起動器の版次に置き換えられます。</translation>
     </message>
     <message>
-        <location line="+103"/>
+        <location line="+156"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: you only need to set this to access private data. Read the &lt;a href=&quot;https://docs.modrinth.com/api/#authentication&quot;&gt;documentation&lt;/a&gt; for more information.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;注意: 汝必要此之設定秘密出ー他二悪瀬洲摺時。必読更成情報乃為二&lt;a href=&quot;https://docs.modrinth.com/api/#authentication&quot;&gt;乎&lt;/a&gt;必読。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -434,7 +449,7 @@
 <context>
     <name>AccountListPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+109"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+216"/>
         <source>Refresh the account tokens</source>
         <translation>帳戸の認証情報を更新する</translation>
     </message>
@@ -499,12 +514,17 @@
         <translation>帳戸管理</translation>
     </message>
     <message>
+        <location line="+10"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="-54"/>
         <source>&amp;No Default</source>
         <translation>&amp;既定を解除</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+58"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+76"/>
         <source>Welcome!
 You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get started.</source>
         <translation>ようこそ！
@@ -516,12 +536,12 @@ You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get
         <translation>Microsoft認証クライアントIDが設定されていません。</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+20"/>
         <source>Context menu</source>
         <translation>制御選単</translation>
     </message>
     <message>
-        <location line="+38"/>
+        <location line="+31"/>
         <source>Please enter your desired username to add your offline account.</source>
         <translation>オフラインアカウントを追加するために希望のユーザー名を入力してください。</translation>
     </message>
@@ -576,6 +596,104 @@ The account UUID stays the same, so your singleplayer progress and your selected
     </message>
 </context>
 <context>
+    <name>AdvancedPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/AdvancedPage.ui" line="+53"/>
+        <source>Tasks</source>
+        <translation type="unfinished">タスク</translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>Concurrent &amp;Task Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How many background tasks may run at the same time.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>Concurrent &amp;Download Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How many files may download at the same time.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>&amp;Retry Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How often a failed task is tried again before it gives up.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>Seconds to wait until the requests are terminated</source>
+        <translation type="unfinished">リクエストが強制終了されるまでの待機秒数</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>HTTP &amp;Timeout:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Seconds to wait until a network request is terminated.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+49"/>
+        <source>s</source>
+        <translation type="unfinished">秒</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Console</source>
+        <translation type="unfinished">制御盤 (console)</translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>Log History &amp;Limit:</source>
+        <translation type="unfinished">ログ履歴の上限(&amp;L):</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Lines kept before the oldest ones are dropped.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+49"/>
+        <source> lines</source>
+        <translation type="unfinished"> 行</translation>
+    </message>
+    <message>
+        <location line="+43"/>
+        <source>&amp;Stop logging when log overflows</source>
+        <translation type="unfinished">&amp;履録が制限超えたときに記録停止</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Old lines are not dropped; no new ones are written.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/AdvancedPage.h" line="+53"/>
+        <source>Tasks and console</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>AllVersionProxyModel</name>
     <message>
         <location filename="../launcher/ui/widgets/ModFilterWidget.cpp" line="+90"/>
@@ -590,6 +708,11 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <source>Appearance</source>
         <translation>外観</translation>
     </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>AppearanceWidget</name>
@@ -598,58 +721,115 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">閲覧猫泊格納場所。</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+60"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+23"/>
+        <source>Look</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+62"/>
+        <source>&amp;Appearance:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location line="+10"/>
+        <source>Light, dark, or whatever the operating system uses.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+85"/>
+        <source>&amp;Theme:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The colours and shapes of the whole launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+47"/>
+        <location line="+105"/>
         <source>Open Folder</source>
         <translation>閲覧格納場所</translation>
     </message>
     <message>
-        <location line="+39"/>
+        <location line="-47"/>
+        <source>The icon set used for buttons and lists.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
         <source>Reload All</source>
         <translation>全再読込</translation>
     </message>
     <message>
-        <location line="+7"/>
-        <source>Theme:</source>
-        <translation>主題:</translation>
+        <location line="+13"/>
+        <source>Fonts</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-59"/>
+        <location line="+59"/>
+        <source>&amp;Launcher Font:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The font used everywhere in the launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+65"/>
+        <location line="+132"/>
+        <source> pt</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-75"/>
+        <source>Console Fo&amp;nt:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The font used in the game console.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Theme:</source>
+        <translation type="vanished">主題:</translation>
+    </message>
+    <message>
+        <location line="-372"/>
         <source>View widget themes folder.</source>
         <translation>閲覧初辞ヱ戸乃主題格納場所。</translation>
     </message>
     <message>
-        <location line="-10"/>
         <source>Appearance:</source>
-        <translation>外観:</translation>
+        <translation type="vanished">外観:</translation>
     </message>
     <message>
-        <location line="+20"/>
+        <location line="+105"/>
         <source>View icon themes folder.</source>
         <translation>閲覧象徴主題格納場所。</translation>
     </message>
     <message>
-        <location line="+59"/>
+        <location line="-54"/>
         <source>&amp;Icons:</source>
         <translation>図標 (&amp;I):</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>Launcher Font:</source>
-        <translation>ランチャーのフォント:</translation>
+        <translation type="vanished">ランチャーのフォント:</translation>
     </message>
     <message>
-        <location line="+62"/>
         <source>Console Font:</source>
-        <translation>根祖ー琉乃字体:</translation>
+        <translation type="vanished">根祖ー琉乃字体:</translation>
     </message>
     <message>
-        <location line="+63"/>
+        <location line="+408"/>
         <source>Preview</source>
         <translation>プレビュー</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+169"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+174"/>
         <source>Windows-native themes follow your Windows appearance setting. To change light/dark, use Settings &gt; Personalization &gt; Colors in Windows.</source>
         <translation>WindowsネイティブのテーマはWindowsの外観設定に従います。ライト/ダークを切り替えるには、Windowsの「設定 &gt; 個人用設定 &gt; 色」を使用してください。</translation>
     </message>
@@ -720,7 +900,7 @@ for details.</source>
 也。</translation>
     </message>
     <message>
-        <location filename="../launcher/Application.cpp" line="+787"/>
+        <location filename="../launcher/Application.cpp" line="+791"/>
         <source>Cannot display this log since the log length surpassed %1 lines.</source>
         <translation>此乃記録超過 %1 行故、不可表示此乃記録。</translation>
     </message>
@@ -771,7 +951,7 @@ Check that you have write permission for the data folder at %2. The launcher can
 %2 のデータフォルダーに対する書き込み権限があるか確認してください。これが解決されるまでランチャーは起動できません。</translation>
     </message>
     <message>
-        <location line="+531"/>
+        <location line="+541"/>
         <source>Loading icons…</source>
         <translation>アイコンを読み込んでいます…</translation>
     </message>
@@ -931,7 +1111,7 @@ Copy them into this portable folder? This will move your accounts, settings, and
         <translation type="vanished">更新中</translation>
     </message>
     <message>
-        <location line="-1440"/>
+        <location line="-1450"/>
         <source>Settings</source>
         <translation>設定</translation>
     </message>
@@ -1068,6 +1248,11 @@ Copy them into this portable folder? This will move your accounts, settings, and
         <location line="+13"/>
         <source>Search and filter...</source>
         <translation>検索と濾過...</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/atlauncher/AtlPage.h" line="+59"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -3148,6 +3333,11 @@ Instances skipped: %5</source>
         <translation>自定</translation>
     </message>
     <message>
+        <location line="+1"/>
+        <source>Create</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/modplatform/CustomPage.ui" line="-43"/>
         <source>Filter</source>
         <translation>フィルター</translation>
@@ -3684,6 +3874,25 @@ Are you sure?</source>
         <location filename="../launcher/ui/pages/global/DeveloperPage.h" line="+11"/>
         <source>Developer</source>
         <translation>開発者</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>DiskSpaceTask</name>
+    <message>
+        <location filename="../launcher/minecraft/update/DiskSpaceTask.cpp" line="+16"/>
+        <source>Checking free disk space...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>Not enough disk space on %1: only %2 MiB are free, but the game needs more than that to download its files.
+Free up some space on that drive (or move the launcher data folder to a bigger one) and launch again.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4375,7 +4584,7 @@ Are you sure you want to do this?</source>
 <context>
     <name>ExternalToolsPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.cpp" line="+121"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.cpp" line="+125"/>
         <location line="+29"/>
         <location line="+33"/>
         <source>OK</source>
@@ -4387,44 +4596,44 @@ Are you sure you want to do this?</source>
         <translation>エディター(&amp;E)</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+53"/>
         <source>&amp;Text Editor</source>
         <translation>テキストエディター(&amp;T)</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+29"/>
         <source>Used to edit component JSON files.</source>
         <translation>コンポーネントのJSONファイルを編集するために使用します。</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+45"/>
         <source>&amp;MCEdit</source>
         <translation>&amp;MCEdit</translation>
     </message>
     <message>
-        <location line="+30"/>
-        <location line="+79"/>
-        <location line="+60"/>
+        <location line="+20"/>
+        <location line="+137"/>
+        <location line="+84"/>
         <source>Check</source>
         <translation>有効性認証</translation>
     </message>
     <message>
-        <location line="-122"/>
+        <location line="-186"/>
         <source>&amp;Profilers</source>
         <translation>プロファイラー(&amp;P)</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+21"/>
         <source>Profilers are accessible through the Launch dropdown menu.</source>
         <translation>プロファイラーは「起動」ドロップダウンメニューからアクセスできます。</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+61"/>
         <source>J&amp;Profiler</source>
         <translation>J&amp;Profiler</translation>
     </message>
     <message>
-        <location line="+60"/>
+        <location line="+84"/>
         <source>&amp;VisualVM</source>
         <translation>&amp;VisualVM</translation>
     </message>
@@ -4449,10 +4658,10 @@ Are you sure you want to do this?</source>
         <translation>JProriler 文件集</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-171"/>
-        <location line="+47"/>
-        <location line="+79"/>
-        <location line="+60"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.ui" line="-275"/>
+        <location line="+81"/>
+        <location line="+137"/>
+        <location line="+84"/>
         <source>Browse</source>
         <translation>参照</translation>
     </message>
@@ -4524,6 +4733,11 @@ Are you sure you want to do this?</source>
         <location filename="../launcher/ui/pages/global/ExternalToolsPage.h" line="+53"/>
         <source>Tools</source>
         <translation>ツール</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4638,6 +4852,11 @@ Are you sure you want to do this?</source>
         <location filename="../launcher/ui/pages/modplatform/import_ftb/ImportFTBPage.h" line="+43"/>
         <source>FTB App Import</source>
         <translation>FTBアプリインポート</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -5038,6 +5257,195 @@ Do you want to continue anyway?</source>
         <source>Sort by Last Updated</source>
         <translation>更新日順で並べ替え</translation>
     </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/flame/FlamePage.h" line="+63"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>FoldersPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.ui" line="+53"/>
+        <source>Locations</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>I&amp;nstances:</source>
+        <translation type="unfinished">構成実例 (&amp;N):</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Every instance gets its own folder in here.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
+        <location line="+86"/>
+        <location line="+86"/>
+        <location line="+89"/>
+        <location line="+86"/>
+        <location line="+86"/>
+        <source>Browse</source>
+        <translation type="unfinished">参照</translation>
+    </message>
+    <message>
+        <location line="-385"/>
+        <source>&amp;Mods:</source>
+        <translation type="unfinished">Mods (&amp;M):</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>The mods folder new instances start with.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Downloads:</source>
+        <translation type="unfinished">ダウンロード(&amp;D):</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where downloaded files are collected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Auto Java Download:</source>
+        <translation type="unfinished">Java自動ダウンロード(&amp;A):</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Folder where PollyMC-Continued stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
+        <translation type="unfinished">PollyMC-Continuedが自動ダウンロードしたJavaバージョンを保存するフォルダー。システムのJavaインストール先には設定しないでください。</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where auto-downloaded Java versions go.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Icons:</source>
+        <translation type="unfinished">図標 (&amp;I):</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Custom icons shown in the instance list.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Skins:</source>
+        <translation type="unfinished">スキン(&amp;S):</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where downloaded account skins are cached.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+35"/>
+        <source>Downloads folder behavior</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>When enabled, in addition to the downloads folder, its sub folders will also be searched when looking for resources (e.g. when looking for blocked mods on CurseForge).</source>
+        <translation type="unfinished">有効にすると、ダウンロードフォルダーに加えて、そのサブフォルダーもリソースの検索時（例: CurseForgeでブロックされたModを探すとき）に検索されます。</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Check &amp;subfolders for blocked mods</source>
+        <translation type="unfinished">ブロックされたModについてサブフォルダーも確認する(&amp;S)</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Also searches subfolders of the downloads folder when looking for blocked mods.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>When enabled, it will move blocked resources instead of copying them.</source>
+        <translation type="unfinished">有効にすると、ブロックされたリソースをコピーする代わりに移動します。</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Move blocked mods instead of copying them</source>
+        <translation type="unfinished">ブロックされたModをコピーする代わりに移動する</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Moves blocked mods out of the downloads folder instead of copying them.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.cpp" line="+75"/>
+        <source>Instance Folder</source>
+        <translation type="unfinished">構成実例の格納用文件集</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>You&apos;re trying to specify an instance folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
+        <translation type="unfinished">あなたが選択した文件集の経路には，少なくとも一つの &quot;!&quot; (英字感嘆符) があります。これは Java の問題を起こしますが，構成実例が起動不能の可能性もあります!</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Do you really want to use this path? Selecting &quot;No&quot; will close this and not alter your instance path.</source>
+        <translation type="unfinished">本当にこの経路を使用しますか? &quot;いいえ&quot;を選択すると，文件集選択を中止して，既存の格納用文件集設定も未変更のままにします。</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>You&apos;re trying to specify an instance folder which was granted temporarily via Flatpak.
+This is known to cause problems. After a restart the launcher might break, because it will no longer have access to that directory.
+
+Granting %1 access to it via Flatseal is recommended.</source>
+        <translation type="unfinished">Flatpak経由で一時的に許可されたインスタンスフォルダーを指定しようとしています。
+これは問題を引き起こすことが知られています。再起動後、そのディレクトリにアクセスできなくなるため、ランチャーが正常に動作しなくなる可能性があります。
+
+Flatsealを使用して %1 にアクセス権を付与することをお勧めします。</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Do you want to proceed anyway?</source>
+        <translation type="unfinished">それでも続行しますか？</translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Icons Folder</source>
+        <translation type="unfinished">図標の格納用文件集</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Mods Folder</source>
+        <translation type="unfinished">Mods の格納用文件集</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Downloads Folder</source>
+        <translation type="unfinished">ダウンロードフォルダー</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Java Folder</source>
+        <translation type="unfinished">Javaフォルダー</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Skins Folder</source>
+        <translation type="unfinished">スキンフォルダー</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.h" line="+53"/>
+        <source>Folders</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>FoldersTask</name>
@@ -5081,6 +5489,11 @@ Do you want to continue anyway?</source>
         <location line="+40"/>
         <source>Note: Many recent FTB modpacks are also available from CurseForge!</source>
         <translation>注意: 最近の多くのFTB ModパックはCurseForgeからも入手できます！</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/ftb/FtbPage.h" line="+61"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -5310,6 +5723,11 @@ Do you want to continue anyway?</source>
         <location filename="../launcher/ui/pages/modplatform/ImportPage.h" line="+55"/>
         <source>Import</source>
         <translation>Zip 圧縮文件から導入</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Create</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/modplatform/ImportPage.cpp" line="+139"/>
@@ -5937,6 +6355,89 @@ They may still work, but if the game crashes, update or remove them first.</sour
     </message>
 </context>
 <context>
+    <name>InstancesPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/InstancesPage.ui" line="+53"/>
+        <source>Sort instances by</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>By &amp;name</source>
+        <translation type="unfinished">名前順 (&amp;N)</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>From A to Z.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>&amp;By last launched</source>
+        <translation type="unfinished">最後に起動した順 (&amp;L)</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The one you played most recently comes first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>By &amp;time played</source>
+        <translation type="unfinished">プレイ時間順(&amp;T)</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The one with the most hours played comes first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
+        <source>When you rename an instance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>Ask what to do</source>
+        <translation type="unfinished">どうするか尋ねる</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Choose each time whether the folder is renamed too.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>Always rename the folder</source>
+        <translation type="unfinished">常にフォルダー名を変更する</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The instance&apos;s folder on disk follows its new name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>Never rename the folder</source>
+        <translation type="unfinished">フォルダー名を変更しない</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Only the display name changes. The folder keeps its name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/InstancesPage.h" line="+53"/>
+        <source>Instances</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>InstantiateTemplateTask</name>
     <message>
         <location filename="../launcher/InstanceTemplateTask.cpp" line="+271"/>
@@ -6120,6 +6621,11 @@ They may still work, but if the game crashes, update or remove them first.</sour
         <translation>Java の設定</translation>
     </message>
     <message>
+        <location line="+3"/>
+        <source>Minecraft</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/global/JavaPage.ui" line="+80"/>
         <source>Installations</source>
         <translation>インストール</translation>
@@ -6165,17 +6671,18 @@ Are you sure?</source>
 <context>
     <name>JavaSettingsWidget</name>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="+217"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="+454"/>
+        <location line="+46"/>
         <source>The amount of memory Minecraft is started with.</source>
         <translation>Minecraft 起動時に割り当てた実行域量です。</translation>
     </message>
     <message>
-        <location line="-32"/>
+        <location line="-121"/>
         <source>Memor&amp;y</source>
         <translation>実行域の量を個別指定 (&amp;Y)</translation>
     </message>
     <message>
-        <location line="-171"/>
+        <location line="-365"/>
         <source>Form</source>
         <translation>フォーム</translation>
     </message>
@@ -6185,12 +6692,32 @@ Are you sure?</source>
         <translation>Javaインストール(&amp;L)</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+75"/>
+        <source>The Java binary the game is started with.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>Starts the game even if the Java version does not match what the instance asks for.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+47"/>
+        <source>Does not ask for a Java version when none is found yet.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+37"/>
         <source>Auto-&amp;detect Java version</source>
         <translation>Javaバージョンを自動検出(&amp;D)</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+664"/>
+        <source>Passed to the JVM of every instance, in addition to the memory settings above.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-796"/>
         <source>&amp;Detect</source>
         <translation>検出(&amp;D)</translation>
     </message>
@@ -6200,7 +6727,17 @@ Are you sure?</source>
         <translation>参照(&amp;B)</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+132"/>
+        <source>Picks a fitting Java from the installed ones when needed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+47"/>
+        <source>Downloads the Java build recommended by Mojang when needed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+50"/>
         <source>Test S&amp;ettings</source>
         <translation>設定をテスト(&amp;E)</translation>
     </message>
@@ -6210,7 +6747,7 @@ Are you sure?</source>
         <translation>Javaダウンローダーを開く(&amp;D)</translation>
     </message>
     <message>
-        <location line="+38"/>
+        <location line="-67"/>
         <source>Automatically downloads and selects the Java build recommended by Mojang.</source>
         <translation>Mojangが推奨するJavaビルドを自動的にダウンロードして選択します。</translation>
     </message>
@@ -6220,7 +6757,7 @@ Are you sure?</source>
         <translation>Mojang Javaを自動ダウンロード(&amp;M)</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-141"/>
         <source>If enabled, the launcher will not check if an instance is compatible with the selected Java version.</source>
         <translation>有効にすると、ランチャーはインスタンスが選択したJavaバージョンと互換性があるか確認しません。</translation>
     </message>
@@ -6230,12 +6767,12 @@ Are you sure?</source>
         <translation>Javaの互換性チェックをスキップ</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="-73"/>
         <source>Java &amp;Executable</source>
         <translation>Java実行ファイル(&amp;E)</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+117"/>
         <source>If enabled, the launcher won&apos;t prompt you to choose a Java version if one is not found on startup.</source>
         <translation>有効にすると、起動時にJavaバージョンが見つからなくてもJavaの選択を促しません。</translation>
     </message>
@@ -6245,57 +6782,60 @@ Are you sure?</source>
         <translation>起動時のJavaセットアッププロンプトをスキップ</translation>
     </message>
     <message>
-        <location line="+181"/>
         <source>(-XX:PermSize)</source>
-        <translation>(-XX:PermSize)</translation>
+        <translation type="vanished">(-XX:PermSize)</translation>
     </message>
     <message>
-        <location line="-71"/>
+        <location line="+387"/>
+        <location line="+46"/>
         <source>The maximum amount of memory Minecraft is allowed to use.</source>
         <translation>Minecraft が使用できる最大実行域量です。</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>(-Xmx)</source>
-        <translation>(-Xmx)</translation>
+        <translation type="vanished">(-Xmx)</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+85"/>
         <source>&amp;PermGen Size:</source>
         <translation>PermGenサイズ(&amp;P):</translation>
     </message>
     <message>
-        <location line="-58"/>
         <source>(-Xms)</source>
-        <translation>(-Xms)</translation>
+        <translation type="vanished">(-Xms)</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="-141"/>
         <source>Ma&amp;ximum Memory Usage:</source>
         <translation>最大メモリ使用量(&amp;X):</translation>
     </message>
     <message>
-        <location line="-49"/>
+        <location line="-141"/>
         <source>M&amp;inimum Memory Usage:</source>
         <translation>最小メモリ使用量(&amp;I):</translation>
     </message>
     <message>
-        <location line="+149"/>
+        <location line="+406"/>
         <source>Warn when there is not enough free memory</source>
         <translation>空きメモリが不足している場合に警告する</translation>
     </message>
     <message>
         <location line="+7"/>
+        <source>Compares your choices with the memory installed in this computer.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
         <source>Memory Notice</source>
         <translation>メモリ通知</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+16"/>
         <source>Java Argumen&amp;ts</source>
         <translation>Java引数(&amp;T)</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.cpp" line="+230"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.cpp" line="+237"/>
         <source>Find Java executable</source>
         <translation>Java の実行可能文件を探す</translation>
     </message>
@@ -6329,7 +6869,8 @@ Please make sure that the maximum memory value is lower.</source>
         <translation>最大メモリ割り当てが最小メモリ割り当てを下回っています。</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="-53"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.ui" line="-153"/>
+        <location line="+46"/>
         <source>The amount of memory available to store loaded Java classes.</source>
         <translation>読み込めた Java 類の格納用に割り当てた実行域量です。</translation>
     </message>
@@ -6482,21 +7023,70 @@ Javaのバージョンは後で設定から変更できます。
         <source>Language</source>
         <translation>言語設定</translation>
     </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>LanguageSelectionWidget</name>
     <message>
-        <location filename="../launcher/ui/widgets/LanguageSelectionWidget.cpp" line="+92"/>
         <source>Don&apos;t see your language or the quality is poor?&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;Help us with translations!&lt;/a&gt;</source>
-        <translation>あなたの言語が見つからないか、質が低いですか? &lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;翻訳を手伝ってください!&lt;/a&gt; なお、「日本語(漢字)」ではなく、「日本語」版の使用を強く推奨します！</translation>
+        <translation type="vanished">あなたの言語が見つからないか、質が低いですか? &lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;翻訳を手伝ってください!&lt;/a&gt; なお、「日本語(漢字)」ではなく、「日本語」版の使用を強く推奨します！</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location filename="../launcher/ui/widgets/LanguageSelectionWidget.cpp" line="+411"/>
+        <source>Don&apos;t see your language or the quality is poor?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Help translate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
         <source>Use system regional standards</source>
         <translation>システムの地域設定を使用</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+1"/>
+        <source>Search languages...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>All</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Complete</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Needs work</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Show every language</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Languages that are 95% translated or more</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Languages below 95% translated</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+85"/>
         <source>Language picked automatically from your region (%1). Not right? Choose another one above.</source>
         <translation>地域設定 (%1) から言語が自動的に選択されました。正しくない場合は、上から別の言語を選択してください。</translation>
     </message>
@@ -6817,52 +7407,43 @@ You may have to fix your mods because the game is still logging to files and lik
 <context>
     <name>LauncherPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+152"/>
         <source>Icons Folder</source>
-        <translation>図標の格納用文件集</translation>
+        <translation type="vanished">図標の格納用文件集</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+595"/>
         <source> lines</source>
-        <translation> 行</translation>
+        <translation type="vanished"> 行</translation>
     </message>
     <message>
-        <location line="-196"/>
         <source>&amp;Mods:</source>
-        <translation>Mods (&amp;M):</translation>
+        <translation type="vanished">Mods (&amp;M):</translation>
     </message>
     <message>
-        <location line="-343"/>
         <source>User Interface</source>
-        <translation>使用者界面</translation>
+        <translation type="vanished">使用者界面</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Instance Sorting</source>
-        <translation>インスタンスの並び替え</translation>
+        <translation type="vanished">インスタンスの並び替え</translation>
     </message>
     <message>
-        <location line="+53"/>
         <source>Instance Renaming</source>
-        <translation>インスタンス名の変更</translation>
+        <translation type="vanished">インスタンス名の変更</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Ask what to do</source>
-        <translation>どうするか尋ねる</translation>
+        <translation type="vanished">どうするか尋ねる</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Always rename the folder</source>
-        <translation>常にフォルダー名を変更する</translation>
+        <translation type="vanished">常にフォルダー名を変更する</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Never rename the folder</source>
-        <translation>フォルダー名を変更しない</translation>
+        <translation type="vanished">フォルダー名を変更しない</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+247"/>
         <source>The menubar is more friendly for keyboard-driven interaction.</source>
         <translation>メニューバーはキーボード中心の操作に適しています。</translation>
     </message>
@@ -6872,12 +7453,27 @@ You may have to fix your mods because the game is still logging to files and lik
         <translation>ツールバーをメニューバーに置き換える(&amp;R)</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="-148"/>
         <source>Updater</source>
         <translation>アップデータ</translation>
     </message>
     <message>
-        <location line="+73"/>
+        <location line="-49"/>
+        <source>Startup and closing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Opens your most recently played instance as soon as the launcher starts.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>Keeps the launcher running in the background when you close its window.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+89"/>
         <source>How Often?</source>
         <translation>頻度</translation>
     </message>
@@ -6907,57 +7503,51 @@ You may have to fix your mods because the game is still logging to files and lik
         <translation>macOSビルドのアップデートはまだ利用できません: プロジェクトが現在提供していないコード署名済みアプリと署名済みアップデートフィードが必要です。</translation>
     </message>
     <message>
-        <location line="+16"/>
         <location filename="../launcher/ui/pages/global/LauncherPage.h" line="+59"/>
         <source>General</source>
         <translation>全般</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="-166"/>
         <source>Auto-launch last played instance on startup</source>
         <translation>起動時に最後にプレイしたインスタンスを自動起動する</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+20"/>
         <source>Minimize to system tray instead of closing</source>
         <translation>閉じる代わりにシステムトレイに最小化する</translation>
     </message>
     <message>
-        <location line="+29"/>
-        <location line="+20"/>
-        <location line="+27"/>
-        <location line="+33"/>
-        <location line="+7"/>
-        <location line="+10"/>
         <source>Browse</source>
-        <translation>参照</translation>
+        <translation type="vanished">参照</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+11"/>
         <source>Mods Folder</source>
-        <translation>Mods の格納用文件集</translation>
+        <translation type="vanished">Mods の格納用文件集</translation>
     </message>
     <message>
         <source>Remove</source>
         <translation type="vanished">削除</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+155"/>
         <source>&amp;Stop logging when log overflows</source>
-        <translation>&amp;履録が制限超えたときに記録停止</translation>
+        <translation type="vanished">&amp;履録が制限超えたときに記録停止</translation>
     </message>
     <message>
-        <location line="-535"/>
         <source>&amp;By last launched</source>
-        <translation>最後に起動した順 (&amp;L)</translation>
+        <translation type="vanished">最後に起動した順 (&amp;L)</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>By &amp;time played</source>
-        <translation>プレイ時間順(&amp;T)</translation>
+        <translation type="vanished">プレイ時間順(&amp;T)</translation>
     </message>
     <message>
-        <location line="+107"/>
+        <location line="+38"/>
         <source>Update behavior</source>
         <translation>アップデートの動作</translation>
     </message>
@@ -6997,7 +7587,22 @@ You may have to fix your mods because the game is still logging to files and lik
         <translation>しない</translation>
     </message>
     <message>
-        <location line="+114"/>
+        <location line="+94"/>
+        <source>Interface</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>The menubar is friendlier for keyboard-driven use.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Integrations</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>When enabled, the launcher shares the name of your running instance with Discord Rich Presence. Turning this off hides launcher activity from your Discord status.</source>
         <translation>有効にすると、ランチャーは実行中のインスタンスの名前をDiscord Rich Presenceと共有します。オフにすると、ランチャーのアクティビティがDiscordのステータスに表示されなくなります。</translation>
     </message>
@@ -7007,213 +7612,179 @@ You may have to fix your mods because the game is still logging to files and lik
         <translation>プレイ中のゲームをDiscordに表示する</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+7"/>
+        <source>Shares the name of your running instance as your Discord activity.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <source>&amp;Auto Java Download:</source>
-        <translation>Java自動ダウンロード(&amp;A):</translation>
+        <translation type="vanished">Java自動ダウンロード(&amp;A):</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Folder where PollyMC-Continued stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
-        <translation>PollyMC-Continuedが自動ダウンロードしたJavaバージョンを保存するフォルダー。システムのJavaインストール先には設定しないでください。</translation>
+        <translation type="vanished">PollyMC-Continuedが自動ダウンロードしたJavaバージョンを保存するフォルダー。システムのJavaインストール先には設定しないでください。</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>&amp;Skins:</source>
-        <translation>スキン(&amp;S):</translation>
+        <translation type="vanished">スキン(&amp;S):</translation>
     </message>
     <message>
-        <location line="+27"/>
         <source>&amp;Downloads:</source>
-        <translation>ダウンロード(&amp;D):</translation>
+        <translation type="vanished">ダウンロード(&amp;D):</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>I&amp;nstances:</source>
-        <translation>構成実例 (&amp;N):</translation>
+        <translation type="vanished">構成実例 (&amp;N):</translation>
     </message>
     <message>
-        <location line="+53"/>
         <source>Mods and Modpacks</source>
-        <translation>ModとModパック</translation>
+        <translation type="vanished">ModとModパック</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>When enabled, in addition to the downloads folder, its sub folders will also be searched when looking for resources (e.g. when looking for blocked mods on CurseForge).</source>
-        <translation>有効にすると、ダウンロードフォルダーに加えて、そのサブフォルダーもリソースの検索時（例: CurseForgeでブロックされたModを探すとき）に検索されます。</translation>
+        <translation type="vanished">有効にすると、ダウンロードフォルダーに加えて、そのサブフォルダーもリソースの検索時（例: CurseForgeでブロックされたModを探すとき）に検索されます。</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Check &amp;subfolders for blocked mods</source>
-        <translation>ブロックされたModについてサブフォルダーも確認する(&amp;S)</translation>
+        <translation type="vanished">ブロックされたModについてサブフォルダーも確認する(&amp;S)</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>When enabled, it will move blocked resources instead of copying them.</source>
-        <translation>有効にすると、ブロックされたリソースをコピーする代わりに移動します。</translation>
+        <translation type="vanished">有効にすると、ブロックされたリソースをコピーする代わりに移動します。</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Move blocked mods instead of copying them</source>
-        <translation>ブロックされたModをコピーする代わりに移動する</translation>
+        <translation type="vanished">ブロックされたModをコピーする代わりに移動する</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Store version information provided by mod providers (like Modrinth or CurseForge) for mods.</source>
-        <translation>Modプロバイダー（ModrinthやCurseForgeなど）から提供されたModのバージョン情報を保存します。</translation>
+        <translation type="vanished">Modプロバイダー（ModrinthやCurseForgeなど）から提供されたModのバージョン情報を保存します。</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Keep track of mod metadata</source>
-        <translation>Modのメタデータを追跡する</translation>
+        <translation type="vanished">Modのメタデータを追跡する</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Disabling mod metadata may also disable some QoL features, such as mod updating!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;警告&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Modのメタデータを無効にすると、Modの更新などの一部の便利な機能も無効になる場合があります！&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;警告&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Modのメタデータを無効にすると、Modの更新などの一部の便利な機能も無効になる場合があります！&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Automatically detect, install, and update mod dependencies.</source>
-        <translation>Modの依存関係を自動的に検出、インストール、更新します。</translation>
+        <translation type="vanished">Modの依存関係を自動的に検出、インストール、更新します。</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Install dependencies automatically</source>
-        <translation>依存関係を自動的にインストール</translation>
+        <translation type="vanished">依存関係を自動的にインストール</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Currently this just shows mods which are not marked as compatible with the current Minecraft version.</source>
-        <translation>現在、これは現在のMinecraftバージョンと互換性があるとマークされていないModを表示するだけです。</translation>
+        <translation type="vanished">現在、これは現在のMinecraftバージョンと互換性があるとマークされていないModを表示するだけです。</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Detect and show mod incompatibilities (experimental)</source>
-        <translation>Modの非互換性を検出して表示する（実験的）</translation>
+        <translation type="vanished">Modの非互換性を検出して表示する（実験的）</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>When creating a new modpack instance, suggest updating an existing instance instead.</source>
-        <translation>新しいModパックインスタンスを作成するとき、代わりに既存のインスタンスを更新することを提案します。</translation>
+        <translation type="vanished">新しいModパックインスタンスを作成するとき、代わりに既存のインスタンスを更新することを提案します。</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Suggest to update an existing instance during modpack installation</source>
-        <translation>Modパックのインストール時に既存のインスタンスの更新を提案する</translation>
+        <translation type="vanished">Modパックのインストール時に既存のインスタンスの更新を提案する</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Console</source>
-        <translation>制御盤 (console)</translation>
+        <translation type="vanished">制御盤 (console)</translation>
     </message>
     <message>
-        <location line="+15"/>
         <source>Log History &amp;Limit:</source>
-        <translation>ログ履歴の上限(&amp;L):</translation>
+        <translation type="vanished">ログ履歴の上限(&amp;L):</translation>
     </message>
     <message>
-        <location line="+45"/>
         <source>Tasks</source>
-        <translation>タスク</translation>
+        <translation type="vanished">タスク</translation>
     </message>
     <message>
-        <location line="+56"/>
         <source>s</source>
-        <translation>秒</translation>
+        <translation type="vanished">秒</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Retry Limit:</source>
-        <translation>再試行回数上限:</translation>
+        <translation type="vanished">再試行回数上限:</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Concurrent Download Limit:</source>
-        <translation>同時ダウンロード数上限:</translation>
+        <translation type="vanished">同時ダウンロード数上限:</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Seconds to wait until the requests are terminated</source>
-        <translation>リクエストが強制終了されるまでの待機秒数</translation>
+        <translation type="vanished">リクエストが強制終了されるまでの待機秒数</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>HTTP Timeout:</source>
-        <translation>HTTPタイムアウト:</translation>
+        <translation type="vanished">HTTPタイムアウト:</translation>
     </message>
     <message>
-        <location line="+26"/>
         <source>Concurrent Task Limit:</source>
-        <translation>同時タスク数上限:</translation>
+        <translation type="vanished">同時タスク数上限:</translation>
     </message>
     <message>
-        <location line="-258"/>
         <source>&amp;Icons:</source>
-        <translation>図標 (&amp;I):</translation>
+        <translation type="vanished">図標 (&amp;I):</translation>
     </message>
     <message>
-        <location line="-403"/>
         <source>By &amp;name</source>
-        <translation>名前順 (&amp;N)</translation>
+        <translation type="vanished">名前順 (&amp;N)</translation>
     </message>
     <message>
-        <location line="+284"/>
         <source>Folders</source>
-        <translation>格納用文件集の場所設定</translation>
+        <translation type="vanished">格納用文件集の場所設定</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="-41"/>
         <source>Do you really want to use this path? Selecting &quot;No&quot; will close this and not alter your instance path.</source>
-        <translation>本当にこの経路を使用しますか? &quot;いいえ&quot;を選択すると，文件集選択を中止して，既存の格納用文件集設定も未変更のままにします。</translation>
+        <translation type="vanished">本当にこの経路を使用しますか? &quot;いいえ&quot;を選択すると，文件集選択を中止して，既存の格納用文件集設定も未変更のままにします。</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="-166"/>
+        <location line="-181"/>
         <source>Check for updates automatically</source>
         <translation>PolyMC の起動時に更新を確認します?</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="-13"/>
         <source>Instance Folder</source>
-        <translation>構成実例の格納用文件集</translation>
+        <translation type="vanished">構成実例の格納用文件集</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>You&apos;re trying to specify an instance folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
-        <translation>あなたが選択した文件集の経路には，少なくとも一つの &quot;!&quot; (英字感嘆符) があります。これは Java の問題を起こしますが，構成実例が起動不能の可能性もあります!</translation>
+        <translation type="vanished">あなたが選択した文件集の経路には，少なくとも一つの &quot;!&quot; (英字感嘆符) があります。これは Java の問題を起こしますが，構成実例が起動不能の可能性もあります!</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>You&apos;re trying to specify an instance folder which was granted temporarily via Flatpak.
 This is known to cause problems. After a restart the launcher might break, because it will no longer have access to that directory.
 
 Granting %1 access to it via Flatseal is recommended.</source>
-        <translation>Flatpak経由で一時的に許可されたインスタンスフォルダーを指定しようとしています。
+        <translation type="vanished">Flatpak経由で一時的に許可されたインスタンスフォルダーを指定しようとしています。
 これは問題を引き起こすことが知られています。再起動後、そのディレクトリにアクセスできなくなるため、ランチャーが正常に動作しなくなる可能性があります。
 
 Flatsealを使用して %1 にアクセス権を付与することをお勧めします。</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Do you want to proceed anyway?</source>
-        <translation>それでも続行しますか？</translation>
+        <translation type="vanished">それでも続行しますか？</translation>
     </message>
     <message>
-        <location line="+36"/>
         <source>Downloads Folder</source>
-        <translation>ダウンロードフォルダー</translation>
+        <translation type="vanished">ダウンロードフォルダー</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Java Folder</source>
-        <translation>Javaフォルダー</translation>
+        <translation type="vanished">Javaフォルダー</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Skins Folder</source>
-        <translation>スキンフォルダー</translation>
+        <translation type="vanished">スキンフォルダー</translation>
     </message>
     <message>
-        <location line="+106"/>
+        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+133"/>
         <source>Updates are mandatory: the launcher checks at startup and every 30 minutes.</source>
         <translation>アップデートは必須です: ランチャーは起動時および30分ごとに確認を行います。</translation>
     </message>
@@ -7459,6 +8030,11 @@ Should it be removed now?</source>
         <location filename="../launcher/ui/pages/modplatform/legacy_ftb/Page.cpp" line="+15"/>
         <source>Are you sure you want to remove pack %1?</source>
         <translation>本当に Mod包 %1 を削除しますか?</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/legacy_ftb/Page.h" line="+66"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -9134,7 +9710,7 @@ Make sure you also trust the URL.
 <context>
     <name>MinecraftInstance</name>
     <message>
-        <location filename="../launcher/minecraft/MinecraftInstance.cpp" line="+1070"/>
+        <location filename="../launcher/minecraft/MinecraftInstance.cpp" line="+1071"/>
         <source>&lt;ACCESS TOKEN&gt;</source>
         <translation>&lt;ACCESS TOKEN&gt;</translation>
     </message>
@@ -9213,6 +9789,7 @@ Make sure you also trust the URL.
     <name>MinecraftPage</name>
     <message>
         <location filename="../launcher/ui/pages/global/MinecraftPage.h" line="+54"/>
+        <location line="+3"/>
         <source>Minecraft</source>
         <translation>Minecraft の設定</translation>
     </message>
@@ -9249,17 +9826,32 @@ Make sure you also trust the URL.
 <context>
     <name>MinecraftSettingsWidget</name>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+102"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+139"/>
         <source>Start Minecraft maximized</source>
         <translation>Minecraft 起動時に最大化?</translation>
     </message>
     <message>
-        <location line="+634"/>
+        <location line="+68"/>
+        <source>Size of the game window, in pixels</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+94"/>
+        <source>px</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+45"/>
+        <source>Pre&amp;set</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+701"/>
         <source>&amp;Performance</source>
         <translation>パフォーマンス(&amp;P)</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+30"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable Feral Interactive&apos;s GameMode, to potentially improve gaming performance.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Feral InteractiveのGameModeを有効にして、ゲームのパフォーマンスを向上させます。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -9269,7 +9861,7 @@ Make sure you also trust the URL.
         <translation>Feral GameModeを有効にする</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable MangoHud&apos;s advanced performance overlay.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;MangoHudの高度なパフォーマンスオーバーレイを有効にします。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -9279,7 +9871,7 @@ Make sure you also trust the URL.
         <translation>MangoHudを有効にする</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Use the discrete GPU instead of the primary GPU.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;プライマリGPUの代わりに専用GPUを使用します。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -9289,7 +9881,7 @@ Make sure you also trust the URL.
         <translation>専用GPUを使用する</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>Use Zink, a Mesa OpenGL driver that implements OpenGL on top of Vulkan. Performance may vary depending on the situation. Note: If no suitable Vulkan driver is found, software rendering will be used.</source>
         <translation>Vulkan上でOpenGLを実装するMesa OpenGLドライバー「Zink」を使用します。パフォーマンスは状況によって異なります。注意: 適切なVulkanドライバーが見つからない場合、ソフトウェアレンダリングが使用されます。</translation>
     </message>
@@ -9299,17 +9891,17 @@ Make sure you also trust the URL.
         <translation>Zinkを使用する</translation>
     </message>
     <message>
-        <location line="+45"/>
+        <location line="+48"/>
         <source>Custom Commands</source>
         <translation>自定指令管理</translation>
     </message>
     <message>
-        <location line="-384"/>
+        <location line="-498"/>
         <source>Server address:</source>
         <translation>伺伝の番址:</translation>
     </message>
     <message>
-        <location line="-413"/>
+        <location line="-637"/>
         <source>Open &amp;Global Settings</source>
         <translation>グローバル設定を開く(&amp;G)</translation>
     </message>
@@ -9319,17 +9911,22 @@ Make sure you also trust the URL.
         <translation>ここの設定は全般設定を上書きます。</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+14"/>
         <source>General</source>
         <translation>全般</translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location line="+60"/>
         <source>Game &amp;Window</source>
         <translation>ゲームウィンドウ(&amp;W)</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
+        <source>Start the game in a maximized window instead of the size below.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
         <source>The base game only supports resolution. In order to simulate the maximized behavior the current implementation approximates the maximum display size.</source>
         <translation>ベースゲームは解像度のみをサポートしています。最大化動作をシミュレートするため、現在の実装では最大ディスプレイサイズを近似しています。</translation>
     </message>
@@ -9339,37 +9936,36 @@ Make sure you also trust the URL.
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;警告&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: 最大化オプションはすべてのMinecraftバージョンで完全にサポートされているわけではありません。&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+169"/>
         <source>When the game window closes, quit the launcher</source>
         <translation>ゲームウィンドウが閉じたらランチャーを終了する</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="-7"/>
         <source>When the game window opens, hide the launcher</source>
         <translation>ゲームウィンドウが開いたらランチャーを非表示にする</translation>
     </message>
     <message>
-        <location line="+70"/>
+        <location line="-114"/>
         <source>&amp;Window Size:</source>
         <translation>ウィンドウサイズ(&amp;W):</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+66"/>
         <source>×</source>
         <translation>×</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>pixels</source>
-        <translation>ピクセル</translation>
+        <translation type="vanished">ピクセル</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+112"/>
         <source>&amp;Console Window</source>
         <translation>コンソールウィンドウ(&amp;C)</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>When the game is launched, show the console window</source>
         <translation>ゲームの起動時にコンソールウィンドウを表示する</translation>
     </message>
@@ -9389,19 +9985,19 @@ Make sure you also trust the URL.
         <translation>グローバルデータパック(&amp;G)</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>Allows installing data packs across all worlds if an applicable mod is installed.
 It is most likely you will need to change the path - please refer to the mod&apos;s website.</source>
         <translation>対応するModがインストールされている場合、すべてのワールドにデータパックをインストールできるようにします。
 パスの変更が必要になる可能性が高いため、Modのウェブサイトを参照してください。</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+14"/>
         <source>Folder Path</source>
         <translation>フォルダーパス</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+15"/>
         <source>datapacks</source>
         <translation>datapacks</translation>
     </message>
@@ -9416,7 +10012,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>ゲーム時間(&amp;T)</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+41"/>
         <source>Show the &amp;total time played across instances</source>
         <translation>インスタンス全体の合計プレイ時間を表示する(&amp;T)</translation>
     </message>
@@ -9431,17 +10027,17 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>デフォルトアカウントを上書き(&amp;D)</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>Account:</source>
         <translation>アカウント:</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+36"/>
         <source>Enable Auto-&amp;join</source>
         <translation>自動参加を有効にする(&amp;J)</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+37"/>
         <source>Singleplayer world:</source>
         <translation>シングルプレイヤーワールド:</translation>
     </message>
@@ -9451,7 +10047,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>Modダウンロードローダーを上書き(&amp;L)</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>NeoForge</source>
         <translation>NeoForge</translation>
     </message>
@@ -9506,17 +10102,17 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>Java</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+39"/>
         <source>Tweaks</source>
         <translation>微調整</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+51"/>
         <source>&amp;Legacy Tweaks</source>
         <translation>レガシー微調整(&amp;L)</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+30"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Emulates usages of old online services which are no longer operating.&lt;/p&gt;&lt;p&gt;Current fixes include: skin and online mode support.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;現在稼働していない古いオンラインサービスの使用をエミュレートします。&lt;/p&gt;&lt;p&gt;現在の修正内容: スキンとオンラインモードのサポート。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -9541,12 +10137,12 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>&amp;OpenAL ライブラリパス:</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+30"/>
         <source>Use system installation of OpenAL</source>
         <translation>系統にある OpenAL を使う</translation>
     </message>
     <message>
-        <location line="+72"/>
+        <location line="+102"/>
         <source>Runs OpenGL on the CPU (Mesa llvmpipe). Use this only if Minecraft crashes at startup because your graphics hardware or driver is too old or missing. It works on almost any PC but is slow. The renderer (about 40 MB) is downloaded once on the first launch.</source>
         <translation>CPU上でOpenGLを実行します（Mesa llvmpipe）。グラフィックスハードウェアやドライバーが古すぎる、または見つからないために起動時にMinecraftがクラッシュする場合にのみ使用してください。ほとんどのPCで動作しますが低速です。レンダラー（約40 MB）は初回起動時に一度だけダウンロードされます。</translation>
     </message>
@@ -9566,12 +10162,12 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>環境変数</translation>
     </message>
     <message>
-        <location line="-127"/>
+        <location line="-160"/>
         <source>Use system installation of GLFW</source>
         <translation>系統にある GLFW を使う</translation>
     </message>
     <message>
-        <location line="-372"/>
+        <location line="-486"/>
         <source>Show time spent &amp;playing instances</source>
         <translation>&amp;インスタンスのプレイ時間を表示する</translation>
     </message>
@@ -9581,7 +10177,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>&amp;インスタンスのプレイ時間を記録する</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+60"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+80"/>
         <source>Custom</source>
         <translation>カスタム</translation>
     </message>
@@ -9591,7 +10187,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>クイック解像度プリセット</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+24"/>
         <source>Show time &amp;playing this instance</source>
         <translation>このインスタンスのプレイ時間を表示(&amp;P)</translation>
     </message>
@@ -9616,7 +10212,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>システムにMangoHudが見つかりませんでした。</translation>
     </message>
     <message>
-        <location line="+68"/>
+        <location line="+82"/>
         <location line="+7"/>
         <source>Path to %1 library file</source>
         <translation>%1 ライブラリファイルへのパス</translation>
@@ -10626,6 +11222,94 @@ Please update %1!</source>
         <source>Modrinth</source>
         <translation>Modrinth</translation>
     </message>
+    <message>
+        <location line="+1"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>ModsPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/ModsPage.ui" line="+53"/>
+        <source>Mod management</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Store version information provided by mod providers (like Modrinth or CurseForge) for mods.</source>
+        <translation type="unfinished">Modプロバイダー（ModrinthやCurseForgeなど）から提供されたModのバージョン情報を保存します。</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Keep track of mod metadata</source>
+        <translation type="unfinished">Modのメタデータを追跡する</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Stores version info from Modrinth and CurseForge, which mod updating relies on.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Disabling mod metadata may also disable some QoL features, such as mod updating!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;警告&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Modのメタデータを無効にすると、Modの更新などの一部の便利な機能も無効になる場合があります！&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Automatically detect, install, and update mod dependencies.</source>
+        <translation type="unfinished">Modの依存関係を自動的に検出、インストール、更新します。</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Install dependencies automatically</source>
+        <translation type="unfinished">依存関係を自動的にインストール</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Detects, installs and updates the mods that other mods need.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Currently this just shows mods which are not marked as compatible with the current Minecraft version.</source>
+        <translation type="unfinished">現在、これは現在のMinecraftバージョンと互換性があるとマークされていないModを表示するだけです。</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Detect and show mod incompatibilities (experimental)</source>
+        <translation type="unfinished">Modの非互換性を検出して表示する（実験的）</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Flags mods that aren&apos;t marked as compatible with the instance&apos;s Minecraft version.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>When creating a new modpack instance, suggest updating an existing instance instead.</source>
+        <translation type="unfinished">新しいModパックインスタンスを作成するとき、代わりに既存のインスタンスを更新することを提案します。</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Suggest to update an existing instance during modpack installation</source>
+        <translation type="unfinished">Modパックのインストール時に既存のインスタンスの更新を提案する</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>When you install a modpack, offers to update an existing instance of it instead.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/ModsPage.h" line="+53"/>
+        <source>Mods and modpacks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Minecraft</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>MultipleOptionsTask</name>
@@ -10643,7 +11327,7 @@ Please update %1!</source>
 <context>
     <name>MyReportsDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+162"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+177"/>
         <location line="+4"/>
         <source>My Reports</source>
         <translation>マイレポート</translation>
@@ -10838,7 +11522,7 @@ Please update %1!</source>
         <translation>ランチャーをウイルス対策ソフトの除外リストに追加する方法を説明するガイドを開きます。</translation>
     </message>
     <message>
-        <location line="+75"/>
+        <location line="+83"/>
         <source>This looks like a connection problem on your side, not a launcher bug. Please don&apos;t report it unless it keeps happening on a working connection.</source>
         <translation>これはランチャーのバグではなく、お使いの環境側の接続問題のようです。正常な接続環境で繰り返し発生する場合を除き、報告しないでください。</translation>
     </message>
@@ -10848,7 +11532,17 @@ Please update %1!</source>
         <translation>失敗したすべてのURLを表示</translation>
     </message>
     <message>
-        <location line="+64"/>
+        <location line="+21"/>
+        <source>This is a problem with free space on your drive, not a launcher bug. Free up some space, then press Retry.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>Show every file that failed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+61"/>
         <source>Network error: %1</source>
         <translation>ネットワークエラー: %1</translation>
     </message>
@@ -10889,7 +11583,7 @@ Please update %1!</source>
 <context>
     <name>NewInstanceDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="+117"/>
+        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="+116"/>
         <source>OK</source>
         <translation>検査終了</translation>
     </message>
@@ -10910,7 +11604,7 @@ Please update %1!</source>
         <translation>新規インスタンス</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="-113"/>
+        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="-112"/>
         <source>No group</source>
         <translation>グループなし</translation>
     </message>
@@ -11411,19 +12105,23 @@ Are you sure?</source>
 <context>
     <name>PageContainer</name>
     <message>
-        <location filename="../launcher/ui/widgets/PageContainer.cpp" line="+388"/>
-        <location line="+44"/>
         <source>Search settings…</source>
-        <translation>設定を検索…</translation>
+        <translation type="vanished">設定を検索…</translation>
     </message>
     <message>
-        <location line="-43"/>
-        <location line="+44"/>
+        <location filename="../launcher/ui/widgets/PageContainer.cpp" line="+450"/>
+        <location line="+165"/>
+        <source>Search Settings...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-164"/>
+        <location line="+165"/>
         <source>Search all settings (Ctrl+F). Several words narrow the results down.</source>
         <translation>すべての設定を検索 (Ctrl+F)。複数の単語で結果を絞り込めます。</translation>
     </message>
     <message>
-        <location line="+297"/>
+        <location line="+328"/>
         <source>No settings match &quot;%1&quot;</source>
         <translation>&quot;%1&quot; に一致する設定はありません</translation>
     </message>
@@ -11436,9 +12134,14 @@ Are you sure?</source>
 <context>
     <name>PageDialog</name>
     <message>
-        <location filename="../launcher/ui/pagedialog/PageDialog.cpp" line="+47"/>
+        <location filename="../launcher/ui/pagedialog/PageDialog.cpp" line="+106"/>
         <source>&amp;OK</source>
         <translation>OK(&amp;O)</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>&amp;Apply</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+1"/>
@@ -12472,17 +13175,17 @@ Choose your name carefully:</source>
 <context>
     <name>ProxyPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+45"/>
+        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+66"/>
         <source>Type</source>
         <translation>タイプ</translation>
     </message>
     <message>
-        <location line="+39"/>
+        <location line="+195"/>
         <source>&amp;HTTP</source>
         <translation>H&amp;TTP</translation>
     </message>
     <message>
-        <location line="-20"/>
+        <location line="-100"/>
         <source>&amp;None</source>
         <translation>&amp;なし</translation>
     </message>
@@ -12492,47 +13195,92 @@ Choose your name carefully:</source>
         <translation>プロキシ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+90"/>
+        <location line="+3"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+266"/>
         <source>Authentication</source>
         <translation>認証</translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+145"/>
         <source>&amp;Password:</source>
         <translation>&amp;暗証文:</translation>
     </message>
     <message>
-        <location line="-122"/>
+        <location line="-464"/>
         <source>Uses your system&apos;s default proxy settings.</source>
         <translation>お使いのシステムのデフォルトのプロキシ設定を使用します。</translation>
     </message>
     <message>
-        <location line="-19"/>
+        <location line="-58"/>
         <source>This only applies to the launcher. Minecraft does not accept proxy settings.</source>
         <translation>これはランチャーにのみ適用されます。Minecraftはプロキシ設定を受け付けません。</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+61"/>
         <source>Use s&amp;ystem settings</source>
         <translation>システム設定を使用(&amp;Y)</translation>
     </message>
     <message>
-        <location line="+20"/>
+        <location line="+10"/>
+        <source>Reads the address and port from your operating system.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+50"/>
+        <source>Connects directly; no proxy is used.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
         <source>&amp;SOCKS5</source>
         <translation>SOC&amp;KS5</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+10"/>
+        <source>Routes the launcher&apos;s traffic through a SOCKS5 server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+50"/>
+        <source>Routes the launcher&apos;s traffic through an HTTP server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
         <source>&amp;Address and Port</source>
         <translation>&amp;アドレスとポート</translation>
     </message>
     <message>
-        <location line="+63"/>
+        <location line="+59"/>
+        <source>Server &amp;address:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Host name or IP address and port of the proxy server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+124"/>
         <source>&amp;Username:</source>
         <translation>&amp;ユーザー名:</translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location line="+10"/>
+        <source>Only needed if the proxy asks for a login.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+86"/>
+        <source>Sent to the proxy server only.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+41"/>
         <source>Note: Proxy username and password are stored in plain text inside the launcher&apos;s configuration file!</source>
         <translation>注意: プロキシのユーザー名とパスワードは、ランチャーの設定ファイル内に平文で保存されます！</translation>
     </message>
@@ -13543,7 +14291,7 @@ Error message: %3</source>
         <translation>レポートを送信しすぎています。ペースを落として約 %1 後に再試行してください。</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+25"/>
         <source>Waiting for a dev to check it</source>
         <translation>開発者の確認待ち</translation>
     </message>
@@ -13574,7 +14322,7 @@ Error message: %3</source>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-199"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-211"/>
         <source>Fixed</source>
         <translation>修正済み</translation>
     </message>
@@ -13585,7 +14333,7 @@ Error message: %3</source>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+8"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+20"/>
         <source>Won&apos;t be fixed</source>
         <translation>修正されません</translation>
     </message>
@@ -13604,6 +14352,36 @@ Error message: %3</source>
         <location line="+2"/>
         <source>Not caused by the launcher - most likely a mod, Java or the game</source>
         <translation>ランチャーが原因ではありません - Mod、Java、またはゲームが原因の可能性が高いです</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A connection problem on your side - check your internet, VPN, proxy or firewall, then try again</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Not enough free disk space - free up space on the drive the launcher uses, then try again</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Already fixed - please update the launcher to the latest version</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Blocked by antivirus software or folder permissions - add the launcher and its folder to your antivirus exclusions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A secure connection problem - check your computer&apos;s date and time, and turn off HTTPS scanning in your antivirus or proxy</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A server was down or overloaded (Mojang, Microsoft or a mod site) - please try again later</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+2"/>
@@ -13642,7 +14420,7 @@ Error message: %3</source>
         <translation>バグ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-23"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-35"/>
         <source>Waiting</source>
         <translation>待機中</translation>
     </message>
@@ -13668,6 +14446,36 @@ Error message: %3</source>
     </message>
     <message>
         <location line="+4"/>
+        <source>Network</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Disk space</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Update needed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Antivirus</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Secure connection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Server down</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
         <source>Planned</source>
         <translation>計画中</translation>
     </message>
@@ -16194,6 +17002,11 @@ inheritsFrom is missing</source>
         <source>Search and filter...</source>
         <translation>検索＆フィルタ…</translation>
     </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/technic/TechnicPage.h" line="+63"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>TexturePackFolderModel</name>
@@ -16400,7 +17213,7 @@ Are you sure?</source>
 <context>
     <name>TranslationsModel</name>
     <message>
-        <location filename="../launcher/translations/TranslationsModel.cpp" line="+414"/>
+        <location filename="../launcher/translations/TranslationsModel.cpp" line="+416"/>
         <source>The native language name.</source>
         <translation>母国語.</translation>
     </message>

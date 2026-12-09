@@ -9,123 +9,133 @@
         <translation>Pastebin 服務 (&amp;P)</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+59"/>
         <source>Paste Service &amp;Type</source>
         <translation>共服務類型貼起去 (&amp;T)</translation>
     </message>
     <message>
-        <location line="+20"/>
+        <location line="+69"/>
         <source>Base &amp;URL</source>
         <translation>基礎網址 (&amp;U)</translation>
     </message>
     <message>
-        <location line="+10"/>
-        <location line="+45"/>
-        <location line="+32"/>
-        <location line="+50"/>
-        <location line="+45"/>
-        <location line="+116"/>
-        <location line="+50"/>
+        <location line="+23"/>
+        <location line="+77"/>
+        <location line="+74"/>
+        <location line="+144"/>
+        <location line="+93"/>
+        <location line="+135"/>
+        <location line="+54"/>
         <source>Use Default</source>
         <translation>用預設值</translation>
     </message>
     <message>
-        <location line="-328"/>
+        <location line="-590"/>
         <source>Note: you probably want to change or clear the Base URL after changing the paste service type.</source>
         <translation>注意：改貼文服務類型了後，你可能需要改抑是清掉基礎 URL。</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-69"/>
+        <source>Where &quot;Upload Log&quot; sends the game log.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+98"/>
         <source>Meta&amp;data Server</source>
         <translation>中繼資料伺服器(&amp;D)</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+42"/>
         <source>You can set this to a third-party metadata server to use patched libraries or other hacks.</source>
         <translation>你可以共這設做第三方中繼資料伺服器，來用修補過的函式庫抑是其他修改。</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+32"/>
         <source>Assets Server</source>
         <translation>資產伺服器</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+42"/>
         <source>You can set this to another server if you have problems with downloading assets.</source>
         <translation>若是下載資產的時陣拄著問題，你可以共這設做別个伺服器。</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+32"/>
         <source>Legacy FML Libraries Server</source>
         <translation>舊版 FML 函式庫伺服器</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+42"/>
         <source>You can set this to another server if you have problems with downloading legacy FML libraries (Minecraft 1.5.2 and earlier).</source>
         <translation>若是下載舊版 FML 函式庫（Minecraft 1.5.2 抑是閣較早的版本）的時陣拄著問題，你可以共這設做別个伺服器。</translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+34"/>
         <source>User Agent</source>
         <translation>User Agent</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+42"/>
         <source>Enter a custom User Agent here. The special string $LAUNCHER_VER will be replaced with the version of the launcher.</source>
         <translation>佇遮輸入自訂的 User Agent。特殊字串 $LAUNCHER_VER 會予人換做啟動器的版本。</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+26"/>
         <source>&amp;API Keys</source>
         <translation>API 金鑰(&amp;A)</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+42"/>
         <source>&amp;Microsoft Authentication</source>
         <translation>Microsoft 驗證(&amp;M)</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+19"/>
         <source>Note: you probably don&apos;t need to set this if logging in via Microsoft Authentication already works.</source>
         <translation>注意：若是透過 Microsoft 驗證登入已經會當正常運作，你可能無需要設這項。</translation>
     </message>
     <message>
-        <location line="+29"/>
+        <location line="+50"/>
         <source>Mod&amp;rinth</source>
         <translation>Mod&amp;rinth</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+38"/>
         <source>Use None</source>
         <translation>毋愛用</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+158"/>
+        <source>Downloads blocked CurseForge mods from Modrinth instead.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-177"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: you only need to set this to access private data. Read the &lt;a href=&quot;https://docs.modrinth.com/api/#authentication&quot;&gt;documentation&lt;/a&gt; for more information.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;注意：你干焦佇欲存取私人資料的時陣才需要設這項。請看&lt;a href=&quot;https://docs.modrinth.com/api/#authentication&quot;&gt;文件&lt;/a&gt;來得著閣較濟資訊。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+29"/>
+        <location line="+50"/>
         <source>&amp;CurseForge</source>
         <translation>&amp;CurseForge</translation>
     </message>
     <message>
-        <location line="+29"/>
+        <location line="+19"/>
         <source>Note: you probably don&apos;t need to set this if CurseForge already works.</source>
         <translation>注意：若是 CurseForge 已經會當正常運作，你可能無需要設這項。</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+101"/>
         <source>Enable fallback to Modrinth for blocked mods</source>
         <translation>為去予封鎖的模組開啟 Modrinth 備援下載</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="-54"/>
         <source>&amp;Technic</source>
         <translation>&amp;Technic</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: you only need to set this to access private data.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;注意：你干焦佇欲存取私人資料的時陣才需要設這項。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -133,6 +143,11 @@
         <location filename="../launcher/ui/pages/global/APIPage.h" line="+55"/>
         <source>Services</source>
         <translation>服務</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -410,7 +425,7 @@
 <context>
     <name>AccountListPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+70"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+177"/>
         <source>&amp;Set Default</source>
         <translation>設做預設(&amp;S)</translation>
     </message>
@@ -480,7 +495,7 @@
         <translation>徙落來(&amp;D)</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+58"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+76"/>
         <source>Welcome!
 You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get started.</source>
         <translation>歡迎！
@@ -492,12 +507,12 @@ You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get
         <translation>無設定 Microsoft 驗證用戶端 ID。</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+20"/>
         <source>Context menu</source>
         <translation>右鍵選單</translation>
     </message>
     <message>
-        <location line="+38"/>
+        <location line="+31"/>
         <source>Please enter your desired username to add your offline account.</source>
         <translation>請輸入你欲新增的離線帳號使用者名稱。</translation>
     </message>
@@ -550,6 +565,109 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <source>Accounts</source>
         <translation>帳號</translation>
     </message>
+    <message>
+        <location line="+10"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>AdvancedPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/AdvancedPage.ui" line="+53"/>
+        <source>Tasks</source>
+        <translation type="unfinished">工作</translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>Concurrent &amp;Task Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How many background tasks may run at the same time.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>Concurrent &amp;Download Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How many files may download at the same time.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>&amp;Retry Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How often a failed task is tried again before it gives up.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>Seconds to wait until the requests are terminated</source>
+        <translation type="unfinished">終止請求進前等的秒數</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>HTTP &amp;Timeout:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Seconds to wait until a network request is terminated.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+49"/>
+        <source>s</source>
+        <translation type="unfinished">秒</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Console</source>
+        <translation type="unfinished">主控台</translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>Log History &amp;Limit:</source>
+        <translation type="unfinished">日誌歷史上限(&amp;L)：</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Lines kept before the oldest ones are dropped.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+49"/>
+        <source> lines</source>
+        <translation type="unfinished"> 行</translation>
+    </message>
+    <message>
+        <location line="+43"/>
+        <source>&amp;Stop logging when log overflows</source>
+        <translation type="unfinished">日誌溢位時停止記錄(&amp;S)</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Old lines are not dropped; no new ones are written.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/AdvancedPage.h" line="+53"/>
+        <source>Tasks and console</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>AllVersionProxyModel</name>
@@ -566,62 +684,124 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <source>Appearance</source>
         <translation>外觀</translation>
     </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>AppearanceWidget</name>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+47"/>
         <source>Appearance:</source>
-        <translation>外觀：</translation>
+        <translation type="vanished">外觀：</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+23"/>
+        <source>Look</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+62"/>
+        <source>&amp;Appearance:</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+10"/>
+        <source>Light, dark, or whatever the operating system uses.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+85"/>
+        <source>&amp;Theme:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The colours and shapes of the whole launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
         <source>View widget themes folder.</source>
         <translation>看介面主題資料夾。</translation>
     </message>
     <message>
         <location line="+3"/>
-        <location line="+10"/>
+        <location line="+105"/>
         <source>Open Folder</source>
         <translation>拍開資料夾</translation>
     </message>
     <message>
-        <location line="-3"/>
+        <location line="-47"/>
+        <source>The icon set used for buttons and lists.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
         <source>View icon themes folder.</source>
         <translation>看圖示主題資料夾。</translation>
     </message>
     <message>
-        <location line="+42"/>
+        <location line="+53"/>
         <source>Reload All</source>
         <translation>全部重新載入</translation>
     </message>
     <message>
-        <location line="+7"/>
-        <source>Theme:</source>
-        <translation>主題：</translation>
+        <location line="+13"/>
+        <source>Fonts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>&amp;Launcher Font:</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+10"/>
+        <source>The font used everywhere in the launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+65"/>
+        <location line="+132"/>
+        <source> pt</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-75"/>
+        <source>Console Fo&amp;nt:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The font used in the game console.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Theme:</source>
+        <translation type="vanished">主題：</translation>
+    </message>
+    <message>
+        <location line="-321"/>
         <source>&amp;Icons:</source>
         <translation>圖示(&amp;I)：</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>Launcher Font:</source>
-        <translation>啟動器字型：</translation>
+        <translation type="vanished">啟動器字型：</translation>
     </message>
     <message>
-        <location line="+62"/>
         <source>Console Font:</source>
-        <translation>主控台字型：</translation>
+        <translation type="vanished">主控台字型：</translation>
     </message>
     <message>
-        <location line="+63"/>
+        <location line="+408"/>
         <source>Preview</source>
         <translation>預覽</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+169"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+174"/>
         <source>Windows-native themes follow your Windows appearance setting. To change light/dark, use Settings &gt; Personalization &gt; Colors in Windows.</source>
         <translation>Windows 原生主題會綴你的 Windows 外觀設定。若欲改淺色／深色，請用 Windows 內底的「設定 &gt; 個人化 &gt; 色彩」。</translation>
     </message>
@@ -674,7 +854,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
 <context>
     <name>Application</name>
     <message>
-        <location filename="../launcher/Application.cpp" line="+483"/>
+        <location filename="../launcher/Application.cpp" line="+487"/>
         <source>Could not create data folder</source>
         <translation>無法度建立資料資料夾</translation>
     </message>
@@ -726,7 +906,7 @@ Check that you have write permission for the data folder at %2. The launcher can
         <translation>設定</translation>
     </message>
     <message>
-        <location line="+69"/>
+        <location line="+79"/>
         <source>Loading icons…</source>
         <translation>咧載入圖示…</translation>
     </message>
@@ -1014,6 +1194,11 @@ Copy them into this portable folder? This will move your accounts, settings, and
         <location line="+45"/>
         <source>Version selected:</source>
         <translation>已經揀的版本：</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/atlauncher/AtlPage.h" line="+59"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -3143,6 +3328,11 @@ Instances skipped: %5</source>
         <source>Custom</source>
         <translation>自訂</translation>
     </message>
+    <message>
+        <location line="+1"/>
+        <source>Create</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>DataMigrationTask</name>
@@ -3604,6 +3794,25 @@ Are you sure?</source>
         <location filename="../launcher/ui/pages/global/DeveloperPage.h" line="+11"/>
         <source>Developer</source>
         <translation>開發人員</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>DiskSpaceTask</name>
+    <message>
+        <location filename="../launcher/minecraft/update/DiskSpaceTask.cpp" line="+16"/>
+        <source>Checking free disk space...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>Not enough disk space on %1: only %2 MiB are free, but the game needs more than that to download its files.
+Free up some space on that drive (or move the launcher data folder to a bigger one) and launch again.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4296,57 +4505,57 @@ Are you sure you want to do this?</source>
         <translation>編輯器(&amp;E)</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+53"/>
         <source>&amp;Text Editor</source>
         <translation>文字編輯器(&amp;T)</translation>
     </message>
     <message>
-        <location line="+15"/>
-        <location line="+47"/>
-        <location line="+79"/>
-        <location line="+60"/>
+        <location line="+20"/>
+        <location line="+81"/>
+        <location line="+137"/>
+        <location line="+84"/>
         <source>Browse</source>
         <translation>瀏覽</translation>
     </message>
     <message>
-        <location line="-177"/>
+        <location line="-293"/>
         <source>Used to edit component JSON files.</source>
         <translation>用來編輯元件 JSON 檔案。</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+45"/>
         <source>&amp;MCEdit</source>
         <translation>&amp;MCEdit</translation>
     </message>
     <message>
-        <location line="+30"/>
-        <location line="+79"/>
-        <location line="+60"/>
+        <location line="+20"/>
+        <location line="+137"/>
+        <location line="+84"/>
         <source>Check</source>
         <translation>檢查</translation>
     </message>
     <message>
-        <location line="-122"/>
+        <location line="-186"/>
         <source>&amp;Profilers</source>
         <translation>分析器(&amp;P)</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+21"/>
         <source>Profilers are accessible through the Launch dropdown menu.</source>
         <translation>分析器會當透過「啟動」下拉式選單使用。</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+61"/>
         <source>J&amp;Profiler</source>
         <translation>J&amp;Profiler</translation>
     </message>
     <message>
-        <location line="+60"/>
+        <location line="+84"/>
         <source>&amp;VisualVM</source>
         <translation>&amp;VisualVM</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.cpp" line="+101"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.cpp" line="+105"/>
         <source>JProfiler Folder</source>
         <translation>JProfiler 資料夾</translation>
     </message>
@@ -4440,6 +4649,11 @@ Are you sure you want to do this?</source>
         <location filename="../launcher/ui/pages/global/ExternalToolsPage.h" line="+53"/>
         <source>Tools</source>
         <translation>工具</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4550,6 +4764,11 @@ Are you sure you want to do this?</source>
         <location filename="../launcher/ui/pages/modplatform/import_ftb/ImportFTBPage.h" line="+43"/>
         <source>FTB App Import</source>
         <translation>FTB App 匯入</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4950,6 +5169,195 @@ Do you want to continue anyway?</source>
         <source>Source code: &lt;a href=%1&gt;%1&lt;/a&gt;</source>
         <translation>原始碼：&lt;a href=%1&gt;%1&lt;/a&gt;</translation>
     </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/flame/FlamePage.h" line="+63"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>FoldersPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.ui" line="+53"/>
+        <source>Locations</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>I&amp;nstances:</source>
+        <translation type="unfinished">執行個體(&amp;N)：</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Every instance gets its own folder in here.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
+        <location line="+86"/>
+        <location line="+86"/>
+        <location line="+89"/>
+        <location line="+86"/>
+        <location line="+86"/>
+        <source>Browse</source>
+        <translation type="unfinished">瀏覽</translation>
+    </message>
+    <message>
+        <location line="-385"/>
+        <source>&amp;Mods:</source>
+        <translation type="unfinished">模組(&amp;M)：</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>The mods folder new instances start with.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Downloads:</source>
+        <translation type="unfinished">下載(&amp;D)：</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where downloaded files are collected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Auto Java Download:</source>
+        <translation type="unfinished">自動 Java 下載(&amp;A)：</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Folder where PollyMC-Continued stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
+        <translation type="unfinished">PollyMC-Continued 儲存自動下載之 Java 版本的資料夾。請莫共這設做你的系統 Java 安裝所在。</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where auto-downloaded Java versions go.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Icons:</source>
+        <translation type="unfinished">圖示(&amp;I)：</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Custom icons shown in the instance list.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Skins:</source>
+        <translation type="unfinished">外觀(&amp;S)：</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where downloaded account skins are cached.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+35"/>
+        <source>Downloads folder behavior</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>When enabled, in addition to the downloads folder, its sub folders will also be searched when looking for resources (e.g. when looking for blocked mods on CurseForge).</source>
+        <translation type="unfinished">開啟了後，佇揣資源（比論佇 CurseForge 頂懸揣去予封鎖的模組）的時陣，除了下載資料夾以外，嘛會揣伊的子資料夾。</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Check &amp;subfolders for blocked mods</source>
+        <translation type="unfinished">檢查子資料夾來揣去予封鎖的模組(&amp;S)</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Also searches subfolders of the downloads folder when looking for blocked mods.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>When enabled, it will move blocked resources instead of copying them.</source>
+        <translation type="unfinished">開啟了後，會徙動去予封鎖的資源而非複製怹。</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Move blocked mods instead of copying them</source>
+        <translation type="unfinished">徙動去予封鎖的模組而非複製</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Moves blocked mods out of the downloads folder instead of copying them.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.cpp" line="+75"/>
+        <source>Instance Folder</source>
+        <translation type="unfinished">執行個體資料夾</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>You&apos;re trying to specify an instance folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
+        <translation type="unfinished">你當咧試指定一个路徑內底至少包含一个 &apos;!&apos; 的執行個體資料夾。已知 Java 佇這个情況下會發生問題，你的執行個體（真有可能）無法度啟動！</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Do you really want to use this path? Selecting &quot;No&quot; will close this and not alter your instance path.</source>
+        <translation type="unfinished">你敢真正欲用這个路徑？揀「否」會關掉這个視窗而且袂改你的執行個體路徑。</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>You&apos;re trying to specify an instance folder which was granted temporarily via Flatpak.
+This is known to cause problems. After a restart the launcher might break, because it will no longer have access to that directory.
+
+Granting %1 access to it via Flatseal is recommended.</source>
+        <translation type="unfinished">你當咧試指定一个透過 Flatpak 暫時授予存取權的執行個體資料夾。
+已知這會致使問題。重新啟動了後啟動器可能會拍歹，因為伊袂閣有彼个目錄的存取權。
+
+建議透過 Flatseal 授予 %1 彼个目錄的存取權。</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Do you want to proceed anyway?</source>
+        <translation type="unfinished">無論按怎攏欲繼續無？</translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Icons Folder</source>
+        <translation type="unfinished">圖示資料夾</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Mods Folder</source>
+        <translation type="unfinished">模組資料夾</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Downloads Folder</source>
+        <translation type="unfinished">下載資料夾</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Java Folder</source>
+        <translation type="unfinished">Java 資料夾</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Skins Folder</source>
+        <translation type="unfinished">外觀資料夾</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.h" line="+53"/>
+        <source>Folders</source>
+        <translation type="unfinished">資料夾</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>FoldersTask</name>
@@ -4993,6 +5401,11 @@ Do you want to continue anyway?</source>
         <location line="+40"/>
         <source>Note: Many recent FTB modpacks are also available from CurseForge!</source>
         <translation>注意：足濟近期的 FTB 模組包嘛會當佇 CurseForge 頂懸提著！</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/ftb/FtbPage.h" line="+61"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -5252,6 +5665,11 @@ Do you want to continue anyway?</source>
         <location filename="../launcher/ui/pages/modplatform/ImportPage.h" line="+55"/>
         <source>Import</source>
         <translation>匯入</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Create</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -5826,6 +6244,89 @@ They may still work, but if the game crashes, update or remove them first.</sour
     </message>
 </context>
 <context>
+    <name>InstancesPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/InstancesPage.ui" line="+53"/>
+        <source>Sort instances by</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>By &amp;name</source>
+        <translation type="unfinished">照名稱(&amp;N)</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>From A to Z.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>&amp;By last launched</source>
+        <translation type="unfinished">照頂擺啟動(&amp;B)</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The one you played most recently comes first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>By &amp;time played</source>
+        <translation type="unfinished">照遊玩時間(&amp;T)</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The one with the most hours played comes first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
+        <source>When you rename an instance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>Ask what to do</source>
+        <translation type="unfinished">問按怎處理</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Choose each time whether the folder is renamed too.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>Always rename the folder</source>
+        <translation type="unfinished">一律重新命名資料夾</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The instance&apos;s folder on disk follows its new name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>Never rename the folder</source>
+        <translation type="unfinished">永遠莫重新命名資料夾</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Only the display name changes. The folder keeps its name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/InstancesPage.h" line="+53"/>
+        <source>Instances</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>InstantiateTemplateTask</name>
     <message>
         <location filename="../launcher/InstanceTemplateTask.cpp" line="+271"/>
@@ -6050,6 +6551,11 @@ Are you sure?</source>
         <source>Java</source>
         <translation>Java</translation>
     </message>
+    <message>
+        <location line="+3"/>
+        <source>Minecraft</source>
+        <translation type="unfinished">Minecraft</translation>
+    </message>
 </context>
 <context>
     <name>JavaSettingsWidget</name>
@@ -6064,12 +6570,12 @@ Are you sure?</source>
         <translation>Java 安裝(&amp;L)</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+229"/>
         <source>Auto-&amp;detect Java version</source>
         <translation>自動偵測 Java 版本(&amp;D)</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="-132"/>
         <source>&amp;Detect</source>
         <translation>偵測(&amp;D)</translation>
     </message>
@@ -6079,7 +6585,7 @@ Are you sure?</source>
         <translation>瀏覽(&amp;B)</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+229"/>
         <source>Test S&amp;ettings</source>
         <translation>測試設定(&amp;E)</translation>
     </message>
@@ -6089,7 +6595,7 @@ Are you sure?</source>
         <translation>拍開 Java 下載器(&amp;D)</translation>
     </message>
     <message>
-        <location line="+38"/>
+        <location line="-67"/>
         <source>Automatically downloads and selects the Java build recommended by Mojang.</source>
         <translation>自動下載閣揀選 Mojang 建議的 Java 組建。</translation>
     </message>
@@ -6099,7 +6605,7 @@ Are you sure?</source>
         <translation>自動下載 Mojang Java(&amp;M)</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-141"/>
         <source>If enabled, the launcher will not check if an instance is compatible with the selected Java version.</source>
         <translation>若是開啟，啟動器袂檢查執行個體敢有佮所揀的 Java 版本相容。</translation>
     </message>
@@ -6109,12 +6615,22 @@ Are you sure?</source>
         <translation>跳過 Java 相容性檢查</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="-73"/>
         <source>Java &amp;Executable</source>
         <translation>Java 執行檔(&amp;E)</translation>
     </message>
     <message>
         <location line="+10"/>
+        <source>The Java binary the game is started with.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>Starts the game even if the Java version does not match what the instance asks for.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+37"/>
         <source>If enabled, the launcher won&apos;t prompt you to choose a Java version if one is not found on startup.</source>
         <translation>若是開啟，當啟動時揣無 Java 版本，啟動器袂提示你揀 Java 版本。</translation>
     </message>
@@ -6124,72 +6640,97 @@ Are you sure?</source>
         <translation>啟動時跳過 Java 設定提示</translation>
     </message>
     <message>
-        <location line="+29"/>
+        <location line="+7"/>
+        <source>Does not ask for a Java version when none is found yet.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
+        <source>Picks a fitting Java from the installed ones when needed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+47"/>
+        <source>Downloads the Java build recommended by Mojang when needed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+73"/>
         <source>Memor&amp;y</source>
         <translation>記憶體(&amp;Y)</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+65"/>
         <source>M&amp;inimum Memory Usage:</source>
         <translation>最小記憶體使用量(&amp;I)：</translation>
     </message>
     <message>
-        <location line="+18"/>
+        <location line="+10"/>
+        <location line="+46"/>
         <source>The amount of memory Minecraft is started with.</source>
         <translation>Minecraft 啟動時配置的記憶體量。</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <source>(-Xms)</source>
-        <translation>(-Xms)</translation>
+        <location line="+416"/>
+        <source>Passed to the JVM of every instance, in addition to the memory settings above.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+9"/>
+        <source>(-Xms)</source>
+        <translation type="vanished">(-Xms)</translation>
+    </message>
+    <message>
+        <location line="-331"/>
         <source>Ma&amp;ximum Memory Usage:</source>
         <translation>最大記憶體使用量(&amp;X)：</translation>
     </message>
     <message>
-        <location line="+18"/>
+        <location line="+10"/>
+        <location line="+46"/>
         <source>The maximum amount of memory Minecraft is allowed to use.</source>
         <translation>Minecraft 允許使用的最大記憶體量。</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>(-Xmx)</source>
-        <translation>(-Xmx)</translation>
+        <translation type="vanished">(-Xmx)</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+85"/>
         <source>&amp;PermGen Size:</source>
         <translation>PermGen 大小(&amp;P)：</translation>
     </message>
     <message>
-        <location line="+18"/>
+        <location line="+10"/>
+        <location line="+46"/>
         <source>The amount of memory available to store loaded Java classes.</source>
         <translation>會當用來儲存已經載入 Java 類別的記憶體量。</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>(-XX:PermSize)</source>
-        <translation>(-XX:PermSize)</translation>
+        <translation type="vanished">(-XX:PermSize)</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+68"/>
         <source>Warn when there is not enough free memory</source>
         <translation>會當用的記憶體無夠的時陣發出警告</translation>
     </message>
     <message>
         <location line="+7"/>
+        <source>Compares your choices with the memory installed in this computer.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
         <source>Memory Notice</source>
         <translation>記憶體通知</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+16"/>
         <source>Java Argumen&amp;ts</source>
         <translation>Java 引數(&amp;T)</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.cpp" line="+230"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.cpp" line="+237"/>
         <source>Find Java executable</source>
         <translation>揣 Java 執行檔</translation>
     </message>
@@ -6371,21 +6912,70 @@ You can change the Java version in the settings later.
         <source>Language</source>
         <translation>語言</translation>
     </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>LanguageSelectionWidget</name>
     <message>
-        <location filename="../launcher/ui/widgets/LanguageSelectionWidget.cpp" line="+92"/>
         <source>Don&apos;t see your language or the quality is poor?&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;Help us with translations!&lt;/a&gt;</source>
-        <translation>揣無你的語言抑是翻譯品質無好嗎？&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;鬥相共阮進行翻譯！&lt;/a&gt;</translation>
+        <translation type="vanished">揣無你的語言抑是翻譯品質無好嗎？&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;鬥相共阮進行翻譯！&lt;/a&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location filename="../launcher/ui/widgets/LanguageSelectionWidget.cpp" line="+411"/>
+        <source>Don&apos;t see your language or the quality is poor?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Help translate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
         <source>Use system regional standards</source>
         <translation>用系統地區標準</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+1"/>
+        <source>Search languages...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>All</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Complete</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Needs work</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Show every language</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Languages that are 95% translated or more</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Languages below 95% translated</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+85"/>
         <source>Language picked automatically from your region (%1). Not right? Choose another one above.</source>
         <translation>已經照你的地區自動揀語言（%1）。無對嗎？請佇頂懸揀別種語言。</translation>
     </message>
@@ -6702,52 +7292,43 @@ You may have to fix your mods because the game is still logging to files and lik
 <context>
     <name>LauncherPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+56"/>
         <source>User Interface</source>
-        <translation>使用者介面</translation>
+        <translation type="vanished">使用者介面</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Instance Sorting</source>
-        <translation>執行個體排序</translation>
+        <translation type="vanished">執行個體排序</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>By &amp;name</source>
-        <translation>照名稱(&amp;N)</translation>
+        <translation type="vanished">照名稱(&amp;N)</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>&amp;By last launched</source>
-        <translation>照頂擺啟動(&amp;B)</translation>
+        <translation type="vanished">照頂擺啟動(&amp;B)</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>By &amp;time played</source>
-        <translation>照遊玩時間(&amp;T)</translation>
+        <translation type="vanished">照遊玩時間(&amp;T)</translation>
     </message>
     <message>
-        <location line="+26"/>
         <source>Instance Renaming</source>
-        <translation>執行個體重新命名</translation>
+        <translation type="vanished">執行個體重新命名</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Ask what to do</source>
-        <translation>問按怎處理</translation>
+        <translation type="vanished">問按怎處理</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Always rename the folder</source>
-        <translation>一律重新命名資料夾</translation>
+        <translation type="vanished">一律重新命名資料夾</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Never rename the folder</source>
-        <translation>永遠莫重新命名資料夾</translation>
+        <translation type="vanished">永遠莫重新命名資料夾</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+247"/>
         <source>The menubar is more friendly for keyboard-driven interaction.</source>
         <translation>功能表列對鍵盤導覽操作較友善。</translation>
     </message>
@@ -6757,12 +7338,27 @@ You may have to fix your mods because the game is still logging to files and lik
         <translation>用功能表列取代工具列(&amp;R)</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="-148"/>
         <source>Updater</source>
         <translation>更新程式</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="-49"/>
+        <source>Startup and closing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Opens your most recently played instance as soon as the launcher starts.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>Keeps the launcher running in the background when you close its window.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
         <source>Check for updates automatically</source>
         <translation>自動檢查更新</translation>
     </message>
@@ -6837,23 +7433,47 @@ You may have to fix your mods because the game is still logging to files and lik
         <translation>macOS 組建猶未支援更新功能：這需要經過程式碼簽署的應用程式以及專案這馬無提供的已經簽署更新摘要。</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+64"/>
+        <source>Shares the name of your running instance as your Discord activity.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/global/LauncherPage.h" line="+59"/>
         <source>General</source>
         <translation>一般</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="-230"/>
         <source>Auto-launch last played instance on startup</source>
         <translation>啟動時自動啟動頂擺遊玩的執行個體</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+20"/>
         <source>Minimize to system tray instead of closing</source>
         <translation>關掉的時陣最小化到系統匣而非結束程式</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+162"/>
+        <source>Interface</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>The menubar is friendlier for keyboard-driven use.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Integrations</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>When enabled, the launcher shares the name of your running instance with Discord Rich Presence. Turning this off hides launcher activity from your Discord status.</source>
         <translation>開啟了後，啟動器會佮 Discord Rich Presence 分享你執行中的執行個體名稱。關掉這个選項會佇你的 Discord 狀態內底藏起啟動器活動。</translation>
     </message>
@@ -6863,238 +7483,189 @@ You may have to fix your mods because the game is still logging to files and lik
         <translation>佇 Discord 頂懸顯示你咧耍的內容</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Folders</source>
-        <translation>資料夾</translation>
+        <translation type="vanished">資料夾</translation>
     </message>
     <message>
-        <location line="+9"/>
-        <location line="+20"/>
-        <location line="+27"/>
-        <location line="+33"/>
-        <location line="+7"/>
-        <location line="+10"/>
         <source>Browse</source>
-        <translation>瀏覽</translation>
+        <translation type="vanished">瀏覽</translation>
     </message>
     <message>
-        <location line="-90"/>
         <source>&amp;Auto Java Download:</source>
-        <translation>自動 Java 下載(&amp;A)：</translation>
+        <translation type="vanished">自動 Java 下載(&amp;A)：</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Folder where PollyMC-Continued stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
-        <translation>PollyMC-Continued 儲存自動下載之 Java 版本的資料夾。請莫共這設做你的系統 Java 安裝所在。</translation>
+        <translation type="vanished">PollyMC-Continued 儲存自動下載之 Java 版本的資料夾。請莫共這設做你的系統 Java 安裝所在。</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>&amp;Skins:</source>
-        <translation>外觀(&amp;S)：</translation>
+        <translation type="vanished">外觀(&amp;S)：</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>&amp;Mods:</source>
-        <translation>模組(&amp;M)：</translation>
+        <translation type="vanished">模組(&amp;M)：</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>&amp;Downloads:</source>
-        <translation>下載(&amp;D)：</translation>
+        <translation type="vanished">下載(&amp;D)：</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>I&amp;nstances:</source>
-        <translation>執行個體(&amp;N)：</translation>
+        <translation type="vanished">執行個體(&amp;N)：</translation>
     </message>
     <message>
-        <location line="+40"/>
         <source>&amp;Icons:</source>
-        <translation>圖示(&amp;I)：</translation>
+        <translation type="vanished">圖示(&amp;I)：</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Mods and Modpacks</source>
-        <translation>模組與模組包</translation>
+        <translation type="vanished">模組與模組包</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>When enabled, in addition to the downloads folder, its sub folders will also be searched when looking for resources (e.g. when looking for blocked mods on CurseForge).</source>
-        <translation>開啟了後，佇揣資源（比論佇 CurseForge 頂懸揣去予封鎖的模組）的時陣，除了下載資料夾以外，嘛會揣伊的子資料夾。</translation>
+        <translation type="vanished">開啟了後，佇揣資源（比論佇 CurseForge 頂懸揣去予封鎖的模組）的時陣，除了下載資料夾以外，嘛會揣伊的子資料夾。</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Check &amp;subfolders for blocked mods</source>
-        <translation>檢查子資料夾來揣去予封鎖的模組(&amp;S)</translation>
+        <translation type="vanished">檢查子資料夾來揣去予封鎖的模組(&amp;S)</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>When enabled, it will move blocked resources instead of copying them.</source>
-        <translation>開啟了後，會徙動去予封鎖的資源而非複製怹。</translation>
+        <translation type="vanished">開啟了後，會徙動去予封鎖的資源而非複製怹。</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Move blocked mods instead of copying them</source>
-        <translation>徙動去予封鎖的模組而非複製</translation>
+        <translation type="vanished">徙動去予封鎖的模組而非複製</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Store version information provided by mod providers (like Modrinth or CurseForge) for mods.</source>
-        <translation>儲存由模組提供者（親像 Modrinth 抑是 CurseForge）提供的模組版本資訊。</translation>
+        <translation type="vanished">儲存由模組提供者（親像 Modrinth 抑是 CurseForge）提供的模組版本資訊。</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Keep track of mod metadata</source>
-        <translation>追蹤模組中繼資料</translation>
+        <translation type="vanished">追蹤模組中繼資料</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Disabling mod metadata may also disable some QoL features, such as mod updating!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;警告&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;：關掉模組中繼資料嘛可能會關掉有寡便利功能，比論講模組更新！&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;警告&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;：關掉模組中繼資料嘛可能會關掉有寡便利功能，比論講模組更新！&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Automatically detect, install, and update mod dependencies.</source>
-        <translation>自動偵測、安裝閣更新模組相依性。</translation>
+        <translation type="vanished">自動偵測、安裝閣更新模組相依性。</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Install dependencies automatically</source>
-        <translation>自動安裝相依性</translation>
+        <translation type="vanished">自動安裝相依性</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Currently this just shows mods which are not marked as compatible with the current Minecraft version.</source>
-        <translation>這馬這干焦會顯示無標記做佮這馬 Minecraft 版本相容的模組。</translation>
+        <translation type="vanished">這馬這干焦會顯示無標記做佮這馬 Minecraft 版本相容的模組。</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Detect and show mod incompatibilities (experimental)</source>
-        <translation>偵測閣顯示模組無相容性（實驗性）</translation>
+        <translation type="vanished">偵測閣顯示模組無相容性（實驗性）</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>When creating a new modpack instance, suggest updating an existing instance instead.</source>
-        <translation>建立新的模組包執行個體的時陣，建議改做更新現有的執行個體。</translation>
+        <translation type="vanished">建立新的模組包執行個體的時陣，建議改做更新現有的執行個體。</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Suggest to update an existing instance during modpack installation</source>
-        <translation>佇模組包安裝期間建議更新現有的執行個體</translation>
+        <translation type="vanished">佇模組包安裝期間建議更新現有的執行個體</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Console</source>
-        <translation>主控台</translation>
+        <translation type="vanished">主控台</translation>
     </message>
     <message>
-        <location line="+15"/>
         <source>Log History &amp;Limit:</source>
-        <translation>日誌歷史上限(&amp;L)：</translation>
+        <translation type="vanished">日誌歷史上限(&amp;L)：</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source> lines</source>
-        <translation> 行</translation>
+        <translation type="vanished"> 行</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>&amp;Stop logging when log overflows</source>
-        <translation>日誌溢位時停止記錄(&amp;S)</translation>
+        <translation type="vanished">日誌溢位時停止記錄(&amp;S)</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Tasks</source>
-        <translation>工作</translation>
+        <translation type="vanished">工作</translation>
     </message>
     <message>
-        <location line="+56"/>
         <source>s</source>
-        <translation>秒</translation>
+        <translation type="vanished">秒</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Retry Limit:</source>
-        <translation>重試上限：</translation>
+        <translation type="vanished">重試上限：</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Concurrent Download Limit:</source>
-        <translation>同時下載上限：</translation>
+        <translation type="vanished">同時下載上限：</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Seconds to wait until the requests are terminated</source>
-        <translation>終止請求進前等的秒數</translation>
+        <translation type="vanished">終止請求進前等的秒數</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>HTTP Timeout:</source>
-        <translation>HTTP 逾時：</translation>
+        <translation type="vanished">HTTP 逾時：</translation>
     </message>
     <message>
-        <location line="+26"/>
         <source>Concurrent Task Limit:</source>
-        <translation>同時工作上限：</translation>
+        <translation type="vanished">同時工作上限：</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+109"/>
         <source>Instance Folder</source>
-        <translation>執行個體資料夾</translation>
+        <translation type="vanished">執行個體資料夾</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>You&apos;re trying to specify an instance folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
-        <translation>你當咧試指定一个路徑內底至少包含一个 &apos;!&apos; 的執行個體資料夾。已知 Java 佇這个情況下會發生問題，你的執行個體（真有可能）無法度啟動！</translation>
+        <translation type="vanished">你當咧試指定一个路徑內底至少包含一个 &apos;!&apos; 的執行個體資料夾。已知 Java 佇這个情況下會發生問題，你的執行個體（真有可能）無法度啟動！</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Do you really want to use this path? Selecting &quot;No&quot; will close this and not alter your instance path.</source>
-        <translation>你敢真正欲用這个路徑？揀「否」會關掉這个視窗而且袂改你的執行個體路徑。</translation>
+        <translation type="vanished">你敢真正欲用這个路徑？揀「否」會關掉這个視窗而且袂改你的執行個體路徑。</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>You&apos;re trying to specify an instance folder which was granted temporarily via Flatpak.
 This is known to cause problems. After a restart the launcher might break, because it will no longer have access to that directory.
 
 Granting %1 access to it via Flatseal is recommended.</source>
-        <translation>你當咧試指定一个透過 Flatpak 暫時授予存取權的執行個體資料夾。
+        <translation type="vanished">你當咧試指定一个透過 Flatpak 暫時授予存取權的執行個體資料夾。
 已知這會致使問題。重新啟動了後啟動器可能會拍歹，因為伊袂閣有彼个目錄的存取權。
 
 建議透過 Flatseal 授予 %1 彼个目錄的存取權。</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Do you want to proceed anyway?</source>
-        <translation>無論按怎攏欲繼續無？</translation>
+        <translation type="vanished">無論按怎攏欲繼續無？</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Icons Folder</source>
-        <translation>圖示資料夾</translation>
+        <translation type="vanished">圖示資料夾</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Mods Folder</source>
-        <translation>模組資料夾</translation>
+        <translation type="vanished">模組資料夾</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Downloads Folder</source>
-        <translation>下載資料夾</translation>
+        <translation type="vanished">下載資料夾</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Java Folder</source>
-        <translation>Java 資料夾</translation>
+        <translation type="vanished">Java 資料夾</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Skins Folder</source>
-        <translation>外觀資料夾</translation>
+        <translation type="vanished">外觀資料夾</translation>
     </message>
     <message>
-        <location line="+106"/>
+        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+133"/>
         <source>Updates are mandatory: the launcher checks at startup and every 30 minutes.</source>
         <translation>更新是強制性的：啟動器會佇啟動時以及逐 30 分鐘檢查一擺。</translation>
     </message>
@@ -7340,6 +7911,11 @@ Should it be removed now?</source>
         <location line="+0"/>
         <source>Are you sure you want to remove pack %1?</source>
         <translation>你敢確定欲提掉模組包 %1？</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/legacy_ftb/Page.h" line="+66"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -9007,7 +9583,7 @@ Make sure you also trust the URL.
 <context>
     <name>MinecraftInstance</name>
     <message>
-        <location filename="../launcher/minecraft/MinecraftInstance.cpp" line="+314"/>
+        <location filename="../launcher/minecraft/MinecraftInstance.cpp" line="+315"/>
         <source>&amp;Launch</source>
         <translation>啟動(&amp;L)</translation>
     </message>
@@ -9086,6 +9662,7 @@ Make sure you also trust the URL.
     <name>MinecraftPage</name>
     <message>
         <location filename="../launcher/ui/pages/global/MinecraftPage.h" line="+54"/>
+        <location line="+3"/>
         <source>Minecraft</source>
         <translation>Minecraft</translation>
     </message>
@@ -9122,7 +9699,7 @@ Make sure you also trust the URL.
 <context>
     <name>MinecraftSettingsWidget</name>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+29"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+32"/>
         <source>Open &amp;Global Settings</source>
         <translation>拍開全域設定(&amp;G)</translation>
     </message>
@@ -9132,17 +9709,22 @@ Make sure you also trust the URL.
         <translation>遮的設定會覆寫全域設定。</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+14"/>
         <source>General</source>
         <translation>一般</translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location line="+60"/>
         <source>Game &amp;Window</source>
         <translation>遊戲視窗(&amp;W)</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
+        <source>Start the game in a maximized window instead of the size below.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
         <source>The base game only supports resolution. In order to simulate the maximized behavior the current implementation approximates the maximum display size.</source>
         <translation>基礎遊戲干焦支援解析度。為著模擬最大化行為，這馬的實作會近似上大顯示器大細。</translation>
     </message>
@@ -9152,42 +9734,56 @@ Make sure you also trust the URL.
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;警告&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;：最大化選項可能無佇所有 Minecraft 版本頂懸得著完整支援。&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+58"/>
+        <source>Size of the game window, in pixels</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+94"/>
+        <source>px</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+17"/>
         <source>When the game window closes, quit the launcher</source>
         <translation>當遊戲視窗關掉的時陣，結束啟動器</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-179"/>
         <source>Start Minecraft maximized</source>
         <translation>用最大化啟動 Minecraft</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+172"/>
         <source>When the game window opens, hide the launcher</source>
         <translation>當遊戲視窗拍開的時陣，藏起啟動器</translation>
     </message>
     <message>
-        <location line="+70"/>
+        <location line="-114"/>
         <source>&amp;Window Size:</source>
         <translation>視窗大細(&amp;W)：</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+66"/>
         <source>×</source>
         <translation>×</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>pixels</source>
-        <translation>像素</translation>
+        <translation type="vanished">像素</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+83"/>
+        <source>Pre&amp;set</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+29"/>
         <source>&amp;Console Window</source>
         <translation>主控台視窗(&amp;C)</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>When the game is launched, show the console window</source>
         <translation>當遊戲啟動的時陣，顯示主控台視窗</translation>
     </message>
@@ -9207,19 +9803,19 @@ Make sure you also trust the URL.
         <translation>全域資料包(&amp;G)</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>Allows installing data packs across all worlds if an applicable mod is installed.
 It is most likely you will need to change the path - please refer to the mod&apos;s website.</source>
         <translation>若是已經安裝適用的模組，就允許佇所有世界內底共用安裝資料包。
 你真有可能需要改路徑 - 請看彼个模組的網站。</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+14"/>
         <source>Folder Path</source>
         <translation>資料夾路徑</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+15"/>
         <source>datapacks</source>
         <translation>datapacks</translation>
     </message>
@@ -9234,7 +9830,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>遊戲時間(&amp;T)</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>Show time spent &amp;playing instances</source>
         <translation>顯示耍執行個體的時間(&amp;P)</translation>
     </message>
@@ -9259,17 +9855,17 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>覆寫預設帳號(&amp;D)</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>Account:</source>
         <translation>帳號：</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+36"/>
         <source>Enable Auto-&amp;join</source>
         <translation>開啟自動加入(&amp;J)</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+37"/>
         <source>Singleplayer world:</source>
         <translation>單人遊戲世界：</translation>
     </message>
@@ -9284,7 +9880,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>覆寫模組下載載入器(&amp;L)</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>NeoForge</source>
         <translation>NeoForge</translation>
     </message>
@@ -9339,17 +9935,17 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>Java</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+39"/>
         <source>Tweaks</source>
         <translation>調校</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+51"/>
         <source>&amp;Legacy Tweaks</source>
         <translation>舊版調校(&amp;L)</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+30"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Emulates usages of old online services which are no longer operating.&lt;/p&gt;&lt;p&gt;Current fixes include: skin and online mode support.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;模擬已經無閣運作之舊版線上服務的使用。&lt;/p&gt;&lt;p&gt;這馬的修復包含：外觀與線上模式支援。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -9374,12 +9970,12 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>&amp;OpenAL 函式庫路徑：</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+20"/>
         <source>Use system installation of GLFW</source>
         <translation>用系統安裝的 GLFW</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>Use system installation of OpenAL</source>
         <translation>用系統安裝的 OpenAL</translation>
     </message>
@@ -9389,7 +9985,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>效能(&amp;P)</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+30"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable Feral Interactive&apos;s GameMode, to potentially improve gaming performance.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;開啟 Feral Interactive 的 GameMode，來潛在地提升遊戲效能。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -9399,7 +9995,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>開啟 Feral GameMode</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable MangoHud&apos;s advanced performance overlay.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;開啟 MangoHud 的進階效能覆疊介面。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -9409,7 +10005,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>開啟 MangoHud</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Use the discrete GPU instead of the primary GPU.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;用獨立 GPU 而非主要 GPU。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -9419,7 +10015,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>用獨立 GPU</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>Use Zink, a Mesa OpenGL driver that implements OpenGL on top of Vulkan. Performance may vary depending on the situation. Note: If no suitable Vulkan driver is found, software rendering will be used.</source>
         <translation>用 Zink，這是一个佇 Vulkan 頂懸實作 OpenGL 的 Mesa OpenGL 驅動程式。效能可能會看情況無仝。注意：若是揣無合適的 Vulkan 驅動程式，就會用軟體算圖。</translation>
     </message>
@@ -9429,7 +10025,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>用 Zink</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>Runs OpenGL on the CPU (Mesa llvmpipe). Use this only if Minecraft crashes at startup because your graphics hardware or driver is too old or missing. It works on almost any PC but is slow. The renderer (about 40 MB) is downloaded once on the first launch.</source>
         <translation>佇 CPU 頂懸執行 OpenGL (Mesa llvmpipe)。干焦當 Minecraft 因為顯示卡硬體抑是驅動程式傷舊抑是遺失而佇啟動時崩潰的時陣才用這个選項。伊差不多佇任何電腦頂懸攏會當運作，毋過速度較慢。算圖器（約 40 MB）會佇頭擺啟動時下載一擺。</translation>
     </message>
@@ -9454,7 +10050,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>環境變數</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+60"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+80"/>
         <source>Custom</source>
         <translation>自訂</translation>
     </message>
@@ -9464,7 +10060,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>快速解析度預設集</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+24"/>
         <source>Show time &amp;playing this instance</source>
         <translation>顯示耍這个執行個體的時間(&amp;P)</translation>
     </message>
@@ -9489,7 +10085,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>佇你的系統頂懸揣無 MangoHud。</translation>
     </message>
     <message>
-        <location line="+68"/>
+        <location line="+82"/>
         <location line="+7"/>
         <source>Path to %1 library file</source>
         <translation>%1 函式庫檔案的路徑</translation>
@@ -10499,6 +11095,94 @@ Please update %1!</source>
         <source>Modrinth</source>
         <translation>Modrinth</translation>
     </message>
+    <message>
+        <location line="+1"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>ModsPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/ModsPage.ui" line="+53"/>
+        <source>Mod management</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Store version information provided by mod providers (like Modrinth or CurseForge) for mods.</source>
+        <translation type="unfinished">儲存由模組提供者（親像 Modrinth 抑是 CurseForge）提供的模組版本資訊。</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Keep track of mod metadata</source>
+        <translation type="unfinished">追蹤模組中繼資料</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Stores version info from Modrinth and CurseForge, which mod updating relies on.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Disabling mod metadata may also disable some QoL features, such as mod updating!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;警告&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;：關掉模組中繼資料嘛可能會關掉有寡便利功能，比論講模組更新！&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Automatically detect, install, and update mod dependencies.</source>
+        <translation type="unfinished">自動偵測、安裝閣更新模組相依性。</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Install dependencies automatically</source>
+        <translation type="unfinished">自動安裝相依性</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Detects, installs and updates the mods that other mods need.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Currently this just shows mods which are not marked as compatible with the current Minecraft version.</source>
+        <translation type="unfinished">這馬這干焦會顯示無標記做佮這馬 Minecraft 版本相容的模組。</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Detect and show mod incompatibilities (experimental)</source>
+        <translation type="unfinished">偵測閣顯示模組無相容性（實驗性）</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Flags mods that aren&apos;t marked as compatible with the instance&apos;s Minecraft version.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>When creating a new modpack instance, suggest updating an existing instance instead.</source>
+        <translation type="unfinished">建立新的模組包執行個體的時陣，建議改做更新現有的執行個體。</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Suggest to update an existing instance during modpack installation</source>
+        <translation type="unfinished">佇模組包安裝期間建議更新現有的執行個體</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>When you install a modpack, offers to update an existing instance of it instead.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/ModsPage.h" line="+53"/>
+        <source>Mods and modpacks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Minecraft</source>
+        <translation type="unfinished">Minecraft</translation>
+    </message>
 </context>
 <context>
     <name>MultipleOptionsTask</name>
@@ -10516,7 +11200,7 @@ Please update %1!</source>
 <context>
     <name>MyReportsDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+162"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+177"/>
         <location line="+4"/>
         <source>My Reports</source>
         <translation>我的回報</translation>
@@ -10711,7 +11395,7 @@ Please update %1!</source>
         <translation>拍開說明按怎共啟動器加入去防毒軟體排除清單的指南。</translation>
     </message>
     <message>
-        <location line="+75"/>
+        <location line="+83"/>
         <source>This looks like a connection problem on your side, not a launcher bug. Please don&apos;t report it unless it keeps happening on a working connection.</source>
         <translation>這看起來親像是你這爿的連線問題，毋是啟動器的錯誤。除非佇正常運作的連線頂懸一直發生，無請莫回報這个問題。</translation>
     </message>
@@ -10721,7 +11405,17 @@ Please update %1!</source>
         <translation>顯示所有失敗的 URL</translation>
     </message>
     <message>
-        <location line="+64"/>
+        <location line="+21"/>
+        <source>This is a problem with free space on your drive, not a launcher bug. Free up some space, then press Retry.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>Show every file that failed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+61"/>
         <source>Network error: %1</source>
         <translation>網路錯誤：%1</translation>
     </message>
@@ -10763,7 +11457,7 @@ Please update %1!</source>
     <name>NewInstanceDialog</name>
     <message>
         <location filename="../launcher/ui/dialogs/NewInstanceDialog.ui" line="+17"/>
-        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="+208"/>
+        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="+207"/>
         <source>New Instance</source>
         <translation>新增執行個體</translation>
     </message>
@@ -10778,12 +11472,12 @@ Please update %1!</source>
         <translation>名稱(&amp;N)：</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="-113"/>
+        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="-112"/>
         <source>No group</source>
         <translation>無群組</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+21"/>
         <source>OK</source>
         <translation>確定</translation>
     </message>
@@ -11217,19 +11911,23 @@ Are you sure?</source>
 <context>
     <name>PageContainer</name>
     <message>
-        <location filename="../launcher/ui/widgets/PageContainer.cpp" line="+388"/>
-        <location line="+44"/>
         <source>Search settings…</source>
-        <translation>揣尋設定…</translation>
+        <translation type="vanished">揣尋設定…</translation>
     </message>
     <message>
-        <location line="-43"/>
-        <location line="+44"/>
+        <location filename="../launcher/ui/widgets/PageContainer.cpp" line="+450"/>
+        <location line="+165"/>
+        <source>Search Settings...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-164"/>
+        <location line="+165"/>
         <source>Search all settings (Ctrl+F). Several words narrow the results down.</source>
         <translation>揣尋所有設定 (Ctrl+F)。濟个字詞會當縮小揣尋結果範圍。</translation>
     </message>
     <message>
-        <location line="+297"/>
+        <location line="+328"/>
         <source>No settings match &quot;%1&quot;</source>
         <translation>無符合「%1」的設定</translation>
     </message>
@@ -11242,9 +11940,14 @@ Are you sure?</source>
 <context>
     <name>PageDialog</name>
     <message>
-        <location filename="../launcher/ui/pagedialog/PageDialog.cpp" line="+47"/>
+        <location filename="../launcher/ui/pagedialog/PageDialog.cpp" line="+106"/>
         <source>&amp;OK</source>
         <translation>確定(&amp;O)</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>&amp;Apply</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+1"/>
@@ -12278,17 +12981,17 @@ HTTP 狀態：%2</translation>
 <context>
     <name>ProxyPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+32"/>
+        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+50"/>
         <source>This only applies to the launcher. Minecraft does not accept proxy settings.</source>
         <translation>這干焦適用於啟動器。Minecraft 無接受 Proxy 設定。</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+16"/>
         <source>Type</source>
         <translation>類型</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+42"/>
         <source>Uses your system&apos;s default proxy settings.</source>
         <translation>用你系統的預設 Proxy 設定。</translation>
     </message>
@@ -12299,41 +13002,81 @@ HTTP 狀態：%2</translation>
     </message>
     <message>
         <location line="+10"/>
+        <source>Reads the address and port from your operating system.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
         <source>&amp;None</source>
         <translation>無(&amp;N)</translation>
     </message>
     <message>
         <location line="+10"/>
+        <source>Connects directly; no proxy is used.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
         <source>&amp;SOCKS5</source>
         <translation>&amp;SOCKS5</translation>
     </message>
     <message>
         <location line="+10"/>
+        <source>Routes the launcher&apos;s traffic through a SOCKS5 server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
         <source>&amp;HTTP</source>
         <translation>&amp;HTTP</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+10"/>
+        <source>Routes the launcher&apos;s traffic through an HTTP server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
         <source>&amp;Address and Port</source>
         <translation>位址與連接埠(&amp;A)</translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+59"/>
+        <source>Server &amp;address:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Host name or IP address and port of the proxy server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+65"/>
         <source>Authentication</source>
         <translation>驗證</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+59"/>
         <source>&amp;Username:</source>
         <translation>使用者名稱(&amp;U)：</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+10"/>
+        <source>Only needed if the proxy asks for a login.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+76"/>
         <source>&amp;Password:</source>
         <translation>密碼(&amp;P)：</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+10"/>
+        <source>Sent to the proxy server only.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+41"/>
         <source>Note: Proxy username and password are stored in plain text inside the launcher&apos;s configuration file!</source>
         <translation>注意：Proxy 使用者名稱與密碼是用明文儲存佇啟動器的設定檔內底！</translation>
     </message>
@@ -12341,6 +13084,11 @@ HTTP 狀態：%2</translation>
         <location filename="../launcher/ui/pages/global/ProxyPage.h" line="+56"/>
         <source>Proxy</source>
         <translation>Proxy</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -12363,7 +13111,7 @@ HTTP 狀態：%2</translation>
         <translation>你傳送的回報傷過濟。請放慢速度，佇大約 %1 了後閣試。</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+25"/>
         <source>Waiting for a dev to check it</source>
         <translation>咧等開發人員檢查</translation>
     </message>
@@ -12394,7 +13142,7 @@ HTTP 狀態：%2</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-199"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-211"/>
         <source>Fixed</source>
         <translation>已經修復</translation>
     </message>
@@ -12405,7 +13153,7 @@ HTTP 狀態：%2</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+8"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+20"/>
         <source>Won&apos;t be fixed</source>
         <translation>袂修復</translation>
     </message>
@@ -12424,6 +13172,36 @@ HTTP 狀態：%2</translation>
         <location line="+2"/>
         <source>Not caused by the launcher - most likely a mod, Java or the game</source>
         <translation>毋是啟動器造成的 - 上有可能來自模組、Java 抑是遊戲</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A connection problem on your side - check your internet, VPN, proxy or firewall, then try again</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Not enough free disk space - free up space on the drive the launcher uses, then try again</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Already fixed - please update the launcher to the latest version</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Blocked by antivirus software or folder permissions - add the launcher and its folder to your antivirus exclusions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A secure connection problem - check your computer&apos;s date and time, and turn off HTTPS scanning in your antivirus or proxy</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A server was down or overloaded (Mojang, Microsoft or a mod site) - please try again later</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+2"/>
@@ -13282,7 +14060,7 @@ Error message: %3</source>
         <translation>共這个錯誤傳送予 PollyMC 開發人員</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-23"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-35"/>
         <source>Waiting</source>
         <translation>等候中</translation>
     </message>
@@ -13308,6 +14086,36 @@ Error message: %3</source>
     </message>
     <message>
         <location line="+4"/>
+        <source>Network</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Disk space</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Update needed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Antivirus</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Secure connection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Server down</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
         <source>Planned</source>
         <translation>已經規劃</translation>
     </message>
@@ -15964,6 +16772,11 @@ inheritsFrom is missing</source>
         <source> by </source>
         <translation> 作者：</translation>
     </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/technic/TechnicPage.h" line="+63"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>TexturePackFolderModel</name>
@@ -16170,7 +16983,7 @@ Are you sure?</source>
 <context>
     <name>TranslationsModel</name>
     <message>
-        <location filename="../launcher/translations/TranslationsModel.cpp" line="+389"/>
+        <location filename="../launcher/translations/TranslationsModel.cpp" line="+391"/>
         <source>%1:
 %2 translated
 %3 fuzzy

@@ -4,7 +4,7 @@
 <context>
     <name>APIPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+233"/>
+        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+545"/>
         <source>&amp;Microsoft Authentication</source>
         <translation>&amp;ការផ្ទៀងផ្ទាត់អត្តសញ្ញាណរបស់ Microsoft</translation>
     </message>
@@ -21,7 +21,7 @@
         <translation type="vanished">បញ្ចូលលេខសម្គាល់អតិថិជនផ្ទាល់ខ្លួនសម្រាប់ការផ្ទៀងផ្ទាត់អត្តសញ្ញាណរបស់ Microsoft នៅទីនេះ។</translation>
     </message>
     <message>
-        <location line="-189"/>
+        <location line="-501"/>
         <source>&amp;Pastebin Service</source>
         <translation>&amp;សេវា Pastebin</translation>
     </message>
@@ -30,12 +30,12 @@
         <translation type="vanished">បញ្ចូល Token API ផ្ទាល់ខ្លួនសម្រាប់ Modrinth នៅទីនេះ។</translation>
     </message>
     <message>
-        <location line="+215"/>
+        <location line="+520"/>
         <source>Note: you probably don&apos;t need to set this if logging in via Microsoft Authentication already works.</source>
         <translation>ចំណាំ៖ អ្នកប្រហែលជាមិនចាំបាច់កំណត់វាទេ បើការចូលប្រើតាមរយៈការផ្ទៀងផ្ទាត់អត្តសញ្ញាណរបស់ Microsoft ដំណើរការរួចហើយ។</translation>
     </message>
     <message>
-        <location line="-58"/>
+        <location line="-129"/>
         <source>User Agent</source>
         <translation>ភ្នាក់ងារអ្នកប្រើប្រាស់</translation>
     </message>
@@ -48,108 +48,118 @@
         <translation type="vanished">ការកំណត់ផ្សេងៗ</translation>
     </message>
     <message>
-        <location line="-151"/>
+        <location line="-332"/>
         <source>Paste Service &amp;Type</source>
         <translation>សេវាដាក់បិទ &amp;ប្រភេទ</translation>
     </message>
     <message>
-        <location line="+30"/>
-        <location line="+45"/>
-        <location line="+32"/>
-        <location line="+50"/>
-        <location line="+45"/>
-        <location line="+116"/>
-        <location line="+50"/>
+        <location line="+92"/>
+        <location line="+77"/>
+        <location line="+74"/>
+        <location line="+144"/>
+        <location line="+93"/>
+        <location line="+135"/>
+        <location line="+54"/>
         <source>Use Default</source>
         <translation>ប្រើលំនាំដើម</translation>
     </message>
     <message>
-        <location line="-328"/>
+        <location line="-590"/>
         <source>Note: you probably want to change or clear the Base URL after changing the paste service type.</source>
         <translation>ចំណាំ៖ អ្នកប្រហែលជាចង់ផ្លាស់ប្តូរ ឬជម្រះ URL មូលដ្ឋាន បន្ទាប់ពីបានផ្លាស់ប្តូរប្រភេទសេវាដាក់បិទ។</translation>
     </message>
     <message>
-        <location line="-20"/>
+        <location line="-69"/>
+        <source>Where &quot;Upload Log&quot; sends the game log.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
         <source>Base &amp;URL</source>
         <translation>មូលដ្ឋាន &amp;URL</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+39"/>
         <source>Meta&amp;data Server</source>
         <translation>ម៉ាស៊ីនមេ Meta&amp;data</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+42"/>
         <source>You can set this to a third-party metadata server to use patched libraries or other hacks.</source>
         <translation>អ្នកអាចកំណត់វាទៅម៉ាស៊ីនមេទិន្នន័យមេតាភាគីទីបី ដើម្បីប្រើបណ្ណាល័យដែលបានកែសម្រួល ឬការកែប្រែផ្សេងទៀត។</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+32"/>
         <source>Assets Server</source>
         <translation>ម៉ាស៊ីនមេ Assets</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+42"/>
         <source>You can set this to another server if you have problems with downloading assets.</source>
         <translation>អ្នកអាចកំណត់វាទៅម៉ាស៊ីនមេផ្សេងទៀត ប្រសិនបើអ្នកមានបញ្ហាក្នុងការទាញយក assets។</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+32"/>
         <source>Legacy FML Libraries Server</source>
         <translation>ម៉ាស៊ីនមេបណ្ណាល័យ Legacy FML</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+42"/>
         <source>You can set this to another server if you have problems with downloading legacy FML libraries (Minecraft 1.5.2 and earlier).</source>
         <translation>អ្នកអាចកំណត់វាទៅម៉ាស៊ីនមេផ្សេងទៀត ប្រសិនបើអ្នកមានបញ្ហាក្នុងការទាញយកបណ្ណាល័យ Legacy FML (Minecraft 1.5.2 និងមុននេះ)។</translation>
     </message>
     <message>
-        <location line="+41"/>
+        <location line="+76"/>
         <source>Enter a custom User Agent here. The special string $LAUNCHER_VER will be replaced with the version of the launcher.</source>
         <translation>បញ្ចូល User Agent ផ្ទាល់ខ្លួននៅទីនេះ។ ខ្សែអក្សរពិសេស $LAUNCHER_VER នឹងត្រូវបានជំនួសដោយកំណែរបស់កម្មវិធីបើក។</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+26"/>
         <source>&amp;API Keys</source>
         <translation>សោ &amp;API</translation>
     </message>
     <message>
-        <location line="+61"/>
+        <location line="+111"/>
         <source>Mod&amp;rinth</source>
         <translation>Mod&amp;rinth</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+38"/>
         <source>Use None</source>
         <translation>មិនប្រើអ្វីទាំងអស់</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+158"/>
+        <source>Downloads blocked CurseForge mods from Modrinth instead.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-177"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: you only need to set this to access private data. Read the &lt;a href=&quot;https://docs.modrinth.com/api/#authentication&quot;&gt;documentation&lt;/a&gt; for more information.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;ចំណាំ៖ អ្នកគ្រាន់តែត្រូវកំណត់វាដើម្បីចូលប្រើទិន្នន័យឯកជនប៉ុណ្ណោះ។ សូមអាន&lt;a href=&quot;https://docs.modrinth.com/api/#authentication&quot;&gt;ឯកសារ&lt;/a&gt;សម្រាប់ព័ត៌មានបន្ថែម។&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+29"/>
+        <location line="+50"/>
         <source>&amp;CurseForge</source>
         <translation>&amp;CurseForge</translation>
     </message>
     <message>
-        <location line="+29"/>
+        <location line="+19"/>
         <source>Note: you probably don&apos;t need to set this if CurseForge already works.</source>
         <translation>ចំណាំ៖ អ្នកប្រហែលជាមិនចាំបាច់កំណត់វាទេ ប្រសិនបើ CurseForge ដំណើរការរួចហើយ។</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+101"/>
         <source>Enable fallback to Modrinth for blocked mods</source>
         <translation>បើកការត្រឡប់ទៅ Modrinth សម្រាប់ mods ដែលត្រូវបានរារាំង</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="-54"/>
         <source>&amp;Technic</source>
         <translation>&amp;Technic</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: you only need to set this to access private data.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;ចំណាំ៖ អ្នកត្រូវការកំណត់វានៅពេលតែចង់ចូលប្រើទិន្នន័យឯកជនប៉ុណ្ណោះ។&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -169,6 +179,11 @@
         <location filename="../launcher/ui/pages/global/APIPage.h" line="+55"/>
         <source>Services</source>
         <translation>សេវាកម្ម</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -446,7 +461,7 @@
 <context>
     <name>AccountListPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+70"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+177"/>
         <source>&amp;Set Default</source>
         <translation>&amp;កំណត់ជាលំនាំដើម</translation>
     </message>
@@ -516,7 +531,7 @@
         <translation>ផ្លាស់ទី&amp;ចុះក្រោម</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+58"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+76"/>
         <source>Welcome!
 You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get started.</source>
         <translation>សូមស្វាគមន៍!
@@ -528,12 +543,12 @@ You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get
         <translation>គ្មាន client ID ការផ្ទៀងផ្ទាត់ Microsoft ត្រូវបានកំណត់ទេ។</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+20"/>
         <source>Context menu</source>
         <translation>ម៉ឺនុយបរិបទ</translation>
     </message>
     <message>
-        <location line="+38"/>
+        <location line="+31"/>
         <source>Please enter your desired username to add your offline account.</source>
         <translation>សូមបញ្ចូលឈ្មោះអ្នកប្រើប្រាស់ដែលអ្នកចង់បានដើម្បីបន្ថែមគណនីក្រៅបណ្តាញរបស់អ្នក។</translation>
     </message>
@@ -586,6 +601,109 @@ UUID របស់គណនីនៅដដែល ដូច្នេះវឌ្�
         <source>Accounts</source>
         <translation>គណនី</translation>
     </message>
+    <message>
+        <location line="+10"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>AdvancedPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/AdvancedPage.ui" line="+53"/>
+        <source>Tasks</source>
+        <translation type="unfinished">ភារកិច្ច</translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>Concurrent &amp;Task Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How many background tasks may run at the same time.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>Concurrent &amp;Download Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How many files may download at the same time.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>&amp;Retry Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How often a failed task is tried again before it gives up.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>Seconds to wait until the requests are terminated</source>
+        <translation type="unfinished">វិនាទីត្រូវរង់ចាំរហូតដល់សំណើត្រូវបានបញ្ចប់</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>HTTP &amp;Timeout:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Seconds to wait until a network request is terminated.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+49"/>
+        <source>s</source>
+        <translation type="unfinished">វិ.</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Console</source>
+        <translation type="unfinished">កុងសូល</translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>Log History &amp;Limit:</source>
+        <translation type="unfinished">&amp;ដែនកំណត់ប្រវត្តិកំណត់ហេតុ៖</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Lines kept before the oldest ones are dropped.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+49"/>
+        <source> lines</source>
+        <translation type="unfinished"> បន្ទាត់</translation>
+    </message>
+    <message>
+        <location line="+43"/>
+        <source>&amp;Stop logging when log overflows</source>
+        <translation type="unfinished">&amp;បញ្ឈប់ការកត់ត្រានៅពេលកំណត់ហេតុលើសចំណុះ</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Old lines are not dropped; no new ones are written.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/AdvancedPage.h" line="+53"/>
+        <source>Tasks and console</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>AllVersionProxyModel</name>
@@ -602,62 +720,124 @@ UUID របស់គណនីនៅដដែល ដូច្នេះវឌ្�
         <source>Appearance</source>
         <translation>រូបរាង</translation>
     </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>AppearanceWidget</name>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+47"/>
         <source>Appearance:</source>
-        <translation>រូបរាង៖</translation>
+        <translation type="vanished">រូបរាង៖</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+23"/>
+        <source>Look</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+62"/>
+        <source>&amp;Appearance:</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+10"/>
+        <source>Light, dark, or whatever the operating system uses.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+85"/>
+        <source>&amp;Theme:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The colours and shapes of the whole launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
         <source>View widget themes folder.</source>
         <translation>មើលថតផ្ទៃស្បែក widget។</translation>
     </message>
     <message>
         <location line="+3"/>
-        <location line="+10"/>
+        <location line="+105"/>
         <source>Open Folder</source>
         <translation>បើកថត</translation>
     </message>
     <message>
-        <location line="-3"/>
+        <location line="-47"/>
+        <source>The icon set used for buttons and lists.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
         <source>View icon themes folder.</source>
         <translation>មើលថតផ្ទៃស្បែករូបតំណាង។</translation>
     </message>
     <message>
-        <location line="+42"/>
+        <location line="+53"/>
         <source>Reload All</source>
         <translation>ផ្ទុកឡើងវិញទាំងអស់</translation>
     </message>
     <message>
-        <location line="+7"/>
-        <source>Theme:</source>
-        <translation>ផ្ទៃស្បែក៖</translation>
+        <location line="+13"/>
+        <source>Fonts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>&amp;Launcher Font:</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+10"/>
+        <source>The font used everywhere in the launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+65"/>
+        <location line="+132"/>
+        <source> pt</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-75"/>
+        <source>Console Fo&amp;nt:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The font used in the game console.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Theme:</source>
+        <translation type="vanished">ផ្ទៃស្បែក៖</translation>
+    </message>
+    <message>
+        <location line="-321"/>
         <source>&amp;Icons:</source>
         <translation>&amp;រូបតំណាង៖</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>Launcher Font:</source>
-        <translation>ពុម្ពអក្សរកម្មវិធីបើក៖</translation>
+        <translation type="vanished">ពុម្ពអក្សរកម្មវិធីបើក៖</translation>
     </message>
     <message>
-        <location line="+62"/>
         <source>Console Font:</source>
-        <translation>ពុម្ពអក្សរកុងសូល៖</translation>
+        <translation type="vanished">ពុម្ពអក្សរកុងសូល៖</translation>
     </message>
     <message>
-        <location line="+63"/>
+        <location line="+408"/>
         <source>Preview</source>
         <translation>មើលជាមុន</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+169"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+174"/>
         <source>Windows-native themes follow your Windows appearance setting. To change light/dark, use Settings &gt; Personalization &gt; Colors in Windows.</source>
         <translation>ផ្ទៃស្បែកដើមរបស់ Windows ធ្វើតាមការកំណត់រូបរាង Windows របស់អ្នក។ ដើម្បីប្តូរពន្លឺ/ងងឹត សូមប្រើ Settings &gt; Personalization &gt; Colors នៅក្នុង Windows។</translation>
     </message>
@@ -710,7 +890,7 @@ UUID របស់គណនីនៅដដែល ដូច្នេះវឌ្�
 <context>
     <name>Application</name>
     <message>
-        <location filename="../launcher/Application.cpp" line="+483"/>
+        <location filename="../launcher/Application.cpp" line="+487"/>
         <source>Could not create data folder</source>
         <translation>មិនអាចបង្កើតថតទិន្នន័យបានទេ</translation>
     </message>
@@ -762,7 +942,7 @@ Check that you have write permission for the data folder at %2. The launcher can
         <translation>ការកំណត់</translation>
     </message>
     <message>
-        <location line="+69"/>
+        <location line="+79"/>
         <source>Loading icons…</source>
         <translation>កំពុងផ្ទុករូបតំណាង…</translation>
     </message>
@@ -1052,6 +1232,11 @@ Copy them into this portable folder? This will move your accounts, settings, and
         <location line="+45"/>
         <source>Version selected:</source>
         <translation>កំណែដែលបានជ្រើសរើស៖</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/atlauncher/AtlPage.h" line="+59"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -3181,6 +3366,11 @@ Instances ដែលបានរំលង៖ %5</translation>
         <source>Custom</source>
         <translation>ផ្ទាល់ខ្លួន</translation>
     </message>
+    <message>
+        <location line="+1"/>
+        <source>Create</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>DataMigrationTask</name>
@@ -3642,6 +3832,25 @@ Are you sure?</source>
         <location filename="../launcher/ui/pages/global/DeveloperPage.h" line="+11"/>
         <source>Developer</source>
         <translation>អ្នកអភិវឌ្ឍន៍</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>DiskSpaceTask</name>
+    <message>
+        <location filename="../launcher/minecraft/update/DiskSpaceTask.cpp" line="+16"/>
+        <source>Checking free disk space...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>Not enough disk space on %1: only %2 MiB are free, but the game needs more than that to download its files.
+Free up some space on that drive (or move the launcher data folder to a bigger one) and launch again.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4334,57 +4543,57 @@ Are you sure you want to do this?</source>
         <translation>&amp;កម្មវិធីកែសម្រួល</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+53"/>
         <source>&amp;Text Editor</source>
         <translation>&amp;កម្មវិធីកែសម្រួលអត្ថបទ</translation>
     </message>
     <message>
-        <location line="+15"/>
-        <location line="+47"/>
-        <location line="+79"/>
-        <location line="+60"/>
+        <location line="+20"/>
+        <location line="+81"/>
+        <location line="+137"/>
+        <location line="+84"/>
         <source>Browse</source>
         <translation>រកមើល</translation>
     </message>
     <message>
-        <location line="-177"/>
+        <location line="-293"/>
         <source>Used to edit component JSON files.</source>
         <translation>ប្រើដើម្បីកែសម្រួលឯកសារ JSON សមាសភាគ។</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+45"/>
         <source>&amp;MCEdit</source>
         <translation>&amp;MCEdit</translation>
     </message>
     <message>
-        <location line="+30"/>
-        <location line="+79"/>
-        <location line="+60"/>
+        <location line="+20"/>
+        <location line="+137"/>
+        <location line="+84"/>
         <source>Check</source>
         <translation>ពិនិត្យ</translation>
     </message>
     <message>
-        <location line="-122"/>
+        <location line="-186"/>
         <source>&amp;Profilers</source>
         <translation>&amp;Profilers</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+21"/>
         <source>Profilers are accessible through the Launch dropdown menu.</source>
         <translation>Profilers អាចចូលប្រើបានតាមរយៈម៉ឺនុយទម្លាក់ចុះ Launch។</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+61"/>
         <source>J&amp;Profiler</source>
         <translation>J&amp;Profiler</translation>
     </message>
     <message>
-        <location line="+60"/>
+        <location line="+84"/>
         <source>&amp;VisualVM</source>
         <translation>&amp;VisualVM</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.cpp" line="+101"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.cpp" line="+105"/>
         <source>JProfiler Folder</source>
         <translation>ថត JProfiler</translation>
     </message>
@@ -4478,6 +4687,11 @@ Are you sure you want to do this?</source>
         <location filename="../launcher/ui/pages/global/ExternalToolsPage.h" line="+53"/>
         <source>Tools</source>
         <translation>ឧបករណ៍</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4588,6 +4802,11 @@ Are you sure you want to do this?</source>
         <location filename="../launcher/ui/pages/modplatform/import_ftb/ImportFTBPage.h" line="+43"/>
         <source>FTB App Import</source>
         <translation>ការនាំចូល FTB App</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4988,6 +5207,195 @@ Do you want to continue anyway?</source>
         <source>Source code: &lt;a href=%1&gt;%1&lt;/a&gt;</source>
         <translation>កូដប្រភព៖ &lt;a href=%1&gt;%1&lt;/a&gt;</translation>
     </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/flame/FlamePage.h" line="+63"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>FoldersPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.ui" line="+53"/>
+        <source>Locations</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>I&amp;nstances:</source>
+        <translation type="unfinished">I&amp;nstances៖</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Every instance gets its own folder in here.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
+        <location line="+86"/>
+        <location line="+86"/>
+        <location line="+89"/>
+        <location line="+86"/>
+        <location line="+86"/>
+        <source>Browse</source>
+        <translation type="unfinished">រកមើល</translation>
+    </message>
+    <message>
+        <location line="-385"/>
+        <source>&amp;Mods:</source>
+        <translation type="unfinished">&amp;Mods៖</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>The mods folder new instances start with.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Downloads:</source>
+        <translation type="unfinished">&amp;ការទាញយក៖</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where downloaded files are collected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Auto Java Download:</source>
+        <translation type="unfinished">&amp;ការទាញយក Java ស្វ័យប្រវត្តិ៖</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Folder where PollyMC-Continued stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
+        <translation type="unfinished">ថតដែល PollyMC-Continued រក្សាទុកកំណែ Java ដែលបានទាញយកដោយស្វ័យប្រវត្តិ។ កុំកំណត់វាទៅការដំឡើង Java ប្រព័ន្ធរបស់អ្នកឱ្យសោះ។</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where auto-downloaded Java versions go.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Icons:</source>
+        <translation type="unfinished">&amp;រូបតំណាង៖</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Custom icons shown in the instance list.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Skins:</source>
+        <translation type="unfinished">&amp;Skins៖</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where downloaded account skins are cached.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+35"/>
+        <source>Downloads folder behavior</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>When enabled, in addition to the downloads folder, its sub folders will also be searched when looking for resources (e.g. when looking for blocked mods on CurseForge).</source>
+        <translation type="unfinished">នៅពេលបានបើក បន្ថែមលើថតទាញយក ថតរងរបស់វាក៏នឹងត្រូវបានស្វែងរកផងដែរនៅពេលរកមើលធនធាន (ឧ. នៅពេលរកមើល mods ដែលត្រូវបានរារាំងនៅលើ CurseForge)។</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Check &amp;subfolders for blocked mods</source>
+        <translation type="unfinished">ពិនិត្យ&amp;ថតរងសម្រាប់ mods ដែលត្រូវបានរារាំង</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Also searches subfolders of the downloads folder when looking for blocked mods.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>When enabled, it will move blocked resources instead of copying them.</source>
+        <translation type="unfinished">នៅពេលបានបើក វានឹងផ្លាស់ទីធនធានដែលត្រូវបានរារាំងជំនួសឱ្យការចម្លងពួកវា។</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Move blocked mods instead of copying them</source>
+        <translation type="unfinished">ផ្លាស់ទី mods ដែលត្រូវបានរារាំងជំនួសឱ្យការចម្លងពួកវា</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Moves blocked mods out of the downloads folder instead of copying them.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.cpp" line="+75"/>
+        <source>Instance Folder</source>
+        <translation type="unfinished">ថត Instance</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>You&apos;re trying to specify an instance folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
+        <translation type="unfinished">អ្នកកំពុងព្យាយាមបញ្ជាក់ថត instance ដែលផ្លូវរបស់វាមានយ៉ាងហោចណាស់ &apos;!&apos; មួយ។ Java ត្រូវបានគេស្គាល់ថាបង្កបញ្ហាប្រសិនបើដូច្នោះមែន instances របស់អ្នក (ប្រហែលជា) នឹងមិនចាប់ផ្តើមទេ!</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Do you really want to use this path? Selecting &quot;No&quot; will close this and not alter your instance path.</source>
+        <translation type="unfinished">តើអ្នកពិតជាចង់ប្រើផ្លូវនេះមែនទេ? ការជ្រើសរើស &quot;ទេ&quot; នឹងបិទវា ហើយមិនផ្លាស់ប្តូរផ្លូវ instance របស់អ្នកទេ។</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>You&apos;re trying to specify an instance folder which was granted temporarily via Flatpak.
+This is known to cause problems. After a restart the launcher might break, because it will no longer have access to that directory.
+
+Granting %1 access to it via Flatseal is recommended.</source>
+        <translation type="unfinished">អ្នកកំពុងព្យាយាមបញ្ជាក់ថត instance ដែលត្រូវបានផ្តល់ឱ្យជាបណ្តោះអាសន្នតាមរយៈ Flatpak។
+វាត្រូវបានគេស្គាល់ថាបង្កបញ្ហា។ បន្ទាប់ពីចាប់ផ្តើមឡើងវិញ កម្មវិធីបើកអាចនឹងខូច ព្រោះវានឹងលែងមានសិទ្ធិចូលប្រើថតនោះទៀតហើយ។
+
+ការផ្តល់សិទ្ធិឱ្យ %1 ចូលប្រើវាតាមរយៈ Flatseal ត្រូវបានណែនាំ។</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Do you want to proceed anyway?</source>
+        <translation type="unfinished">តើអ្នកចង់បន្តយ៉ាងណាក៏ដោយ?</translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Icons Folder</source>
+        <translation type="unfinished">ថតរូបតំណាង</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Mods Folder</source>
+        <translation type="unfinished">ថត Mods</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Downloads Folder</source>
+        <translation type="unfinished">ថតទាញយក</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Java Folder</source>
+        <translation type="unfinished">ថត Java</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Skins Folder</source>
+        <translation type="unfinished">ថត Skins</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.h" line="+53"/>
+        <source>Folders</source>
+        <translation type="unfinished">ថត</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>FoldersTask</name>
@@ -5031,6 +5439,11 @@ Do you want to continue anyway?</source>
         <location line="+40"/>
         <source>Note: Many recent FTB modpacks are also available from CurseForge!</source>
         <translation>ចំណាំ៖ modpacks FTB ថ្មីៗជាច្រើនក៏មានពី CurseForge ផងដែរ!</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/ftb/FtbPage.h" line="+61"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -5290,6 +5703,11 @@ Do you want to continue anyway?</source>
         <location filename="../launcher/ui/pages/modplatform/ImportPage.h" line="+55"/>
         <source>Import</source>
         <translation>នាំចូល</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Create</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -5869,6 +6287,89 @@ They may still work, but if the game crashes, update or remove them first.</sour
     </message>
 </context>
 <context>
+    <name>InstancesPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/InstancesPage.ui" line="+53"/>
+        <source>Sort instances by</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>By &amp;name</source>
+        <translation type="unfinished">តាម&amp;ឈ្មោះ</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>From A to Z.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>&amp;By last launched</source>
+        <translation type="unfinished">&amp;តាមការបើកដំណើរការចុងក្រោយ</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The one you played most recently comes first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>By &amp;time played</source>
+        <translation type="unfinished">តាម&amp;ពេលវេលាលេង</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The one with the most hours played comes first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
+        <source>When you rename an instance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>Ask what to do</source>
+        <translation type="unfinished">សួរអ្វីដែលត្រូវធ្វើ</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Choose each time whether the folder is renamed too.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>Always rename the folder</source>
+        <translation type="unfinished">ប្តូរឈ្មោះថតជានិច្ច</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The instance&apos;s folder on disk follows its new name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>Never rename the folder</source>
+        <translation type="unfinished">កុំប្តូរឈ្មោះថតឱ្យសោះ</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Only the display name changes. The folder keeps its name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/InstancesPage.h" line="+53"/>
+        <source>Instances</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>InstantiateTemplateTask</name>
     <message>
         <location filename="../launcher/InstanceTemplateTask.cpp" line="+271"/>
@@ -6093,6 +6594,11 @@ Are you sure?</source>
         <source>Java</source>
         <translation>Java</translation>
     </message>
+    <message>
+        <location line="+3"/>
+        <source>Minecraft</source>
+        <translation type="unfinished">Minecraft</translation>
+    </message>
 </context>
 <context>
     <name>JavaSettingsWidget</name>
@@ -6107,12 +6613,12 @@ Are you sure?</source>
         <translation>ការ&amp;ដំឡើង Java</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+229"/>
         <source>Auto-&amp;detect Java version</source>
         <translation>រកឃើញកំណែ Java ដោយ&amp;ស្វ័យប្រវត្តិ</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="-132"/>
         <source>&amp;Detect</source>
         <translation>&amp;រកឃើញ</translation>
     </message>
@@ -6122,7 +6628,7 @@ Are you sure?</source>
         <translation>&amp;រកមើល</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+229"/>
         <source>Test S&amp;ettings</source>
         <translation>សាកល្បង&amp;ការកំណត់</translation>
     </message>
@@ -6132,7 +6638,7 @@ Are you sure?</source>
         <translation>បើក&amp;កម្មវិធីទាញយក Java</translation>
     </message>
     <message>
-        <location line="+38"/>
+        <location line="-67"/>
         <source>Automatically downloads and selects the Java build recommended by Mojang.</source>
         <translation>ទាញយក និងជ្រើសរើសការបង្កើត Java ដែលបានណែនាំដោយ Mojang ដោយស្វ័យប្រវត្តិ។</translation>
     </message>
@@ -6142,7 +6648,7 @@ Are you sure?</source>
         <translation>ទាញយក Java របស់ &amp;Mojang ដោយស្វ័យប្រវត្តិ</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-141"/>
         <source>If enabled, the launcher will not check if an instance is compatible with the selected Java version.</source>
         <translation>ប្រសិនបើបានបើក កម្មវិធីបើកនឹងមិនពិនិត្យមើលថាតើ instance ឆបគ្នាជាមួយកំណែ Java ដែលបានជ្រើសរើសឬទេ។</translation>
     </message>
@@ -6152,12 +6658,22 @@ Are you sure?</source>
         <translation>រំលងការពិនិត្យភាពឆបគ្នា Java</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="-73"/>
         <source>Java &amp;Executable</source>
         <translation>&amp;ឯកសារប្រតិបត្តិ Java</translation>
     </message>
     <message>
         <location line="+10"/>
+        <source>The Java binary the game is started with.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>Starts the game even if the Java version does not match what the instance asks for.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+37"/>
         <source>If enabled, the launcher won&apos;t prompt you to choose a Java version if one is not found on startup.</source>
         <translation>ប្រសិនបើបានបើក កម្មវិធីបើកនឹងមិនសួរអ្នកឱ្យជ្រើសរើសកំណែ Java ទេ ប្រសិនបើរកមិនឃើញមួយនៅពេលចាប់ផ្តើម។</translation>
     </message>
@@ -6167,72 +6683,97 @@ Are you sure?</source>
         <translation>រំលងប្រអប់បញ្ចូលការដំឡើង Java នៅពេលចាប់ផ្តើម</translation>
     </message>
     <message>
-        <location line="+29"/>
+        <location line="+7"/>
+        <source>Does not ask for a Java version when none is found yet.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
+        <source>Picks a fitting Java from the installed ones when needed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+47"/>
+        <source>Downloads the Java build recommended by Mojang when needed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+73"/>
         <source>Memor&amp;y</source>
         <translation>អង្គ&amp;ចងចាំ</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+65"/>
         <source>M&amp;inimum Memory Usage:</source>
         <translation>ការប្រើប្រាស់អង្គចងចាំ&amp;អប្បបរមា៖</translation>
     </message>
     <message>
-        <location line="+18"/>
+        <location line="+10"/>
+        <location line="+46"/>
         <source>The amount of memory Minecraft is started with.</source>
         <translation>បរិមាណអង្គចងចាំដែល Minecraft ត្រូវបានចាប់ផ្តើមជាមួយ។</translation>
     </message>
     <message>
-        <location line="+22"/>
-        <source>(-Xms)</source>
-        <translation>(-Xms)</translation>
+        <location line="+416"/>
+        <source>Passed to the JVM of every instance, in addition to the memory settings above.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+9"/>
+        <source>(-Xms)</source>
+        <translation type="vanished">(-Xms)</translation>
+    </message>
+    <message>
+        <location line="-331"/>
         <source>Ma&amp;ximum Memory Usage:</source>
         <translation>ការប្រើប្រាស់អង្គចងចាំ&amp;អតិបរមា៖</translation>
     </message>
     <message>
-        <location line="+18"/>
+        <location line="+10"/>
+        <location line="+46"/>
         <source>The maximum amount of memory Minecraft is allowed to use.</source>
         <translation>បរិមាណអង្គចងចាំអតិបរមាដែល Minecraft ត្រូវបានអនុញ្ញាតឱ្យប្រើ។</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>(-Xmx)</source>
-        <translation>(-Xmx)</translation>
+        <translation type="vanished">(-Xmx)</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+85"/>
         <source>&amp;PermGen Size:</source>
         <translation>ទំហំ &amp;PermGen៖</translation>
     </message>
     <message>
-        <location line="+18"/>
+        <location line="+10"/>
+        <location line="+46"/>
         <source>The amount of memory available to store loaded Java classes.</source>
         <translation>បរិមាណអង្គចងចាំដែលមានដើម្បីរក្សាទុកថ្នាក់ Java ដែលបានផ្ទុក។</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>(-XX:PermSize)</source>
-        <translation>(-XX:PermSize)</translation>
+        <translation type="vanished">(-XX:PermSize)</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+68"/>
         <source>Warn when there is not enough free memory</source>
         <translation>ព្រមាននៅពេលមិនមានអង្គចងចាំទំនេរគ្រប់គ្រាន់</translation>
     </message>
     <message>
         <location line="+7"/>
+        <source>Compares your choices with the memory installed in this computer.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
         <source>Memory Notice</source>
         <translation>ការជូនដំណឹងអង្គចងចាំ</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+16"/>
         <source>Java Argumen&amp;ts</source>
         <translation>អាគុយម៉ង់ &amp;Java</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.cpp" line="+230"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.cpp" line="+237"/>
         <source>Find Java executable</source>
         <translation>ស្វែងរកឯកសារប្រតិបត្តិ Java</translation>
     </message>
@@ -6414,21 +6955,70 @@ You can change the Java version in the settings later.
         <source>Language</source>
         <translation>ភាសា</translation>
     </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>LanguageSelectionWidget</name>
     <message>
-        <location filename="../launcher/ui/widgets/LanguageSelectionWidget.cpp" line="+92"/>
         <source>Don&apos;t see your language or the quality is poor?&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;Help us with translations!&lt;/a&gt;</source>
-        <translation>មិនឃើញភាសារបស់អ្នក ឬគុណភាពអន់មែនទេ?&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;ជួយយើងក្នុងការបកប្រែ!&lt;/a&gt;</translation>
+        <translation type="vanished">មិនឃើញភាសារបស់អ្នក ឬគុណភាពអន់មែនទេ?&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;ជួយយើងក្នុងការបកប្រែ!&lt;/a&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location filename="../launcher/ui/widgets/LanguageSelectionWidget.cpp" line="+411"/>
+        <source>Don&apos;t see your language or the quality is poor?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Help translate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
         <source>Use system regional standards</source>
         <translation>ប្រើស្តង់ដារតំបន់ប្រព័ន្ធ</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+1"/>
+        <source>Search languages...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>All</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Complete</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Needs work</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Show every language</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Languages that are 95% translated or more</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Languages below 95% translated</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+85"/>
         <source>Language picked automatically from your region (%1). Not right? Choose another one above.</source>
         <translation>ភាសាត្រូវបានជ្រើសរើសដោយស្វ័យប្រវត្តិពីតំបន់របស់អ្នក (%1)។ មិនត្រឹមត្រូវឬ? ជ្រើសរើសមួយផ្សេងទៀតខាងលើ។</translation>
     </message>
@@ -6745,52 +7335,43 @@ You may have to fix your mods because the game is still logging to files and lik
 <context>
     <name>LauncherPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+56"/>
         <source>User Interface</source>
-        <translation>ចំណុចប្រទាក់អ្នកប្រើ</translation>
+        <translation type="vanished">ចំណុចប្រទាក់អ្នកប្រើ</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Instance Sorting</source>
-        <translation>ការតម្រៀប Instance</translation>
+        <translation type="vanished">ការតម្រៀប Instance</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>By &amp;name</source>
-        <translation>តាម&amp;ឈ្មោះ</translation>
+        <translation type="vanished">តាម&amp;ឈ្មោះ</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>&amp;By last launched</source>
-        <translation>&amp;តាមការបើកដំណើរការចុងក្រោយ</translation>
+        <translation type="vanished">&amp;តាមការបើកដំណើរការចុងក្រោយ</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>By &amp;time played</source>
-        <translation>តាម&amp;ពេលវេលាលេង</translation>
+        <translation type="vanished">តាម&amp;ពេលវេលាលេង</translation>
     </message>
     <message>
-        <location line="+26"/>
         <source>Instance Renaming</source>
-        <translation>ការប្តូរឈ្មោះ Instance</translation>
+        <translation type="vanished">ការប្តូរឈ្មោះ Instance</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Ask what to do</source>
-        <translation>សួរអ្វីដែលត្រូវធ្វើ</translation>
+        <translation type="vanished">សួរអ្វីដែលត្រូវធ្វើ</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Always rename the folder</source>
-        <translation>ប្តូរឈ្មោះថតជានិច្ច</translation>
+        <translation type="vanished">ប្តូរឈ្មោះថតជានិច្ច</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Never rename the folder</source>
-        <translation>កុំប្តូរឈ្មោះថតឱ្យសោះ</translation>
+        <translation type="vanished">កុំប្តូរឈ្មោះថតឱ្យសោះ</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+247"/>
         <source>The menubar is more friendly for keyboard-driven interaction.</source>
         <translation>របារម៉ឺនុយងាយស្រួលជាងសម្រាប់អន្តរកម្មដែលដឹកនាំដោយក្តារចុច។</translation>
     </message>
@@ -6800,12 +7381,27 @@ You may have to fix your mods because the game is still logging to files and lik
         <translation>&amp;ជំនួសរបារឧបករណ៍ដោយរបារម៉ឺនុយ</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="-148"/>
         <source>Updater</source>
         <translation>កម្មវិធីធ្វើបច្ចុប្បន្នភាព</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="-49"/>
+        <source>Startup and closing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Opens your most recently played instance as soon as the launcher starts.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>Keeps the launcher running in the background when you close its window.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
         <source>Check for updates automatically</source>
         <translation>ពិនិត្យរកការធ្វើបច្ចុប្បន្នភាពដោយស្វ័យប្រវត្តិ</translation>
     </message>
@@ -6880,23 +7476,47 @@ You may have to fix your mods because the game is still logging to files and lik
         <translation>ការធ្វើបច្ចុប្បន្នភាពមិនទាន់មានសម្រាប់ការបង្កើត macOS នៅឡើយទេ៖ ពួកវាត្រូវការកម្មវិធីដែលបានចុះហត្ថលេខាកូដ និងព័ត៌មានធ្វើបច្ចុប្បន្នភាពដែលបានចុះហត្ថលេខា ដែលគម្រោងបច្ចុប្បន្នមិនផ្តល់ជូន។</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+64"/>
+        <source>Shares the name of your running instance as your Discord activity.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/global/LauncherPage.h" line="+59"/>
         <source>General</source>
         <translation>ទូទៅ</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="-230"/>
         <source>Auto-launch last played instance on startup</source>
         <translation>បើកដំណើរការ instance ដែលលេងចុងក្រោយដោយស្វ័យប្រវត្តិនៅពេលចាប់ផ្តើម</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+20"/>
         <source>Minimize to system tray instead of closing</source>
         <translation>បង្រួមទៅថាសប្រព័ន្ធជំនួសឱ្យការបិទ</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+162"/>
+        <source>Interface</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>The menubar is friendlier for keyboard-driven use.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Integrations</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>When enabled, the launcher shares the name of your running instance with Discord Rich Presence. Turning this off hides launcher activity from your Discord status.</source>
         <translation>នៅពេលបានបើក កម្មវិធីបើកចែករំលែកឈ្មោះនៃ instance ដែលកំពុងដំណើរការរបស់អ្នកជាមួយ Discord Rich Presence។ ការបិទវាលាក់សកម្មភាពកម្មវិធីបើកពីស្ថានភាព Discord របស់អ្នក។</translation>
     </message>
@@ -6906,238 +7526,189 @@ You may have to fix your mods because the game is still logging to files and lik
         <translation>បង្ហាញអ្វីដែលអ្នកកំពុងលេងនៅលើ Discord</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Folders</source>
-        <translation>ថត</translation>
+        <translation type="vanished">ថត</translation>
     </message>
     <message>
-        <location line="+9"/>
-        <location line="+20"/>
-        <location line="+27"/>
-        <location line="+33"/>
-        <location line="+7"/>
-        <location line="+10"/>
         <source>Browse</source>
-        <translation>រកមើល</translation>
+        <translation type="vanished">រកមើល</translation>
     </message>
     <message>
-        <location line="-90"/>
         <source>&amp;Auto Java Download:</source>
-        <translation>&amp;ការទាញយក Java ស្វ័យប្រវត្តិ៖</translation>
+        <translation type="vanished">&amp;ការទាញយក Java ស្វ័យប្រវត្តិ៖</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Folder where PollyMC-Continued stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
-        <translation>ថតដែល PollyMC-Continued រក្សាទុកកំណែ Java ដែលបានទាញយកដោយស្វ័យប្រវត្តិ។ កុំកំណត់វាទៅការដំឡើង Java ប្រព័ន្ធរបស់អ្នកឱ្យសោះ។</translation>
+        <translation type="vanished">ថតដែល PollyMC-Continued រក្សាទុកកំណែ Java ដែលបានទាញយកដោយស្វ័យប្រវត្តិ។ កុំកំណត់វាទៅការដំឡើង Java ប្រព័ន្ធរបស់អ្នកឱ្យសោះ។</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>&amp;Skins:</source>
-        <translation>&amp;Skins៖</translation>
+        <translation type="vanished">&amp;Skins៖</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>&amp;Mods:</source>
-        <translation>&amp;Mods៖</translation>
+        <translation type="vanished">&amp;Mods៖</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>&amp;Downloads:</source>
-        <translation>&amp;ការទាញយក៖</translation>
+        <translation type="vanished">&amp;ការទាញយក៖</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>I&amp;nstances:</source>
-        <translation>I&amp;nstances៖</translation>
+        <translation type="vanished">I&amp;nstances៖</translation>
     </message>
     <message>
-        <location line="+40"/>
         <source>&amp;Icons:</source>
-        <translation>&amp;រូបតំណាង៖</translation>
+        <translation type="vanished">&amp;រូបតំណាង៖</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Mods and Modpacks</source>
-        <translation>Mods និង Modpacks</translation>
+        <translation type="vanished">Mods និង Modpacks</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>When enabled, in addition to the downloads folder, its sub folders will also be searched when looking for resources (e.g. when looking for blocked mods on CurseForge).</source>
-        <translation>នៅពេលបានបើក បន្ថែមលើថតទាញយក ថតរងរបស់វាក៏នឹងត្រូវបានស្វែងរកផងដែរនៅពេលរកមើលធនធាន (ឧ. នៅពេលរកមើល mods ដែលត្រូវបានរារាំងនៅលើ CurseForge)។</translation>
+        <translation type="vanished">នៅពេលបានបើក បន្ថែមលើថតទាញយក ថតរងរបស់វាក៏នឹងត្រូវបានស្វែងរកផងដែរនៅពេលរកមើលធនធាន (ឧ. នៅពេលរកមើល mods ដែលត្រូវបានរារាំងនៅលើ CurseForge)។</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Check &amp;subfolders for blocked mods</source>
-        <translation>ពិនិត្យ&amp;ថតរងសម្រាប់ mods ដែលត្រូវបានរារាំង</translation>
+        <translation type="vanished">ពិនិត្យ&amp;ថតរងសម្រាប់ mods ដែលត្រូវបានរារាំង</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>When enabled, it will move blocked resources instead of copying them.</source>
-        <translation>នៅពេលបានបើក វានឹងផ្លាស់ទីធនធានដែលត្រូវបានរារាំងជំនួសឱ្យការចម្លងពួកវា។</translation>
+        <translation type="vanished">នៅពេលបានបើក វានឹងផ្លាស់ទីធនធានដែលត្រូវបានរារាំងជំនួសឱ្យការចម្លងពួកវា។</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Move blocked mods instead of copying them</source>
-        <translation>ផ្លាស់ទី mods ដែលត្រូវបានរារាំងជំនួសឱ្យការចម្លងពួកវា</translation>
+        <translation type="vanished">ផ្លាស់ទី mods ដែលត្រូវបានរារាំងជំនួសឱ្យការចម្លងពួកវា</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Store version information provided by mod providers (like Modrinth or CurseForge) for mods.</source>
-        <translation>រក្សាទុកព័ត៌មានកំណែដែលផ្តល់ដោយអ្នកផ្តល់ mod (ដូចជា Modrinth ឬ CurseForge) សម្រាប់ mods។</translation>
+        <translation type="vanished">រក្សាទុកព័ត៌មានកំណែដែលផ្តល់ដោយអ្នកផ្តល់ mod (ដូចជា Modrinth ឬ CurseForge) សម្រាប់ mods។</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Keep track of mod metadata</source>
-        <translation>តាមដានទិន្នន័យមេតា mod</translation>
+        <translation type="vanished">តាមដានទិន្នន័យមេតា mod</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Disabling mod metadata may also disable some QoL features, such as mod updating!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;ការព្រមាន&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;៖ ការបិទទិន្នន័យមេតា mod ក៏អាចបិទមុខងារ QoL មួយចំនួនដូចជាការធ្វើបច្ចុប្បន្នភាព mod ផងដែរ!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;ការព្រមាន&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;៖ ការបិទទិន្នន័យមេតា mod ក៏អាចបិទមុខងារ QoL មួយចំនួនដូចជាការធ្វើបច្ចុប្បន្នភាព mod ផងដែរ!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Automatically detect, install, and update mod dependencies.</source>
-        <translation>រកឃើញ ដំឡើង និងធ្វើបច្ចុប្បន្នភាពភាពអាស្រ័យ mod ដោយស្វ័យប្រវត្តិ។</translation>
+        <translation type="vanished">រកឃើញ ដំឡើង និងធ្វើបច្ចុប្បន្នភាពភាពអាស្រ័យ mod ដោយស្វ័យប្រវត្តិ។</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Install dependencies automatically</source>
-        <translation>ដំឡើងភាពអាស្រ័យដោយស្វ័យប្រវត្តិ</translation>
+        <translation type="vanished">ដំឡើងភាពអាស្រ័យដោយស្វ័យប្រវត្តិ</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Currently this just shows mods which are not marked as compatible with the current Minecraft version.</source>
-        <translation>បច្ចុប្បន្នវាគ្រាន់តែបង្ហាញ mods ដែលមិនត្រូវបានសម្គាល់ថាឆបគ្នាជាមួយកំណែ Minecraft បច្ចុប្បន្នប៉ុណ្ណោះ។</translation>
+        <translation type="vanished">បច្ចុប្បន្នវាគ្រាន់តែបង្ហាញ mods ដែលមិនត្រូវបានសម្គាល់ថាឆបគ្នាជាមួយកំណែ Minecraft បច្ចុប្បន្នប៉ុណ្ណោះ។</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Detect and show mod incompatibilities (experimental)</source>
-        <translation>រកឃើញ និងបង្ហាញភាពមិនឆបគ្នានៃ mod (ពិសោធន៍)</translation>
+        <translation type="vanished">រកឃើញ និងបង្ហាញភាពមិនឆបគ្នានៃ mod (ពិសោធន៍)</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>When creating a new modpack instance, suggest updating an existing instance instead.</source>
-        <translation>នៅពេលបង្កើត instance modpack ថ្មី សូមណែនាំឱ្យធ្វើបច្ចុប្បន្នភាព instance ដែលមានស្រាប់ជំនួសវិញ។</translation>
+        <translation type="vanished">នៅពេលបង្កើត instance modpack ថ្មី សូមណែនាំឱ្យធ្វើបច្ចុប្បន្នភាព instance ដែលមានស្រាប់ជំនួសវិញ។</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Suggest to update an existing instance during modpack installation</source>
-        <translation>ណែនាំឱ្យធ្វើបច្ចុប្បន្នភាព instance ដែលមានស្រាប់កំឡុងពេលដំឡើង modpack</translation>
+        <translation type="vanished">ណែនាំឱ្យធ្វើបច្ចុប្បន្នភាព instance ដែលមានស្រាប់កំឡុងពេលដំឡើង modpack</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Console</source>
-        <translation>កុងសូល</translation>
+        <translation type="vanished">កុងសូល</translation>
     </message>
     <message>
-        <location line="+15"/>
         <source>Log History &amp;Limit:</source>
-        <translation>&amp;ដែនកំណត់ប្រវត្តិកំណត់ហេតុ៖</translation>
+        <translation type="vanished">&amp;ដែនកំណត់ប្រវត្តិកំណត់ហេតុ៖</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source> lines</source>
-        <translation> បន្ទាត់</translation>
+        <translation type="vanished"> បន្ទាត់</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>&amp;Stop logging when log overflows</source>
-        <translation>&amp;បញ្ឈប់ការកត់ត្រានៅពេលកំណត់ហេតុលើសចំណុះ</translation>
+        <translation type="vanished">&amp;បញ្ឈប់ការកត់ត្រានៅពេលកំណត់ហេតុលើសចំណុះ</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Tasks</source>
-        <translation>ភារកិច្ច</translation>
+        <translation type="vanished">ភារកិច្ច</translation>
     </message>
     <message>
-        <location line="+56"/>
         <source>s</source>
-        <translation>វិ.</translation>
+        <translation type="vanished">វិ.</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Retry Limit:</source>
-        <translation>ដែនកំណត់ការព្យាយាមម្តងទៀត៖</translation>
+        <translation type="vanished">ដែនកំណត់ការព្យាយាមម្តងទៀត៖</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Concurrent Download Limit:</source>
-        <translation>ដែនកំណត់ការទាញយកព្រមគ្នា៖</translation>
+        <translation type="vanished">ដែនកំណត់ការទាញយកព្រមគ្នា៖</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Seconds to wait until the requests are terminated</source>
-        <translation>វិនាទីត្រូវរង់ចាំរហូតដល់សំណើត្រូវបានបញ្ចប់</translation>
+        <translation type="vanished">វិនាទីត្រូវរង់ចាំរហូតដល់សំណើត្រូវបានបញ្ចប់</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>HTTP Timeout:</source>
-        <translation>អស់ពេល HTTP៖</translation>
+        <translation type="vanished">អស់ពេល HTTP៖</translation>
     </message>
     <message>
-        <location line="+26"/>
         <source>Concurrent Task Limit:</source>
-        <translation>ដែនកំណត់ភារកិច្ចព្រមគ្នា៖</translation>
+        <translation type="vanished">ដែនកំណត់ភារកិច្ចព្រមគ្នា៖</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+109"/>
         <source>Instance Folder</source>
-        <translation>ថត Instance</translation>
+        <translation type="vanished">ថត Instance</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>You&apos;re trying to specify an instance folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
-        <translation>អ្នកកំពុងព្យាយាមបញ្ជាក់ថត instance ដែលផ្លូវរបស់វាមានយ៉ាងហោចណាស់ &apos;!&apos; មួយ។ Java ត្រូវបានគេស្គាល់ថាបង្កបញ្ហាប្រសិនបើដូច្នោះមែន instances របស់អ្នក (ប្រហែលជា) នឹងមិនចាប់ផ្តើមទេ!</translation>
+        <translation type="vanished">អ្នកកំពុងព្យាយាមបញ្ជាក់ថត instance ដែលផ្លូវរបស់វាមានយ៉ាងហោចណាស់ &apos;!&apos; មួយ។ Java ត្រូវបានគេស្គាល់ថាបង្កបញ្ហាប្រសិនបើដូច្នោះមែន instances របស់អ្នក (ប្រហែលជា) នឹងមិនចាប់ផ្តើមទេ!</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Do you really want to use this path? Selecting &quot;No&quot; will close this and not alter your instance path.</source>
-        <translation>តើអ្នកពិតជាចង់ប្រើផ្លូវនេះមែនទេ? ការជ្រើសរើស &quot;ទេ&quot; នឹងបិទវា ហើយមិនផ្លាស់ប្តូរផ្លូវ instance របស់អ្នកទេ។</translation>
+        <translation type="vanished">តើអ្នកពិតជាចង់ប្រើផ្លូវនេះមែនទេ? ការជ្រើសរើស &quot;ទេ&quot; នឹងបិទវា ហើយមិនផ្លាស់ប្តូរផ្លូវ instance របស់អ្នកទេ។</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>You&apos;re trying to specify an instance folder which was granted temporarily via Flatpak.
 This is known to cause problems. After a restart the launcher might break, because it will no longer have access to that directory.
 
 Granting %1 access to it via Flatseal is recommended.</source>
-        <translation>អ្នកកំពុងព្យាយាមបញ្ជាក់ថត instance ដែលត្រូវបានផ្តល់ឱ្យជាបណ្តោះអាសន្នតាមរយៈ Flatpak។
+        <translation type="vanished">អ្នកកំពុងព្យាយាមបញ្ជាក់ថត instance ដែលត្រូវបានផ្តល់ឱ្យជាបណ្តោះអាសន្នតាមរយៈ Flatpak។
 វាត្រូវបានគេស្គាល់ថាបង្កបញ្ហា។ បន្ទាប់ពីចាប់ផ្តើមឡើងវិញ កម្មវិធីបើកអាចនឹងខូច ព្រោះវានឹងលែងមានសិទ្ធិចូលប្រើថតនោះទៀតហើយ។
 
 ការផ្តល់សិទ្ធិឱ្យ %1 ចូលប្រើវាតាមរយៈ Flatseal ត្រូវបានណែនាំ។</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Do you want to proceed anyway?</source>
-        <translation>តើអ្នកចង់បន្តយ៉ាងណាក៏ដោយ?</translation>
+        <translation type="vanished">តើអ្នកចង់បន្តយ៉ាងណាក៏ដោយ?</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Icons Folder</source>
-        <translation>ថតរូបតំណាង</translation>
+        <translation type="vanished">ថតរូបតំណាង</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Mods Folder</source>
-        <translation>ថត Mods</translation>
+        <translation type="vanished">ថត Mods</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Downloads Folder</source>
-        <translation>ថតទាញយក</translation>
+        <translation type="vanished">ថតទាញយក</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Java Folder</source>
-        <translation>ថត Java</translation>
+        <translation type="vanished">ថត Java</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Skins Folder</source>
-        <translation>ថត Skins</translation>
+        <translation type="vanished">ថត Skins</translation>
     </message>
     <message>
-        <location line="+106"/>
+        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+133"/>
         <source>Updates are mandatory: the launcher checks at startup and every 30 minutes.</source>
         <translation>ការធ្វើបច្ចុប្បន្នភាពគឺជាកាតព្វកិច្ច៖ កម្មវិធីបើកពិនិត្យនៅពេលចាប់ផ្តើម និងរៀងរាល់ 30 នាទីម្តង។</translation>
     </message>
@@ -7383,6 +7954,11 @@ Should it be removed now?</source>
         <location line="+0"/>
         <source>Are you sure you want to remove pack %1?</source>
         <translation>តើអ្នកប្រាកដថាអ្នកចង់ដកកញ្ចប់ %1 ចេញមែនទេ?</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/legacy_ftb/Page.h" line="+66"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -9051,7 +9627,7 @@ Make sure you also trust the URL.
 <context>
     <name>MinecraftInstance</name>
     <message>
-        <location filename="../launcher/minecraft/MinecraftInstance.cpp" line="+314"/>
+        <location filename="../launcher/minecraft/MinecraftInstance.cpp" line="+315"/>
         <source>&amp;Launch</source>
         <translation>&amp;បើកដំណើរការ</translation>
     </message>
@@ -9130,6 +9706,7 @@ Make sure you also trust the URL.
     <name>MinecraftPage</name>
     <message>
         <location filename="../launcher/ui/pages/global/MinecraftPage.h" line="+54"/>
+        <location line="+3"/>
         <source>Minecraft</source>
         <translation>Minecraft</translation>
     </message>
@@ -9166,7 +9743,7 @@ Make sure you also trust the URL.
 <context>
     <name>MinecraftSettingsWidget</name>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+29"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+32"/>
         <source>Open &amp;Global Settings</source>
         <translation>បើក&amp;ការកំណត់សកល</translation>
     </message>
@@ -9176,17 +9753,22 @@ Make sure you also trust the URL.
         <translation>ការកំណត់នៅទីនេះគឺជាការបដិសេធសម្រាប់ការកំណត់សកល។</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+14"/>
         <source>General</source>
         <translation>ទូទៅ</translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location line="+60"/>
         <source>Game &amp;Window</source>
         <translation>&amp;បង្អួចហ្គេម</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
+        <source>Start the game in a maximized window instead of the size below.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
         <source>The base game only supports resolution. In order to simulate the maximized behavior the current implementation approximates the maximum display size.</source>
         <translation>ហ្គេមមូលដ្ឋានគាំទ្រតែគុណភាពបង្ហាញប៉ុណ្ណោះ។ ដើម្បីក្លែងធ្វើឥរិយាបថអតិបរមា ការអនុវត្តបច្ចុប្បន្នប៉ាន់ស្មានទំហំបង្ហាញអតិបរមា។</translation>
     </message>
@@ -9196,42 +9778,56 @@ Make sure you also trust the URL.
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;ការព្រមាន&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;៖ ជម្រើសអតិបរមាអាចមិនត្រូវបានគាំទ្រពេញលេញនៅលើកំណែ Minecraft ទាំងអស់ទេ។&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+58"/>
+        <source>Size of the game window, in pixels</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+94"/>
+        <source>px</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+17"/>
         <source>When the game window closes, quit the launcher</source>
         <translation>នៅពេលបង្អួចហ្គេមបិទ ចាកចេញពីកម្មវិធីបើក</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-179"/>
         <source>Start Minecraft maximized</source>
         <translation>ចាប់ផ្តើម Minecraft អតិបរមា</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+172"/>
         <source>When the game window opens, hide the launcher</source>
         <translation>នៅពេលបង្អួចហ្គេមបើក លាក់កម្មវិធីបើក</translation>
     </message>
     <message>
-        <location line="+70"/>
+        <location line="-114"/>
         <source>&amp;Window Size:</source>
         <translation>&amp;ទំហំបង្អួច៖</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+66"/>
         <source>×</source>
         <translation>×</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>pixels</source>
-        <translation>ភីកសែល</translation>
+        <translation type="vanished">ភីកសែល</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+83"/>
+        <source>Pre&amp;set</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+29"/>
         <source>&amp;Console Window</source>
         <translation>&amp;បង្អួចកុងសូល</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>When the game is launched, show the console window</source>
         <translation>នៅពេលហ្គេមត្រូវបានបើកដំណើរការ បង្ហាញបង្អួចកុងសូល</translation>
     </message>
@@ -9251,19 +9847,19 @@ Make sure you also trust the URL.
         <translation>&amp;កញ្ចប់ទិន្នន័យសកល</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>Allows installing data packs across all worlds if an applicable mod is installed.
 It is most likely you will need to change the path - please refer to the mod&apos;s website.</source>
         <translation>អនុញ្ញាតឱ្យដំឡើងកញ្ចប់ទិន្នន័យនៅទូទាំងពិភពទាំងអស់ ប្រសិនបើ mod ដែលអាចអនុវត្តបានត្រូវបានដំឡើង។
 វាទំនងជាអ្នកនឹងត្រូវផ្លាស់ប្តូរផ្លូវ - សូមយោងទៅគេហទំព័ររបស់ mod។</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+14"/>
         <source>Folder Path</source>
         <translation>ផ្លូវថត</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+15"/>
         <source>datapacks</source>
         <translation>datapacks</translation>
     </message>
@@ -9278,7 +9874,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>&amp;ពេលវេលាហ្គេម</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>Show time spent &amp;playing instances</source>
         <translation>បង្ហាញពេលវេលាដែលបានចំណាយ&amp;លេង instances</translation>
     </message>
@@ -9303,17 +9899,17 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>បដិសេធ&amp;គណនីលំនាំដើម</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>Account:</source>
         <translation>គណនី៖</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+36"/>
         <source>Enable Auto-&amp;join</source>
         <translation>បើកការ&amp;ចូលរួមដោយស្វ័យប្រវត្តិ</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+37"/>
         <source>Singleplayer world:</source>
         <translation>ពិភពលេងតែម្នាក់ឯង៖</translation>
     </message>
@@ -9328,7 +9924,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>បដិសេធ&amp;កម្មវិធីផ្ទុកការទាញយក Mod</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>NeoForge</source>
         <translation>NeoForge</translation>
     </message>
@@ -9383,17 +9979,17 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>Java</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+39"/>
         <source>Tweaks</source>
         <translation>ការកែសម្រួល</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+51"/>
         <source>&amp;Legacy Tweaks</source>
         <translation>&amp;ការកែសម្រួល Legacy</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+30"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Emulates usages of old online services which are no longer operating.&lt;/p&gt;&lt;p&gt;Current fixes include: skin and online mode support.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;ក្លែងធ្វើការប្រើប្រាស់សេវាកម្មអនឡាញចាស់ៗដែលលែងដំណើរការទៀតហើយ។&lt;/p&gt;&lt;p&gt;ការជួសជុលបច្ចុប្បន្នរួមមាន៖ ការគាំទ្រ skin និងរបៀបអនឡាញ។&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -9418,12 +10014,12 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>ផ្លូវបណ្ណាល័យ &amp;OpenAL៖</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+20"/>
         <source>Use system installation of GLFW</source>
         <translation>ប្រើការដំឡើងប្រព័ន្ធនៃ GLFW</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>Use system installation of OpenAL</source>
         <translation>ប្រើការដំឡើងប្រព័ន្ធនៃ OpenAL</translation>
     </message>
@@ -9433,7 +10029,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>&amp;ប្រតិបត្តិការ</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+30"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable Feral Interactive&apos;s GameMode, to potentially improve gaming performance.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;បើក GameMode របស់ Feral Interactive ដើម្បីកែលម្អប្រតិបត្តិការលេងហ្គេម។&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -9443,7 +10039,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>បើក Feral GameMode</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable MangoHud&apos;s advanced performance overlay.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;បើកការត្រួតលើគ្នាប្រតិបត្តិការកម្រិតខ្ពស់របស់ MangoHud។&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -9453,7 +10049,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>បើក MangoHud</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Use the discrete GPU instead of the primary GPU.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;ប្រើ GPU ដាច់ដោយឡែកជំនួសឱ្យ GPU ចម្បង។&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -9463,7 +10059,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>ប្រើ GPU ដាច់ដោយឡែក</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>Use Zink, a Mesa OpenGL driver that implements OpenGL on top of Vulkan. Performance may vary depending on the situation. Note: If no suitable Vulkan driver is found, software rendering will be used.</source>
         <translation>ប្រើ Zink កម្មវិធីបញ្ជា Mesa OpenGL ដែលអនុវត្ត OpenGL នៅលើ Vulkan។ ប្រតិបត្តិការអាចប្រែប្រួលអាស្រ័យលើស្ថានភាព។ ចំណាំ៖ ប្រសិនបើរកមិនឃើញកម្មវិធីបញ្ជា Vulkan សមរម្យទេ ការបង្ហាញកម្មវិធីនឹងត្រូវបានប្រើ។</translation>
     </message>
@@ -9473,7 +10069,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>ប្រើ Zink</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>Runs OpenGL on the CPU (Mesa llvmpipe). Use this only if Minecraft crashes at startup because your graphics hardware or driver is too old or missing. It works on almost any PC but is slow. The renderer (about 40 MB) is downloaded once on the first launch.</source>
         <translation>ដំណើរការ OpenGL នៅលើ CPU (Mesa llvmpipe)។ ប្រើវាតែនៅពេល Minecraft គាំងនៅពេលចាប់ផ្តើម ដោយសារផ្នែករឹងក្រាហ្វិក ឬកម្មវិធីបញ្ជារបស់អ្នកចាស់ពេក ឬបាត់។ វាដំណើរការលើ PC ស្ទើរតែទាំងអស់ ប៉ុន្តែយឺត។ កម្មវិធីបង្ហាញ (ប្រហែល 40 MB) ត្រូវបានទាញយកម្តងនៅពេលបើកដំណើរការដំបូង។</translation>
     </message>
@@ -9498,7 +10094,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>អថេរបរិស្ថាន</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+60"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+80"/>
         <source>Custom</source>
         <translation>ផ្ទាល់ខ្លួន</translation>
     </message>
@@ -9508,7 +10104,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>ការកំណត់ជាមុននៃគុណភាពបង្ហាញរហ័ស</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+24"/>
         <source>Show time &amp;playing this instance</source>
         <translation>បង្ហាញពេលវេលា&amp;លេង instance នេះ</translation>
     </message>
@@ -9533,7 +10129,7 @@ It is most likely you will need to change the path - please refer to the mod&apo
         <translation>រកមិនឃើញ MangoHud នៅលើប្រព័ន្ធរបស់អ្នកទេ។</translation>
     </message>
     <message>
-        <location line="+68"/>
+        <location line="+82"/>
         <location line="+7"/>
         <source>Path to %1 library file</source>
         <translation>ផ្លូវទៅឯកសារបណ្ណាល័យ %1</translation>
@@ -10552,6 +11148,94 @@ Please update %1!</source>
         <source>Modrinth</source>
         <translation>Modrinth</translation>
     </message>
+    <message>
+        <location line="+1"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>ModsPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/ModsPage.ui" line="+53"/>
+        <source>Mod management</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Store version information provided by mod providers (like Modrinth or CurseForge) for mods.</source>
+        <translation type="unfinished">រក្សាទុកព័ត៌មានកំណែដែលផ្តល់ដោយអ្នកផ្តល់ mod (ដូចជា Modrinth ឬ CurseForge) សម្រាប់ mods។</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Keep track of mod metadata</source>
+        <translation type="unfinished">តាមដានទិន្នន័យមេតា mod</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Stores version info from Modrinth and CurseForge, which mod updating relies on.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Disabling mod metadata may also disable some QoL features, such as mod updating!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;ការព្រមាន&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;៖ ការបិទទិន្នន័យមេតា mod ក៏អាចបិទមុខងារ QoL មួយចំនួនដូចជាការធ្វើបច្ចុប្បន្នភាព mod ផងដែរ!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Automatically detect, install, and update mod dependencies.</source>
+        <translation type="unfinished">រកឃើញ ដំឡើង និងធ្វើបច្ចុប្បន្នភាពភាពអាស្រ័យ mod ដោយស្វ័យប្រវត្តិ។</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Install dependencies automatically</source>
+        <translation type="unfinished">ដំឡើងភាពអាស្រ័យដោយស្វ័យប្រវត្តិ</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Detects, installs and updates the mods that other mods need.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Currently this just shows mods which are not marked as compatible with the current Minecraft version.</source>
+        <translation type="unfinished">បច្ចុប្បន្នវាគ្រាន់តែបង្ហាញ mods ដែលមិនត្រូវបានសម្គាល់ថាឆបគ្នាជាមួយកំណែ Minecraft បច្ចុប្បន្នប៉ុណ្ណោះ។</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Detect and show mod incompatibilities (experimental)</source>
+        <translation type="unfinished">រកឃើញ និងបង្ហាញភាពមិនឆបគ្នានៃ mod (ពិសោធន៍)</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Flags mods that aren&apos;t marked as compatible with the instance&apos;s Minecraft version.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>When creating a new modpack instance, suggest updating an existing instance instead.</source>
+        <translation type="unfinished">នៅពេលបង្កើត instance modpack ថ្មី សូមណែនាំឱ្យធ្វើបច្ចុប្បន្នភាព instance ដែលមានស្រាប់ជំនួសវិញ។</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Suggest to update an existing instance during modpack installation</source>
+        <translation type="unfinished">ណែនាំឱ្យធ្វើបច្ចុប្បន្នភាព instance ដែលមានស្រាប់កំឡុងពេលដំឡើង modpack</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>When you install a modpack, offers to update an existing instance of it instead.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/ModsPage.h" line="+53"/>
+        <source>Mods and modpacks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Minecraft</source>
+        <translation type="unfinished">Minecraft</translation>
+    </message>
 </context>
 <context>
     <name>MultipleOptionsTask</name>
@@ -10569,7 +11253,7 @@ Please update %1!</source>
 <context>
     <name>MyReportsDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+162"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+177"/>
         <location line="+4"/>
         <source>My Reports</source>
         <translation>របាយការណ៍របស់ខ្ញុំ</translation>
@@ -10766,7 +11450,7 @@ Please update %1!</source>
         <translation>បើកមគ្គុទ្ទេសក៍ពន្យល់ពីរបៀបបន្ថែមកម្មវិធីបើកទៅការលើកលែងកម្មវិធីកម្ចាត់មេរោគរបស់អ្នក។</translation>
     </message>
     <message>
-        <location line="+75"/>
+        <location line="+83"/>
         <source>This looks like a connection problem on your side, not a launcher bug. Please don&apos;t report it unless it keeps happening on a working connection.</source>
         <translation>នេះមើលទៅដូចជាបញ្ហាការតភ្ជាប់នៅខាងអ្នក មិនមែនជាបញ្ហាកម្មវិធីបើកទេ។ សូមកុំរាយការណ៍វា លុះត្រាតែវានៅតែកើតឡើងលើការតភ្ជាប់ដែលដំណើរការ។</translation>
     </message>
@@ -10776,7 +11460,17 @@ Please update %1!</source>
         <translation>បង្ហាញគ្រប់ URL ដែលបានបរាជ័យ</translation>
     </message>
     <message>
-        <location line="+64"/>
+        <location line="+21"/>
+        <source>This is a problem with free space on your drive, not a launcher bug. Free up some space, then press Retry.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>Show every file that failed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+61"/>
         <source>Network error: %1</source>
         <translation>កំហុសបណ្តាញ៖ %1</translation>
     </message>
@@ -10818,7 +11512,7 @@ Please update %1!</source>
     <name>NewInstanceDialog</name>
     <message>
         <location filename="../launcher/ui/dialogs/NewInstanceDialog.ui" line="+17"/>
-        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="+208"/>
+        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="+207"/>
         <source>New Instance</source>
         <translation>Instance ថ្មី</translation>
     </message>
@@ -10833,12 +11527,12 @@ Please update %1!</source>
         <translation>&amp;ឈ្មោះ៖</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="-113"/>
+        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="-112"/>
         <source>No group</source>
         <translation>គ្មានក្រុម</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+21"/>
         <source>OK</source>
         <translation>យល់ព្រម</translation>
     </message>
@@ -11272,19 +11966,23 @@ Are you sure?</source>
 <context>
     <name>PageContainer</name>
     <message>
-        <location filename="../launcher/ui/widgets/PageContainer.cpp" line="+388"/>
-        <location line="+44"/>
         <source>Search settings…</source>
-        <translation>ស្វែងរកការកំណត់…</translation>
+        <translation type="vanished">ស្វែងរកការកំណត់…</translation>
     </message>
     <message>
-        <location line="-43"/>
-        <location line="+44"/>
+        <location filename="../launcher/ui/widgets/PageContainer.cpp" line="+450"/>
+        <location line="+165"/>
+        <source>Search Settings...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-164"/>
+        <location line="+165"/>
         <source>Search all settings (Ctrl+F). Several words narrow the results down.</source>
         <translation>ស្វែងរកការកំណត់ទាំងអស់ (Ctrl+F)។ ពាក្យច្រើនបង្រួមលទ្ធផលចុះ។</translation>
     </message>
     <message>
-        <location line="+297"/>
+        <location line="+328"/>
         <source>No settings match &quot;%1&quot;</source>
         <translation>គ្មានការកំណត់ណាមួយត្រូវគ្នានឹង &quot;%1&quot; ទេ</translation>
     </message>
@@ -11297,9 +11995,14 @@ Are you sure?</source>
 <context>
     <name>PageDialog</name>
     <message>
-        <location filename="../launcher/ui/pagedialog/PageDialog.cpp" line="+47"/>
+        <location filename="../launcher/ui/pagedialog/PageDialog.cpp" line="+106"/>
         <source>&amp;OK</source>
         <translation>&amp;យល់ព្រម</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>&amp;Apply</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+1"/>
@@ -12333,17 +13036,17 @@ HTTP Status: %2</source>
 <context>
     <name>ProxyPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+32"/>
+        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+50"/>
         <source>This only applies to the launcher. Minecraft does not accept proxy settings.</source>
         <translation>នេះអនុវត្តចំពោះតែកម្មវិធីបើកប៉ុណ្ណោះ។ Minecraft មិនទទួលយកការកំណត់ប្រូកស៊ីទេ។</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+16"/>
         <source>Type</source>
         <translation>ប្រភេទ</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+42"/>
         <source>Uses your system&apos;s default proxy settings.</source>
         <translation>ប្រើការកំណត់ប្រូកស៊ីលំនាំដើមរបស់ប្រព័ន្ធអ្នក។</translation>
     </message>
@@ -12354,41 +13057,81 @@ HTTP Status: %2</source>
     </message>
     <message>
         <location line="+10"/>
+        <source>Reads the address and port from your operating system.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
         <source>&amp;None</source>
         <translation>&amp;គ្មាន</translation>
     </message>
     <message>
         <location line="+10"/>
+        <source>Connects directly; no proxy is used.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
         <source>&amp;SOCKS5</source>
         <translation>&amp;SOCKS5</translation>
     </message>
     <message>
         <location line="+10"/>
+        <source>Routes the launcher&apos;s traffic through a SOCKS5 server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
         <source>&amp;HTTP</source>
         <translation>&amp;HTTP</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+10"/>
+        <source>Routes the launcher&apos;s traffic through an HTTP server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
         <source>&amp;Address and Port</source>
         <translation>&amp;អាសយដ្ឋាន និងច្រក</translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+59"/>
+        <source>Server &amp;address:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Host name or IP address and port of the proxy server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+65"/>
         <source>Authentication</source>
         <translation>ការផ្ទៀងផ្ទាត់</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+59"/>
         <source>&amp;Username:</source>
         <translation>&amp;ឈ្មោះអ្នកប្រើប្រាស់៖</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+10"/>
+        <source>Only needed if the proxy asks for a login.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+76"/>
         <source>&amp;Password:</source>
         <translation>&amp;ពាក្យសម្ងាត់៖</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+10"/>
+        <source>Sent to the proxy server only.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+41"/>
         <source>Note: Proxy username and password are stored in plain text inside the launcher&apos;s configuration file!</source>
         <translation>ចំណាំ៖ ឈ្មោះអ្នកប្រើប្រាស់ និងពាក្យសម្ងាត់ប្រូកស៊ីត្រូវបានរក្សាទុកជាអត្ថបទធម្មតានៅខាងក្នុងឯកសារកំណត់រចនាសម្ព័ន្ធរបស់កម្មវិធីបើក!</translation>
     </message>
@@ -12396,6 +13139,11 @@ HTTP Status: %2</source>
         <location filename="../launcher/ui/pages/global/ProxyPage.h" line="+56"/>
         <source>Proxy</source>
         <translation>ប្រូកស៊ី</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -12419,7 +13167,7 @@ HTTP Status: %2</source>
         <translation>អ្នកកំពុងផ្ញើរបាយការណ៍ច្រើនពេកហើយ។ សូមបន្ថយល្បឿន ហើយព្យាយាមម្តងទៀតក្នុងរយៈពេលប្រហែល %1។</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+25"/>
         <source>Waiting for a dev to check it</source>
         <translation>កំពុងរង់ចាំអ្នកអភិវឌ្ឍន៍ពិនិត្យមើលវា</translation>
     </message>
@@ -12450,7 +13198,7 @@ HTTP Status: %2</source>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-199"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-211"/>
         <source>Fixed</source>
         <translation>បានជួសជុល</translation>
     </message>
@@ -12461,7 +13209,7 @@ HTTP Status: %2</source>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+8"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+20"/>
         <source>Won&apos;t be fixed</source>
         <translation>នឹងមិនត្រូវបានជួសជុលទេ</translation>
     </message>
@@ -12480,6 +13228,36 @@ HTTP Status: %2</source>
         <location line="+2"/>
         <source>Not caused by the launcher - most likely a mod, Java or the game</source>
         <translation>មិនមែនបង្កឡើងដោយកម្មវិធីបើកទេ - ទំនងជា mod, Java ឬហ្គេម</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A connection problem on your side - check your internet, VPN, proxy or firewall, then try again</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Not enough free disk space - free up space on the drive the launcher uses, then try again</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Already fixed - please update the launcher to the latest version</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Blocked by antivirus software or folder permissions - add the launcher and its folder to your antivirus exclusions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A secure connection problem - check your computer&apos;s date and time, and turn off HTTPS scanning in your antivirus or proxy</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A server was down or overloaded (Mojang, Microsoft or a mod site) - please try again later</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+2"/>
@@ -13345,7 +14123,7 @@ Error message: %3</source>
         <translation>ផ្ញើកំហុសនេះទៅអ្នកអភិវឌ្ឍន៍ PollyMC</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-23"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-35"/>
         <source>Waiting</source>
         <translation>កំពុងរង់ចាំ</translation>
     </message>
@@ -13371,6 +14149,36 @@ Error message: %3</source>
     </message>
     <message>
         <location line="+4"/>
+        <source>Network</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Disk space</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Update needed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Antivirus</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Secure connection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Server down</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
         <source>Planned</source>
         <translation>បានគ្រោងទុក</translation>
     </message>
@@ -16028,6 +16836,11 @@ inheritsFrom បាត់</translation>
         <source> by </source>
         <translation> ដោយ </translation>
     </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/technic/TechnicPage.h" line="+63"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>TexturePackFolderModel</name>
@@ -16234,7 +17047,7 @@ Are you sure?</source>
 <context>
     <name>TranslationsModel</name>
     <message>
-        <location filename="../launcher/translations/TranslationsModel.cpp" line="+389"/>
+        <location filename="../launcher/translations/TranslationsModel.cpp" line="+391"/>
         <source>%1:
 %2 translated
 %3 fuzzy

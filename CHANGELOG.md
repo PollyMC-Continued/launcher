@@ -1,6 +1,6 @@
 # Changelog
 
-## 10.2.0
+## v10.2.0
 
 **A tidier settings window: the long General page is now split into short pages, grouped under headings in the sidebar.**
 

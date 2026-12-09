@@ -4,123 +4,133 @@
 <context>
     <name>APIPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+233"/>
+        <location filename="../launcher/ui/pages/global/APIPage.ui" line="+545"/>
         <source>&amp;Microsoft Authentication</source>
         <translation>Firrinaghey &amp;Microsoft</translation>
     </message>
     <message>
-        <location line="-6"/>
+        <location line="-42"/>
         <source>&amp;API Keys</source>
         <translation>Ogheryn &amp;API</translation>
     </message>
     <message>
-        <location line="-183"/>
+        <location line="-459"/>
         <source>&amp;Pastebin Service</source>
         <translation>&amp;Shirveish Pastebin</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+59"/>
         <source>Paste Service &amp;Type</source>
         <translation>&amp;Sorçh Shirveish Greammey</translation>
     </message>
     <message>
-        <location line="+20"/>
+        <location line="+69"/>
         <source>Base &amp;URL</source>
         <translation>Bun-&amp;URL</translation>
     </message>
     <message>
-        <location line="+10"/>
-        <location line="+45"/>
-        <location line="+32"/>
-        <location line="+50"/>
-        <location line="+45"/>
-        <location line="+116"/>
-        <location line="+50"/>
+        <location line="+23"/>
+        <location line="+77"/>
+        <location line="+74"/>
+        <location line="+144"/>
+        <location line="+93"/>
+        <location line="+135"/>
+        <location line="+54"/>
         <source>Use Default</source>
         <translation>Ymmydey Bun-reih</translation>
     </message>
     <message>
-        <location line="-328"/>
+        <location line="-590"/>
         <source>Note: you probably want to change or clear the Base URL after changing the paste service type.</source>
         <translation>Notey: s&apos;cosoylagh dy vel oo shirrey caghlaa ny glanney yn Bun-URL lurg caghlaa sorçh ny shirveish greammey.</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-69"/>
+        <source>Where &quot;Upload Log&quot; sends the game log.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+98"/>
         <source>Meta&amp;data Server</source>
         <translation>Reireyder Meta&amp;fysseree</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+42"/>
         <source>You can set this to a third-party metadata server to use patched libraries or other hacks.</source>
         <translation>Foddee oo shoh y hoiaghey gys shirveishagh fysseree-veanagh trass-phartee dy ymmyd lioarlanneyr paitchit ny cleaynaghyn elley.</translation>
     </message>
     <message>
-        <location line="+32"/>
+        <location line="+74"/>
         <source>You can set this to another server if you have problems with downloading assets.</source>
         <translation>Foddee oo shoh y hoiaghey gys shirveishagh elley my ta doilleidyn ayd lesh laadey neose cooid.</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+32"/>
         <source>Legacy FML Libraries Server</source>
         <translation>Shirveishagh Lioarlanneyr FML Shenn-emshiragh</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+42"/>
         <source>You can set this to another server if you have problems with downloading legacy FML libraries (Minecraft 1.5.2 and earlier).</source>
         <translation>Foddee oo shoh y hoiaghey gys shirveishagh elley my ta doilleidyn ayd lesh laadey neose lioarlanneyr FML shenn-emshiragh (Minecraft 1.5.2 as ny s&apos;aa).</translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+34"/>
         <source>User Agent</source>
         <translation>Jantagh Ymmydeyr</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+42"/>
         <source>Enter a custom User Agent here. The special string $LAUNCHER_VER will be replaced with the version of the launcher.</source>
         <translation>Cur stiagh Jantagh Ymmydeyr persoonagh ayns shoh. Ver yn straih er-lheh $LAUNCHER_VER ayns ynnyd jeh cummey yn tosheeyder.</translation>
     </message>
     <message>
-        <location line="+45"/>
+        <location line="+87"/>
         <source>Note: you probably don&apos;t need to set this if logging in via Microsoft Authentication already works.</source>
         <translation>Notey: s&apos;cosoylagh nagh vel fem ayd shoh y hoiaghey my ta loggal stiagh lesh Shickyraghey Microsoft gobbraghey hannah.</translation>
     </message>
     <message>
-        <location line="+29"/>
+        <location line="+50"/>
         <source>Mod&amp;rinth</source>
         <translation>Mod&amp;rinth</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+38"/>
         <source>Use None</source>
         <translation>Ymmydey Veg</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+158"/>
+        <source>Downloads blocked CurseForge mods from Modrinth instead.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-177"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: you only need to set this to access private data. Read the &lt;a href=&quot;https://docs.modrinth.com/api/#authentication&quot;&gt;documentation&lt;/a&gt; for more information.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Notey: cha nel fem ayd shoh y hoiaghey agh dy roshtyn fys persoonagh. Lhaih yn &lt;a href=&quot;https://docs.modrinth.com/api/#authentication&quot;&gt;coadanaght&lt;/a&gt; son ny smoo fysseree.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+29"/>
+        <location line="+50"/>
         <source>&amp;CurseForge</source>
         <translation>&amp;CurseForge</translation>
     </message>
     <message>
-        <location line="+29"/>
+        <location line="+19"/>
         <source>Note: you probably don&apos;t need to set this if CurseForge already works.</source>
         <translation>Notey: s&apos;cosoylagh nagh vel fem ayd shoh y hoiaghey my ta CurseForge gobbraghey hannah.</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+101"/>
         <source>Enable fallback to Modrinth for blocked mods</source>
         <translation>Cur er lhiettal gys Modrinth son moddyn lhiettalit</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="-54"/>
         <source>&amp;Technic</source>
         <translation>&amp;Technic</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: you only need to set this to access private data.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Notey: cha nel fem ayd shoh y hoiaghey agh dy roshtyn fys persoonagh.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -130,7 +140,12 @@
         <translation>Shirveishyn</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/APIPage.ui" line="-290"/>
+        <location line="+3"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/APIPage.ui" line="-474"/>
         <source>Assets Server</source>
         <translation>Reireyder Cooid</translation>
     </message>
@@ -414,7 +429,7 @@
 <context>
     <name>AccountListPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+70"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+177"/>
         <source>&amp;Set Default</source>
         <translation>&amp;Soiaghey Bun-reih</translation>
     </message>
@@ -484,7 +499,7 @@
         <translation>Arrey &amp;Neose</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+58"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+76"/>
         <source>Welcome!
 You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get started.</source>
         <translation>Failt!
@@ -496,12 +511,12 @@ Foddee oo coontys Microsoft, ass-linney, ny Yggdrasil (authlib-injector) y chur 
         <translation>Cha row ID cliant Shickyraghey Microsoft soit.</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+20"/>
         <source>Context menu</source>
         <translation>Claare co-hecks</translation>
     </message>
     <message>
-        <location line="+38"/>
+        <location line="+31"/>
         <source>Please enter your desired username to add your offline account.</source>
         <translation>Cur stiagh dty ennym ymmydeyr yeearrit dy chur rish dty choontys ass-linney.</translation>
     </message>
@@ -554,6 +569,109 @@ Ta UUID yn choontys tannaghtyn cheddin, myr shen ta dty ghleashaght un-chloieder
         <source>Accounts</source>
         <translation>Coontyssyn</translation>
     </message>
+    <message>
+        <location line="+10"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>AdvancedPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/AdvancedPage.ui" line="+53"/>
+        <source>Tasks</source>
+        <translation type="unfinished">Obbraghyn</translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>Concurrent &amp;Task Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How many background tasks may run at the same time.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>Concurrent &amp;Download Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How many files may download at the same time.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>&amp;Retry Limit:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>How often a failed task is tried again before it gives up.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+97"/>
+        <source>Seconds to wait until the requests are terminated</source>
+        <translation type="unfinished">Shickindyn dy fuirraghtyn derrey ta ny aghinyn currit jerrey</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>HTTP &amp;Timeout:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Seconds to wait until a network request is terminated.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+49"/>
+        <source>s</source>
+        <translation type="unfinished">s</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Console</source>
+        <translation type="unfinished">Console</translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>Log History &amp;Limit:</source>
+        <translation type="unfinished">&amp;Jeih-earroo Shennaghys Recortys:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Lines kept before the oldest ones are dropped.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+49"/>
+        <source> lines</source>
+        <translation type="unfinished"> linney</translation>
+    </message>
+    <message>
+        <location line="+43"/>
+        <source>&amp;Stop logging when log overflows</source>
+        <translation type="unfinished">&amp;Scur screeu recortys tra ta recortys thooilley</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Old lines are not dropped; no new ones are written.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/AdvancedPage.h" line="+53"/>
+        <source>Tasks and console</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>AllVersionProxyModel</name>
@@ -570,62 +688,124 @@ Ta UUID yn choontys tannaghtyn cheddin, myr shen ta dty ghleashaght un-chloieder
         <source>Appearance</source>
         <translation>Cummey</translation>
     </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>AppearanceWidget</name>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+47"/>
         <source>Appearance:</source>
-        <translation>Cummey:</translation>
+        <translation type="vanished">Cummey:</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="+23"/>
+        <source>Look</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+62"/>
+        <source>&amp;Appearance:</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+10"/>
+        <source>Light, dark, or whatever the operating system uses.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+85"/>
+        <source>&amp;Theme:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The colours and shapes of the whole launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
         <source>View widget themes folder.</source>
         <translation>Jeeagh er filltag choamraghyn widget.</translation>
     </message>
     <message>
         <location line="+3"/>
-        <location line="+10"/>
+        <location line="+105"/>
         <source>Open Folder</source>
         <translation>Foshley Filltag</translation>
     </message>
     <message>
-        <location line="-3"/>
+        <location line="-47"/>
+        <source>The icon set used for buttons and lists.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
         <source>View icon themes folder.</source>
         <translation>Jeeagh er filltag choamraghyn jalloo.</translation>
     </message>
     <message>
-        <location line="+42"/>
+        <location line="+53"/>
         <source>Reload All</source>
         <translation>Aalaadey Ooilley</translation>
     </message>
     <message>
-        <location line="+7"/>
-        <source>Theme:</source>
-        <translation>Coamrey:</translation>
+        <location line="+13"/>
+        <source>Fonts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>&amp;Launcher Font:</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+10"/>
+        <source>The font used everywhere in the launcher.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+65"/>
+        <location line="+132"/>
+        <source> pt</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-75"/>
+        <source>Console Fo&amp;nt:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The font used in the game console.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Theme:</source>
+        <translation type="vanished">Coamrey:</translation>
+    </message>
+    <message>
+        <location line="-321"/>
         <source>&amp;Icons:</source>
         <translation>&amp;Jallooyn:</translation>
     </message>
     <message>
-        <location line="+23"/>
         <source>Launcher Font:</source>
-        <translation>Clou Tosheeyder:</translation>
+        <translation type="vanished">Clou Tosheeyder:</translation>
     </message>
     <message>
-        <location line="+62"/>
         <source>Console Font:</source>
-        <translation>Clou Console:</translation>
+        <translation type="vanished">Clou Console:</translation>
     </message>
     <message>
-        <location line="+63"/>
+        <location line="+408"/>
         <source>Preview</source>
         <translation>Roie-haishbynys</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+169"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+174"/>
         <source>Windows-native themes follow your Windows appearance setting. To change light/dark, use Settings &gt; Personalization &gt; Colors in Windows.</source>
         <translation>Ta coamraghyn dooghyssagh Windows geiyrt er reaghey cummey dty Windows. Dy chaghlaa sollys/dorraghey, ymmydey Settings &gt; Personalization &gt; Colors ayns Windows.</translation>
     </message>
@@ -678,7 +858,7 @@ Ta UUID yn choontys tannaghtyn cheddin, myr shen ta dty ghleashaght un-chloieder
 <context>
     <name>Application</name>
     <message>
-        <location filename="../launcher/Application.cpp" line="+787"/>
+        <location filename="../launcher/Application.cpp" line="+791"/>
         <source>Cannot display this log since the log length surpassed %1 lines.</source>
         <translation>Cha noddym taishbyney yn recortys shoh er-yn-oyr dy vel lhiurid y recortys er roshtyn ny smoo na %1 linney.</translation>
     </message>
@@ -730,7 +910,7 @@ Check that you have write permission for the data folder at %2. The launcher can
 Jeeagh dy vel kied screeuee ayd son yn filltag fysseree ec %2. Cha nod yn tosheeyder goaill toshiaght derrey ta shoh kiartit.</translation>
     </message>
     <message>
-        <location line="+531"/>
+        <location line="+541"/>
         <source>Loading icons…</source>
         <translation>Laadey jallooyn…</translation>
     </message>
@@ -1022,6 +1202,11 @@ Coip ad stiagh ayns yn filltag yn-ymmyrkey shoh? Nee shoh arraghey dty choontyss
         <location line="+45"/>
         <source>Version selected:</source>
         <translation>Cummey reiht:</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/atlauncher/AtlPage.h" line="+59"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -3151,6 +3336,11 @@ Sampyryn lhiggit shaghey: %5</translation>
         <source>Custom</source>
         <translation>Persoonagh</translation>
     </message>
+    <message>
+        <location line="+1"/>
+        <source>Create</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>DataMigrationTask</name>
@@ -3612,6 +3802,25 @@ Vel oo shickyr?</translation>
         <location filename="../launcher/ui/pages/global/DeveloperPage.h" line="+11"/>
         <source>Developer</source>
         <translation>Lhiassagheyder</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>DiskSpaceTask</name>
+    <message>
+        <location filename="../launcher/minecraft/update/DiskSpaceTask.cpp" line="+16"/>
+        <source>Checking free disk space...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>Not enough disk space on %1: only %2 MiB are free, but the game needs more than that to download its files.
+Free up some space on that drive (or move the launcher data folder to a bigger one) and launch again.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4304,57 +4513,57 @@ Vel oo shickyr dy vel oo shirrey shoh y jannoo?</translation>
         <translation>&amp;Reagheyderyn</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+53"/>
         <source>&amp;Text Editor</source>
         <translation>&amp;Reagheyder Teks</translation>
     </message>
     <message>
-        <location line="+15"/>
-        <location line="+47"/>
-        <location line="+79"/>
-        <location line="+60"/>
+        <location line="+20"/>
+        <location line="+81"/>
+        <location line="+137"/>
+        <location line="+84"/>
         <source>Browse</source>
         <translation>Jeeagh trooid</translation>
     </message>
     <message>
-        <location line="-177"/>
+        <location line="-293"/>
         <source>Used to edit component JSON files.</source>
         <translation>Ymmydeyr son reaghey coadanyn JSON ayrn.</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+45"/>
         <source>&amp;MCEdit</source>
         <translation>&amp;MCEdit</translation>
     </message>
     <message>
-        <location line="+30"/>
-        <location line="+79"/>
-        <location line="+60"/>
+        <location line="+20"/>
+        <location line="+137"/>
+        <location line="+84"/>
         <source>Check</source>
         <translation>Prow</translation>
     </message>
     <message>
-        <location line="-122"/>
+        <location line="-186"/>
         <source>&amp;Profilers</source>
         <translation>&amp;Prowalderyn</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+21"/>
         <source>Profilers are accessible through the Launch dropdown menu.</source>
         <translation>Ta prowalderyn ry-roshtyn trooid yn claare-tuit Toshiaghey.</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+61"/>
         <source>J&amp;Profiler</source>
         <translation>J&amp;Profiler</translation>
     </message>
     <message>
-        <location line="+60"/>
+        <location line="+84"/>
         <source>&amp;VisualVM</source>
         <translation>&amp;VisualVM</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/ExternalToolsPage.cpp" line="+101"/>
+        <location filename="../launcher/ui/pages/global/ExternalToolsPage.cpp" line="+105"/>
         <source>JProfiler Folder</source>
         <translation>Filltag JProfiler</translation>
     </message>
@@ -4448,6 +4657,11 @@ Vel oo shickyr dy vel oo shirrey shoh y jannoo?</translation>
         <location filename="../launcher/ui/pages/global/ExternalToolsPage.h" line="+53"/>
         <source>Tools</source>
         <translation>Greienyn</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Advanced</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4558,6 +4772,11 @@ Vel oo shickyr dy vel oo shirrey shoh y jannoo?</translation>
         <location filename="../launcher/ui/pages/modplatform/import_ftb/ImportFTBPage.h" line="+43"/>
         <source>FTB App Import</source>
         <translation>Cur Stiagh App FTB</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4958,6 +5177,195 @@ Vel oo shirrey goll er oaie er-aght erbee?</translation>
         <source>Source code: &lt;a href=%1&gt;%1&lt;/a&gt;</source>
         <translation>Bun-choad: &lt;a href=%1&gt;%1&lt;/a&gt;</translation>
     </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/flame/FlamePage.h" line="+63"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>FoldersPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.ui" line="+53"/>
+        <source>Locations</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>I&amp;nstances:</source>
+        <translation type="unfinished">Sampyr&amp;yn:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Every instance gets its own folder in here.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
+        <location line="+86"/>
+        <location line="+86"/>
+        <location line="+89"/>
+        <location line="+86"/>
+        <location line="+86"/>
+        <source>Browse</source>
+        <translation type="unfinished">Jeeagh trooid</translation>
+    </message>
+    <message>
+        <location line="-385"/>
+        <source>&amp;Mods:</source>
+        <translation type="unfinished">&amp;Moddyn:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>The mods folder new instances start with.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Downloads:</source>
+        <translation type="unfinished">&amp;Laadaghyn Neose:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where downloaded files are collected.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Auto Java Download:</source>
+        <translation type="unfinished">&amp;Seyr-Laadey Neose Java:</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Folder where PollyMC-Continued stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
+        <translation type="unfinished">Filltag raad ta PollyMC-Continued stoyral cummaghyn Java laadit neose dy seyr-obbragh. NY soiaghey shoh gys soieaghey Java dty chorys.</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where auto-downloaded Java versions go.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Icons:</source>
+        <translation type="unfinished">&amp;Jallooyn:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Custom icons shown in the instance list.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <source>&amp;Skins:</source>
+        <translation type="unfinished">&amp;Cracknyn:</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where downloaded account skins are cached.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+35"/>
+        <source>Downloads folder behavior</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>When enabled, in addition to the downloads folder, its sub folders will also be searched when looking for resources (e.g. when looking for blocked mods on CurseForge).</source>
+        <translation type="unfinished">Tra t&apos;eh currit er, ayns tooilley rish yn filltag laadaghyn neose, bee e fo-filltagyn ronsit neesht tra jeeaghyn son cooid (m.s. tra jeeaghyn son moddyn lhiettalit er CurseForge).</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Check &amp;subfolders for blocked mods</source>
+        <translation type="unfinished">Jeeagh er &amp;fo-filltagyn son moddyn lhiettalit</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Also searches subfolders of the downloads folder when looking for blocked mods.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>When enabled, it will move blocked resources instead of copying them.</source>
+        <translation type="unfinished">Tra t&apos;eh currit er, nee eh arraghey cooid lhiettalit ayns ynnyd jeh coipaghey ad.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Move blocked mods instead of copying them</source>
+        <translation type="unfinished">Arraghey moddyn lhiettalit ayns ynnyd jeh coipaghey ad</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Moves blocked mods out of the downloads folder instead of copying them.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.cpp" line="+75"/>
+        <source>Instance Folder</source>
+        <translation type="unfinished">Filltag Sampyr</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>You&apos;re trying to specify an instance folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
+        <translation type="unfinished">T&apos;ou jannoo eab filltag sampyr y hoiaghey as ec e chassan ec y sloo un &apos;!&apos;. Ta fys ain dy vel Java jannoo doilleidyn my ta shen yn chooish, cha jean dty sampyryn (s&apos;cosoylagh) toshiaghey!</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Do you really want to use this path? Selecting &quot;No&quot; will close this and not alter your instance path.</source>
+        <translation type="unfinished">Vel oo dy firrinagh shirrey yn cassan shoh y ymmyd? Nee reih &quot;Cha nel&quot; dooney shoh as gyn caghlaa cassan dty sampyr.</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>You&apos;re trying to specify an instance folder which was granted temporarily via Flatpak.
+This is known to cause problems. After a restart the launcher might break, because it will no longer have access to that directory.
+
+Granting %1 access to it via Flatseal is recommended.</source>
+        <translation type="unfinished">T&apos;ou jannoo eab filltag sampyr y hoiaghey va currit dy shallidagh trooid Flatpak.
+Ta fys ain dy vel shoh jannoo doilleidyn. Lurg aahoshiaghey foddee yn tosheeyder brishey, er-yn-oyr nagh bee roshtyn echey gys yn oayll shen ny smoo.
+
+Ta cur roshtyn da %1 trooid Flatseal moltit.</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Do you want to proceed anyway?</source>
+        <translation type="unfinished">Vel oo shirrey goll er oaie er-aght erbee?</translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Icons Folder</source>
+        <translation type="unfinished">Filltag Jallooyn</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Mods Folder</source>
+        <translation type="unfinished">Filltag Moddyn</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Downloads Folder</source>
+        <translation type="unfinished">Filltag Laadaghyn Neose</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Java Folder</source>
+        <translation type="unfinished">Filltag Java</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Skins Folder</source>
+        <translation type="unfinished">Filltag Cracknyn</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/FoldersPage.h" line="+53"/>
+        <source>Folders</source>
+        <translation type="unfinished">Filltagyn</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>FoldersTask</name>
@@ -5001,6 +5409,11 @@ Vel oo shirrey goll er oaie er-aght erbee?</translation>
         <location line="+40"/>
         <source>Note: Many recent FTB modpacks are also available from CurseForge!</source>
         <translation>Notey: Ta ymmodee mod-phaggadyn FTB noa ry-gheddyn veih CurseForge neesht!</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/ftb/FtbPage.h" line="+61"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -5260,6 +5673,11 @@ Vel oo shirrey goll er oaie er-aght erbee?</translation>
         <location filename="../launcher/ui/pages/modplatform/ImportPage.h" line="+55"/>
         <source>Import</source>
         <translation>Cur stiagh</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Create</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -5844,6 +6262,89 @@ Foddee ad obbraghey foast, agh my brishys yn cluic, noaghey ny cur ersooyl ad ho
     </message>
 </context>
 <context>
+    <name>InstancesPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/InstancesPage.ui" line="+53"/>
+        <source>Sort instances by</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>By &amp;name</source>
+        <translation type="unfinished">Liorish &amp;ennym</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>From A to Z.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>&amp;By last launched</source>
+        <translation type="unfinished">&amp;Liorish toshiaghit jerrinagh</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The one you played most recently comes first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>By &amp;time played</source>
+        <translation type="unfinished">Liorish &amp;traa cloiet</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The one with the most hours played comes first.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
+        <source>When you rename an instance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>Ask what to do</source>
+        <translation type="unfinished">Briaght c&apos;red dy yannoo</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Choose each time whether the folder is renamed too.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>Always rename the folder</source>
+        <translation type="unfinished">Aa-enmyssey yn filltag dy kinjagh</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>The instance&apos;s folder on disk follows its new name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>Never rename the folder</source>
+        <translation type="unfinished">Ny aa-enmyssey yn filltag dy bragh</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Only the display name changes. The folder keeps its name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/InstancesPage.h" line="+53"/>
+        <source>Instances</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>InstantiateTemplateTask</name>
     <message>
         <location filename="../launcher/InstanceTemplateTask.cpp" line="+271"/>
@@ -6068,6 +6569,11 @@ Vel oo shickyr?</translation>
         <source>Java</source>
         <translation>Java</translation>
     </message>
+    <message>
+        <location line="+3"/>
+        <source>Minecraft</source>
+        <translation type="unfinished">Minecraft</translation>
+    </message>
 </context>
 <context>
     <name>JavaSettingsWidget</name>
@@ -6082,22 +6588,47 @@ Vel oo shickyr?</translation>
         <translation>Soie&amp;aghey Java</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+229"/>
         <source>Auto-&amp;detect Java version</source>
         <translation>Seyr-&amp;feddyn cummey Java</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="-132"/>
         <source>&amp;Detect</source>
         <translation>&amp;Feddyn</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-22"/>
+        <source>The Java binary the game is started with.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+29"/>
         <source>&amp;Browse</source>
         <translation>&amp;Jeeagh trooid</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+41"/>
+        <source>Starts the game even if the Java version does not match what the instance asks for.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+47"/>
+        <source>Does not ask for a Java version when none is found yet.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
+        <source>Picks a fitting Java from the installed ones when needed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+47"/>
+        <source>Downloads the Java build recommended by Mojang when needed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+50"/>
         <source>Test S&amp;ettings</source>
         <translation>Prow R&amp;eaghyn</translation>
     </message>
@@ -6107,7 +6638,12 @@ Vel oo shickyr?</translation>
         <translation>Foshley &amp;Laadeyder Neose Java</translation>
     </message>
     <message>
-        <location line="+38"/>
+        <location line="+553"/>
+        <source>Passed to the JVM of every instance, in addition to the memory settings above.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-620"/>
         <source>Automatically downloads and selects the Java build recommended by Mojang.</source>
         <translation>Laadey neose as reih dy seyr-obbragh yn troggal Java moltit ec Mojang.</translation>
     </message>
@@ -6117,7 +6653,7 @@ Vel oo shickyr?</translation>
         <translation>Seyr-laadey neose Java &amp;Mojang</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-141"/>
         <source>If enabled, the launcher will not check if an instance is compatible with the selected Java version.</source>
         <translation>My t&apos;eh currit er, cha jean yn tosheeyder jeeaghyn my ta sampyr co-chormit rish yn chummey Java reiht.</translation>
     </message>
@@ -6127,12 +6663,12 @@ Vel oo shickyr?</translation>
         <translation>Lhiggey shaghey prowyn co-chormaght Java</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="-73"/>
         <source>Java &amp;Executable</source>
         <translation>&amp;Yn-roie Java</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+117"/>
         <source>If enabled, the launcher won&apos;t prompt you to choose a Java version if one is not found on startup.</source>
         <translation>My t&apos;eh currit er, cha jean yn tosheeyder briaght ort cummey Java y reih managh vel fer feddynit er toshiaghey.</translation>
     </message>
@@ -6142,72 +6678,77 @@ Vel oo shickyr?</translation>
         <translation>Lhiggey shaghey briaght reaghey Java er toshiaghey</translation>
     </message>
     <message>
-        <location line="+29"/>
+        <location line="+171"/>
         <source>Memor&amp;y</source>
         <translation>Cooinaght&amp;yn</translation>
     </message>
     <message>
-        <location line="+152"/>
         <source>(-XX:PermSize)</source>
-        <translation>(-XX:PermSize)</translation>
+        <translation type="vanished">(-XX:PermSize)</translation>
     </message>
     <message>
-        <location line="-22"/>
+        <location line="+357"/>
+        <location line="+46"/>
         <source>The amount of memory available to store loaded Java classes.</source>
         <translation>Yn mooad cooinaghtyn ry-gheddyn dy stoyral ranggyn Java laadit.</translation>
     </message>
     <message>
-        <location line="-49"/>
+        <location line="-187"/>
+        <location line="+46"/>
         <source>The maximum amount of memory Minecraft is allowed to use.</source>
         <translation>Yn mooad s&apos;yrjey dy chooinaghtyn ta kied ec Minecraft dy ymmyd.</translation>
     </message>
     <message>
-        <location line="+22"/>
         <source>(-Xmx)</source>
-        <translation>(-Xmx)</translation>
+        <translation type="vanished">(-Xmx)</translation>
     </message>
     <message>
-        <location line="-71"/>
+        <location line="-187"/>
+        <location line="+46"/>
         <source>The amount of memory Minecraft is started with.</source>
         <translation>Yn mooad cooinaghtyn ta Minecraft toshiaghit lesh.</translation>
     </message>
     <message>
-        <location line="+80"/>
+        <location line="+226"/>
         <source>&amp;PermGen Size:</source>
         <translation>Mooad &amp;PermGen:</translation>
     </message>
     <message>
-        <location line="-58"/>
         <source>(-Xms)</source>
-        <translation>(-Xms)</translation>
+        <translation type="vanished">(-Xms)</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="-141"/>
         <source>Ma&amp;ximum Memory Usage:</source>
         <translation>Ymmyd Cooinaghtyn S&apos;&amp;yrjey:</translation>
     </message>
     <message>
-        <location line="-49"/>
+        <location line="-141"/>
         <source>M&amp;inimum Memory Usage:</source>
         <translation>Ymmyd Cooinaghtyn S&apos;&amp;injil:</translation>
     </message>
     <message>
-        <location line="+149"/>
+        <location line="+406"/>
         <source>Warn when there is not enough free memory</source>
         <translation>Cur raue tra nagh vel cooinaghtyn seyr dy liooar ayn</translation>
     </message>
     <message>
         <location line="+7"/>
+        <source>Compares your choices with the memory installed in this computer.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
         <source>Memory Notice</source>
         <translation>Fys Cooinaghtyn</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+16"/>
         <source>Java Argumen&amp;ts</source>
         <translation>Argane&amp;yn Java</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/JavaSettingsWidget.cpp" line="+230"/>
+        <location filename="../launcher/ui/widgets/JavaSettingsWidget.cpp" line="+237"/>
         <source>Find Java executable</source>
         <translation>Feddyn yn-roie Java</translation>
     </message>
@@ -6389,21 +6930,70 @@ Foddee oo caghlaa yn cummey Java ayns ny reaghyn ny s&apos;anmey.
         <source>Language</source>
         <translation>Çhengey</translation>
     </message>
+    <message>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>LanguageSelectionWidget</name>
     <message>
-        <location filename="../launcher/ui/widgets/LanguageSelectionWidget.cpp" line="+92"/>
         <source>Don&apos;t see your language or the quality is poor?&lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;Help us with translations!&lt;/a&gt;</source>
-        <translation>Nagh vel oo fakin dty çhengey ny ta&apos;n feeu boggey? &lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;Cooin lhien lesh çhyndaa!&lt;/a&gt;</translation>
+        <translation type="vanished">Nagh vel oo fakin dty çhengey ny ta&apos;n feeu boggey? &lt;br/&gt;&lt;a href=&quot;%1&quot;&gt;Cooin lhien lesh çhyndaa!&lt;/a&gt;</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location filename="../launcher/ui/widgets/LanguageSelectionWidget.cpp" line="+411"/>
+        <source>Don&apos;t see your language or the quality is poor?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Help translate</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
         <source>Use system regional standards</source>
         <translation>Ymmydey stundayrtyn ardjynagh y chorys</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+1"/>
+        <source>Search languages...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>All</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Complete</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Needs work</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Show every language</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Languages that are 95% translated or more</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Languages below 95% translated</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+85"/>
         <source>Language picked automatically from your region (%1). Not right? Choose another one above.</source>
         <translation>Çhengey reiht dy seyr-obbragh veih dty ard (%1). Cha nel kiart? Reih fer elley heose.</translation>
     </message>
@@ -6720,52 +7310,43 @@ Foddee dy bee ort reaghaghey dty moddyn er-yn-oyr dy vel yn cluic foast screeu g
 <context>
     <name>LauncherPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+56"/>
         <source>User Interface</source>
-        <translation>Co-eddyr-oayll Ymmydeyr</translation>
+        <translation type="vanished">Co-eddyr-oayll Ymmydeyr</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>Instance Sorting</source>
-        <translation>Sorçhaghey Sampyr</translation>
+        <translation type="vanished">Sorçhaghey Sampyr</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>By &amp;name</source>
-        <translation>Liorish &amp;ennym</translation>
+        <translation type="vanished">Liorish &amp;ennym</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>&amp;By last launched</source>
-        <translation>&amp;Liorish toshiaghit jerrinagh</translation>
+        <translation type="vanished">&amp;Liorish toshiaghit jerrinagh</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>By &amp;time played</source>
-        <translation>Liorish &amp;traa cloiet</translation>
+        <translation type="vanished">Liorish &amp;traa cloiet</translation>
     </message>
     <message>
-        <location line="+26"/>
         <source>Instance Renaming</source>
-        <translation>Aa-enmyssey Sampyr</translation>
+        <translation type="vanished">Aa-enmyssey Sampyr</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Ask what to do</source>
-        <translation>Briaght c&apos;red dy yannoo</translation>
+        <translation type="vanished">Briaght c&apos;red dy yannoo</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Always rename the folder</source>
-        <translation>Aa-enmyssey yn filltag dy kinjagh</translation>
+        <translation type="vanished">Aa-enmyssey yn filltag dy kinjagh</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Never rename the folder</source>
-        <translation>Ny aa-enmyssey yn filltag dy bragh</translation>
+        <translation type="vanished">Ny aa-enmyssey yn filltag dy bragh</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="+247"/>
         <source>The menubar is more friendly for keyboard-driven interaction.</source>
         <translation>Ta&apos;n claare-barr ny s&apos;caarjagh son eddyr-obbraghey mair-chlaare.</translation>
     </message>
@@ -6775,12 +7356,27 @@ Foddee dy bee ort reaghaghey dty moddyn er-yn-oyr dy vel yn cluic foast screeu g
         <translation>&amp;Cur claare-barr ayns ynnyd barr-greie</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="-148"/>
         <source>Updater</source>
         <translation>Noagheyder</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="-49"/>
+        <source>Startup and closing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Opens your most recently played instance as soon as the launcher starts.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>Keeps the launcher running in the background when you close its window.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
         <source>Check for updates automatically</source>
         <translation>Jeeaghyn son noaghyn dy seyr-obbragh</translation>
     </message>
@@ -6855,23 +7451,47 @@ Foddee dy bee ort reaghaghey dty moddyn er-yn-oyr dy vel yn cluic foast screeu g
         <translation>Cha nel noaghyn ry-gheddyn son troggalyn macOS foast: ta fem oc er app coad-screeuit as beaghey noaghey screeuit nagh vel yn tarroo cur magh nish.</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+64"/>
+        <source>Shares the name of your running instance as your Discord activity.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../launcher/ui/pages/global/LauncherPage.h" line="+59"/>
         <source>General</source>
         <translation>Cadjin</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+3"/>
+        <source>Launcher</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/LauncherPage.ui" line="-230"/>
         <source>Auto-launch last played instance on startup</source>
         <translation>Seyr-hoshiaghey yn sampyr cloiet jerrinagh er toshiaghey</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+20"/>
         <source>Minimize to system tray instead of closing</source>
         <translation>Leodaghey gys trey corys ayns ynnyd jeh dooney</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+162"/>
+        <source>Interface</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>The menubar is friendlier for keyboard-driven use.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Integrations</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
         <source>When enabled, the launcher shares the name of your running instance with Discord Rich Presence. Turning this off hides launcher activity from your Discord status.</source>
         <translation>Tra t&apos;eh currit er, ta&apos;n tosheeyder co-rheynn ennym dty sampyr roie lesh Discord Rich Presence. Ta cur shoh ass follaghey obbraghey tosheeyder veih dty stayd Discord.</translation>
     </message>
@@ -6881,238 +7501,189 @@ Foddee dy bee ort reaghaghey dty moddyn er-yn-oyr dy vel yn cluic foast screeu g
         <translation>Taishbyney c&apos;red t&apos;ou cloie er Discord</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Folders</source>
-        <translation>Filltagyn</translation>
+        <translation type="vanished">Filltagyn</translation>
     </message>
     <message>
-        <location line="+9"/>
-        <location line="+20"/>
-        <location line="+27"/>
-        <location line="+33"/>
-        <location line="+7"/>
-        <location line="+10"/>
         <source>Browse</source>
-        <translation>Jeeagh trooid</translation>
+        <translation type="vanished">Jeeagh trooid</translation>
     </message>
     <message>
-        <location line="-90"/>
         <source>&amp;Auto Java Download:</source>
-        <translation>&amp;Seyr-Laadey Neose Java:</translation>
+        <translation type="vanished">&amp;Seyr-Laadey Neose Java:</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Folder where PollyMC-Continued stores automatically downloaded Java versions. Do NOT set this to your system Java installation.</source>
-        <translation>Filltag raad ta PollyMC-Continued stoyral cummaghyn Java laadit neose dy seyr-obbragh. NY soiaghey shoh gys soieaghey Java dty chorys.</translation>
+        <translation type="vanished">Filltag raad ta PollyMC-Continued stoyral cummaghyn Java laadit neose dy seyr-obbragh. NY soiaghey shoh gys soieaghey Java dty chorys.</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>&amp;Skins:</source>
-        <translation>&amp;Cracknyn:</translation>
+        <translation type="vanished">&amp;Cracknyn:</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>&amp;Mods:</source>
-        <translation>&amp;Moddyn:</translation>
+        <translation type="vanished">&amp;Moddyn:</translation>
     </message>
     <message>
-        <location line="+17"/>
         <source>&amp;Downloads:</source>
-        <translation>&amp;Laadaghyn Neose:</translation>
+        <translation type="vanished">&amp;Laadaghyn Neose:</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source>I&amp;nstances:</source>
-        <translation>Sampyr&amp;yn:</translation>
+        <translation type="vanished">Sampyr&amp;yn:</translation>
     </message>
     <message>
-        <location line="+40"/>
         <source>&amp;Icons:</source>
-        <translation>&amp;Jallooyn:</translation>
+        <translation type="vanished">&amp;Jallooyn:</translation>
     </message>
     <message>
-        <location line="+13"/>
         <source>Mods and Modpacks</source>
-        <translation>Moddyn as Mod-phaggadyn</translation>
+        <translation type="vanished">Moddyn as Mod-phaggadyn</translation>
     </message>
     <message>
-        <location line="+6"/>
         <source>When enabled, in addition to the downloads folder, its sub folders will also be searched when looking for resources (e.g. when looking for blocked mods on CurseForge).</source>
-        <translation>Tra t&apos;eh currit er, ayns tooilley rish yn filltag laadaghyn neose, bee e fo-filltagyn ronsit neesht tra jeeaghyn son cooid (m.s. tra jeeaghyn son moddyn lhiettalit er CurseForge).</translation>
+        <translation type="vanished">Tra t&apos;eh currit er, ayns tooilley rish yn filltag laadaghyn neose, bee e fo-filltagyn ronsit neesht tra jeeaghyn son cooid (m.s. tra jeeaghyn son moddyn lhiettalit er CurseForge).</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Check &amp;subfolders for blocked mods</source>
-        <translation>Jeeagh er &amp;fo-filltagyn son moddyn lhiettalit</translation>
+        <translation type="vanished">Jeeagh er &amp;fo-filltagyn son moddyn lhiettalit</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>When enabled, it will move blocked resources instead of copying them.</source>
-        <translation>Tra t&apos;eh currit er, nee eh arraghey cooid lhiettalit ayns ynnyd jeh coipaghey ad.</translation>
+        <translation type="vanished">Tra t&apos;eh currit er, nee eh arraghey cooid lhiettalit ayns ynnyd jeh coipaghey ad.</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Move blocked mods instead of copying them</source>
-        <translation>Arraghey moddyn lhiettalit ayns ynnyd jeh coipaghey ad</translation>
+        <translation type="vanished">Arraghey moddyn lhiettalit ayns ynnyd jeh coipaghey ad</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Store version information provided by mod providers (like Modrinth or CurseForge) for mods.</source>
-        <translation>Stoyral fysseree cummey currit ec sollyderyn mod (goll rish Modrinth ny CurseForge) son moddyn.</translation>
+        <translation type="vanished">Stoyral fysseree cummey currit ec sollyderyn mod (goll rish Modrinth ny CurseForge) son moddyn.</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Keep track of mod metadata</source>
-        <translation>Freayll coontey jeh fysseree-veanagh mod</translation>
+        <translation type="vanished">Freayll coontey jeh fysseree-veanagh mod</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Disabling mod metadata may also disable some QoL features, such as mod updating!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Raue&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Foddee cur ass fysseree-veanagh mod cur ass kuse dy troggalyn QoL neesht, goll rish noaghey mod!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Raue&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Foddee cur ass fysseree-veanagh mod cur ass kuse dy troggalyn QoL neesht, goll rish noaghey mod!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Automatically detect, install, and update mod dependencies.</source>
-        <translation>Feddyn, soieaghey, as noaghey croghyn mod dy seyr-obbragh.</translation>
+        <translation type="vanished">Feddyn, soieaghey, as noaghey croghyn mod dy seyr-obbragh.</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Install dependencies automatically</source>
-        <translation>Soieaghey croghyn dy seyr-obbragh</translation>
+        <translation type="vanished">Soieaghey croghyn dy seyr-obbragh</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Currently this just shows mods which are not marked as compatible with the current Minecraft version.</source>
-        <translation>Nish cha nel shoh taishbyney agh moddyn nagh vel cowrit myr co-chormit rish yn cummey Minecraft roie.</translation>
+        <translation type="vanished">Nish cha nel shoh taishbyney agh moddyn nagh vel cowrit myr co-chormit rish yn cummey Minecraft roie.</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Detect and show mod incompatibilities (experimental)</source>
-        <translation>Feddyn as taishbyney neu-cho-chormaghtyn mod (prowalagh)</translation>
+        <translation type="vanished">Feddyn as taishbyney neu-cho-chormaghtyn mod (prowalagh)</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>When creating a new modpack instance, suggest updating an existing instance instead.</source>
-        <translation>Tra croo sampyr mod-phaggad noa, molley noaghey sampyr t&apos;ayn hannah ayns e ynnyd.</translation>
+        <translation type="vanished">Tra croo sampyr mod-phaggad noa, molley noaghey sampyr t&apos;ayn hannah ayns e ynnyd.</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>Suggest to update an existing instance during modpack installation</source>
-        <translation>Molley dy noaghey sampyr t&apos;ayn hannah car soieaghey mod-phaggad</translation>
+        <translation type="vanished">Molley dy noaghey sampyr t&apos;ayn hannah car soieaghey mod-phaggad</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Console</source>
-        <translation>Console</translation>
+        <translation type="vanished">Console</translation>
     </message>
     <message>
-        <location line="+15"/>
         <source>Log History &amp;Limit:</source>
-        <translation>&amp;Jeih-earroo Shennaghys Recortys:</translation>
+        <translation type="vanished">&amp;Jeih-earroo Shennaghys Recortys:</translation>
     </message>
     <message>
-        <location line="+16"/>
         <source> lines</source>
-        <translation> linney</translation>
+        <translation type="vanished"> linney</translation>
     </message>
     <message>
-        <location line="+19"/>
         <source>&amp;Stop logging when log overflows</source>
-        <translation>&amp;Scur screeu recortys tra ta recortys thooilley</translation>
+        <translation type="vanished">&amp;Scur screeu recortys tra ta recortys thooilley</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Tasks</source>
-        <translation>Obbraghyn</translation>
+        <translation type="vanished">Obbraghyn</translation>
     </message>
     <message>
-        <location line="+56"/>
         <source>s</source>
-        <translation>s</translation>
+        <translation type="vanished">s</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Retry Limit:</source>
-        <translation>Jeih-earroo Aaeab:</translation>
+        <translation type="vanished">Jeih-earroo Aaeab:</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Concurrent Download Limit:</source>
-        <translation>Jeih-earroo Laadey Neose Co-cheayrtagh:</translation>
+        <translation type="vanished">Jeih-earroo Laadey Neose Co-cheayrtagh:</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Seconds to wait until the requests are terminated</source>
-        <translation>Shickindyn dy fuirraghtyn derrey ta ny aghinyn currit jerrey</translation>
+        <translation type="vanished">Shickindyn dy fuirraghtyn derrey ta ny aghinyn currit jerrey</translation>
     </message>
     <message>
-        <location line="+3"/>
         <source>HTTP Timeout:</source>
-        <translation>Jerrey-traa HTTP:</translation>
+        <translation type="vanished">Jerrey-traa HTTP:</translation>
     </message>
     <message>
-        <location line="+26"/>
         <source>Concurrent Task Limit:</source>
-        <translation>Jeih-earroo Obbyr Co-cheayrtagh:</translation>
+        <translation type="vanished">Jeih-earroo Obbyr Co-cheayrtagh:</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+109"/>
         <source>Instance Folder</source>
-        <translation>Filltag Sampyr</translation>
+        <translation type="vanished">Filltag Sampyr</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>You&apos;re trying to specify an instance folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
-        <translation>T&apos;ou jannoo eab filltag sampyr y hoiaghey as ec e chassan ec y sloo un &apos;!&apos;. Ta fys ain dy vel Java jannoo doilleidyn my ta shen yn chooish, cha jean dty sampyryn (s&apos;cosoylagh) toshiaghey!</translation>
+        <translation type="vanished">T&apos;ou jannoo eab filltag sampyr y hoiaghey as ec e chassan ec y sloo un &apos;!&apos;. Ta fys ain dy vel Java jannoo doilleidyn my ta shen yn chooish, cha jean dty sampyryn (s&apos;cosoylagh) toshiaghey!</translation>
     </message>
     <message>
-        <location line="+5"/>
         <source>Do you really want to use this path? Selecting &quot;No&quot; will close this and not alter your instance path.</source>
-        <translation>Vel oo dy firrinagh shirrey yn cassan shoh y ymmyd? Nee reih &quot;Cha nel&quot; dooney shoh as gyn caghlaa cassan dty sampyr.</translation>
+        <translation type="vanished">Vel oo dy firrinagh shirrey yn cassan shoh y ymmyd? Nee reih &quot;Cha nel&quot; dooney shoh as gyn caghlaa cassan dty sampyr.</translation>
     </message>
     <message>
-        <location line="+9"/>
         <source>You&apos;re trying to specify an instance folder which was granted temporarily via Flatpak.
 This is known to cause problems. After a restart the launcher might break, because it will no longer have access to that directory.
 
 Granting %1 access to it via Flatseal is recommended.</source>
-        <translation>T&apos;ou jannoo eab filltag sampyr y hoiaghey va currit dy shallidagh trooid Flatpak.
+        <translation type="vanished">T&apos;ou jannoo eab filltag sampyr y hoiaghey va currit dy shallidagh trooid Flatpak.
 Ta fys ain dy vel shoh jannoo doilleidyn. Lurg aahoshiaghey foddee yn tosheeyder brishey, er-yn-oyr nagh bee roshtyn echey gys yn oayll shen ny smoo.
 
 Ta cur roshtyn da %1 trooid Flatseal moltit.</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>Do you want to proceed anyway?</source>
-        <translation>Vel oo shirrey goll er oaie er-aght erbee?</translation>
+        <translation type="vanished">Vel oo shirrey goll er oaie er-aght erbee?</translation>
     </message>
     <message>
-        <location line="+14"/>
         <source>Icons Folder</source>
-        <translation>Filltag Jallooyn</translation>
+        <translation type="vanished">Filltag Jallooyn</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Mods Folder</source>
-        <translation>Filltag Moddyn</translation>
+        <translation type="vanished">Filltag Moddyn</translation>
     </message>
     <message>
-        <location line="+11"/>
         <source>Downloads Folder</source>
-        <translation>Filltag Laadaghyn Neose</translation>
+        <translation type="vanished">Filltag Laadaghyn Neose</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Java Folder</source>
-        <translation>Filltag Java</translation>
+        <translation type="vanished">Filltag Java</translation>
     </message>
     <message>
-        <location line="+10"/>
         <source>Skins Folder</source>
-        <translation>Filltag Cracknyn</translation>
+        <translation type="vanished">Filltag Cracknyn</translation>
     </message>
     <message>
-        <location line="+106"/>
+        <location filename="../launcher/ui/pages/global/LauncherPage.cpp" line="+133"/>
         <source>Updates are mandatory: the launcher checks at startup and every 30 minutes.</source>
         <translation>Ta noaghyn femagh: ta&apos;n tosheeyder jeeaghyn er toshiaghey as dagh 30 minid.</translation>
     </message>
@@ -7358,6 +7929,11 @@ Lhisagh eh ve currit ersooyl nish?</translation>
         <location line="+0"/>
         <source>Are you sure you want to remove pack %1?</source>
         <translation>Vel oo shickyr dy vel oo shirrey paggad %1 y chur ersooyl?</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/legacy_ftb/Page.h" line="+66"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -9027,7 +9603,7 @@ Jean shickyr dy vel treisht ayd ayns yn URL neesht.
 <context>
     <name>MinecraftInstance</name>
     <message>
-        <location filename="../launcher/minecraft/MinecraftInstance.cpp" line="+314"/>
+        <location filename="../launcher/minecraft/MinecraftInstance.cpp" line="+315"/>
         <source>&amp;Launch</source>
         <translation>&amp;Toshiaghey</translation>
     </message>
@@ -9106,6 +9682,7 @@ Jean shickyr dy vel treisht ayd ayns yn URL neesht.
     <name>MinecraftPage</name>
     <message>
         <location filename="../launcher/ui/pages/global/MinecraftPage.h" line="+54"/>
+        <location line="+3"/>
         <source>Minecraft</source>
         <translation>Minecraft</translation>
     </message>
@@ -9142,7 +9719,7 @@ Jean shickyr dy vel treisht ayd ayns yn URL neesht.
 <context>
     <name>MinecraftSettingsWidget</name>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+29"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.ui" line="+32"/>
         <source>Open &amp;Global Settings</source>
         <translation>Foshley &amp;Reaghyn Cruinnaghey</translation>
     </message>
@@ -9152,17 +9729,22 @@ Jean shickyr dy vel treisht ayd ayns yn URL neesht.
         <translation>Ta ny reaghyn ayns shoh jannoo harrish er reaghyn cruinnaghey.</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+14"/>
         <source>General</source>
         <translation>Cadjin</translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location line="+60"/>
         <source>Game &amp;Window</source>
         <translation>&amp;Uinnag Cluic</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
+        <source>Start the game in a maximized window instead of the size below.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
         <source>The base game only supports resolution. In order to simulate the maximized behavior the current implementation approximates the maximum display size.</source>
         <translation>Cha nel yn bun-chluic cummal agh reagh-hoilshaghey. Dy jannoo caslys yn ymmyrkey s&apos;yrjey ta&apos;n obbraghey roie faggysaghey mooadys s&apos;yrjey yn taishbynys.</translation>
     </message>
@@ -9172,42 +9754,56 @@ Jean shickyr dy vel treisht ayd ayns yn URL neesht.
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Raue&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Foddee nagh bee yn reih s&apos;yrjey cummit dy slane er dagh cummey Minecraft.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+58"/>
+        <source>Size of the game window, in pixels</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+94"/>
+        <source>px</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+17"/>
         <source>When the game window closes, quit the launcher</source>
         <translation>Tra doonys uinnag yn chluic, faagail yn tosheeyder</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="-179"/>
         <source>Start Minecraft maximized</source>
         <translation>Toshiaghey Minecraft mooadit</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+172"/>
         <source>When the game window opens, hide the launcher</source>
         <translation>Tra foshlys uinnag yn chluic, follaghey yn tosheeyder</translation>
     </message>
     <message>
-        <location line="+70"/>
+        <location line="-114"/>
         <source>&amp;Window Size:</source>
         <translation>&amp;Mooadys Uinnag:</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+66"/>
         <source>×</source>
         <translation>×</translation>
     </message>
     <message>
-        <location line="+7"/>
         <source>pixels</source>
-        <translation>pixelyn</translation>
+        <translation type="vanished">pixelyn</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+83"/>
+        <source>Pre&amp;set</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+29"/>
         <source>&amp;Console Window</source>
         <translation>&amp;Uinnag Console</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>When the game is launched, show the console window</source>
         <translation>Tra ta&apos;n cluic toshiaghit, taishbyney yn uinnag console</translation>
     </message>
@@ -9227,19 +9823,19 @@ Jean shickyr dy vel treisht ayd ayns yn URL neesht.
         <translation>Paggadyn Fys &amp;Cruinnaghey</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>Allows installing data packs across all worlds if an applicable mod is installed.
 It is most likely you will need to change the path - please refer to the mod&apos;s website.</source>
         <translation>Lhiggey soieaghey paggadyn fys harrish dagh seihll my ta mod cooie soieit.
 S&apos;cosoylagh dy bee ort yn cassan y chaghlaa - jeeagh er ynnyd-eggey yn mod my saillt.</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+14"/>
         <source>Folder Path</source>
         <translation>Cassan Filltag</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+15"/>
         <source>datapacks</source>
         <translation>datapacks</translation>
     </message>
@@ -9254,7 +9850,7 @@ S&apos;cosoylagh dy bee ort yn cassan y chaghlaa - jeeagh er ynnyd-eggey yn mod 
         <translation>&amp;Traa Cluic</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>Show time spent &amp;playing instances</source>
         <translation>Taishbyney traa ceaut &amp;cloie sampyryn</translation>
     </message>
@@ -9279,17 +9875,17 @@ S&apos;cosoylagh dy bee ort yn cassan y chaghlaa - jeeagh er ynnyd-eggey yn mod 
         <translation>Jannoo harrish er &amp;Bun-choontys</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>Account:</source>
         <translation>Coontys:</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+36"/>
         <source>Enable Auto-&amp;join</source>
         <translation>Cur er Seyr-&amp;chiangley</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+37"/>
         <source>Singleplayer world:</source>
         <translation>Seihll un-chloieder:</translation>
     </message>
@@ -9304,7 +9900,7 @@ S&apos;cosoylagh dy bee ort yn cassan y chaghlaa - jeeagh er ynnyd-eggey yn mod 
         <translation>Jannoo harrish er &amp;Laadeyderyn Laadey Neose Mod</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+27"/>
         <source>NeoForge</source>
         <translation>NeoForge</translation>
     </message>
@@ -9359,17 +9955,17 @@ S&apos;cosoylagh dy bee ort yn cassan y chaghlaa - jeeagh er ynnyd-eggey yn mod 
         <translation>Java</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+39"/>
         <source>Tweaks</source>
         <translation>Reaghyn Myn</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+51"/>
         <source>&amp;Legacy Tweaks</source>
         <translation>Reaghyn Myn &amp;Shenn-emshiragh</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+30"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Emulates usages of old online services which are no longer operating.&lt;/p&gt;&lt;p&gt;Current fixes include: skin and online mode support.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Jannoo caslys ymmydyn shenn shirveishyn er-linney nagh vel gobbraghey ny smoo.&lt;/p&gt;&lt;p&gt;Ta kiartaghyn roie goaill stiagh: cooney crackan as agne er-linney.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -9394,12 +9990,12 @@ S&apos;cosoylagh dy bee ort yn cassan y chaghlaa - jeeagh er ynnyd-eggey yn mod 
         <translation>Cassan lioarlann &amp;OpenAL:</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+20"/>
         <source>Use system installation of GLFW</source>
         <translation>Ymmydey soieaghey corys GLFW</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>Use system installation of OpenAL</source>
         <translation>Ymmydey soieaghey corys OpenAL</translation>
     </message>
@@ -9409,7 +10005,7 @@ S&apos;cosoylagh dy bee ort yn cassan y chaghlaa - jeeagh er ynnyd-eggey yn mod 
         <translation>&amp;Cooilleeney</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+30"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable Feral Interactive&apos;s GameMode, to potentially improve gaming performance.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Cur er GameMode Feral Interactive, dy lhiasaghey cooilleeney cluic foddee.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -9419,7 +10015,7 @@ S&apos;cosoylagh dy bee ort yn cassan y chaghlaa - jeeagh er ynnyd-eggey yn mod 
         <translation>Cur er GameMode Feral</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable MangoHud&apos;s advanced performance overlay.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Cur er cummey cooilleeney ard-cheim MangoHud.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -9429,7 +10025,7 @@ S&apos;cosoylagh dy bee ort yn cassan y chaghlaa - jeeagh er ynnyd-eggey yn mod 
         <translation>Cur er MangoHud</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Use the discrete GPU instead of the primary GPU.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ymmydey yn GPU er-lheh ayns ynnyd jeh&apos;n ard-GPU.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -9439,7 +10035,7 @@ S&apos;cosoylagh dy bee ort yn cassan y chaghlaa - jeeagh er ynnyd-eggey yn mod 
         <translation>Ymmydey GPU er-lheh</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>Use Zink, a Mesa OpenGL driver that implements OpenGL on top of Vulkan. Performance may vary depending on the situation. Note: If no suitable Vulkan driver is found, software rendering will be used.</source>
         <translation>Ymmydey Zink, immaneyder Mesa OpenGL ta cur OpenGL er baare Vulkan. Foddee cooilleeney caghlaa rere yn stayd. Notey: Managh vel immaneyder Vulkan cooie feddynit, bee cur magh boggey ymmydit.</translation>
     </message>
@@ -9449,7 +10045,7 @@ S&apos;cosoylagh dy bee ort yn cassan y chaghlaa - jeeagh er ynnyd-eggey yn mod 
         <translation>Ymmydey Zink</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+10"/>
         <source>Runs OpenGL on the CPU (Mesa llvmpipe). Use this only if Minecraft crashes at startup because your graphics hardware or driver is too old or missing. It works on almost any PC but is slow. The renderer (about 40 MB) is downloaded once on the first launch.</source>
         <translation>Roie OpenGL er yn CPU (Mesa llvmpipe). Ymmydey shoh ynrican my ta Minecraft brishey er toshiaghey er-yn-oyr dy vel dty chruinnaght graafagh ny immaneyder ro-henn ny ass. T&apos;eh gobbraghey er bunnys PC erbee agh t&apos;eh moal. Ta&apos;n cur-maghder (mygeayrt 40 MB) laadit neose un cheayrt er yn chied toshiaghey.</translation>
     </message>
@@ -9474,7 +10070,7 @@ S&apos;cosoylagh dy bee ort yn cassan y chaghlaa - jeeagh er ynnyd-eggey yn mod 
         <translation>Caghlaaderyn Çhymmyltaght</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+60"/>
+        <location filename="../launcher/ui/widgets/MinecraftSettingsWidget.cpp" line="+80"/>
         <source>Custom</source>
         <translation>Persoonagh</translation>
     </message>
@@ -9484,7 +10080,7 @@ S&apos;cosoylagh dy bee ort yn cassan y chaghlaa - jeeagh er ynnyd-eggey yn mod 
         <translation>Roie-reaghyn reagh-hoilshaghey tappee</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+24"/>
         <source>Show time &amp;playing this instance</source>
         <translation>Taishbyney traa &amp;cloie yn sampyr shoh</translation>
     </message>
@@ -9509,7 +10105,7 @@ S&apos;cosoylagh dy bee ort yn cassan y chaghlaa - jeeagh er ynnyd-eggey yn mod 
         <translation>Cha row MangoHud feddynit er dty chorys.</translation>
     </message>
     <message>
-        <location line="+68"/>
+        <location line="+82"/>
         <location line="+7"/>
         <source>Path to %1 library file</source>
         <translation>Cassan gys coadan lioarlann %1</translation>
@@ -10537,6 +11133,94 @@ Noaghey %1 my saillt!</translation>
         <source>Modrinth</source>
         <translation>Modrinth</translation>
     </message>
+    <message>
+        <location line="+1"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>ModsPage</name>
+    <message>
+        <location filename="../launcher/ui/pages/global/ModsPage.ui" line="+53"/>
+        <source>Mod management</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Store version information provided by mod providers (like Modrinth or CurseForge) for mods.</source>
+        <translation type="unfinished">Stoyral fysseree cummey currit ec sollyderyn mod (goll rish Modrinth ny CurseForge) son moddyn.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Keep track of mod metadata</source>
+        <translation type="unfinished">Freayll coontey jeh fysseree-veanagh mod</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Stores version info from Modrinth and CurseForge, which mod updating relies on.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Warning&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Disabling mod metadata may also disable some QoL features, such as mod updating!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#f5c211;&quot;&gt;Raue&lt;/span&gt;&lt;span style=&quot; color:#f5c211;&quot;&gt;: Foddee cur ass fysseree-veanagh mod cur ass kuse dy troggalyn QoL neesht, goll rish noaghey mod!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Automatically detect, install, and update mod dependencies.</source>
+        <translation type="unfinished">Feddyn, soieaghey, as noaghey croghyn mod dy seyr-obbragh.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Install dependencies automatically</source>
+        <translation type="unfinished">Soieaghey croghyn dy seyr-obbragh</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Detects, installs and updates the mods that other mods need.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Currently this just shows mods which are not marked as compatible with the current Minecraft version.</source>
+        <translation type="unfinished">Nish cha nel shoh taishbyney agh moddyn nagh vel cowrit myr co-chormit rish yn cummey Minecraft roie.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Detect and show mod incompatibilities (experimental)</source>
+        <translation type="unfinished">Feddyn as taishbyney neu-cho-chormaghtyn mod (prowalagh)</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Flags mods that aren&apos;t marked as compatible with the instance&apos;s Minecraft version.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>When creating a new modpack instance, suggest updating an existing instance instead.</source>
+        <translation type="unfinished">Tra croo sampyr mod-phaggad noa, molley noaghey sampyr t&apos;ayn hannah ayns e ynnyd.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Suggest to update an existing instance during modpack installation</source>
+        <translation type="unfinished">Molley dy noaghey sampyr t&apos;ayn hannah car soieaghey mod-phaggad</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>When you install a modpack, offers to update an existing instance of it instead.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/ModsPage.h" line="+53"/>
+        <source>Mods and modpacks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Minecraft</source>
+        <translation type="unfinished">Minecraft</translation>
+    </message>
 </context>
 <context>
     <name>MultipleOptionsTask</name>
@@ -10554,7 +11238,7 @@ Noaghey %1 my saillt!</translation>
 <context>
     <name>MyReportsDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+162"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+177"/>
         <location line="+4"/>
         <source>My Reports</source>
         <translation>My Choontaghyn</translation>
@@ -10753,7 +11437,7 @@ Noaghey %1 my saillt!</translation>
         <translation>Foshley lioar-eiyrtys soilshaghey kys dy chur yn tosheeyder rish dty lhiettalysyn noi-veerys.</translation>
     </message>
     <message>
-        <location line="+75"/>
+        <location line="+83"/>
         <source>This looks like a connection problem on your side, not a launcher bug. Please don&apos;t report it unless it keeps happening on a working connection.</source>
         <translation>Ta shoh jeeaghyn goll rish doilleid kiangley er dty çheu hene, cha nee locht tosheeyder. Ny coontey jeh managh vel eh tannaghtyn taghyrt er kiangley obbree.</translation>
     </message>
@@ -10763,7 +11447,17 @@ Noaghey %1 my saillt!</translation>
         <translation>Taishbyney dagh URL ren failleil</translation>
     </message>
     <message>
-        <location line="+64"/>
+        <location line="+21"/>
+        <source>This is a problem with free space on your drive, not a launcher bug. Free up some space, then press Retry.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>Show every file that failed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+61"/>
         <source>Network error: %1</source>
         <translation>Marranys moggey: %1</translation>
     </message>
@@ -10805,7 +11499,7 @@ Noaghey %1 my saillt!</translation>
     <name>NewInstanceDialog</name>
     <message>
         <location filename="../launcher/ui/dialogs/NewInstanceDialog.ui" line="+17"/>
-        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="+208"/>
+        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="+207"/>
         <source>New Instance</source>
         <translation>Sampyr Noa</translation>
     </message>
@@ -10820,12 +11514,12 @@ Noaghey %1 my saillt!</translation>
         <translation>&amp;Ennym:</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="-113"/>
+        <location filename="../launcher/ui/dialogs/NewInstanceDialog.cpp" line="-112"/>
         <source>No group</source>
         <translation>Gyn possan</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+21"/>
         <source>OK</source>
         <translation>Kiart</translation>
     </message>
@@ -11259,19 +11953,23 @@ Vel oo shickyr?</translation>
 <context>
     <name>PageContainer</name>
     <message>
-        <location filename="../launcher/ui/widgets/PageContainer.cpp" line="+388"/>
-        <location line="+44"/>
         <source>Search settings…</source>
-        <translation>Ronsaghey reaghyn…</translation>
+        <translation type="vanished">Ronsaghey reaghyn…</translation>
     </message>
     <message>
-        <location line="-43"/>
-        <location line="+44"/>
+        <location filename="../launcher/ui/widgets/PageContainer.cpp" line="+450"/>
+        <location line="+165"/>
+        <source>Search Settings...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-164"/>
+        <location line="+165"/>
         <source>Search all settings (Ctrl+F). Several words narrow the results down.</source>
         <translation>Ronsaghey ooilley ny reaghyn (Ctrl+F). Ta ymmodee focklyn keylaghey ny eiyrtyssyn neose.</translation>
     </message>
     <message>
-        <location line="+297"/>
+        <location line="+328"/>
         <source>No settings match &quot;%1&quot;</source>
         <translation>Cha nel reaghyn erbee co-chormit rish &quot;%1&quot;</translation>
     </message>
@@ -11284,9 +11982,14 @@ Vel oo shickyr?</translation>
 <context>
     <name>PageDialog</name>
     <message>
-        <location filename="../launcher/ui/pagedialog/PageDialog.cpp" line="+47"/>
+        <location filename="../launcher/ui/pagedialog/PageDialog.cpp" line="+106"/>
         <source>&amp;OK</source>
         <translation>&amp;Kiart</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>&amp;Apply</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+1"/>
@@ -12320,17 +13023,17 @@ Stayd HTTP: %2</translation>
 <context>
     <name>ProxyPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+32"/>
+        <location filename="../launcher/ui/pages/global/ProxyPage.ui" line="+50"/>
         <source>This only applies to the launcher. Minecraft does not accept proxy settings.</source>
         <translation>Cha nel shoh bentyn agh rish yn tosheeyder. Cha nel Minecraft goaill rish reaghyn proxy.</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+16"/>
         <source>Type</source>
         <translation>Sorçh</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+42"/>
         <source>Uses your system&apos;s default proxy settings.</source>
         <translation>Ymmydey bun-reaghyn proxy dty chorys.</translation>
     </message>
@@ -12341,41 +13044,81 @@ Stayd HTTP: %2</translation>
     </message>
     <message>
         <location line="+10"/>
+        <source>Reads the address and port from your operating system.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
         <source>&amp;None</source>
         <translation>&amp;Veg</translation>
     </message>
     <message>
         <location line="+10"/>
+        <source>Connects directly; no proxy is used.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
         <source>&amp;SOCKS5</source>
         <translation>&amp;SOCKS5</translation>
     </message>
     <message>
         <location line="+10"/>
+        <source>Routes the launcher&apos;s traffic through a SOCKS5 server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+40"/>
         <source>&amp;HTTP</source>
         <translation>&amp;HTTP</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+10"/>
+        <source>Routes the launcher&apos;s traffic through an HTTP server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+22"/>
         <source>&amp;Address and Port</source>
         <translation>&amp;Enmys as Port</translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+59"/>
+        <source>Server &amp;address:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Host name or IP address and port of the proxy server.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+65"/>
         <source>Authentication</source>
         <translation>Shickyraghey</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+59"/>
         <source>&amp;Username:</source>
         <translation>&amp;Ennym ymmydeyr:</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+10"/>
+        <source>Only needed if the proxy asks for a login.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+76"/>
         <source>&amp;Password:</source>
         <translation>&amp;Fockle follit:</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+10"/>
+        <source>Sent to the proxy server only.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+41"/>
         <source>Note: Proxy username and password are stored in plain text inside the launcher&apos;s configuration file!</source>
         <translation>Notey: Ta ennym ymmydeyr as fockle follit proxy stoyrit ayns teks lhom sthie jeh coadan reaghey yn tosheeyder!</translation>
     </message>
@@ -12383,6 +13126,11 @@ Stayd HTTP: %2</translation>
         <location filename="../launcher/ui/pages/global/ProxyPage.h" line="+56"/>
         <source>Proxy</source>
         <translation>Proxy</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Network and accounts</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -13383,7 +14131,7 @@ Goll er oaie lesh giarey?</translation>
         <translation>Ta oo cur foddey rouyr coontaghyn. Jean moalid my saillt as jean eab reesht ayns mygeayrt %1.</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+25"/>
         <source>Waiting for a dev to check it</source>
         <translation>Fuirraghtyn rish lhiassagheyder dy jeeaghyn er</translation>
     </message>
@@ -13414,7 +14162,7 @@ Goll er oaie lesh giarey?</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-199"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-211"/>
         <source>Fixed</source>
         <translation>Kiartit</translation>
     </message>
@@ -13425,7 +14173,7 @@ Goll er oaie lesh giarey?</translation>
     </message>
     <message>
         <location line="+2"/>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+8"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="+20"/>
         <source>Won&apos;t be fixed</source>
         <translation>Cha bee eh kiartit</translation>
     </message>
@@ -13444,6 +14192,36 @@ Goll er oaie lesh giarey?</translation>
         <location line="+2"/>
         <source>Not caused by the launcher - most likely a mod, Java or the game</source>
         <translation>Cha nee bunnit ec yn tosheeyder - s&apos;cosoylagh dy vel mod, Java ny yn cluic</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A connection problem on your side - check your internet, VPN, proxy or firewall, then try again</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Not enough free disk space - free up space on the drive the launcher uses, then try again</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Already fixed - please update the launcher to the latest version</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Blocked by antivirus software or folder permissions - add the launcher and its folder to your antivirus exclusions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A secure connection problem - check your computer&apos;s date and time, and turn off HTTPS scanning in your antivirus or proxy</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>A server was down or overloaded (Mojang, Microsoft or a mod site) - please try again later</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+2"/>
@@ -13482,7 +14260,7 @@ Goll er oaie lesh giarey?</translation>
         <translation>Locht</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-23"/>
+        <location filename="../launcher/ui/dialogs/MyReportsDialog.cpp" line="-35"/>
         <source>Waiting</source>
         <translation>Fuirraghtyn</translation>
     </message>
@@ -13508,6 +14286,36 @@ Goll er oaie lesh giarey?</translation>
     </message>
     <message>
         <location line="+4"/>
+        <source>Network</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Disk space</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Update needed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Antivirus</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Secure connection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Server down</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+2"/>
         <source>Planned</source>
         <translation>Plannit</translation>
     </message>
@@ -16024,6 +16832,11 @@ ta inheritsFrom ass</translation>
         <source> by </source>
         <translation> liorish </translation>
     </message>
+    <message>
+        <location filename="../launcher/ui/pages/modplatform/technic/TechnicPage.h" line="+63"/>
+        <source>Modpack platforms</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>TexturePackFolderModel</name>
@@ -16230,7 +17043,7 @@ Vel oo shickyr?</translation>
 <context>
     <name>TranslationsModel</name>
     <message>
-        <location filename="../launcher/translations/TranslationsModel.cpp" line="+389"/>
+        <location filename="../launcher/translations/TranslationsModel.cpp" line="+391"/>
         <source>%1:
 %2 translated
 %3 fuzzy
