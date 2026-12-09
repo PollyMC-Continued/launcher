@@ -49,9 +49,19 @@ namespace {
 // Defender ransomware protection, a cloud-sync client) holding or blocking the file, so say so.
 QString accessHint(const QString& errorString)
 {
+    const QString hint =
+        QStringLiteral(" Another program (such as antivirus software, ransomware protection or a cloud-sync client) may be blocking or locking this file.");
+#if defined(Q_OS_WIN)
+    // Windows reports the error in the OS language ("Acceso denegado", "Zugriff verweigert", ...), so matching
+    // English words misses most users. Any failure to write or replace a file here that is not a full disk is
+    // almost always a lock or block by another program, so always add the hint.
+    Q_UNUSED(errorString)
+    return hint;
+#else
     if (errorString.contains("denied", Qt::CaseInsensitive) || errorString.contains("access", Qt::CaseInsensitive))
-        return " Another program (such as antivirus software, ransomware protection or a cloud-sync client) may be blocking or locking this file.";
+        return hint;
     return {};
+#endif
 }
 
 // Windows/Qt report a full disk in the OS language ("Espacio en disco insuficiente"), so ask the

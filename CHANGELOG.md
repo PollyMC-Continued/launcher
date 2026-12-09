@@ -1,5 +1,14 @@
 # Changelog
 
+## v10.2.1
+
+**Fixes the Java download failing with "Access denied" on Windows, and makes file errors easier to understand in every language.**
+
+**Fixed:**
+
+- **Java install failing on `ucrtbase.dll` (Windows)** — Downloading Java could stop with "Access denied" on `ucrtbase.dll`, usually because antivirus software blocked the file, and that single file made the whole install and launch fail. Windows 10 and newer already include that runtime, so the launcher no longer downloads the copies of it that Java bundles for older systems.
+- **Missing antivirus hint on non-English Windows** — The note that another program (such as antivirus software or a cloud-sync client) may be blocking a file was only shown when Windows reported the error in English. It now appears for every language.
+
 ## v10.2.0
 
 **A tidier settings window: the long General page is now split into short pages, grouped under headings in the sidebar.**

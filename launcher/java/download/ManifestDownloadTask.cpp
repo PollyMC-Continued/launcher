@@ -23,6 +23,9 @@
 #include "net/ChecksumValidator.h"
 #include "net/NetJob.h"
 
+#include <QFileInfo>
+#include <QOperatingSystemVersion>
+
 struct File {
     QString path;
     QString url;
@@ -95,6 +98,18 @@ void ManifestDownloadTask::downloadJava(const QJsonDocument& doc)
             auto raw = meta["downloads"].toObject()["raw"].toObject();
             auto isExec = meta["executable"].toBool();
             auto url = raw["url"].toString();
+#if defined(Q_OS_WIN)
+            // The Universal C Runtime is part of Windows 10 and newer, so the copies Mojang bundles for older
+            // systems are not needed there. Writing them is also what antivirus tools tend to block ("Access denied"
+            // on ucrtbase.dll), which used to abort the whole Java install.
+            if (QOperatingSystemVersion::current() >= QOperatingSystemVersion::Windows10) {
+                const auto name = QFileInfo(file).fileName().toLower();
+                if (name == QStringLiteral("ucrtbase.dll") || name.startsWith(QStringLiteral("api-ms-win-crt-"))) {
+                    qDebug() << "Skipping bundled system runtime file" << file;
+                    continue;
+                }
+            }
+#endif
             if (!url.isEmpty() && QUrl(url).isValid()) {
                 auto f = File{ file, url, QByteArray::fromHex(raw["sha1"].toString().toLatin1()), isExec };
                 toDownload.push_back(f);
