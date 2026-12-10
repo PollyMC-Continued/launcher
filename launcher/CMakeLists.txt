@@ -192,7 +192,7 @@ set(MAC_UPDATE_SOURCES
     updater/MacSparkleUpdater.mm
 )
 
-set(PRISM_UPDATE_SOURCES
+set(POLLYMC_UPDATE_SOURCES
     updater/PollyMCExternalUpdater.h
     updater/UpdaterNames.h
     updater/PollyMCExternalUpdater.cpp
@@ -804,7 +804,7 @@ set(LOGIC_SOURCES
 if(APPLE AND Launcher_ENABLE_UPDATER)
     set (LOGIC_SOURCES ${LOGIC_SOURCES} ${MAC_UPDATE_SOURCES})
 endif()
-set (LOGIC_SOURCES ${LOGIC_SOURCES} ${PRISM_UPDATE_SOURCES})
+set (LOGIC_SOURCES ${LOGIC_SOURCES} ${POLLYMC_UPDATE_SOURCES})
 
 SET(LAUNCHER_SOURCES
     # Application base
