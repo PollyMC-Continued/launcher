@@ -17,7 +17,7 @@
 
 ## Prism Launcher
 
-     Prism Launcher - Minecraft Launcher
+     PollyMC-Continued - Minecraft Launcher
      Copyright (C) 2022-2026 Prism Launcher Contributors
 
      This program is free software: you can redistribute it and/or modify
@@ -51,7 +51,7 @@
 
 ## PolyMC
 
-     PolyMC - Minecraft Launcher
+     PollyMC-Continued - Minecraft Launcher
      Copyright (C) 2021-2022 PolyMC Contributors
 
      This program is free software: you can redistribute it and/or modify
@@ -231,7 +231,7 @@
 
 ## launcher (`libraries/launcher`)
 
-     PolyMC - Minecraft Launcher
+     PollyMC-Continued - Minecraft Launcher
      Copyright (C) 2021-2022 PolyMC Contributors
 
      This program is free software: you can redistribute it and/or modify
