@@ -237,7 +237,7 @@ inline void polishComboPopups(QWidget* root)
             // 10px gap between the combo box and its dropdown; the property guard stops a second polishComboPopups()
             // pass after a theme change stacking another filter on the same popup.
             if (!popup->property("comboPopupInset").toBool()) {
-                popup->installEventFilter(new ComboPopupInsetFilter(combo, 10));
+                popup->installEventFilter(new ComboPopupInsetFilter(combo, 5));
                 popup->setProperty("comboPopupInset", true);
             }
         }
