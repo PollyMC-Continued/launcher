@@ -218,7 +218,6 @@ if find "$app" \
 	-o -iname 'accounts.json' \
 	-o -iname 'launcher_accounts.json' \
 	-o -iname 'pollymc.cfg' \
-	-o -iname 'prismlauncher.cfg' \
 	-o -iname 'instance.cfg' \
 	-o -type d -iname 'logs' \
 	-o -type d -iname 'instances' \

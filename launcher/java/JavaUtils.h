@@ -27,7 +27,7 @@ QString stripVariableEntries(QString name, QString target, QString remove);
 QProcessEnvironment CleanEnviroment();
 QStringList envToStringList(const QProcessEnvironment& env);
 QStringList getMinecraftJavaBundle();
-QStringList getPrismJavaBundle();
+QStringList getPollyMCJavaBundle();
 
 namespace WinGpuPreference {
 // Writes "GpuPreference=2;" (High performance) for exePath under

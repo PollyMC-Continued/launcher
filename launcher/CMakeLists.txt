@@ -1374,12 +1374,12 @@ qt_wrap_ui(LAUNCHER_UI
     ui/dialogs/UntrustedModsDialog.ui
 )
 
-qt_wrap_ui(PRISM_UPDATE_UI
+qt_wrap_ui(POLLYMC_UPDATE_UI
     ui/dialogs/UpdateAvailableDialog.ui
 )
 
 if (NOT Apple)
-    set (LAUNCHER_UI ${LAUNCHER_UI} ${PRISM_UPDATE_UI})
+    set (LAUNCHER_UI ${LAUNCHER_UI} ${POLLYMC_UPDATE_UI})
 endif()
 
 qt_add_resources(LAUNCHER_RESOURCES
