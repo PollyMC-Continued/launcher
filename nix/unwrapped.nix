@@ -12,6 +12,7 @@
   onnxruntime,
   qrencode,
   rustc,
+  rustPlatform,
   self,
   stripJavaArchivesHook,
   symlinkJoin,
@@ -134,4 +135,20 @@ stdenv.mkDerivation {
     mainProgram = "pollymc";
     platforms = lib.platforms.linux ++ lib.platforms.darwin;
   };
+
+  cargoRoot = "rust";
+  cargoDeps = rustPlatform.importCargoLock {
+    lockFile = ../rust/Cargo.lock;
+  };
+
+  nativeBuildInputs = [
+    cargo
+    cmake
+    ninja
+    extra-cmake-modules
+    jdk17
+    rustc
+    rustPlatform.cargoSetupHook
+    stripJavaArchivesHook
+  ];
 }

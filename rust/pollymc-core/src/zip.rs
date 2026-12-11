@@ -841,11 +841,11 @@ fn apply_permissions(path: &Path, mode: u32) {
         // libarchive mapped "owner cannot write" to the read-only
         // attribute; do the same.
         if mode & 0o200 == 0 {
-            let mut p = std::fs::metadata(path)
-                .map(|m| m.permissions())
-                .unwrap_or_default();
-            p.set_readonly(true);
-            let _ = std::fs::set_permissions(path, p);
+            if let Ok(meta) = std::fs::metadata(path) {
+                let mut p = meta.permissions();
+                p.set_readonly(true);
+                let _ = std::fs::set_permissions(path, p);
+            }
         }
     }
 }

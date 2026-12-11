@@ -83,7 +83,7 @@ fn qt_json_preprocess(bytes: &[u8]) -> Option<Vec<u8>> {
                     out.extend_from_slice(ch.encode_utf8(&mut buf).as_bytes());
                     out.extend_from_slice(next.encode_utf8(&mut buf).as_bytes());
                 }
-                Some(next) => {
+                Some(_) => {
                     // Qt treats EVERY escaped character outside the valid
                     // set as a literal: \5 -> "5", \q -> "q",
                     // \x41 -> "x41" (esc_probe). serde_json would
