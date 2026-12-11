@@ -370,22 +370,12 @@ else()
     pkg_check_modules(libqrencode REQUIRED IMPORTED_TARGET libqrencode)
 endif()
 
-# Find libarchive through CMake packages, mainly for vcpkg
-find_package(LibArchive)
-# CMake packages aren't available in most distributions of libarchive, so fallback to pkg-config
-if(NOT LibArchive_FOUND)
-    find_package(PkgConfig REQUIRED)
-    pkg_check_modules(libarchive REQUIRED IMPORTED_TARGET libarchive)
-endif()
-
 find_package(tomlplusplus 3.2.0)
 # fallback to pkgconfig, important especially as many distros package toml++ built with meson
 if(NOT tomlplusplus_FOUND)
     find_package(PkgConfig REQUIRED)
     pkg_check_modules(tomlplusplus REQUIRED IMPORTED_TARGET tomlplusplus>=3.2.0)
 endif()
-
-find_package(ZLIB REQUIRED)
 
 # ONNX Runtime for the palette's natural-language intent matcher.
 # NOTE: the official prebuilt zips ship a CMake config, but it hardcodes
@@ -625,16 +615,19 @@ install(DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}/bot-server/" DESTINATION "bot-ser
 include(ExternalProject)
 set_directory_properties(PROPERTIES EP_BASE External)
 
-option(NBT_BUILD_SHARED "Build NBT shared library" OFF)
-option(NBT_USE_ZLIB "Build NBT library with zlib support" OFF)
-option(NBT_BUILD_TESTS "Build NBT library tests" OFF) #FIXME: fix unit tests.
-add_subdirectory(libraries/libnbtplusplus)
-
+# libraries/libnbtplusplus is no longer built or linked: its NBT core
+# lives in the Rust core crate now (rust/pollymc-core/src/nbt.rs, used
+# through launcher/nbt/Nbt.h). The sources stay in-tree purely as the
+# reference for the differential test harness in
+# rust/pollymc-core/ffi-tests/.
 add_subdirectory(libraries/launcher) # java based launcher part for Minecraft
 add_subdirectory(libraries/javacheck) # java compatibility checker
 
 add_subdirectory(libraries/rainbow) # Qt extension for colors
 add_subdirectory(libraries/LocalPeer) # fork of a library from Qt solutions
+
+include(RustCore) # Rust core (pollymc-core); must come before the libraries that link it
+
 add_subdirectory(libraries/murmur2) # Hash for usage with the CurseForge API
 add_subdirectory(libraries/qdcss) # css parser
 

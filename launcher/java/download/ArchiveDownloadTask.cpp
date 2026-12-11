@@ -32,7 +32,9 @@ ArchiveDownloadTask::ArchiveDownloadTask(QUrl url, QString final_path, QString c
 
 void ArchiveDownloadTask::executeTask()
 {
-    // JRE found ! download the zip
+    // JRE found ! download the runtime archive (.zip on Windows,
+    // .tar.gz on every other runtimeOS - see the meta evidence in
+    // rust/pollymc-core/src/zip.rs; ArchiveReader handles both)
     setStatus(tr("Downloading Java"));
 
     MetaEntryPtr entry = APPLICATION->metacache()->resolveEntry("java", m_url.fileName());

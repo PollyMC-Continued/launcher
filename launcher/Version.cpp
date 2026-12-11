@@ -53,11 +53,16 @@ QDebug operator<<(QDebug debug, const Version& v)
     debug.nospace() << "Version{ string: " << v.toString() << ", sections: [ ";
 
     bool first = true;
-    for (const auto& s : v.m_sections) {
+    const int n = v.m_parsed ? pmc_flexver_sections_count(v.m_parsed) : 0;
+    for (int i = 0; i < n; i++) {
         if (!first) {
             debug.nospace() << ", ";
         }
-        debug.nospace() << s.value;
+        pmc_buffer* buf = nullptr;
+        if (pmc_flexver_section_value_at(v.m_parsed, i, &buf) == 0 && buf) {
+            debug.nospace() << QString::fromUtf8(reinterpret_cast<const char*>(buf->data), int(buf->len));
+            pmc_buffer_free(buf);
+        }
         first = false;
     }
 
@@ -66,113 +71,49 @@ QDebug operator<<(QDebug debug, const Version& v)
     return debug;
 }
 
-std::strong_ordering Version::Section::operator<=>(const Section& other) const
+Version::Version(QString str) : m_string(std::move(str))
 {
-    // If both components are numeric, compare numerically (codepoint-wise)
-    if (this->t == Type::Numeric && other.t == Type::Numeric) {
-        auto aLen = this->value.size();
-        if (aLen != other.value.size()) {
-            // Lengths differ; compare by length
-            return aLen <=> other.value.size();
-        }
-        // Compare by digits
-        auto cmp = QString::compare(this->value, other.value);
-        if (cmp < 0) {
-            return std::strong_ordering::less;
-        }
-        if (cmp > 0) {
-            return std::strong_ordering::greater;
-        }
-        return std::strong_ordering::equal;
-    }
-    // One or both are null
-    if (this->t == Type::Null) {
-        if (other.t == Type::PreRelease) {
-            return std::strong_ordering::greater;
-        }
-        return std::strong_ordering::less;
-    }
-    if (other.t == Type::Null) {
-        if (this->t == Type::PreRelease) {
-            return std::strong_ordering::less;
-        }
-        return std::strong_ordering::greater;
-    }
-    // Textual comparison (differing type, or both textual/pre-release)
-    auto minLen = qMin(this->value.size(), other.value.size());
-    for (int i = 0; i < minLen; i++) {
-        auto a = this->value.at(i);
-        auto b = other.value.at(i);
-        if (a != b) {
-            // Compare by rune
-            return a.unicode() <=> b.unicode();
-        }
-    }
-    // Compare by length
-    return this->value.size() <=> other.value.size();
+    // the parser lives in the Rust core (rust/pollymc-core/src/
+    // versions.rs): parse() and both comparators are ported verbatim
+    // there and differentially verified against the original code
+    // (ffi-tests/flexver_differential.cpp); this class is a thin
+    // owner of the handle
+    const auto utf8 = m_string.toUtf8();
+    m_parsed = pmc_flexver_new(utf8.constData(), size_t(utf8.size()));
 }
 
-namespace {
-void removeLeadingZeros(QString& s)
-{
-    s.remove(0, std::distance(s.begin(), std::ranges::find_if_not(s, [](QChar c) { return c == '0'; })));
-}
-}  // namespace
+Version::Version() = default;
 
-void Version::parse()
+Version::Version(const Version& other) : m_string(other.m_string)
 {
-    auto len = m_string.size();
-    for (int i = 0; i < len;) {
-        Section cur(Section::Type::Textual);
-        auto c = m_string.at(i);
-        if (c == '+') {
-            break;  // Ignore appendices
-        }
-        // custom: the space is special to handle the strings like "1.20 Pre-Release 1"
-        // this is needed to support Modrinth versions
-        if (c == '-' || c == ' ') {
-            // Add dash to component
-            cur.value += c;
-            i++;
-            // If the next rune is non-digit, mark as pre-release (requires >= 1 non-digit after dash so the component has length > 1)
-            if (i < len && !m_string.at(i).isDigit()) {
-                cur.t = Section::Type::PreRelease;
-            }
-        } else if (c.isDigit()) {
-            // Mark as numeric
-            cur.t = Section::Type::Numeric;
-        }
-        for (; i < len; i++) {
-            auto r = m_string.at(i);
-            if ((r.isDigit() != (cur.t == Section::Type::Numeric))   // starts a new section
-                || (r == ' ' && cur.t == Section::Type::Numeric)     // custom: numeric section then a space is a pre-release
-                || (r == '-' && cur.t != Section::Type::PreRelease)  // "---" is a valid pre-release component
-                || r == '+') {
-                // Run completed (do not consume this rune)
-                break;
-            }
-            // Add rune to current run
-            cur.value += r;
-        }
-        if (!cur.value.isEmpty()) {
-            if (cur.t == Section::Type::Numeric) {
-                removeLeadingZeros(cur.value);
-            }
-            m_sections.append(cur);
-        }
+    const auto utf8 = m_string.toUtf8();
+    m_parsed = pmc_flexver_new(utf8.constData(), size_t(utf8.size()));
+}
+
+Version& Version::operator=(const Version& other)
+{
+    if (this != &other) {
+        m_string = other.m_string;
+        if (m_parsed)
+            pmc_flexver_free(m_parsed);
+        const auto utf8 = m_string.toUtf8();
+        m_parsed = pmc_flexver_new(utf8.constData(), size_t(utf8.size()));
     }
+    return *this;
+}
+
+Version::~Version()
+{
+    if (m_parsed)
+        pmc_flexver_free(m_parsed);
 }
 
 std::strong_ordering Version::operator<=>(const Version& other) const
 {
-    const auto size = qMax(m_sections.size(), other.m_sections.size());
-    for (int i = 0; i < size; ++i) {
-        auto sec1 = (i >= m_sections.size()) ? Section() : m_sections.at(i);
-        auto sec2 = (i >= other.m_sections.size()) ? Section() : other.m_sections.at(i);
-
-        if (auto cmp = sec1 <=> sec2; cmp != std::strong_ordering::equal) {
-            return cmp;
-        }
-    }
+    const int cmp = pmc_flexver_compare(m_parsed, other.m_parsed);
+    if (cmp < 0)
+        return std::strong_ordering::less;
+    if (cmp > 0)
+        return std::strong_ordering::greater;
     return std::strong_ordering::equal;
 }

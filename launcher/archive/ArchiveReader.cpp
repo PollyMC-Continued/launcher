@@ -17,39 +17,27 @@
  *
  *  Additional note: Portions of this file are released into the public domain
  *  under LicenseRef-PublicDomain.
+ *
+ *  The libarchive core of this file (open/parse/readAll/goToFile and the
+ *  disk-writer extraction) now lives in the Rust core crate
+ *  (rust/pollymc-core/src/zip.rs for zip, rust/pollymc-core/src/tar.rs
+ *  for tar/tar.gz - Java runtime downloads are tarballs on every
+ *  non-Windows runtimeOS - C ABI in rust/pollymc-core/include/
+ *  pollymc_core.h). This file is the Qt-facing facade with the same
+ *  class and method names as before.
  */
 #include "ArchiveReader.h"
-#include <archive.h>
-#include <archive_entry.h>
-#include <QDir>
+#include <QFile>
 #include <QFileInfo>
-#include <QUrl>
-#include <cstring>
-#include <memory>
-#include <optional>
 
 namespace MMCZip {
-namespace {
-// libarchive's error string on its own is often just "Write failed"; the errno it stored
-// next to it says why ("No space left on device", "Permission denied", ...). Keep both.
-QString describeArchiveError(struct archive* a)
+
+ArchiveReader::~ArchiveReader() = default;
+
+void ArchiveReader::RustReaderDeleter::operator()(struct pmc_zip_reader* reader) const
 {
-    if (!a)
-        return {};
-    QString result;
-    if (const char* message = archive_error_string(a))
-        result = QString::fromLocal8Bit(message);
-    const int errNo = archive_errno(a);
-    if (errNo != 0) {
-        if (const char* reason = std::strerror(errNo); reason && *reason) {
-            if (!result.isEmpty())
-                result += QStringLiteral(": ");
-            result += QString::fromLocal8Bit(reason);
-        }
-    }
-    return result;
+    pmc_zip_reader_free(reader);
 }
-}  // namespace
 
 QStringList ArchiveReader::getFiles()
 {
@@ -63,8 +51,7 @@ bool ArchiveReader::collectFiles(bool onlyFiles)
     return parse([this, onlyFiles](File* f) {
         if (!onlyFiles || f->isFile()) {
             m_fileNames << f->filename();
-            const auto size = archive_entry_size(f->m_entry);
-            m_fileSizes << (size > 0 ? static_cast<qint64>(size) : 0);
+            m_fileSizes << (f->m_size > 0 ? f->m_size : 0);
         }
         return f->skip();
     });
@@ -82,22 +69,28 @@ qint64 ArchiveReader::totalSizeOf(const QString& prefix) const
 
 QString ArchiveReader::File::filename()
 {
-    return QString::fromUtf8(archive_entry_pathname_utf8(m_entry));
+    return m_name;
 }
 
 QByteArray ArchiveReader::File::readAll(int* outStatus)
 {
     QByteArray data;
-    const void* buff;
-    size_t size;
-    la_int64_t offset;
-
-    int status;
-    while ((status = archive_read_data_block(m_archive.get(), &buff, &size, &offset)) == ARCHIVE_OK) {
-        data.append(static_cast<const char*>(buff), static_cast<qsizetype>(size));
+    if (!m_reader || !m_reader->handle()) {
+        if (outStatus)
+            *outStatus = -1;
+        return data;
     }
-    if (status != ARCHIVE_EOF && status != ARCHIVE_OK) {
-        qWarning() << "libarchive read error:" << archive_error_string(m_archive.get());
+
+    pmc_buffer* buffer = nullptr;
+    int status = 0;
+    pmc_zip_reader_read_current(m_reader->handle(), &buffer, &status);
+    if (buffer) {
+        // the buffer is owned by us until pmc_buffer_free; copy it into the QByteArray right away
+        data = QByteArray(reinterpret_cast<const char*>(buffer->data), static_cast<qsizetype>(buffer->len));
+        pmc_buffer_free(buffer);
+    }
+    if (status != 0) {
+        qWarning() << "zip read error:" << (m_reader->error() ? m_reader->error() : "unknown error");
     }
     if (outStatus) {
         *outStatus = status;
@@ -107,151 +100,67 @@ QByteArray ArchiveReader::File::readAll(int* outStatus)
 
 QDateTime ArchiveReader::File::dateTime()
 {
-    auto mtime = archive_entry_mtime(m_entry);
-    auto mtime_nsec = archive_entry_mtime_nsec(m_entry);
-    auto dt = QDateTime::fromSecsSinceEpoch(mtime);
-    return dt.addMSecs(mtime_nsec / 1e6);
+    return m_dateTime;
 }
 
-int ArchiveReader::File::readNextHeader()
+std::unique_ptr<ArchiveReader::File> ArchiveReader::goToFile(QString filename)
 {
-    return archive_read_next_header(m_archive.get(), &m_entry);
-}
-
-auto ArchiveReader::goToFile(QString filename) -> std::unique_ptr<File>
-{
-    auto f = std::make_unique<File>();
-    auto a = f->m_archive.get();
-    archive_read_support_format_all(a);
-    archive_read_support_filter_all(a);
-    auto fileName = m_archivePath.toStdWString();
-    if (archive_read_open_filename_w(a, fileName.data(), m_blockSize) != ARCHIVE_OK) {
-        qCritical() << "Failed to open archive file:" << m_archivePath << "-" << archive_error_string(a);
+    if (!ensureOpen()) {
+        qCritical() << "Failed to open archive file:" << m_archivePath << "-" << m_openError;
         return nullptr;
     }
 
-    while (f->readNextHeader() == ARCHIVE_OK) {
-        if (f->filename() == filename) {
-            return f;
-        }
-        f->skip();
+    auto nameUtf8 = filename.toUtf8();
+    if (pmc_zip_reader_seek(m_rustReader.get(), nameUtf8.constData(), nameUtf8.size()) != 1) {
+        return nullptr;
     }
 
-    archive_read_close(a);
-    return nullptr;
-}
-
-static int copy_data(struct archive* ar, struct archive* aw, bool notBlock = false, QString* errorOut = nullptr)
-{
-    int r;
-    const void* buff;
-    size_t size;
-    la_int64_t offset;
-
-    for (;;) {
-        r = archive_read_data_block(ar, &buff, &size, &offset);
-        if (r == ARCHIVE_EOF)
-            return (ARCHIVE_OK);
-        if (r < ARCHIVE_OK) {
-            qCritical() << "Failed reading data block:" << archive_error_string(ar);
-            if (errorOut)
-                *errorOut = describeArchiveError(ar);
-            return (r);
-        }
-        if (notBlock) {
-            r = archive_write_data(aw, buff, size);
-        } else {
-            r = archive_write_data_block(aw, buff, size, offset);
-        }
-        if (r < ARCHIVE_OK) {
-            qCritical() << "Failed writing data block:" << archive_error_string(aw);
-            if (errorOut)
-                *errorOut = describeArchiveError(aw);
-            return (r);
-        }
+    pmc_zip_entry entry;
+    if (pmc_zip_reader_current(m_rustReader.get(), &entry) != 1) {
+        return nullptr;
     }
+    auto f = std::make_unique<File>();
+    f->fill(this, entry);
+    return f;
 }
 
-bool willEscapeRoot(const QDir& root, archive_entry* entry)
-{
-    const char* entryPathC = archive_entry_pathname(entry);
-    const char* linkTargetC = archive_entry_symlink(entry);
-    const char* hardlinkC = archive_entry_hardlink(entry);
-
-    if (!entryPathC || (!linkTargetC && !hardlinkC))
-        return false;
-
-    QString entryPath = QString::fromUtf8(entryPathC);
-    QString linkTarget = linkTargetC ? QString::fromUtf8(linkTargetC) : QString::fromUtf8(hardlinkC);
-
-    QString linkFullPath = root.filePath(entryPath);
-    auto rootDir = QUrl::fromLocalFile(root.absolutePath());
-
-    if (!rootDir.isParentOf(QUrl::fromLocalFile(linkFullPath)))
-        return true;
-
-    QDir linkDir = QFileInfo(linkFullPath).dir();
-    if (!QDir::isAbsolutePath(linkTarget)) {
-        linkTarget = (linkTargetC ? linkDir : root).filePath(linkTarget);
-    }
-    return !rootDir.isParentOf(QUrl::fromLocalFile(QDir::cleanPath(linkTarget)));
-}
-
-bool ArchiveReader::File::writeFile(archive* out, QString targetFileName, bool notBlock)
-{
-    return writeFile(out, targetFileName, {}, notBlock);
-};
-
-bool ArchiveReader::File::writeFile(archive* out, QString targetFileName, std::optional<QDir> root, bool notBlock)
+bool ArchiveReader::File::writeFile(QString targetFileName, std::optional<QDir> root)
 {
     m_lastError.clear();
-    auto entry = m_entry;
-    std::unique_ptr<archive_entry, decltype(&archive_entry_free)> entryClone(nullptr, &archive_entry_free);
-    if (!targetFileName.isEmpty()) {
-        entryClone.reset(archive_entry_clone(m_entry));
-        entry = entryClone.get();
-        auto nameUtf8 = targetFileName.toUtf8();
-        archive_entry_set_pathname_utf8(entry, nameUtf8.constData());
-    }
-    if (root.has_value() && willEscapeRoot(root.value(), entry)) {
-        qCritical() << "Failed to write header to entry:" << filename() << "-" << "file outside root";
-        m_lastError = QStringLiteral("file outside the target folder");
+    if (!m_reader || !m_reader->handle()) {
         return false;
     }
-    if (archive_write_header(out, entry) < ARCHIVE_OK) {
-        qCritical() << "Failed to write header to entry:" << filename() << "-" << archive_error_string(out);
-        m_lastError = describeArchiveError(out);
+
+    auto destUtf8 = targetFileName.toUtf8();
+    QByteArray rootUtf8;
+    if (root.has_value()) {
+        rootUtf8 = root.value().absolutePath().toUtf8();
+    }
+    if (pmc_zip_extract_current(m_reader->handle(), destUtf8.constData(), destUtf8.size(),
+                                rootUtf8.isEmpty() ? nullptr : rootUtf8.constData(),
+                                rootUtf8.isEmpty() ? 0 : rootUtf8.size()) != 0) {
+        const char* reason = m_reader->error();
+        qCritical() << "Failed to extract file:" << filename() << "-" << (reason ? reason : "unknown error");
+        m_lastError = QString::fromUtf8(reason ? reason : "");
         return false;
-    } else if (archive_entry_size(m_entry) > 0) {
-        auto r = copy_data(m_archive.get(), out, notBlock, &m_lastError);
-        if (r < ARCHIVE_OK)
-            qCritical() << "Failed copying data block:" << archive_error_string(out);
-        if (r < ARCHIVE_WARN)
-            return false;
     }
-    auto r = archive_write_finish_entry(out);
-    if (r < ARCHIVE_OK) {
-        qCritical() << "Failed to finish writing entry:" << archive_error_string(out);
-        m_lastError = describeArchiveError(out);
-    }
-    return (r >= ARCHIVE_WARN);
+    return true;
 }
 
 bool ArchiveReader::parse(std::function<bool(File*, bool&)> doStuff)
 {
-    auto f = std::make_unique<File>();
-    auto a = f->m_archive.get();
-    archive_read_support_format_all(a);
-    archive_read_support_filter_all(a);
-    auto fileName = m_archivePath.toStdWString();
-    if (archive_read_open_filename_w(a, fileName.data(), m_blockSize) != ARCHIVE_OK) {
-        qCritical() << "Failed to open archive file:" << m_archivePath << "-" << f->error();
+    if (!ensureOpen()) {
+        qCritical() << "Failed to open archive file:" << m_archivePath << "-" << m_openError;
         return false;
     }
 
     bool breakControl = false;
-    while (f->readNextHeader() == ARCHIVE_OK) {
-        if (f && !doStuff(f.get(), breakControl)) {
+    pmc_zip_entry entry;
+    int status;
+    while ((status = pmc_zip_reader_next(m_rustReader.get(), &entry)) == 1) {
+        auto f = std::make_unique<File>();
+        f->fill(this, entry);
+        if (!doStuff(f.get(), breakControl)) {
             qCritical() << "Failed to parse file:" << f->filename() << "-" << f->error();
             return false;
         }
@@ -259,8 +168,11 @@ bool ArchiveReader::parse(std::function<bool(File*, bool&)> doStuff)
             break;
         }
     }
-
-    archive_read_close(a);
+    if (status < 0) {
+        // a broken entry ends the iteration without failing the whole
+        // parse, exactly like the old readNextHeader() loop did
+        qWarning() << "Archive read error:" << error();
+    }
     return true;
 }
 
@@ -269,18 +181,32 @@ bool ArchiveReader::parse(std::function<bool(File*)> doStuff)
     return parse([doStuff](File* f, bool&) { return doStuff(f); });
 }
 
+bool ArchiveReader::File::copyToWriter(pmc_zip_writer* writer)
+{
+    if (!m_reader || !m_reader->handle() || !writer) {
+        return false;
+    }
+    return pmc_zip_writer_add_from_reader(writer, m_reader->handle(), nullptr, 0) == 0;
+}
+
 bool ArchiveReader::File::isFile()
 {
-    return (archive_entry_filetype(m_entry) & AE_IFMT) == AE_IFREG;
+    return m_isFile;
 }
+
 bool ArchiveReader::File::skip()
 {
-    return archive_read_data_skip(m_archive.get()) == ARCHIVE_OK;
+    // Skipping is free now: entries are listed from the central
+    // directory, so no data is read for entries the callback does not
+    // consume. (The old code called archive_read_data_skip here.)
+    return true;
 }
+
 const char* ArchiveReader::File::error()
 {
-    return archive_error_string(m_archive.get());
+    return m_reader ? m_reader->error() : nullptr;
 }
+
 QString ArchiveReader::getZipName()
 {
     return m_archivePath;
@@ -313,5 +239,50 @@ bool ArchiveReader::exists(const QString& filePath) const
     return false;
 }
 
-ArchiveReader::File::File() : m_archive(ArchivePtr(archive_read_new(), archive_read_free)) {}
+ArchiveReader::File::File() {}
+
+void ArchiveReader::File::fill(ArchiveReader* reader, const pmc_zip_entry& entry)
+{
+    m_reader = reader;
+    // name/link_target are borrowed from the reader and only valid until
+    // its next call - turn them into QStrings right away
+    m_name = QString::fromUtf8(entry.name);
+    m_linkTarget = entry.link_target ? QString::fromUtf8(entry.link_target) : QString();
+    m_size = static_cast<qint64>(entry.size);
+    m_isFile = entry.is_file;
+    m_dateTime = QDateTime::fromSecsSinceEpoch(entry.mtime_sec);
+}
+
+bool ArchiveReader::ensureOpen()
+{
+    if (m_rustReader) {
+        return true;
+    }
+    // Give the open failure the same quality of message the old
+    // libarchive open produced (it included the system error text).
+    QFile probe(m_archivePath);
+    if (!probe.open(QIODevice::ReadOnly)) {
+        m_openError = probe.errorString();
+        return false;
+    }
+    probe.close();
+
+    auto pathUtf8 = m_archivePath.toUtf8();
+    m_rustReader.reset(pmc_zip_reader_open(pathUtf8.constData(), pathUtf8.size()));
+    if (!m_rustReader) {
+        m_openError = QStringLiteral("invalid or unsupported archive file");
+        return false;
+    }
+    return true;
+}
+
+const char* ArchiveReader::error()
+{
+    if (!m_rustReader) {
+        return nullptr;
+    }
+    const char* error = pmc_zip_reader_last_error(m_rustReader.get());
+    return (error && *error) ? error : nullptr;
+}
+
 }  // namespace MMCZip

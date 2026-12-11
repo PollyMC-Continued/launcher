@@ -1,0 +1,23 @@
+# Cargo workspace for the launcher's native Rust code.
+#
+# Built by cmake/RustCore.cmake (the `Launcher_rustcore` target) and linked
+# into the launcher. Profiles live at the workspace root because Cargo
+# requires profile settings to be defined there; every member inherits them.
+#
+# `panic = "abort"` keeps a Rust panic from ever unwinding across the C ABI
+# into the C++ process (the FFI functions additionally catch panics; see
+# pollymc-core/src/murmur2.rs for the full story, including that cargo
+# ignores this setting for the `staticlib` crate type).
+#
+# NOTE: Cargo.lock is committed on purpose (the CMake build passes
+# `--locked`). It is hand-maintained at lockfile format version 3 so that
+# older distribution toolchains (Ubuntu 22.04 ships rustc 1.75) can read it.
+[workspace]
+resolver = "2"
+members = ["pollymc-core"]
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"

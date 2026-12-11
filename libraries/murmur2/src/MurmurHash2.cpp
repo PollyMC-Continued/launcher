@@ -5,104 +5,41 @@
 // This was modified as to possibilitate it's usage incrementally.
 // Those modifications are also placed in the public domain, and the author of
 // such modifications hereby disclaims copyright to this source code.
+//
+// The hash algorithm itself now lives in Rust: rust/pollymc-core
+// (src/murmur2.rs, C ABI in include/pollymc_core.h). This file is only a thin
+// adapter that keeps the public C++ API (Reader + std::function filter) intact
+// so callers - launcher/modplatform/helpers/HashUtils.cpp and
+// launcher/modplatform/EnsureMetadataTask.cpp - did not have to change.
+//-----------------------------------------------------------------------------
 
 #include "MurmurHash2.h"
 
-namespace Murmur2 {
+#include <pollymc_core.h>
 
-// 'm' and 'r' are mixing constants generated offline.
-// They're not really 'magic', they just happen to work well.
-const uint32_t m = 0x5bd1e995;
-const int r = 24;
+namespace Murmur2 {
 
 uint32_t hash(Reader* file_stream, std::size_t buffer_size, std::function<bool(char)> filter_out)
 {
-    auto* buffer = new char[buffer_size];
-    char data[4];
-
-    int read = 0;
-    uint32_t size = 0;
-
-    // We need the size without the filtered out characters before actually calculating the hash,
-    // to setup the initial value for the hash.
-    do {
-        read = file_stream->read(buffer, buffer_size);
-        for (int i = 0; i < read; i++) {
-            if (!filter_out(buffer[i]))
-                size += 1;
-        }
-    } while (!file_stream->eof());
-
-    file_stream->goToBeginning();
-
-    int index = 0;
-
-    // This forces a seed of 1.
-    IncrementalHashInfo info{ (uint32_t)1 ^ size, (uint32_t)size };
-    do {
-        read = file_stream->read(buffer, buffer_size);
-        for (int i = 0; i < read; i++) {
-            char c = buffer[i];
-
-            if (filter_out(c))
-                continue;
-
-            data[index] = c;
-            index = (index + 1) % 4;
-
-            // Mix 4 bytes at a time into the hash
-            if (index == 0)
-                FourBytes_MurmurHash2(reinterpret_cast<unsigned char*>(&data), info);
-        }
-    } while (!file_stream->eof());
-
-    // Do one last bit shuffle in the hash
-    FourBytes_MurmurHash2(reinterpret_cast<unsigned char*>(&data), info);
-
-    delete[] buffer;
-
-    return info.h;
-}
-
-void FourBytes_MurmurHash2(const unsigned char* data, IncrementalHashInfo& prev)
-{
-    if (prev.len >= 4) {
-        // Not the final mix
-        uint32_t k = *reinterpret_cast<const uint32_t*>(data);
-
-        k *= m;
-        k ^= k >> r;
-        k *= m;
-
-        prev.h *= m;
-        prev.h ^= k;
-
-        prev.len -= 4;
-    } else {
-        // The final mix
-
-        // Handle the last few bytes of the input array
-        switch (prev.len) {
-            case 3:
-                prev.h ^= data[2] << 16;
-                /* fall through */
-            case 2:
-                prev.h ^= data[1] << 8;
-                /* fall through */
-            case 1:
-                prev.h ^= data[0];
-                prev.h *= m;
-        };
-
-        // Do a few final mixes of the hash to ensure the last few
-        // bytes are well-incorporated.
-
-        prev.h ^= prev.h >> 13;
-        prev.h *= m;
-        prev.h ^= prev.h >> 15;
-
-        prev.len = 0;
+    // A null reader was undefined behavior in the old implementation (it was
+    // dereferenced unconditionally); the Rust side rejects it with 0 instead.
+    if (file_stream == nullptr) {
+        return 0;
     }
+
+    // Capture-less adapters for the C callbacks: Rust drives the same
+    // two-pass streaming loop the old implementation ran, forwarding every
+    // read/eof/reset to the virtual Reader interface and every byte to the
+    // std::function filter.
+    pmc_murmur2_reader reader = {};
+    reader.read = [](void* user, char* buf, int n) -> int { return static_cast<Reader*>(user)->read(buf, n); };
+    reader.eof = [](void* user) -> bool { return static_cast<Reader*>(user)->eof(); };
+    reader.reset = [](void* user) -> void { static_cast<Reader*>(user)->goToBeginning(); };
+    reader.user = file_stream;
+
+    auto filter = +[](void* user, char c) -> bool { return (*static_cast<const std::function<bool(char)>*>(user))(c); };
+
+    return pmc_murmur2_hash(&reader, buffer_size, filter, &filter_out);
 }
 
 }  // namespace Murmur2

@@ -42,13 +42,8 @@
 #include "ui_ServersPage.h"
 
 #include <FileSystem.h>
-#include <io/stream_reader.h>
 #include <minecraft/MinecraftInstance.h>
-#include <tag_compound.h>
-#include <tag_list.h>
-#include <tag_primitive.h>
-#include <tag_string.h>
-#include <sstream>
+#include <nbt/Nbt.h>
 
 #include <tasks/ConcurrentTask.h>
 #include <QFileSystemWatcher>
@@ -68,38 +63,42 @@ struct Server {
         m_name = name;
         m_address = address;
     }
-    Server(nbt::tag_compound& server)
+    Server(const MMCNbt::Compound& server, uint32_t origin = 0)
     {
-        std::string addressStr(server["ip"]);
-        m_address = QString::fromUtf8(addressStr.c_str());
+        m_origin = origin;
 
-        std::string nameStr(server["name"]);
-        m_name = QString::fromUtf8(nameStr.c_str());
+        m_address = server.string("ip").value_or("");
+        m_name = server.string("name").value_or("");
 
-        if (server["icon"]) {
-            std::string base64str(server["icon"]);
-            m_icon = QByteArray::fromBase64(base64str.c_str());
+        if (auto icon = server.string("icon")) {
+            m_icon = QByteArray::fromBase64(icon->toUtf8());
         }
 
-        if (server.has_key("acceptTextures", nbt::tag_type::Byte)) {
-            bool value = server["acceptTextures"].as<nbt::tag_byte>().get();
-            if (value) {
-                m_acceptsTextures = AcceptsTextures::ALWAYS;
-            } else {
-                m_acceptsTextures = AcceptsTextures::NEVER;
-            }
+        if (server.hasKey("acceptTextures", PMC_NBT_BYTE)) {
+            // a Byte tag: reading it through intValue() reports "wrong
+            // type" and value_or(0) silently flipped ALWAYS to NEVER
+            m_acceptsTextures = server.byteValue("acceptTextures").value_or(0) ? AcceptsTextures::ALWAYS : AcceptsTextures::NEVER;
         }
     }
 
-    void serialize(nbt::tag_compound& server)
+    void serialize(MMCNbt::Compound& server)
     {
-        server.insert("name", m_name.trimmed().toUtf8().toStdString());
-        server.insert("ip", m_address.trimmed().toUtf8().toStdString());
+        server.putString("name", m_name.trimmed().toUtf8());
+        server.putString("ip", m_address.trimmed().toUtf8());
         if (m_icon.size()) {
-            server.insert("icon", m_icon.toBase64().toStdString());
+            server.putString("icon", m_icon.toBase64());
+        } else {
+            // the entry may carry an icon from a previous save: an
+            // empty icon must REMOVE the key, or the old value would
+            // come back on the next load
+            server.remove("icon");
         }
         if (m_acceptsTextures != AcceptsTextures::ASK) {
-            server.insert("acceptTextures", nbt::tag_byte(m_acceptsTextures == AcceptsTextures::ALWAYS));
+            server.putByte("acceptTextures", m_acceptsTextures == AcceptsTextures::ALWAYS);
+        } else {
+            // same for "ask" again: without the remove, a choice made
+            // once could never be undone
+            server.remove("acceptTextures");
         }
     }
 
@@ -111,39 +110,32 @@ struct Server {
     // Data - persistent and automatically updated
     QByteArray m_icon;
 
+    // The compound this entry was parsed from (0 for new entries), so
+    // the save path can copy the keys the launcher does not know about
+    // (it did NOT survive the old rebuild-everything save)
+    uint32_t m_origin = 0;
+
     // Data - temporary
     std::optional<int> m_currentPlayers;  // nullopt if not calculated/calculating
 };
 
-static std::unique_ptr<nbt::tag_compound> parseServersDat(const QString& filename)
+static std::unique_ptr<MMCNbt::Tree> parseServersDat(const QString& filename)
 {
     try {
         QByteArray input = FS::read(filename);
-        std::istringstream foo(std::string(input.constData(), input.size()));
-        auto pair = nbt::io::read_compound(foo);
-
-        if (pair.first != "")
-            return nullptr;
-
-        if (pair.second == nullptr)
-            return nullptr;
-
-        return std::move(pair.second);
+        return MMCNbt::Tree::parse(input, nullptr);
     } catch (...) {
         return nullptr;
     }
 }
 
-static bool serializeServerDat(const QString& filename, nbt::tag_compound* levelInfo)
+static bool serializeServerDat(const QString& filename, MMCNbt::Tree* levelInfo)
 {
     try {
         if (!FS::ensureFilePathExists(filename)) {
             return false;
         }
-        std::ostringstream s;
-        nbt::io::write_tag("", *levelInfo, s);
-        QByteArray val(s.str().data(), (int)s.str().size());
-        FS::write(filename, val);
+        FS::write(filename, levelInfo->serialize());
         return true;
     } catch (...) {
         return false;
@@ -425,12 +417,21 @@ class ServersModel : public QAbstractListModel {
         QList<Server> servers;
         auto serversDat = parseServersDat(serversPath());
         if (serversDat) {
-            auto& serversList = serversDat->at("servers").as<nbt::tag_list>();
-            for (auto iter = serversList.begin(); iter != serversList.end(); iter++) {
-                auto& serverTag = (*iter).as<nbt::tag_compound>();
-                Server s(serverTag);
-                servers.append(s);
+            auto serversList = serversDat->root().list("servers");
+            for (int i = 0; i < serversList.size(); i++) {
+                auto serverTag = serversList.at(i);
+                if (!serverTag.isValid()) {
+                    continue;  // not a compound: the old as<>() would have thrown
+                }
+                // remember where this entry came from, so its unknown
+                // keys survive the next save
+                servers.append(Server(serverTag, serverTag.handle()));
             }
+            // the origin handles are only meaningful while this tree
+            // lives; keep it until the next load
+            m_parsedDat = std::move(serversDat);
+        } else {
+            m_parsedDat.reset();
         }
         m_servers.swap(servers);
         m_loaded = true;
@@ -493,22 +494,40 @@ class ServersModel : public QAbstractListModel {
         QString path = serversPath();
         qDebug() << "Server list about to be saved to" << path;
 
-        nbt::tag_compound out;
-        nbt::tag_list list;
-        for (auto& server : m_servers) {
-            nbt::tag_compound serverNbt;
-            server.serialize(serverNbt);
-            list.push_back(std::move(serverNbt));
+        auto out = MMCNbt::Tree::makeEmpty();
+        if (!out) {
+            qDebug() << "Failed to save server list:" << path << "Will try again.";
+            scheduleSave();
+            return;
         }
-        out.insert("servers", nbt::value(std::move(list)));
+        auto list = out->root().putList("servers");
+        for (auto& server : m_servers) {
+            // entries that came from the loaded file keep the keys the
+            // launcher does not know about (the old code dropped them)
+            auto serverNbt = (m_parsedDat && server.m_origin)
+                                 ? list.appendCompoundCopy(MMCNbt::Compound(m_parsedDat->handle(), server.m_origin))
+                                 : list.appendCompound();
+            if (!list.isValid() || !serverNbt.isValid()) {
+                // a failed append must fail the save (and trigger the
+                // retry below), not silently produce an empty entry
+                qDebug() << "Failed to save server list:" << path << "Will try again.";
+                scheduleSave();
+                return;
+            }
+            server.serialize(serverNbt);
+        }
 
-        if (!serializeServerDat(path, &out)) {
+        if (!serializeServerDat(path, out.get())) {
             qDebug() << "Failed to save server list:" << path << "Will try again.";
             scheduleSave();
         }
     }
 
    private:
+    // the parsed servers.dat tree - kept alive because origin handles
+    // of loaded entries point into it
+    std::unique_ptr<MMCNbt::Tree> m_parsedDat;
+
     bool isAutoJoinTarget(int row) const
     {
         return !m_autoJoinTarget.isEmpty() && row >= 0 && row < m_servers.size() &&

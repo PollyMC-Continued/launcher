@@ -31,16 +31,6 @@ updates:
           - "minor"
           - "patch"
 
-  # Git submodules (libraries/libnbtplusplus)
-  - package-ecosystem: "gitsubmodule"
-    directory: "/"
-    schedule:
-      interval: "weekly"
-    commit-message:
-      prefix: "deps(submodule)"
-    labels:
-      - "dependencies"
-
   # vcpkg baseline (vcpkg-configuration.json / vcpkg.json)
   - package-ecosystem: "vcpkg"
     directory: "/"

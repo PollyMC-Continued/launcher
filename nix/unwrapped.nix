@@ -1,23 +1,22 @@
 {
   lib,
   stdenv,
+  cargo,
   cmake,
   cmark,
   extra-cmake-modules,
   gamemode,
   jdk17,
   kdePackages,
-  libnbtplusplus,
   ninja,
   onnxruntime,
   qrencode,
+  rustc,
   self,
   stripJavaArchivesHook,
   symlinkJoin,
   tomlplusplus,
-  zlib,
   msaClientID ? null,
-  libarchive,
 }:
 
 let
@@ -66,22 +65,25 @@ stdenv.mkDerivation {
       ../launcher
       ../libraries
       ../program_info
+      ../rust
       ../tests
     ];
   };
 
-  postUnpack = ''
-    rm -rf source/libraries/libnbtplusplus
-    ln -s ${libnbtplusplus} source/libraries/libnbtplusplus
-  '';
-
   nativeBuildInputs = [
+    cargo
     cmake
     ninja
     extra-cmake-modules
     jdk17
+    rustc
     stripJavaArchivesHook
   ];
+
+  # The build sandbox has no writable HOME, so cargo gets a local state dir.
+  # The Rust workspace is dependency-free (committed Cargo.lock, --locked
+  # build), so nothing needs to be fetched from the network.
+  CARGO_HOME = "$NIX_BUILD_TOP/.cargo-home";
 
   buildInputs = [
     cmark
@@ -91,9 +93,7 @@ stdenv.mkDerivation {
     kdePackages.qtwebsockets
     onnxruntime
     qrencode
-    libarchive
     tomlplusplus
-    zlib
   ]
   ++ lib.optional stdenv.hostPlatform.isLinux gamemode;
 

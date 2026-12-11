@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-only
+// SPDX-License-Identifier: GPL-3.0-only AND LicenseRef-PublicDomain
 /*
  *  PollyMC-Continued - Minecraft Launcher
  *  Copyright (c) 2025 Trial97 <alexandru.tripon97@gmail.com>
@@ -14,6 +14,9 @@
  *
  *  You should have received a copy of the GNU General Public License
  *  along with this program.  If not, see <https://www.gnu.org/licenses/>.
+ *
+ *  Additional note: Portions of this file are released into the public domain
+ *  under LicenseRef-PublicDomain.
  */
 #pragma once
 
@@ -21,17 +24,17 @@
 #include <QDateTime>
 #include <QDir>
 #include <QStringList>
+#include <functional>
 #include <memory>
 #include <optional>
 
-struct archive;
-struct archive_entry;
+#include <pollymc_core.h>
+
 namespace MMCZip {
 class ArchiveReader {
    public:
-    using ArchivePtr = std::unique_ptr<struct archive, int (*)(struct archive*)>;
     ArchiveReader(QString fileName) : m_archivePath(fileName) {}
-    virtual ~ArchiveReader() = default;
+    virtual ~ArchiveReader();
 
     QStringList getFiles();
     QString getZipName();
@@ -56,16 +59,30 @@ class ArchiveReader {
 
         QByteArray readAll(int* outStatus = nullptr);
         bool skip();
-        bool writeFile(archive* out, QString targetFileName = "", bool notBlock = false);
-        bool writeFile(archive* out, QString targetFileName, std::optional<QDir> root, bool notBlock = false);
-
-       private:
-        int readNextHeader();
+        /// Extract this entry to \a targetFileName (the absolute destination path)
+        /// with the security policy of the old libarchive disk writer: targets with
+        /// ".." components, targets outside \a root (when given) and symlink targets
+        /// escaping the root are rejected, nothing is written through symlinked
+        /// directories, and mtime and permissions are restored.
+        /// Replaces the writeFile(archive*, ...) overloads that leaked the raw
+        /// libarchive writer handle (Phase 2).
+        bool writeFile(QString targetFileName, std::optional<QDir> root = std::nullopt);
 
        private:
         friend ArchiveReader;
-        ArchivePtr m_archive;
-        archive_entry* m_entry;
+        friend class ArchiveWriter;
+        void fill(ArchiveReader* reader, const pmc_zip_entry& entry);
+        /// Copy this entry into a Rust zip writer (the mergeZipFiles/
+        /// createModdedJar path). Private: only ArchiveWriter calls it.
+        bool copyToWriter(pmc_zip_writer* writer);
+
+       private:
+        ArchiveReader* m_reader = nullptr;
+        QString m_name;
+        QString m_linkTarget;
+        QDateTime m_dateTime;
+        qint64 m_size = 0;
+        bool m_isFile = true;
         QString m_lastError;
     };
 
@@ -74,8 +91,18 @@ class ArchiveReader {
     bool parse(std::function<bool(File*, bool&)>);
 
    private:
+    bool ensureOpen();
+    struct pmc_zip_reader* handle() const { return m_rustReader.get(); }
+    const char* error();
+
+   private:
     QString m_archivePath;
-    size_t m_blockSize = 10240;
+
+    struct RustReaderDeleter {
+        void operator()(struct pmc_zip_reader* reader) const;
+    };
+    std::unique_ptr<struct pmc_zip_reader, RustReaderDeleter> m_rustReader;
+    QString m_openError;
 
     QStringList m_fileNames = {};
     QList<qint64> m_fileSizes = {};

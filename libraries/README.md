@@ -63,7 +63,10 @@ Available under `GPL-3.0-only` (with classpath exception), sublicensed from its 
 
 ## libnbtplusplus
 
-libnbt++ is a free C++ library for Minecraft's file format Named Binary Tag (NBT). It can read and write compressed and uncompressed NBT files and provides a code interface for working with NBT data.
+Not part of the build anymore: the NBT core lives in the Rust core crate
+(`rust/pollymc-core/src/nbt.rs`, used through `launcher/nbt/Nbt.h`). The
+sources stay in-tree only as the reference for the differential test
+harness in `rust/pollymc-core/ffi-tests/`.
 
 See [github repo](https://github.com/ljfa-ag/libnbtplusplus).
 

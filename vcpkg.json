@@ -13,18 +13,6 @@
       "host": true
     },
     "cmark",
-    {
-      "name": "libarchive",
-      "default-features": false,
-      "features": [
-        "bzip2",
-        "lz4",
-        "lzma",
-        "lzo",
-        "zstd"
-      ]
-    },
-    "tomlplusplus",
-    "zlib"
+    "tomlplusplus"
   ]
 }

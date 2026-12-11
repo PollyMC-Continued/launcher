@@ -35,7 +35,6 @@
  */
 
 #include "MMCZip.h"
-#include <archive.h>
 #include "FileSystem.h"
 #include "archive/ArchiveReader.h"
 #include "archive/ArchiveWriter.h"
@@ -193,10 +192,7 @@ std::optional<QStringList> extractSubDir(ArchiveReader* zip, const QString& subd
         return extracted;
     }
 
-    auto extPtr = ArchiveWriter::createDiskWriter();
-    auto ext = extPtr.get();
-
-    if (!zip->parse([&subdir, &target, &target_top_dir, ext, &extracted](ArchiveReader::File* f) {
+    if (!zip->parse([&subdir, &target, &target_top_dir, &extracted](ArchiveReader::File* f) {
             QString file_name = f->filename();
             file_name = FS::RemoveInvalidPathChars(file_name);
             if (!file_name.startsWith(subdir)) {
@@ -233,7 +229,7 @@ std::optional<QStringList> extractSubDir(ArchiveReader* zip, const QString& subd
                            << target;
                 return false;
             }
-            if (!f->writeFile(ext, target_file_path, target)) {
+            if (!f->writeFile(target_file_path, target)) {
                 // the half-written file has to go too, so no partial file is left behind
                 extracted.append(target_file_path);
                 qWarning() << "Failed to extract file" << original_name << "to" << target_file_path << "-" << f->lastError();
@@ -290,10 +286,8 @@ bool extractFile(QString fileCompressed, QString file, QString target)
     if (!f) {
         return false;
     }
-    auto extPtr = ArchiveWriter::createDiskWriter();
-    auto ext = extPtr.get();
 
-    return f->writeFile(ext, target);
+    return f->writeFile(target);
 }
 
 bool collectFileListRecursively(const QString& rootDir, const QString& subDir, QFileInfoList* files, FilterFileFunction excludeFilter)

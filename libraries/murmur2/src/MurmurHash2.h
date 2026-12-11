@@ -11,6 +11,12 @@
 #include <cstdint>
 #include <functional>
 
+// NOTE: the hash algorithm itself is implemented in Rust
+// (rust/pollymc-core, C ABI in rust/pollymc-core/include/pollymc_core.h);
+// MurmurHash2.cpp is a thin adapter over it. Only the public C++ API below
+// (the Reader interface and hash()) is kept for callers such as
+// launcher/modplatform/helpers/HashUtils.cpp.
+
 namespace Murmur2 {
 
 #define KiB 1024
@@ -25,11 +31,4 @@ class Reader {
 };
 
 uint32_t hash(Reader* file_stream, std::size_t buffer_size = 4 * MiB, std::function<bool(char)> filter_out = [](char) { return false; });
-
-struct IncrementalHashInfo {
-    uint32_t h;
-    uint32_t len;
-};
-
-void FourBytes_MurmurHash2(const unsigned char* data, IncrementalHashInfo& prev);
 }  // namespace Murmur2

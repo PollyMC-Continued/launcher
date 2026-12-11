@@ -20,7 +20,6 @@
 #include <QtConcurrent>
 #include "FileSystem.h"
 #include "archive/ArchiveReader.h"
-#include "archive/ArchiveWriter.h"
 
 namespace MMCZip {
 
@@ -76,14 +75,11 @@ auto ExtractZipTask::extractZip() -> ZipResult
         }
     }
 
-    auto extPtr = ArchiveWriter::createDiskWriter();
-    auto ext = extPtr.get();
-
     setStatus("Extracting files...");
     setProgress(0, m_input.getFiles().count());
     ZipResult result;
     auto fileName = m_input.getZipName();
-    if (!m_input.parse([this, &result, &target, &target_top_dir, ext, &extracted](ArchiveReader::File* f) {
+    if (!m_input.parse([this, &result, &target, &target_top_dir, &extracted](ArchiveReader::File* f) {
             if (m_zipFuture.isCanceled())
                 return false;
             setProgress(m_progress + 1, m_progressTotal);
@@ -125,7 +121,7 @@ auto ExtractZipTask::extractZip() -> ZipResult
                 return false;
             }
 
-            if (!f->writeFile(ext, target_file_path, target)) {
+            if (!f->writeFile(target_file_path, target)) {
                 // the half-written file has to go too, so no partial file is left behind
                 extracted.append(target_file_path);
                 const QString reason = f->lastError();

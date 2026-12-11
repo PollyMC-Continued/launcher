@@ -1,0 +1,68 @@
+# pollymc-core: native Rust core of PollyMC-Continued.
+#
+# Compiled into a C static library (crate-type `staticlib`) by
+# cmake/RustCore.cmake and linked into the launcher as `Launcher_rustcore`;
+# the C ABI is declared in include/pollymc_core.h. The `rlib` crate type
+# additionally allows Rust-side users (and `cargo test`) to link it.
+[package]
+name = "pollymc-core"
+version = "0.1.0"
+edition = "2021"
+description = "Native Rust core for PollyMC-Continued (murmur2 hashing, zip, gzip)"
+license = "GPL-3.0-only"
+publish = false
+# Oldest toolchain exercised by the build matrix (Ubuntu 22.04 container in CI).
+rust-version = "1.75"
+
+[lib]
+name = "pollymc_core"
+crate-type = ["staticlib", "rlib"]
+
+# Dependencies are added only with a strong reason and pinned to exact
+# versions (the workspace Cargo.lock is committed and the CMake build runs
+# cargo with --locked). Phase 2 (archive handling + GZip) needs the zip
+# container and gzip; both crates are pure Rust (miniz_oxide backend) so
+# MSYS2/UCRT64 MinGW builds need no C toolchain pieces beyond what Rust
+# itself ships:
+#
+#   zip = the "deflate" feature (flate2 with its pure-Rust rust_backend
+#         plus the zopfli compressor). NOTE: the smaller "deflate-flate2"
+#         feature alone does NOT compile - it enables the flate2 code
+#         paths in zip without activating the flate2 dependency (an
+#         upstream feature-graph quirk), so "deflate" is the smallest
+#         working choice. zopfli is pure Rust too, and every write in
+#         src/zip.rs pins compression_level(6), which routes to flate2;
+#         zopfli only engages at levels 10-264, which we never use.
+#         Also NOT the default features, which pull the C backends
+#         bzip2/zstd/lzma. MSRV 1.73; zip64 read + write included.
+#   flate2 = rust_backend only (no zlib/libz-ng/zlib-rs). MSRV 1.56.1.
+#         GZip.cpp semantics: one gzip member per call, like zlib with
+#         windowBits = 16 + MAX_WBITS.
+[dependencies]
+#   serde_json = Value-only usage (no derive, so no proc-macro build
+#         cost). Objects use the default BTreeMap (sorted keys), which
+#         matches Qt 6's QJsonObject iteration order (verified with the
+#         qt_json_probe). MSRV 1.65. The parse layer pre-processes the
+#         input so Qt's leniencies (raw control characters inside
+#         strings, a UTF-8 BOM, invalid UTF-8 bytes) parse the same way
+#         QJsonDocument parses them; see src/modmeta.rs.
+serde_json = { version = "=1.0.140", default-features = false, features = ["std"] }
+#   toml = Value-only usage, default BTreeMap tables: toml++'s
+#         toml::table IS a std::map, so its iteration order is SORTED,
+#         not file order - the "first key of the dependencies table"
+#         rule in ReadMCModTOML depends on it (xaeros-minimap corpus
+#         case: the modId flip breaks the contains() check and the
+#         fallback key must be the alphabetically-first). Pure Rust
+#         (toml_edit + winnow). MSRV 1.70.
+toml = { version = "=0.8.19", default-features = false, features = ["parse"] }
+#   regex = for the QDCSS port (nilmod.css), QRegularExpression
+#         semantics (\w is unicode, same as PCRE/Qt). No lookbehind in
+#         the crate - the (?<!\\") case is checked by hand. MSRV 1.65.
+flate2 = { version = "=1.0.35", default-features = false, features = ["rust_backend"] }
+#   tar = pure Rust, no default features (xattr off; we apply modes
+#         ourselves anyway). Pulls filetime+libc, both pure Rust, no
+#         build scripts. MSRV 1.63. Reading .tar/.tar.gz/.tgz archives
+#         (Java runtime downloads); headers/PAX/GNU names parsed with
+#         this crate, see src/tar.rs.
+tar = { version = "=0.4.43", default-features = false }
+zip = { version = "=2.6.1", default-features = false, features = ["deflate"] }

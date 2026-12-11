@@ -21,7 +21,6 @@
 #include <QFileDevice>
 #include "archive/ArchiveReader.h"
 
-struct archive;
 namespace MMCZip {
 
 class ArchiveWriter {
@@ -36,11 +35,10 @@ class ArchiveWriter {
     bool addFile(const QString& fileDest, const QByteArray& data);
     bool addFile(ArchiveReader::File* f);
 
-    static std::unique_ptr<archive, void (*)(archive*)> createDiskWriter();
-
    private:
-    struct archive* m_archive = nullptr;
+    QString lastError() const;
+
+    struct pmc_zip_writer* m_writer = nullptr;
     QString m_filename;
-    QString m_format = "zip";
 };
 }  // namespace MMCZip

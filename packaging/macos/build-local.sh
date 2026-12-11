@@ -20,7 +20,7 @@ xcode-select -p >/dev/null 2>&1 || fail "Xcode Command Line Tools are required (
 java_home=$(/usr/libexec/java_home -v 17 2>/dev/null) || fail "JDK 17 is required (brew install --cask temurin@17)"
 export JAVA_HOME=$java_home
 
-formulae=(qt libarchive tomlplusplus cmark qrencode extra-cmake-modules)
+formulae=(qt tomlplusplus cmark qrencode extra-cmake-modules)
 prefixes=()
 for formula in "${formulae[@]}"; do
     prefix=$(brew --prefix "$formula" 2>/dev/null) || fail "Missing Homebrew dependency: $formula"

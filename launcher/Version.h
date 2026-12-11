@@ -43,9 +43,10 @@
 #include <cstdint>
 
 #include <QDebug>
-#include <QList>
 #include <QString>
 #include <QStringView>
+
+#include "pollymc_core.h"
 
 // this implements the FlexVer
 // https://git.sleeping.town/exa/FlexVer
@@ -59,23 +60,13 @@
 // unstable version comparation", Apr 3, 2026), first shipped in Prism 11.0.1.
 class Version {
    public:
-    Version(QString str) : m_string(std::move(str)) { parse(); }  // NOLINT(hicpp-explicit-conversions)
-    Version() = default;
+    Version(QString str);  // NOLINT(hicpp-explicit-conversions)
+    Version();
+    // the handle owns Rust-side memory: copy and assign re-parse it
+    Version(const Version& other);
+    Version& operator=(const Version& other);
+    ~Version();
 
-   private:
-    struct Section {
-        enum class Type : std::uint8_t { Null, Textual, Numeric, PreRelease };
-        explicit Section(Type t = Type::Null, QString value = "") : t(t), value(std::move(value)) {}
-        Type t;
-        QString value;
-        bool operator==(const Section& other) const = default;
-        std::strong_ordering operator<=>(const Section& other) const;
-    };
-
-   private:
-    void parse();
-
-   public:
     QString toString() const { return m_string; }
     bool isEmpty() const { return m_string.isEmpty(); }
 
@@ -86,5 +77,5 @@ class Version {
 
    private:
     QString m_string;
-    QList<Section> m_sections;
+    pmc_flexver* m_parsed = nullptr;
 };

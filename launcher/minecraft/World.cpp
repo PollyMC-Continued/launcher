@@ -42,11 +42,8 @@
 
 #include <FileSystem.h>
 #include <MMCZip.h>
-#include <io/stream_reader.h>
-#include <tag_primitive.h>
-#include <tag_string.h>
-#include <sstream>
 #include "GZip.h"
+#include "nbt/Nbt.h"
 
 #include <QCoreApplication>
 
@@ -122,35 +119,24 @@ QString GameType::toLogString() const
     return "Undefined";
 }
 
-std::unique_ptr<nbt::tag_compound> parseLevelDat(QByteArray data)
+std::unique_ptr<MMCNbt::Tree> parseLevelDat(QByteArray data)
 {
     QByteArray output;
     if (!GZip::unzip(data, output)) {
         return nullptr;
     }
-    std::istringstream foo(std::string(output.constData(), output.size()));
-    try {
-        auto pair = nbt::io::read_compound(foo);
-
-        if (pair.first != "")
-            return nullptr;
-
-        if (pair.second == nullptr)
-            return nullptr;
-
-        return std::move(pair.second);
-    } catch (const nbt::io::input_error& e) {
-        qWarning() << "Unable to parse level.dat:" << e.what();
+    QString error;
+    auto tree = MMCNbt::Tree::parse(output, &error);
+    if (!tree) {
+        qWarning() << "Unable to parse level.dat:" << error;
         return nullptr;
     }
+    return tree;
 }
 
-QByteArray serializeLevelDat(nbt::tag_compound* levelInfo)
+QByteArray serializeLevelDat(MMCNbt::Tree* levelInfo)
 {
-    std::ostringstream s;
-    nbt::io::write_tag("", *levelInfo, s);
-    QByteArray val(s.str().data(), (int)s.str().size());
-    return val;
+    return levelInfo->serialize();
 }
 
 QString getDatFromFS(const QFileInfo& root, QString file)
@@ -323,12 +309,11 @@ bool World::rename(const QString& newName)
     if (!worldData) {
         return false;
     }
-    auto& val = worldData->at("Data");
-    if (val.get_type() != nbt::tag_type::Compound) {
+    auto dataCompound = worldData->root().compound("Data");
+    if (!dataCompound) {
         return false;
     }
-    auto& dataCompound = val.as<nbt::tag_compound>();
-    dataCompound.put("LevelName", nbt::value_initializer(newName.toUtf8().data()));
+    dataCompound->putString("LevelName", newName.toUtf8());
     data = serializeLevelDat(worldData.get());
 
     putLevelDatDataToFS(m_containerFile, data);
@@ -346,67 +331,40 @@ bool World::rename(const QString& newName)
 
 namespace {
 
-optional<QString> read_string(nbt::value& parent, const char* name)
+optional<QString> read_string(const MMCNbt::Compound& parent, const char* name)
 {
-    try {
-        auto& namedValue = parent.at(name);
-        if (namedValue.get_type() != nbt::tag_type::String) {
-            return nullopt;
-        }
-        auto& tag_str = namedValue.as<nbt::tag_string>();
-        return QString::fromUtf8(tag_str.get());
-    } catch ([[maybe_unused]] const std::out_of_range& e) {
-        // fallback for old world formats
+    auto result = parent.string(name);
+    if (!result) {
+        // fallback for old world formats (missing key or wrong type)
         qWarning() << "String NBT tag" << name << "could not be found.";
         return nullopt;
-    } catch ([[maybe_unused]] const std::bad_cast& e) {
-        // type mismatch
-        qWarning() << "NBT tag" << name << "could not be converted to string.";
-        return nullopt;
     }
+    return result;
 }
 
-optional<int64_t> read_long(nbt::value& parent, const char* name)
+optional<int64_t> read_long(const MMCNbt::Compound& parent, const char* name)
 {
-    try {
-        auto& namedValue = parent.at(name);
-        if (namedValue.get_type() != nbt::tag_type::Long) {
-            return nullopt;
-        }
-        auto& tag_str = namedValue.as<nbt::tag_long>();
-        return tag_str.get();
-    } catch ([[maybe_unused]] const std::out_of_range& e) {
-        // fallback for old world formats
+    auto result = parent.longValue(name);
+    if (!result) {
+        // fallback for old world formats (missing key or wrong type)
         qWarning() << "Long NBT tag" << name << "could not be found.";
         return nullopt;
-    } catch ([[maybe_unused]] const std::bad_cast& e) {
-        // type mismatch
-        qWarning() << "NBT tag" << name << "could not be converted to long.";
-        return nullopt;
     }
+    return result;
 }
 
-optional<int> read_int(nbt::value& parent, const char* name)
+optional<int> read_int(const MMCNbt::Compound& parent, const char* name)
 {
-    try {
-        auto& namedValue = parent.at(name);
-        if (namedValue.get_type() != nbt::tag_type::Int) {
-            return nullopt;
-        }
-        auto& tag_str = namedValue.as<nbt::tag_int>();
-        return tag_str.get();
-    } catch ([[maybe_unused]] const std::out_of_range& e) {
-        // fallback for old world formats
+    auto result = parent.intValue(name);
+    if (!result) {
+        // fallback for old world formats (missing key or wrong type)
         qWarning() << "Int NBT tag" << name << "could not be found.";
         return nullopt;
-    } catch ([[maybe_unused]] const std::bad_cast& e) {
-        // type mismatch
-        qWarning() << "NBT tag" << name << "could not be converted to int.";
-        return nullopt;
     }
+    return result;
 }
 
-GameType read_gametype(nbt::value& parent, const char* name)
+GameType read_gametype(const MMCNbt::Compound& parent, const char* name)
 {
     return GameType(read_int(parent, name));
 }
@@ -420,19 +378,11 @@ int64_t loadSeed(QByteArray data)
         return 0;
     }
 
-    nbt::value* valPtr = nullptr;
-    try {
-        valPtr = &levelData->at("data");
-    } catch (const std::out_of_range&) {
+    auto val = levelData->root().compound("data");
+    if (!val) {
         return 0;
     }
-    nbt::value& val = *valPtr;
-
-    try {
-        return read_long(val, "seed").value_or(0);
-    } catch (const std::out_of_range&) {
-    }
-    return 0;
+    return read_long(*val, "seed").value_or(0);
 }
 
 void World::loadFromLevelDat(QByteArray data)
@@ -443,36 +393,28 @@ void World::loadFromLevelDat(QByteArray data)
         return;
     }
 
-    nbt::value* valPtr = nullptr;
-    try {
-        valPtr = &levelData->at("Data");
-    } catch (const std::out_of_range& e) {
-        qWarning().nospace() << "Unable to read NBT tags from " << m_folderName << ": " << e.what();
+    auto val = levelData->root().compound("Data");
+    if (!val) {
+        qWarning().nospace() << "Unable to read NBT tags from " << m_folderName << ": "
+                              << "no Data compound";
         m_isValid = false;
         return;
     }
-    nbt::value& val = *valPtr;
 
-    m_isValid = val.get_type() == nbt::tag_type::Compound;
-    if (!m_isValid)
-        return;
-
-    auto name = read_string(val, "LevelName");
+    auto name = read_string(*val, "LevelName");
     m_actualName = name ? *name : m_folderName;
 
-    auto timestamp = read_long(val, "LastPlayed");
+    auto timestamp = read_long(*val, "LastPlayed");
     m_lastPlayed = timestamp ? QDateTime::fromMSecsSinceEpoch(*timestamp) : m_levelDatTime;
 
-    m_gameType = read_gametype(val, "GameType");
+    m_gameType = read_gametype(*val, "GameType");
 
     optional<int64_t> randomSeed;
-    try {
-        auto& WorldGen_val = val.at("WorldGenSettings");
-        randomSeed = read_long(WorldGen_val, "seed");
-    } catch (const std::out_of_range&) {
+    if (auto worldGenVal = val->compound("WorldGenSettings")) {
+        randomSeed = read_long(*worldGenVal, "seed");
     }
     if (!randomSeed) {
-        randomSeed = read_long(val, "RandomSeed");
+        randomSeed = read_long(*val, "RandomSeed");
     }
     m_randomSeed = randomSeed ? *randomSeed : 0;
 

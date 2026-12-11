@@ -335,6 +335,9 @@ set(MINECRAFT_SOURCES
     minecraft/WorldList.h
     minecraft/WorldList.cpp
 
+    nbt/Nbt.h
+    nbt/Nbt.cpp
+
     minecraft/mod/MetadataHandler.h
     minecraft/mod/Mod.h
     minecraft/mod/Mod.cpp
@@ -1443,8 +1446,7 @@ endif()
 
 target_link_libraries(Launcher_logic
     Launcher_murmur2
-    nbt++
-    ${ZLIB_LIBRARIES}
+    Launcher_rustcore
     qdcss
     BuildConfig
     Qt${QT_VERSION_MAJOR}::Widgets
@@ -1462,12 +1464,6 @@ if(TARGET PkgConfig::tomlplusplus)
 else()
     target_link_libraries(Launcher_logic tomlplusplus::tomlplusplus)
 endif()
-if(TARGET PkgConfig::libarchive)
-    target_link_libraries(Launcher_logic PkgConfig::libarchive)
-else()
-    target_link_libraries(Launcher_logic LibArchive::LibArchive)
-endif()
-
 if (CMAKE_SYSTEM_NAME STREQUAL "Linux")
     target_link_libraries(Launcher_logic
         gamemode
@@ -1572,7 +1568,7 @@ if(Launcher_BUILD_UPDATER)
     endif()
 
     target_link_libraries(pollymc_updater_logic
-        ${ZLIB_LIBRARIES}
+        Launcher_rustcore
         BuildConfig
         Qt${QT_VERSION_MAJOR}::Widgets
         Qt${QT_VERSION_MAJOR}::Core
@@ -1580,12 +1576,6 @@ if(Launcher_BUILD_UPDATER)
         ${Launcher_QT_LIBS}
         cmark::cmark
     )
-    if(TARGET PkgConfig::libarchive)
-        target_link_libraries(pollymc_updater_logic PkgConfig::libarchive)
-    else()
-        target_link_libraries(pollymc_updater_logic LibArchive::LibArchive)
-    endif()
-
     add_executable("${Launcher_Name}_updater" WIN32 updater/pollymcupdater/updater_main.cpp)
     target_sources("${Launcher_Name}_updater" PRIVATE updater/pollymcupdater/updater.exe.manifest)
     target_link_libraries("${Launcher_Name}_updater" pollymc_updater_logic)

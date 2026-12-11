@@ -34,10 +34,20 @@
  */
 
 #include "GZip.h"
-#include <zlib.h>
-#include <QByteArray>
+
 #include <QDebug>
 #include <QFile>
+
+#include <pollymc_core.h>
+
+/*
+ * The zlib core (one-member gzip inflate/deflate and the streamed file
+ * reader of the old inf()) now lives in the Rust core crate
+ * (rust/pollymc-core/src/gzip.rs, C ABI in rust/pollymc-core/include/
+ * pollymc_core.h). The numeric error codes it returns are the public
+ * zlib constants the zerr() switch below always translated, so the
+ * user-facing strings are unchanged.
+ */
 
 bool GZip::unzip(const QByteArray& compressedBytes, QByteArray& uncompressedBytes)
 {
@@ -46,47 +56,13 @@ bool GZip::unzip(const QByteArray& compressedBytes, QByteArray& uncompressedByte
         return true;
     }
 
-    unsigned uncompLength = compressedBytes.size();
-    uncompressedBytes.clear();
-    uncompressedBytes.resize(uncompLength);
-
-    z_stream strm;
-    memset(&strm, 0, sizeof(strm));
-    strm.next_in = (Bytef*)compressedBytes.data();
-    strm.avail_in = compressedBytes.size();
-
-    bool done = false;
-
-    if (inflateInit2(&strm, (16 + MAX_WBITS)) != Z_OK) {
+    pmc_buffer* out = pmc_gzip_inflate(reinterpret_cast<const uint8_t*>(compressedBytes.constData()),
+                                       static_cast<size_t>(compressedBytes.size()));
+    if (!out) {
         return false;
     }
-
-    int err = Z_OK;
-
-    while (!done) {
-        // If our output buffer is too small
-        if (strm.total_out >= uncompLength) {
-            uncompressedBytes.resize(uncompLength * 2);
-            uncompLength *= 2;
-        }
-
-        strm.next_out = reinterpret_cast<Bytef*>((uncompressedBytes.data() + strm.total_out));
-        strm.avail_out = uncompLength - strm.total_out;
-
-        // Inflate another chunk.
-        err = inflate(&strm, Z_SYNC_FLUSH);
-        if (err == Z_STREAM_END)
-            done = true;
-        else if (err != Z_OK) {
-            break;
-        }
-    }
-
-    if (inflateEnd(&strm) != Z_OK || !done) {
-        return false;
-    }
-
-    uncompressedBytes.resize(strm.total_out);
+    uncompressedBytes = QByteArray(reinterpret_cast<const char*>(out->data), static_cast<qsizetype>(out->len));
+    pmc_buffer_free(out);
     return true;
 }
 
@@ -97,123 +73,44 @@ bool GZip::zip(const QByteArray& uncompressedBytes, QByteArray& compressedBytes)
         return true;
     }
 
-    unsigned compLength = qMin(uncompressedBytes.size(), 16);
-    compressedBytes.clear();
-    compressedBytes.resize(compLength);
-
-    z_stream zs;
-    memset(&zs, 0, sizeof(zs));
-
-    if (deflateInit2(&zs, Z_DEFAULT_COMPRESSION, Z_DEFLATED, (16 + MAX_WBITS), 8, Z_DEFAULT_STRATEGY) != Z_OK) {
+    pmc_buffer* out = pmc_gzip_deflate(reinterpret_cast<const uint8_t*>(uncompressedBytes.constData()),
+                                       static_cast<size_t>(uncompressedBytes.size()));
+    if (!out) {
         return false;
     }
-
-    zs.next_in = (Bytef*)uncompressedBytes.data();
-    zs.avail_in = uncompressedBytes.size();
-
-    int ret;
-    compressedBytes.resize(uncompressedBytes.size());
-
-    unsigned offset = 0;
-    unsigned temp = 0;
-    do {
-        auto remaining = compressedBytes.size() - offset;
-        if (remaining < 1) {
-            compressedBytes.resize(compressedBytes.size() * 2);
-        }
-        zs.next_out = reinterpret_cast<Bytef*>((compressedBytes.data() + offset));
-        temp = zs.avail_out = compressedBytes.size() - offset;
-        ret = deflate(&zs, Z_FINISH);
-        offset += temp - zs.avail_out;
-    } while (ret == Z_OK);
-
-    compressedBytes.resize(offset);
-
-    if (deflateEnd(&zs) != Z_OK) {
-        return false;
-    }
-
-    if (ret != Z_STREAM_END) {
-        return false;
-    }
+    compressedBytes = QByteArray(reinterpret_cast<const char*>(out->data), static_cast<qsizetype>(out->len));
+    pmc_buffer_free(out);
     return true;
 }
 
-int inf(QFile* source, std::function<bool(const QByteArray&)> handleBlock)
+namespace {
+bool handleGzBlock(void* user, const uint8_t* data, size_t len)
 {
-    constexpr auto CHUNK = 16384;
-    int ret;
-    unsigned have;
-    z_stream strm;
-    memset(&strm, 0, sizeof(strm));
-    char in[CHUNK];
-    unsigned char out[CHUNK];
-
-    ret = inflateInit2(&strm, (16 + MAX_WBITS));
-    if (ret != Z_OK)
-        return ret;
-
-    /* decompress until deflate stream ends or end of file */
-    do {
-        strm.avail_in = source->read(in, CHUNK);
-        if (source->error()) {
-            (void)inflateEnd(&strm);
-            return Z_ERRNO;
-        }
-        if (strm.avail_in == 0)
-            break;
-        strm.next_in = reinterpret_cast<Bytef*>(in);
-
-        /* run inflate() on input until output buffer not full */
-        do {
-            strm.avail_out = CHUNK;
-            strm.next_out = out;
-            ret = inflate(&strm, Z_NO_FLUSH);
-            assert(ret != Z_STREAM_ERROR); /* state not clobbered */
-            switch (ret) {
-                case Z_NEED_DICT:
-                    ret = Z_DATA_ERROR;
-                    [[fallthrough]];
-                case Z_DATA_ERROR:
-                case Z_MEM_ERROR:
-                    (void)inflateEnd(&strm);
-                    return ret;
-            }
-            have = CHUNK - strm.avail_out;
-            if (!handleBlock(QByteArray(reinterpret_cast<const char*>(out), have))) {
-                (void)inflateEnd(&strm);
-                return Z_OK;
-            }
-
-        } while (strm.avail_out == 0);
-
-        /* done when inflate() says it's done */
-    } while (ret != Z_STREAM_END);
-
-    /* clean up and return */
-    (void)inflateEnd(&strm);
-    return ret == Z_STREAM_END ? Z_OK : Z_DATA_ERROR;
+    auto block = static_cast<std::function<bool(const QByteArray&)>*>(user);
+    return (*block)(QByteArray(reinterpret_cast<const char*>(data), static_cast<qsizetype>(len)));
 }
+}  // namespace
 
 QString zerr(int ret)
 {
     switch (ret) {
-        case Z_ERRNO:
+        case PMC_GZIP_ERRNO:
             return QObject::tr("error handling file");
-        case Z_STREAM_ERROR:
-            return QObject::tr("invalid compression level");
-        case Z_DATA_ERROR:
+        case PMC_GZIP_DATA_ERROR:
             return QObject::tr("invalid or incomplete deflate data");
-        case Z_MEM_ERROR:
+        case PMC_GZIP_MEM_ERROR:
             return QObject::tr("out of memory");
-        case Z_VERSION_ERROR:
-            return QObject::tr("zlib version mismatch!");
     }
     return {};
 }
 
 QString GZip::readGzFileByBlocks(QFile* source, std::function<bool(const QByteArray&)> handleBlock)
 {
-    auto ret = inf(source, handleBlock);
+    if (!source || source->fileName().isEmpty()) {
+        return zerr(PMC_GZIP_ERRNO);
+    }
+
+    auto pathUtf8 = source->fileName().toUtf8();
+    int ret = pmc_gzip_inflate_file_by_blocks(pathUtf8.constData(), pathUtf8.size(), &handleBlock, &handleGzBlock);
     return zerr(ret);
 }

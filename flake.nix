@@ -10,18 +10,12 @@
 
   inputs = {
     nixpkgs.url = "https://channels.nixos.org/nixos-25.11/nixexprs.tar.xz";
-
-    libnbtplusplus = {
-      url = "github:PrismLauncher/libnbtplusplus";
-      flake = false;
-    };
   };
 
   outputs =
     {
       self,
       nixpkgs,
-      libnbtplusplus,
     }:
 
     let
@@ -196,7 +190,6 @@
           pollymc-unwrapped = prev.callPackage ./nix/unwrapped.nix {
             inherit (llvm) stdenv;
             inherit
-              libnbtplusplus
               self
               ;
           };

@@ -20,7 +20,6 @@
 #include <QDir>
 #include "FileSystem.h"
 #include "archive/ArchiveReader.h"
-#include "archive/ArchiveWriter.h"
 
 #ifdef major
 #undef major
@@ -43,17 +42,14 @@ static bool unzipNatives(QString source, QString targetFolder, bool applyJnilibH
     MMCZip::ArchiveReader zip(source);
     QDir directory(targetFolder);
 
-    auto extPtr = MMCZip::ArchiveWriter::createDiskWriter();
-    auto ext = extPtr.get();
-
-    return zip.parse([applyJnilibHack, directory, ext](MMCZip::ArchiveReader::File* f) {
+    return zip.parse([applyJnilibHack, directory](MMCZip::ArchiveReader::File* f) {
         QString name = f->filename();
         auto lowercase = name.toLower();
         if (applyJnilibHack) {
             name = replaceSuffix(name, ".jnilib", ".dylib");
         }
         QString absFilePath = directory.absoluteFilePath(name);
-        return f->writeFile(ext, absFilePath, directory);
+        return f->writeFile(absFilePath, directory);
     });
 }
 
