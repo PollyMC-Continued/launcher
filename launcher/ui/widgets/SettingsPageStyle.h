@@ -83,7 +83,7 @@ inline QString settingsPageStyleSheet(const QPalette& pal)
         "QComboBox::drop-down { border: none; width: 24px; }"
         "QComboBox::down-arrow { width: 12px; height: 8px; image: url(%16); }"
         "QComboBox QAbstractItemView { background-color: %5; color: %7; border: 1px solid %10; border-radius: 10px;"
-        " padding: 8px 4px 4px 4px; selection-background-color: %6; selection-color: %8; outline: 0; }"
+        " padding:4px; selection-background-color: %6; selection-color: %8; outline: 0; }"
         "QComboBox QAbstractItemView::item { min-height: 26px; padding: 2px 8px; border: none; border-radius: 6px; }"
         "QComboBox QAbstractItemView::item:selected { background-color: %6; color: %8; }"
         "QSpinBox { background-color: %5; border: 1px solid %18; border-radius: 8px; padding: 3px 8px; }"
@@ -237,7 +237,7 @@ inline void polishComboPopups(QWidget* root)
             // 10px gap between the combo box and its dropdown; the property guard stops a second polishComboPopups()
             // pass after a theme change stacking another filter on the same popup.
             if (!popup->property("comboPopupInset").toBool()) {
-                popup->installEventFilter(new ComboPopupInsetFilter(combo, 5));
+                popup->installEventFilter(new ComboPopupInsetFilter(combo, 20));
                 popup->setProperty("comboPopupInset", true);
             }
         }
