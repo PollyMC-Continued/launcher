@@ -6479,7 +6479,7 @@ Foddee ad obbraghey foast, agh my brishys yn cluic, noaghey ny cur ersooyl ad ho
 <context>
     <name>Java::ManifestDownloadTask</name>
     <message>
-        <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+40"/>
+        <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+43"/>
         <source>Downloading Java</source>
         <translation>Laadey neose Java</translation>
     </message>

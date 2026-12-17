@@ -6749,7 +6749,7 @@ They may still work, but if the game crashes, update or remove them first.</sour
 <context>
     <name>Java::ManifestDownloadTask</name>
     <message>
-        <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+40"/>
+        <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+43"/>
         <source>Downloading Java</source>
         <translation>Java Downloaden</translation>
     </message>

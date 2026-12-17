@@ -6843,7 +6843,7 @@ Eles ainda podem funcionar, mas se o jogo travar, atualize-os ou remova-os prime
 <context>
     <name>Java::ManifestDownloadTask</name>
     <message>
-        <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+40"/>
+        <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+43"/>
         <source>Downloading Java</source>
         <translation>Baixando Java</translation>
     </message>

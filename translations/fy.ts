@@ -6468,7 +6468,7 @@ Se kinne noch altyd wurkje, mar as it spul crashet, wurkje se dan earst by of sm
 <context>
     <name>Java::ManifestDownloadTask</name>
     <message>
-        <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+40"/>
+        <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+43"/>
         <source>Downloading Java</source>
         <translation>Java downloade</translation>
     </message>

@@ -6839,7 +6839,7 @@ Podem ainda funcionar, mas se o jogo falhar, atualize-os ou remova-os primeiro.<
 <context>
     <name>Java::ManifestDownloadTask</name>
     <message>
-        <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+40"/>
+        <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+43"/>
         <source>Downloading Java</source>
         <translation>A transferir o Java</translation>
     </message>

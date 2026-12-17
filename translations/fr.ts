@@ -6843,7 +6843,7 @@ Ils peuvent tout de même fonctionner, mais si le jeu plante, mettez-les à jour
 <context>
     <name>Java::ManifestDownloadTask</name>
     <message>
-        <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+40"/>
+        <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+43"/>
         <source>Downloading Java</source>
         <translation>Téléchargement de Java</translation>
     </message>

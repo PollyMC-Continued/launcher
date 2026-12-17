@@ -6073,10 +6073,12 @@ Elimínalos o vuelve a descargarlos (normalmente basta con una descarga nueva de
         <location line="+9"/>
         <source>
 … and %n more</source>
-        <translation><numerusform>
+        <translation>
+            <numerusform>
 … y %n más</numerusform>
             <numerusform>
-… y %n más</numerusform></translation>
+… y %n más</numerusform>
+        </translation>
     </message>
     <message>
         <location line="+55"/>
@@ -6207,14 +6209,18 @@ Pueden funcionar igualmente, pero si el juego se cierra, actualízalos o elimín
     <message numerus="yes">
         <location line="+8"/>
         <source>&lt;b&gt;%1&lt;/b&gt; has %n problem(s) that can stop the game from starting</source>
-        <translation><numerusform>&lt;b&gt;%1&lt;/b&gt; tiene %n problema que puede impedir que el juego se inicie</numerusform>
-            <numerusform>&lt;b&gt;%1&lt;/b&gt; tiene %n problemas que pueden impedir que el juego se inicie</numerusform></translation>
+        <translation>
+            <numerusform>&lt;b&gt;%1&lt;/b&gt; tiene %n problema que puede impedir que el juego se inicie</numerusform>
+            <numerusform>&lt;b&gt;%1&lt;/b&gt; tiene %n problemas que pueden impedir que el juego se inicie</numerusform>
+        </translation>
     </message>
     <message numerus="yes">
         <location line="+1"/>
         <source>, and %n warning(s) worth a look</source>
-        <translation><numerusform>, y %n advertencia que merece atención</numerusform>
-            <numerusform>, y %n advertencias que merecen atención</numerusform></translation>
+        <translation>
+            <numerusform>, y %n advertencia que merece atención</numerusform>
+            <numerusform>, y %n advertencias que merecen atención</numerusform>
+        </translation>
     </message>
     <message>
         <location line="+1"/>
@@ -6224,8 +6230,10 @@ Pueden funcionar igualmente, pero si el juego se cierra, actualízalos o elimín
     <message numerus="yes">
         <location line="+2"/>
         <source>&lt;b&gt;%1&lt;/b&gt; should start, but has %n warning(s) worth a look. The details are below each entry.</source>
-        <translation><numerusform>&lt;b&gt;%1&lt;/b&gt; debería iniciarse, pero tiene %n advertencia que merece atención. Los detalles están debajo de cada entrada.</numerusform>
-            <numerusform>&lt;b&gt;%1&lt;/b&gt; debería iniciarse, pero tiene %n advertencias que merecen atención. Los detalles están debajo de cada entrada.</numerusform></translation>
+        <translation>
+            <numerusform>&lt;b&gt;%1&lt;/b&gt; debería iniciarse, pero tiene %n advertencia que merece atención. Los detalles están debajo de cada entrada.</numerusform>
+            <numerusform>&lt;b&gt;%1&lt;/b&gt; debería iniciarse, pero tiene %n advertencias que merecen atención. Los detalles están debajo de cada entrada.</numerusform>
+        </translation>
     </message>
     <message>
         <location line="+17"/>
@@ -6603,7 +6611,7 @@ Pueden funcionar igualmente, pero si el juego se cierra, actualízalos o elimín
 <context>
     <name>Java::ManifestDownloadTask</name>
     <message>
-        <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+40"/>
+        <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+43"/>
         <source>Downloading Java</source>
         <translation>Descargando Java</translation>
     </message>
@@ -10882,8 +10890,10 @@ Es posible que los archivos antiguos no se eliminen, ya que están en uso.
     <message numerus="yes">
         <location line="+23"/>
         <source>No updates were found, but %n mod(s) could not be checked.</source>
-        <translation><numerusform>No se encontraron actualizaciones, pero no se pudo comprobar %n mod.</numerusform>
-            <numerusform>No se encontraron actualizaciones, pero no se pudieron comprobar %n mods.</numerusform></translation>
+        <translation>
+            <numerusform>No se encontraron actualizaciones, pero no se pudo comprobar %n mod.</numerusform>
+            <numerusform>No se encontraron actualizaciones, pero no se pudieron comprobar %n mods.</numerusform>
+        </translation>
     </message>
     <message>
         <location line="+45"/>
@@ -11477,8 +11487,10 @@ Please update %1!</source>
         <location line="+125"/>
         <source>Download was rate limited. Server asked to retry after %1 (%n second(s)).</source>
         <comment>seconds</comment>
-        <translation><numerusform>La descarga se limitó por tasa. El servidor pidió reintentar después de %1 (%n segundo).</numerusform>
-            <numerusform>La descarga se limitó por tasa. El servidor pidió reintentar después de %1 (%n segundos).</numerusform></translation>
+        <translation>
+            <numerusform>La descarga se limitó por tasa. El servidor pidió reintentar después de %1 (%n segundo).</numerusform>
+            <numerusform>La descarga se limitó por tasa. El servidor pidió reintentar después de %1 (%n segundos).</numerusform>
+        </translation>
     </message>
     <message>
         <location line="+42"/>
@@ -14764,8 +14776,10 @@ Nombre nuevo: %2</translation>
     <message numerus="yes">
         <location line="+0"/>
         <source>%n minute(s)</source>
-        <translation><numerusform>%n minuto</numerusform>
-            <numerusform>%n minutos</numerusform></translation>
+        <translation>
+            <numerusform>%n minuto</numerusform>
+            <numerusform>%n minutos</numerusform>
+        </translation>
     </message>
     <message>
         <location line="+1"/>
@@ -15886,8 +15900,10 @@ Es posible que los archivos antiguos no se eliminen, ya que están en uso.
     <message numerus="yes">
         <location line="+145"/>
         <source>%n update(s) found. You&apos;re about to update the following resources:</source>
-        <translation><numerusform>Se encontró %n actualización. Estás a punto de actualizar los siguientes recursos:</numerusform>
-            <numerusform>Se encontraron %n actualizaciones. Estás a punto de actualizar los siguientes recursos:</numerusform></translation>
+        <translation>
+            <numerusform>Se encontró %n actualización. Estás a punto de actualizar los siguientes recursos:</numerusform>
+            <numerusform>Se encontraron %n actualizaciones. Estás a punto de actualizar los siguientes recursos:</numerusform>
+        </translation>
     </message>
     <message>
         <location line="+122"/>

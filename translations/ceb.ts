@@ -6905,7 +6905,7 @@ Palihug sa pagsulay nga ang kinatas-ang memorya moubos.</translation>
 <context>
     <name>Java::ManifestDownloadTask</name>
     <message>
-        <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+40"/>
+        <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+43"/>
         <source>Downloading Java</source>
         <translation>Nagkarganug og java</translation>
     </message>
