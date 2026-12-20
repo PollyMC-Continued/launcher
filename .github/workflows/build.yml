@@ -27,7 +27,7 @@ concurrency:
 
 env:
   ORT_VERSION: "1.22.0"
-  WINDOWS_QT_VERSION: "6.11.2"
+  WINDOWS_QT_VERSION: "6.12.1"
 
 jobs:
   skip-check:
@@ -272,7 +272,7 @@ jobs:
           FILES=()
           MISSING=()
           for pkg in "${PKGS[@]}"; do
-            # Newest packaging revision of the pinned version, e.g. <pkg>-6.11.2-1-any.pkg.tar.zst
+            # Newest packaging revision of the pinned version, e.g. <pkg>-6.12.1-1-any.pkg.tar.zst
             file=$(grep -oE "href=\"${pkg}-${QT_PIN}-[0-9]+-any\.pkg\.tar\.zst\"" /tmp/ucrt64-index.html \
                    | sed -E 's/^href="//; s/"$//' | sort -V | tail -n1 || true)
             if [ -z "$file" ]; then
@@ -320,7 +320,15 @@ jobs:
           echo "Installed Qt packages after pinning:"
           pacman -Q | grep -E '^mingw-w64-ucrt-x86_64-qt6-' || true
 
-          GOT=$(/ucrt64/bin/qmake6 -query QT_VERSION | tr -d '\r')
+          if [ -x /ucrt64/bin/qmake6 ]; then
+            QMAKE=/ucrt64/bin/qmake6
+          elif command -v qmake6 >/dev/null 2>&1; then
+            QMAKE="$(command -v qmake6)"
+          else
+            echo "::error::qmake6 is missing after Qt pinning."
+            exit 1
+          fi
+          GOT=$("$QMAKE" -query QT_VERSION | tr -d '\r')
           if [ "$GOT" != "$QT_PIN" ]; then
             echo "::error::Qt pin failed: expected ${QT_PIN}, qmake6 reports ${GOT}."
             exit 1

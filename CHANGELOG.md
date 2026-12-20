@@ -344,7 +344,7 @@
 - **Faster first-run translations** — The window now appears right away and switches to your language as soon as it finishes downloading, instead of holding back the UI.
 - **Quieter update checks** — A failed update check no longer disturbs startup: it just leaves a short note in the status bar, and a failed check can never take the launcher down with it.
 - **Remembered window sizes** — More windows (About, version pickers, export and copy dialogs, the network error window and others) now reopen at the size you left them.
-- **Windows Qt pinned to 6.11.2** — Qt 6.12.0 is unstable and breaks on some devices, so the Windows build now stays on 6.11.2 instead of the newest version MSYS2 ships. The build fails if the pin does not take effect.
+- **Windows Qt pinned to 6.12.1** — The Windows build stays on Qt 6.12.1 instead of allowing MSYS2's newest Qt package set to change between runs. The build fails if the pin does not take effect.
 
 
 **Fixed:**
