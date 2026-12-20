@@ -36,6 +36,7 @@ import java.nio.file.Files;
 import java.security.MessageDigest;
 import java.util.Base64;
 import java.util.Hashtable;
+import java.util.UUID;
 
 /**
  * Serves locally stored player skins for offline accounts without claiming the
@@ -68,9 +69,27 @@ public final class Skin {
 
     private static volatile URLStreamHandler originalHttpsHandler;
 
+    // UUID of the launcher account whose skin folder holds the skin picked in Manage Skins.
+    private static volatile String ownerUuid = "";
+    // UUID that offline-mode servers (localhost, LAN, cracked) assign to this player: it is derived from the
+    // player name, so it differs from ownerUuid whenever the account was renamed or created with another name.
+    private static volatile String aliasUuid = "";
+
+    private static volatile boolean notedLocalOnly;
+    private static volatile boolean notedMissingSkin;
+
     private Skin() {}
 
     public static void install() {
+        ownerUuid = normalizeUuid(System.getProperty("pollymc.skinuuid", ""));
+        aliasUuid = normalizeUuid(System.getProperty("pollymc.aliasuuid", ""));
+        if (aliasUuid.isEmpty() && !ownerUuid.isEmpty()) {
+            // launched without the alias hint: derive it from the account's name
+            String accountName = findAccountName(ownerUuid);
+            if (accountName != null) {
+                aliasUuid = offlineUuid(accountName);
+            }
+        }
         originalHttpsHandler = captureOriginalHandler("https");
         clearCachedHandler("https");
 
@@ -130,8 +149,12 @@ public final class Skin {
                 if (skinDir != null) {
                     File skinFile = new File(skinDir, "skin.png");
                     if (skinFile.exists()) {
+                        noteServedLocalSkin();
                         return new LocalSkinURLConnection(url, skinFile, uuid);
                     }
+                }
+                if (isOwnUuid(uuid)) {
+                    noteMissingSkin();
                 }
             }
         } else if (TEXTURE_HOST.equals(host)) {
@@ -224,7 +247,22 @@ public final class Skin {
         }
     }
 
-    private static String findSkinDir(String uuid) {
+    static String normalizeUuid(String uuid) {
+        return uuid == null ? "" : uuid.replace("-", "").trim().toLowerCase();
+    }
+
+    /** The UUID an offline-mode server gives a player of this name (Java's UUID.nameUUIDFromBytes). */
+    static String offlineUuid(String name) {
+        return normalizeUuid(UUID.nameUUIDFromBytes(("OfflinePlayer:" + name).getBytes(StandardCharsets.UTF_8)).toString());
+    }
+
+    /** True when the UUID belongs to the player running this client, under either of its two identities. */
+    static boolean isOwnUuid(String uuid) {
+        String id = normalizeUuid(uuid);
+        return !id.isEmpty() && (id.equals(ownerUuid) || id.equals(aliasUuid));
+    }
+
+    private static String findSkinDirIn(String uuid) {
         for (String basePath : searchPaths()) {
             File dir = new File(basePath, "skins/" + uuid);
             if (dir.isDirectory()) {
@@ -232,6 +270,52 @@ public final class Skin {
             }
         }
         return null;
+    }
+
+    /**
+     * Finds the folder holding the skin for a requested profile UUID. The player's own skin is chosen in the
+     * launcher under the account's UUID, but a localhost/LAN server in offline mode hands the game a different,
+     * name-derived UUID for that same player. Both must lead to the chosen skin, otherwise the game falls back
+     * to the default skin.
+     */
+    private static String findSkinDir(String uuid) {
+        String id = normalizeUuid(uuid);
+        if (isOwnUuid(id) && !ownerUuid.isEmpty()) {
+            String own = findSkinDirIn(ownerUuid);
+            if (own != null && new File(own, "skin.png").exists()) {
+                return own;
+            }
+        }
+        return findSkinDirIn(id);
+    }
+
+    /** Display name for a profile UUID: the launcher account's name, for either of the player's identities. */
+    static String profileNameFor(String uuid) {
+        String name = findAccountName(uuid);
+        if (name == null && isOwnUuid(uuid) && !ownerUuid.isEmpty()) {
+            name = findAccountName(ownerUuid);
+        }
+        return name;
+    }
+
+    private static void note(String message) {
+        System.out.println("[PollyMC-Continued] [Skin] " + message);
+    }
+
+    static void noteServedLocalSkin() {
+        if (!notedLocalOnly) {
+            notedLocalOnly = true;
+            note("Your chosen offline skin is being used on this client. Other players cannot see it: they only get the "
+                + "default skin unless they use a skin mod (such as CustomSkinLoader) that has your skin.");
+        }
+    }
+
+    static void noteMissingSkin() {
+        if (!notedMissingSkin) {
+            notedMissingSkin = true;
+            note("No skin was found for this offline account, so the game falls back to the default skin. "
+                + "Pick a skin in Accounts > Manage Skins.");
+        }
     }
 
     static String findAccountName(String uuid) {
@@ -350,7 +434,7 @@ class LocalSkinURLConnection extends HttpURLConnection {
             capeEntry = ",\"CAPE\":{\"url\":\"" + capeUrl + "\"}";
         }
 
-        String profileName = Skin.findAccountName(uuid);
+        String profileName = Skin.profileNameFor(uuid);
         if (profileName == null) {
             profileName = "Player";
         }

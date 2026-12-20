@@ -35,7 +35,10 @@
 
 #include "LauncherPartLaunch.h"
 
+#include <QDateTime>
 #include <QDir>
+#include <QFile>
+#include <QThreadPool>
 #include <QRegularExpression>
 #include <QStandardPaths>
 
@@ -43,6 +46,8 @@
 #include "Commandline.h"
 #include "FileSystem.h"
 #include "launch/LaunchTask.h"
+#include "logs/AnonymizeLog.h"
+#include "minecraft/auth/MinecraftAccount.h"
 #include "minecraft/MinecraftInstance.h"
 #include "minecraft/PackProfile.h"
 
@@ -78,6 +83,7 @@ LauncherPartLaunch::LauncherPartLaunch(LaunchTask* parent)
 
 void LauncherPartLaunch::executeTask()
 {
+    m_launchedAt = QDateTime::currentDateTime().addSecs(-5);  // only logs written by this run are redacted afterwards
     QString jarPath = APPLICATION->getJarPath("NewLaunch.jar");
     if (jarPath.isEmpty()) {
         const char* reason = QT_TR_NOOP("Launcher library could not be found. Please check your installation.");
@@ -152,12 +158,27 @@ void LauncherPartLaunch::executeTask()
         if (!skinAgentPath.isEmpty()) {
             args << ("-javaagent:" + skinAgentPath);
             args << ("-Dpollymc.datadir=" + QDir::toNativeSeparators(APPLICATION->dataRoot()));
+            // The skin is filed under the account's UUID, but a localhost/LAN server in offline mode gives the
+            // game a UUID derived from the player name instead. Hand the agent both so either one finds the skin.
+            args << ("-Dpollymc.skinuuid=" + m_session->uuid);
+            args << ("-Dpollymc.aliasuuid=" + MinecraftAccount::uuidFromUsername(m_session->player_name).toString(QUuid::Id128));
             // --add-opens is a Java 9+ option; Java 8 (e.g. 1.8.9) exits on it, so only pass it to modular JVMs
             if (instance->getJavaVersion().isModular()) {
                 args << "--add-opens=java.base/java.net=ALL-UNNAMED";
                 args << "--add-opens=java.base/sun.net.www.protocol.https=ALL-UNNAMED";
             }
             emit logLine("Offline skin agent injected.\n", MessageLevel::Launcher);
+            if (QFile::exists(FS::PathCombine(APPLICATION->dataRoot(), "skins", m_session->uuid, "skin.png"))) {
+                emit logLine(tr("Skin: the skin you picked in Manage Skins is used on this client, in singleplayer and on servers that run in "
+                                "offline mode (including localhost and LAN servers).\n"
+                                "Other players cannot see it. They get the default skin unless they use a skin mod such as CustomSkinLoader "
+                                "that has your skin file, or a skin server.\n"),
+                             MessageLevel::Launcher);
+            } else {
+                emit logLine(tr("Skin: no skin is selected for this offline account, so the game will show the default skin. "
+                                "Pick one in Accounts > Manage Skins.\n"),
+                             MessageLevel::Warning);
+            }
         }
     } else if (m_session && m_session->user_type == "offline" && isQuilt) {
         emit logLine("Offline skin agent skipped: incompatible with Quilt loader.\n", MessageLevel::Launcher);
@@ -236,6 +257,13 @@ void LauncherPartLaunch::on_state(LoggedProcess::State state)
         }
         case LoggedProcess::Finished: {
             auto instance = m_parent->instance();
+            // The game writes latest.log, crash reports and hs_err files itself, with the real system user name
+            // in them. It is done with them now, so redact that name inside the files too.
+            {
+                const auto gameRoot = instance->gameRoot();
+                const auto since = m_launchedAt;
+                QThreadPool::globalInstance()->start([gameRoot, since]() { anonymizeInstanceLogs(gameRoot, since); });
+            }
             if (instance->settings()->get("CloseAfterLaunch").toBool())
                 APPLICATION->showMainWindow();
 

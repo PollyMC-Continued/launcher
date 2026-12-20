@@ -15,6 +15,8 @@
 
 #pragma once
 
+#include <QDateTime>
+
 #include <LoggedProcess.h>
 #include <launch/LaunchStep.h>
 #include <minecraft/auth/AuthSession.h>
@@ -47,4 +49,5 @@ class LauncherPartLaunch : public LaunchStep {
     MinecraftTarget::Ptr m_targetToJoin;
 
     bool mayProceed = false;
+    QDateTime m_launchedAt = QDateTime::currentDateTime();
 };

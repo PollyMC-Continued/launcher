@@ -45,6 +45,7 @@
 #include <variant>
 #include "MessageLevel.h"
 #include "tasks/Task.h"
+#include "logs/AnonymizeLog.h"
 
 void LaunchTask::init()
 {
@@ -142,6 +143,8 @@ QString LaunchTask::censorPrivateInfo(QString in)
         in.replace(iter.key(), iter.value());
         iter++;
     }
+    // also hide the system user name (paths, "user.name", ...), not only when the log is copied or uploaded
+    anonymizeLog(in);
     return in;
 }
 
