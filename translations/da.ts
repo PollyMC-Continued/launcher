@@ -937,7 +937,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Opdatering fuldført</translation>
     </message>
     <message>
-        <location filename="../launcher/Application.cpp" line="+1379"/>
+        <location filename="../launcher/Application.cpp" line="+1382"/>
         <source>Incompatible system configuration</source>
         <translation>Inkompatibel systemkonfiguration</translation>
     </message>
@@ -7451,7 +7451,7 @@ Recent Minecraft versions need a working OpenGL driver. Without one, the game us
 <context>
     <name>LaunchTask</name>
     <message>
-        <location filename="../launcher/launch/LaunchTask.cpp" line="+210"/>
+        <location filename="../launcher/launch/LaunchTask.cpp" line="+213"/>
         <source>Stopped watching the game log because the log length surpassed %1 lines.
 You may have to fix your mods because the game is still logging to files and likely wasting harddrive space at an alarming rate!</source>
         <translation>Stoppet med at se spil log, fordi log længden oversteg %1 linjer.
@@ -7859,13 +7859,13 @@ Det anbefales at give %1 adgang til det via Flatseal.</translation>
 <context>
     <name>LauncherPartLaunch</name>
     <message>
-        <location filename="../launcher/minecraft/launch/LauncherPartLaunch.cpp" line="+234"/>
-        <location line="+13"/>
+        <location filename="../launcher/minecraft/launch/LauncherPartLaunch.cpp" line="+255"/>
+        <location line="+20"/>
         <source>Game crashed.</source>
         <translation>Spillet crashede.</translation>
     </message>
     <message>
-        <location line="-164"/>
+        <location line="-186"/>
         <source>Launcher library could not be found. Please check your installation.</source>
         <translation>Launcher-biblioteket blev ikke fundet. Kontrollér venligst din installation.</translation>
     </message>
@@ -7880,7 +7880,20 @@ Det anbefales at give %1 adgang til det via Flatseal.</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+76"/>
+        <location line="+44"/>
+        <source>Skin: the skin you picked in Manage Skins is used on this client, in singleplayer and on servers that run in offline mode (including localhost and LAN servers).
+Other players cannot see it. They get the default skin unless they use a skin mod such as CustomSkinLoader that has your skin file, or a skin server.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Skin: no skin is selected for this offline account, so the game will show the default skin. Pick one in Accounts &gt; Manage Skins.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+41"/>
         <source>The wrapper command &quot;%1&quot; couldn&apos;t be found.</source>
         <translation>Wrapper-kommandoen &quot;%1&quot; blev ikke fundet.</translation>
     </message>
@@ -7891,7 +7904,7 @@ Det anbefales at give %1 adgang til det via Flatseal.</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-130"/>
+        <location line="-145"/>
         <source>Legacy launcher library could not be found. Please check your installation.</source>
         <translation>Legacy launcher bibliotek kunne ikke findes. Tjek venligst din installation.</translation>
     </message>
@@ -16979,7 +16992,7 @@ Er du sikker?</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+329"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+333"/>
         <source>You are about to delete &quot;%1&quot;.
 Are you sure?</source>
         <translation>Du er ved at slette &quot;%1&quot;.
@@ -16991,7 +17004,7 @@ Er du sikker?</translation>
         <translation>Model</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-382"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-386"/>
         <source>Download capes</source>
         <translation>Download capes</translation>
     </message>
@@ -17001,7 +17014,7 @@ Er du sikker?</translation>
         <translation>Sletter valgt skin</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+516"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+520"/>
         <source>user id is empty</source>
         <translation>bruger id er tomt</translation>
     </message>
@@ -17031,7 +17044,7 @@ Er du sikker?</translation>
         <translation>Kunne ikke uploade skin!</translation>
     </message>
     <message>
-        <location line="-380"/>
+        <location line="-384"/>
         <location line="+8"/>
         <source>Skin Import</source>
         <translation type="unfinished"></translation>
@@ -17148,12 +17161,7 @@ Er du sikker?</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
-        <source>Skin saved for singleplayer. Note: other players in multiplayer will not see your skin unless the server has CustomSkinLoader installed.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+10"/>
+        <location line="+15"/>
         <source>Could not refresh the account login.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -17201,20 +17209,20 @@ Er du sikker?</translation>
         <translation>kunne ikke downloade skin</translation>
     </message>
     <message>
-        <location line="-504"/>
+        <location line="-508"/>
         <source>No Cape</source>
         <translation>Ingen Cape</translation>
     </message>
     <message>
-        <location line="+556"/>
+        <location line="+560"/>
         <source>Username not found</source>
         <translation>Brugernavn ikke fundet</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="-247"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-321"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-325"/>
         <location line="+6"/>
-        <location line="+45"/>
+        <location line="+49"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation>Skin Upload</translation>
@@ -17236,12 +17244,12 @@ Er du sikker?</translation>
         <translation type="vanished">Importer URL</translation>
     </message>
     <message>
-        <location line="-661"/>
+        <location line="-665"/>
         <source>Select Skin Texture</source>
         <translation>Vælg Skin Texture</translation>
     </message>
     <message>
-        <location line="+492"/>
+        <location line="+496"/>
         <source>Confirm Deletion</source>
         <translation>Bekræft Sletning</translation>
     </message>
@@ -17285,7 +17293,14 @@ Er du sikker?</translation>
         <translation>kunne ikke parse få brugerens UUID svar</translation>
     </message>
     <message>
-        <location line="-188"/>
+        <location line="-256"/>
+        <source>Skin saved. It will show on your own client, in singleplayer and on servers running in offline mode, including localhost and LAN servers.
+
+Other players cannot see it: they get the default skin unless they use a skin mod such as CustomSkinLoader that has your skin file, or a skin server. If your skin is not showing for you, check that it is selected here for this account and launch the game again.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+68"/>
         <source>Context menu</source>
         <translation>Kontekst menu</translation>
     </message>
@@ -17299,8 +17314,8 @@ Er du sikker?</translation>
         <translation type="vanished">Nulstil Skin</translation>
     </message>
     <message>
-        <location line="-587"/>
-        <location line="+504"/>
+        <location line="-591"/>
+        <location line="+508"/>
         <source>Reset skin</source>
         <translation>Nulstil skin</translation>
     </message>
@@ -17310,12 +17325,12 @@ Er du sikker?</translation>
         <translation>Forhåndsvis Elytra</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-92"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-96"/>
         <source>Skin file does not exist!</source>
         <translation>Skin fil findes ikke!</translation>
     </message>
     <message>
-        <location line="+55"/>
+        <location line="+59"/>
         <source>Change skin</source>
         <translation>Skift skin</translation>
     </message>
@@ -17325,12 +17340,12 @@ Er du sikker?</translation>
         <translation>Omdøb valgt skin</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-388"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-392"/>
         <source>Selected file is not a valid skin</source>
         <translation>Den valgte fil er ikke et gyldigt skin</translation>
     </message>
     <message>
-        <location line="+576"/>
+        <location line="+580"/>
         <source>Download user skin</source>
         <translation>Download bruger skin</translation>
     </message>

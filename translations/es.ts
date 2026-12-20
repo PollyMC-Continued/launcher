@@ -874,7 +874,7 @@ El UUID de la cuenta se mantiene, por lo que se conservan tu progreso en un juga
         <translation type="vanished">Actualización realizada</translation>
     </message>
     <message>
-        <location filename="../launcher/Application.cpp" line="+1379"/>
+        <location filename="../launcher/Application.cpp" line="+1382"/>
         <source>Incompatible system configuration</source>
         <translation>Sistema de configuración incompatible</translation>
     </message>
@@ -7407,7 +7407,7 @@ Do you want to play the demo?</source>
 <context>
     <name>LaunchTask</name>
     <message>
-        <location filename="../launcher/launch/LaunchTask.cpp" line="+210"/>
+        <location filename="../launcher/launch/LaunchTask.cpp" line="+213"/>
         <source>Stopped watching the game log because the log length surpassed %1 lines.
 You may have to fix your mods because the game is still logging to files and likely wasting harddrive space at an alarming rate!</source>
         <translation>Se dejó de ver el registro del juego porque la longitud del registro superó %1 líneas. 
@@ -7823,13 +7823,13 @@ Se recomienda conceder acceso a %1 vía Flatseal.</translation>
 <context>
     <name>LauncherPartLaunch</name>
     <message>
-        <location filename="../launcher/minecraft/launch/LauncherPartLaunch.cpp" line="+234"/>
-        <location line="+13"/>
+        <location filename="../launcher/minecraft/launch/LauncherPartLaunch.cpp" line="+255"/>
+        <location line="+20"/>
         <source>Game crashed.</source>
         <translation>El juego ha crasheado.</translation>
     </message>
     <message>
-        <location line="-164"/>
+        <location line="-186"/>
         <source>Launcher library could not be found. Please check your installation.</source>
         <translation>La librería del launcher no ha sido encontrada. Por favor comprueba la instalación.</translation>
     </message>
@@ -7844,7 +7844,20 @@ Se recomienda conceder acceso a %1 vía Flatseal.</translation>
         <translation>No se pudo borrar la preferencia de GPU de Windows para esta instalación de Java; se iniciará de todos modos.</translation>
     </message>
     <message>
-        <location line="+76"/>
+        <location line="+44"/>
+        <source>Skin: the skin you picked in Manage Skins is used on this client, in singleplayer and on servers that run in offline mode (including localhost and LAN servers).
+Other players cannot see it. They get the default skin unless they use a skin mod such as CustomSkinLoader that has your skin file, or a skin server.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Skin: no skin is selected for this offline account, so the game will show the default skin. Pick one in Accounts &gt; Manage Skins.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+41"/>
         <source>The wrapper command &quot;%1&quot; couldn&apos;t be found.</source>
         <translation>No se ha encontrado el comando del wrapper &quot;%1&quot;.</translation>
     </message>
@@ -7860,7 +7873,7 @@ Se recomienda conceder acceso a %1 vía Flatseal.</translation>
         <translation type="vanished">¡No se pudo iniciar Minecraft!</translation>
     </message>
     <message>
-        <location line="-130"/>
+        <location line="-145"/>
         <source>Legacy launcher library could not be found. Please check your installation.</source>
         <translation>No se ha encontrado la biblioteca del lanzador de legado. Compruebe su instalación.</translation>
     </message>
@@ -16920,7 +16933,7 @@ Are you sure?</source>
         <translation>Explorar y usar skins publicados en línea</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+329"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+333"/>
         <source>You are about to delete &quot;%1&quot;.
 Are you sure?</source>
         <translation>Estás a punto de eliminar &quot;%1&quot;.
@@ -16932,7 +16945,7 @@ Are you sure?</source>
         <translation>Modelo</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-382"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-386"/>
         <source>Download capes</source>
         <translation>Descargar capas</translation>
     </message>
@@ -16942,7 +16955,7 @@ Are you sure?</source>
         <translation>Elimina la skin seleccionada</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+516"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+520"/>
         <source>user id is empty</source>
         <translation>el id del usuario está vacío</translation>
     </message>
@@ -16972,7 +16985,7 @@ Are you sure?</source>
         <translation>¡Error al cargar skin!</translation>
     </message>
     <message>
-        <location line="-380"/>
+        <location line="-384"/>
         <location line="+8"/>
         <source>Skin Import</source>
         <translation>Importar skin</translation>
@@ -17089,12 +17102,11 @@ Are you sure?</source>
         <translation>Skin guardada</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Skin saved for singleplayer. Note: other players in multiplayer will not see your skin unless the server has CustomSkinLoader installed.</source>
-        <translation>Skin guardada para un jugador solitario. Nota: otros jugadores en multijugador no verán tu skin a menos que el servidor tenga CustomSkinLoader instalado.</translation>
+        <translation type="vanished">Skin guardada para un jugador solitario. Nota: otros jugadores en multijugador no verán tu skin a menos que el servidor tenga CustomSkinLoader instalado.</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+15"/>
         <source>Could not refresh the account login.</source>
         <translation>No se pudo actualizar el inicio de sesión de la cuenta.</translation>
     </message>
@@ -17142,20 +17154,20 @@ Are you sure?</source>
         <translation>no se puede descargar la skin</translation>
     </message>
     <message>
-        <location line="-504"/>
+        <location line="-508"/>
         <source>No Cape</source>
         <translation>Sin capa</translation>
     </message>
     <message>
-        <location line="+556"/>
+        <location line="+560"/>
         <source>Username not found</source>
         <translation>Nombre de usuario no encontrado</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="-247"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-321"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-325"/>
         <location line="+6"/>
-        <location line="+45"/>
+        <location line="+49"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation>Cargar Skin</translation>
@@ -17177,12 +17189,12 @@ Are you sure?</source>
         <translation type="vanished">Importar URL</translation>
     </message>
     <message>
-        <location line="-661"/>
+        <location line="-665"/>
         <source>Select Skin Texture</source>
         <translation>Seleccionar textura de la skin</translation>
     </message>
     <message>
-        <location line="+492"/>
+        <location line="+496"/>
         <source>Confirm Deletion</source>
         <translation>Confirmar eliminación</translation>
     </message>
@@ -17226,7 +17238,14 @@ Are you sure?</source>
         <translation>Error al analizar la respuesta UUID del usuario</translation>
     </message>
     <message>
-        <location line="-188"/>
+        <location line="-256"/>
+        <source>Skin saved. It will show on your own client, in singleplayer and on servers running in offline mode, including localhost and LAN servers.
+
+Other players cannot see it: they get the default skin unless they use a skin mod such as CustomSkinLoader that has your skin file, or a skin server. If your skin is not showing for you, check that it is selected here for this account and launch the game again.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+68"/>
         <source>Context menu</source>
         <translation>Menú contextual</translation>
     </message>
@@ -17240,8 +17259,8 @@ Are you sure?</source>
         <translation type="vanished">Restablecer Skin</translation>
     </message>
     <message>
-        <location line="-587"/>
-        <location line="+504"/>
+        <location line="-591"/>
+        <location line="+508"/>
         <source>Reset skin</source>
         <translation>Restablecer skin</translation>
     </message>
@@ -17251,12 +17270,12 @@ Are you sure?</source>
         <translation>Ver Élitros</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-92"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-96"/>
         <source>Skin file does not exist!</source>
         <translation>¡El archivo Skin no existe!</translation>
     </message>
     <message>
-        <location line="+55"/>
+        <location line="+59"/>
         <source>Change skin</source>
         <translation>Cambiar skin</translation>
     </message>
@@ -17266,12 +17285,12 @@ Are you sure?</source>
         <translation>Renombrar la skin seleccionada</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-388"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-392"/>
         <source>Selected file is not a valid skin</source>
         <translation>El archivo seleccionado no es una skin válida</translation>
     </message>
     <message>
-        <location line="+576"/>
+        <location line="+580"/>
         <source>Download user skin</source>
         <translation>Descargar skin del usuario</translation>
     </message>

@@ -936,7 +936,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">نجح التحديث</translation>
     </message>
     <message>
-        <location filename="../launcher/Application.cpp" line="+1379"/>
+        <location filename="../launcher/Application.cpp" line="+1382"/>
         <source>Incompatible system configuration</source>
         <translation>إعدادات نظام جهازك غير متوافق</translation>
     </message>
@@ -7535,7 +7535,7 @@ Do you want to play the demo?</source>
 <context>
     <name>LaunchTask</name>
     <message>
-        <location filename="../launcher/launch/LaunchTask.cpp" line="+210"/>
+        <location filename="../launcher/launch/LaunchTask.cpp" line="+213"/>
         <source>Stopped watching the game log because the log length surpassed %1 lines.
 You may have to fix your mods because the game is still logging to files and likely wasting harddrive space at an alarming rate!</source>
         <translation>توقفت مشاهدة سجل اللعبة لانّ تخطى طول السجل %1 سطر.
@@ -7979,13 +7979,13 @@ Granting %1 access to it via Flatseal is recommended.</source>
 <context>
     <name>LauncherPartLaunch</name>
     <message>
-        <location filename="../launcher/minecraft/launch/LauncherPartLaunch.cpp" line="+234"/>
-        <location line="+13"/>
+        <location filename="../launcher/minecraft/launch/LauncherPartLaunch.cpp" line="+255"/>
+        <location line="+20"/>
         <source>Game crashed.</source>
         <translation>تعطلت اللعبة.</translation>
     </message>
     <message>
-        <location line="-164"/>
+        <location line="-186"/>
         <source>Launcher library could not be found. Please check your installation.</source>
         <translation>تعذر العثور على مكتبات المشغل. تحقق من تثبيبك.</translation>
     </message>
@@ -8000,17 +8000,30 @@ Granting %1 access to it via Flatseal is recommended.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+76"/>
+        <location line="+44"/>
+        <source>Skin: the skin you picked in Manage Skins is used on this client, in singleplayer and on servers that run in offline mode (including localhost and LAN servers).
+Other players cannot see it. They get the default skin unless they use a skin mod such as CustomSkinLoader that has your skin file, or a skin server.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Skin: no skin is selected for this offline account, so the game will show the default skin. Pick one in Accounts &gt; Manage Skins.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+41"/>
         <source>The wrapper command &quot;%1&quot; couldn&apos;t be found.</source>
         <translation>لم يتم العثور على الأمر المغلف &quot;%1&quot;.</translation>
     </message>
     <message>
-        <location line="-103"/>
+        <location line="-118"/>
         <source>Legacy launcher library could not be found. Please check your installation.</source>
         <translation>تعذر العثور على مكتبات المشغل الإرثي. تحقق من تثبيبك.</translation>
     </message>
     <message>
-        <location line="+130"/>
+        <location line="+145"/>
         <source>Could not launch Minecraft: %1</source>
         <extracomment>Error message displayed if instace can&apos;t start</extracomment>
         <translation>يتعذر فتح ماين كرافت:1%</translation>
@@ -17139,7 +17152,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+241"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+245"/>
         <source>Failed to upload skin!</source>
         <translation>فشل في رفع المظهر!</translation>
     </message>
@@ -17158,9 +17171,9 @@ Are you sure?</source>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="-253"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-96"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-100"/>
         <location line="+6"/>
-        <location line="+45"/>
+        <location line="+49"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation>رفع مظهر</translation>
@@ -17171,7 +17184,7 @@ Are you sure?</source>
         <translation>فشل في حذف المظهر الحالي!</translation>
     </message>
     <message>
-        <location line="-435"/>
+        <location line="-439"/>
         <source>Select Skin Texture</source>
         <translation>اختر شكل المظهر</translation>
     </message>
@@ -17229,12 +17242,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
-        <source>Skin saved for singleplayer. Note: other players in multiplayer will not see your skin unless the server has CustomSkinLoader installed.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+10"/>
+        <location line="+15"/>
         <source>Could not refresh the account login.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -17244,13 +17252,13 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-467"/>
-        <location line="+504"/>
+        <location line="-471"/>
+        <location line="+508"/>
         <source>Reset skin</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-505"/>
+        <location line="-509"/>
         <source>Open skins folder</source>
         <translation type="unfinished"></translation>
     </message>
@@ -17329,7 +17337,14 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+138"/>
+        <location line="+34"/>
+        <source>Skin saved. It will show on your own client, in singleplayer and on servers running in offline mode, including localhost and LAN servers.
+
+Other players cannot see it: they get the default skin unless they use a skin mod such as CustomSkinLoader that has your skin file, or a skin server. If your skin is not showing for you, check that it is selected here for this account and launch the game again.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+108"/>
         <source>Delete error</source>
         <translation type="unfinished"></translation>
     </message>
@@ -17457,7 +17472,7 @@ Are you sure?</source>
         <translation>معاينة الأجنحة</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-105"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-109"/>
         <source>Skin file does not exist!</source>
         <translation>ملف المظهر غير موجود!</translation>
     </message>
