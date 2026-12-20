@@ -946,7 +946,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Perditesimi ia Doli</translation>
     </message>
     <message>
-        <location filename="../launcher/Application.cpp" line="+1379"/>
+        <location filename="../launcher/Application.cpp" line="+1382"/>
         <source>Incompatible system configuration</source>
         <translation>Konfigurim i papajtueshëm i sistemit</translation>
     </message>
@@ -7594,7 +7594,7 @@ Dëshiron të luash demoin?</translation>
 <context>
     <name>LaunchTask</name>
     <message>
-        <location filename="../launcher/launch/LaunchTask.cpp" line="+210"/>
+        <location filename="../launcher/launch/LaunchTask.cpp" line="+213"/>
         <source>Stopped watching the game log because the log length surpassed %1 lines.
 You may have to fix your mods because the game is still logging to files and likely wasting harddrive space at an alarming rate!</source>
         <translation>U ndal monitorimi i regjistrit të lojës sepse gjatësia e regjistrit kaloi %1 rreshta.
@@ -8058,13 +8058,13 @@ Rekomandohet t&apos;i jepësh %1 akses nëpërmjet Flatseal.</translation>
 <context>
     <name>LauncherPartLaunch</name>
     <message>
-        <location filename="../launcher/minecraft/launch/LauncherPartLaunch.cpp" line="+234"/>
-        <location line="+13"/>
+        <location filename="../launcher/minecraft/launch/LauncherPartLaunch.cpp" line="+255"/>
+        <location line="+20"/>
         <source>Game crashed.</source>
         <translation>Loja u rrëzua.</translation>
     </message>
     <message>
-        <location line="-164"/>
+        <location line="-186"/>
         <source>Launcher library could not be found. Please check your installation.</source>
         <translation>Biblioteka e lëshuesit nuk u gjet. Ju lutem kontrolloni instalimin tënd.</translation>
     </message>
@@ -8079,7 +8079,20 @@ Rekomandohet t&apos;i jepësh %1 akses nëpërmjet Flatseal.</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+76"/>
+        <location line="+44"/>
+        <source>Skin: the skin you picked in Manage Skins is used on this client, in singleplayer and on servers that run in offline mode (including localhost and LAN servers).
+Other players cannot see it. They get the default skin unless they use a skin mod such as CustomSkinLoader that has your skin file, or a skin server.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Skin: no skin is selected for this offline account, so the game will show the default skin. Pick one in Accounts &gt; Manage Skins.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+41"/>
         <source>The wrapper command &quot;%1&quot; couldn&apos;t be found.</source>
         <translation>Komanda wrapper &quot;%1&quot; nuk u gjet.</translation>
     </message>
@@ -8089,12 +8102,12 @@ Rekomandohet t&apos;i jepësh %1 akses nëpërmjet Flatseal.</translation>
         <translation type="vanished">Nuk mund të niste Minecraft!</translation>
     </message>
     <message>
-        <location line="-103"/>
+        <location line="-118"/>
         <source>Legacy launcher library could not be found. Please check your installation.</source>
         <translation>Biblioteka legacy e lëshuesit nuk u gjet. Ju lutem kontrolloni instalimin tënd.</translation>
     </message>
     <message>
-        <location line="+130"/>
+        <location line="+145"/>
         <source>Could not launch Minecraft: %1</source>
         <extracomment>Error message displayed if instace can&apos;t start</extracomment>
         <translation>Nuk u mund të nisej Minecraft-i: %1</translation>
@@ -17432,7 +17445,7 @@ Jeni i sigurt?</translation>
         <translation>Shfleto dhe përdor skin-e të publikuara online</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+329"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+333"/>
         <source>You are about to delete &quot;%1&quot;.
 Are you sure?</source>
         <translation>Jeni gati të fshini &quot;%1&quot;.
@@ -17444,7 +17457,7 @@ Jeni i sigurt?</translation>
         <translation>Modeli</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-382"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-386"/>
         <source>Download capes</source>
         <translation>Shkarko mantele</translation>
     </message>
@@ -17454,7 +17467,7 @@ Jeni i sigurt?</translation>
         <translation>Fshin skin-in e zgjedhur</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+516"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+520"/>
         <source>user id is empty</source>
         <translation>ID-ja e përdoruesit është bosh</translation>
     </message>
@@ -17484,7 +17497,7 @@ Jeni i sigurt?</translation>
         <translation>Ngarkimi i skin-it dështoi!</translation>
     </message>
     <message>
-        <location line="-380"/>
+        <location line="-384"/>
         <location line="+8"/>
         <source>Skin Import</source>
         <translation>Importo Skin</translation>
@@ -17601,12 +17614,11 @@ Jeni i sigurt?</translation>
         <translation>Lëkura U Ruajt</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Skin saved for singleplayer. Note: other players in multiplayer will not see your skin unless the server has CustomSkinLoader installed.</source>
-        <translation>Lëkura u ruajt për lojë të vetme. Shënje: lojtarë të tjerë në lojë shumë-lojtarë nuk do të shihin lëkurën tuaj nëse serveri nuk ka CustomSkinLoader instaluar.</translation>
+        <translation type="vanished">Lëkura u ruajt për lojë të vetme. Shënje: lojtarë të tjerë në lojë shumë-lojtarë nuk do të shihin lëkurën tuaj nëse serveri nuk ka CustomSkinLoader instaluar.</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+15"/>
         <source>Could not refresh the account login.</source>
         <translation>Identifikimi i llogarisë nuk mund të rifreskohej.</translation>
     </message>
@@ -17654,20 +17666,20 @@ Jeni i sigurt?</translation>
         <translation>shkarkimi i skin-it dështoi</translation>
     </message>
     <message>
-        <location line="-504"/>
+        <location line="-508"/>
         <source>No Cape</source>
         <translation>Asnjë mantel</translation>
     </message>
     <message>
-        <location line="+556"/>
+        <location line="+560"/>
         <source>Username not found</source>
         <translation>Emri i përdoruesit nuk u gjet</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="-247"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-321"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-325"/>
         <location line="+6"/>
-        <location line="+45"/>
+        <location line="+49"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation>Ngarkimi i skin-it</translation>
@@ -17689,12 +17701,12 @@ Jeni i sigurt?</translation>
         <translation type="vanished">Importo nga URL</translation>
     </message>
     <message>
-        <location line="-661"/>
+        <location line="-665"/>
         <source>Select Skin Texture</source>
         <translation>Zgjidh teksturën e skin-it</translation>
     </message>
     <message>
-        <location line="+492"/>
+        <location line="+496"/>
         <source>Confirm Deletion</source>
         <translation>Konfirmo fshirjen</translation>
     </message>
@@ -17738,7 +17750,14 @@ Jeni i sigurt?</translation>
         <translation>përpunimi i përgjigjes së marrjes së UUID-së së përdoruesit dështoi</translation>
     </message>
     <message>
-        <location line="-188"/>
+        <location line="-256"/>
+        <source>Skin saved. It will show on your own client, in singleplayer and on servers running in offline mode, including localhost and LAN servers.
+
+Other players cannot see it: they get the default skin unless they use a skin mod such as CustomSkinLoader that has your skin file, or a skin server. If your skin is not showing for you, check that it is selected here for this account and launch the game again.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+68"/>
         <source>Context menu</source>
         <translation>Menyja e kontekstit</translation>
     </message>
@@ -17752,8 +17771,8 @@ Jeni i sigurt?</translation>
         <translation type="vanished">Rivendos skin-in</translation>
     </message>
     <message>
-        <location line="-587"/>
-        <location line="+504"/>
+        <location line="-591"/>
+        <location line="+508"/>
         <source>Reset skin</source>
         <translation>Rivendos skin-in</translation>
     </message>
@@ -17763,12 +17782,12 @@ Jeni i sigurt?</translation>
         <translation>Pamja paraprake e Elytra-s</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-92"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-96"/>
         <source>Skin file does not exist!</source>
         <translation>Skedari i skin-it nuk ekziston!</translation>
     </message>
     <message>
-        <location line="+55"/>
+        <location line="+59"/>
         <source>Change skin</source>
         <translation>Ndrysho skin-in</translation>
     </message>
@@ -17778,12 +17797,12 @@ Jeni i sigurt?</translation>
         <translation>Riemërton skin-in e zgjedhur</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-388"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-392"/>
         <source>Selected file is not a valid skin</source>
         <translation>Skedari i zgjedhur nuk është skin i vlefshëm</translation>
     </message>
     <message>
-        <location line="+576"/>
+        <location line="+580"/>
         <source>Download user skin</source>
         <translation>Shkarko skin-in e përdoruesit</translation>
     </message>

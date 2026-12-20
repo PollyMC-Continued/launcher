@@ -854,7 +854,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
 <context>
     <name>Application</name>
     <message>
-        <location filename="../launcher/Application.cpp" line="+487"/>
+        <location filename="../launcher/Application.cpp" line="+490"/>
         <source>Could not create data folder</source>
         <translation>無法度建立資料資料夾</translation>
     </message>
@@ -7253,7 +7253,7 @@ Recent Minecraft versions need a working OpenGL driver. Without one, the game us
 <context>
     <name>LaunchTask</name>
     <message>
-        <location filename="../launcher/launch/LaunchTask.cpp" line="+210"/>
+        <location filename="../launcher/launch/LaunchTask.cpp" line="+213"/>
         <source>Stopped watching the game log because the log length surpassed %1 lines.
 You may have to fix your mods because the game is still logging to files and likely wasting harddrive space at an alarming rate!</source>
         <translation>因為日誌長度超過 %1 行，已經停止監看遊戲日誌。
@@ -7673,7 +7673,7 @@ Granting %1 access to it via Flatseal is recommended.</source>
 <context>
     <name>LauncherPartLaunch</name>
     <message>
-        <location filename="../launcher/minecraft/launch/LauncherPartLaunch.cpp" line="+83"/>
+        <location filename="../launcher/minecraft/launch/LauncherPartLaunch.cpp" line="+89"/>
         <source>Launcher library could not be found. Please check your installation.</source>
         <translation>揣無啟動器程式庫。請檢查你的安裝。</translation>
     </message>
@@ -7693,7 +7693,20 @@ Granting %1 access to it via Flatseal is recommended.</source>
         <translation>無法度清掉這个 Java 安裝的 Windows GPU 偏好設定；猶是繼續啟動。</translation>
     </message>
     <message>
-        <location line="+76"/>
+        <location line="+44"/>
+        <source>Skin: the skin you picked in Manage Skins is used on this client, in singleplayer and on servers that run in offline mode (including localhost and LAN servers).
+Other players cannot see it. They get the default skin unless they use a skin mod such as CustomSkinLoader that has your skin file, or a skin server.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Skin: no skin is selected for this offline account, so the game will show the default skin. Pick one in Accounts &gt; Manage Skins.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+41"/>
         <source>The wrapper command &quot;%1&quot; couldn&apos;t be found.</source>
         <translation>揣無包裝指令「%1」。</translation>
     </message>
@@ -7705,7 +7718,7 @@ Granting %1 access to it via Flatseal is recommended.</source>
     </message>
     <message>
         <location line="+9"/>
-        <location line="+13"/>
+        <location line="+20"/>
         <source>Game crashed.</source>
         <translation>遊戲已經崩潰。</translation>
     </message>
@@ -16097,7 +16110,7 @@ Are you sure?</source>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="+14"/>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+562"/>
         <location line="+6"/>
-        <location line="+45"/>
+        <location line="+49"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation>外觀上傳</translation>
@@ -16119,7 +16132,7 @@ Are you sure?</source>
     </message>
     <message>
         <location line="+10"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-232"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-236"/>
         <source>Cape</source>
         <translation>披風</translation>
     </message>
@@ -16246,12 +16259,12 @@ Are you sure?</source>
     </message>
     <message>
         <location line="+1"/>
-        <location line="+504"/>
+        <location line="+508"/>
         <source>Reset skin</source>
         <translation>重設外觀</translation>
     </message>
     <message>
-        <location line="-501"/>
+        <location line="-505"/>
         <source>Close</source>
         <translation>關掉</translation>
     </message>
@@ -16394,11 +16407,17 @@ Are you sure?</source>
     </message>
     <message>
         <location line="+1"/>
-        <source>Skin saved for singleplayer. Note: other players in multiplayer will not see your skin unless the server has CustomSkinLoader installed.</source>
-        <translation>已經為單人遊戲儲存外觀。注意：除非伺服器有安裝 CustomSkinLoader，無多人遊戲內底的其他玩家袂看著你的外觀。</translation>
+        <source>Skin saved. It will show on your own client, in singleplayer and on servers running in offline mode, including localhost and LAN servers.
+
+Other players cannot see it: they get the default skin unless they use a skin mod such as CustomSkinLoader that has your skin file, or a skin server. If your skin is not showing for you, check that it is selected here for this account and launch the game again.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+10"/>
+        <source>Skin saved for singleplayer. Note: other players in multiplayer will not see your skin unless the server has CustomSkinLoader installed.</source>
+        <translation type="vanished">已經為單人遊戲儲存外觀。注意：除非伺服器有安裝 CustomSkinLoader，無多人遊戲內底的其他玩家袂看著你的外觀。</translation>
+    </message>
+    <message>
+        <location line="+14"/>
         <source>Could not refresh the account login.</source>
         <translation>無法度重新整理帳號登入。</translation>
     </message>

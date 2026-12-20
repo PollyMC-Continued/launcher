@@ -953,7 +953,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Aktualizacyjŏ sie podarziła</translation>
     </message>
     <message>
-        <location filename="../launcher/Application.cpp" line="+487"/>
+        <location filename="../launcher/Application.cpp" line="+490"/>
         <source>Could not create data folder</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7455,7 +7455,7 @@ Recent Minecraft versions need a working OpenGL driver. Without one, the game us
 <context>
     <name>LaunchTask</name>
     <message>
-        <location filename="../launcher/launch/LaunchTask.cpp" line="+210"/>
+        <location filename="../launcher/launch/LaunchTask.cpp" line="+213"/>
         <source>Stopped watching the game log because the log length surpassed %1 lines.
 You may have to fix your mods because the game is still logging to files and likely wasting harddrive space at an alarming rate!</source>
         <translation type="unfinished"></translation>
@@ -7728,7 +7728,7 @@ You may have to fix your mods because the game is still logging to files and lik
 <context>
     <name>LauncherPartLaunch</name>
     <message>
-        <location filename="../launcher/minecraft/launch/LauncherPartLaunch.cpp" line="+83"/>
+        <location filename="../launcher/minecraft/launch/LauncherPartLaunch.cpp" line="+89"/>
         <source>Launcher library could not be found. Please check your installation.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7748,7 +7748,20 @@ You may have to fix your mods because the game is still logging to files and lik
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+76"/>
+        <location line="+44"/>
+        <source>Skin: the skin you picked in Manage Skins is used on this client, in singleplayer and on servers that run in offline mode (including localhost and LAN servers).
+Other players cannot see it. They get the default skin unless they use a skin mod such as CustomSkinLoader that has your skin file, or a skin server.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Skin: no skin is selected for this offline account, so the game will show the default skin. Pick one in Accounts &gt; Manage Skins.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+41"/>
         <source>The wrapper command &quot;%1&quot; couldn&apos;t be found.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7760,7 +7773,7 @@ You may have to fix your mods because the game is still logging to files and lik
     </message>
     <message>
         <location line="+9"/>
-        <location line="+13"/>
+        <location line="+20"/>
         <source>Game crashed.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16339,7 +16352,7 @@ Are you sure?</source>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="+14"/>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+562"/>
         <location line="+6"/>
-        <location line="+45"/>
+        <location line="+49"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation type="unfinished"></translation>
@@ -16356,7 +16369,7 @@ Are you sure?</source>
     </message>
     <message>
         <location line="+10"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-232"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-236"/>
         <source>Cape</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16483,12 +16496,12 @@ Are you sure?</source>
     </message>
     <message>
         <location line="+1"/>
-        <location line="+504"/>
+        <location line="+508"/>
         <source>Reset skin</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-501"/>
+        <location line="-505"/>
         <source>Close</source>
         <translation type="unfinished">Zawrzij</translation>
     </message>
@@ -16631,11 +16644,13 @@ Are you sure?</source>
     </message>
     <message>
         <location line="+1"/>
-        <source>Skin saved for singleplayer. Note: other players in multiplayer will not see your skin unless the server has CustomSkinLoader installed.</source>
+        <source>Skin saved. It will show on your own client, in singleplayer and on servers running in offline mode, including localhost and LAN servers.
+
+Other players cannot see it: they get the default skin unless they use a skin mod such as CustomSkinLoader that has your skin file, or a skin server. If your skin is not showing for you, check that it is selected here for this account and launch the game again.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+14"/>
         <source>Could not refresh the account login.</source>
         <translation type="unfinished"></translation>
     </message>

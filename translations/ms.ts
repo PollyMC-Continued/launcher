@@ -933,7 +933,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Kemas Kini Berjaya</translation>
     </message>
     <message>
-        <location filename="../launcher/Application.cpp" line="+1379"/>
+        <location filename="../launcher/Application.cpp" line="+1382"/>
         <source>Incompatible system configuration</source>
         <translation>Konfigurasi sistem tidak serasi</translation>
     </message>
@@ -7388,7 +7388,7 @@ Recent Minecraft versions need a working OpenGL driver. Without one, the game us
 <context>
     <name>LaunchTask</name>
     <message>
-        <location filename="../launcher/launch/LaunchTask.cpp" line="+210"/>
+        <location filename="../launcher/launch/LaunchTask.cpp" line="+213"/>
         <source>Stopped watching the game log because the log length surpassed %1 lines.
 You may have to fix your mods because the game is still logging to files and likely wasting harddrive space at an alarming rate!</source>
         <translation>Berhenti menonton log permainan kerana panjang log telah melebihi %1 baris.
@@ -7792,13 +7792,13 @@ Memberi %1 akses kepadanya melalui Flatseal adalah disyorkan.</translation>
 <context>
     <name>LauncherPartLaunch</name>
     <message>
-        <location filename="../launcher/minecraft/launch/LauncherPartLaunch.cpp" line="+234"/>
-        <location line="+13"/>
+        <location filename="../launcher/minecraft/launch/LauncherPartLaunch.cpp" line="+255"/>
+        <location line="+20"/>
         <source>Game crashed.</source>
         <translation>Permainan telah ranap.</translation>
     </message>
     <message>
-        <location line="-164"/>
+        <location line="-186"/>
         <source>Launcher library could not be found. Please check your installation.</source>
         <translation>Pustaka pelancar ditak dapat ditemui. Sila semak pemasangan anda.</translation>
     </message>
@@ -7813,7 +7813,20 @@ Memberi %1 akses kepadanya melalui Flatseal adalah disyorkan.</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+76"/>
+        <location line="+44"/>
+        <source>Skin: the skin you picked in Manage Skins is used on this client, in singleplayer and on servers that run in offline mode (including localhost and LAN servers).
+Other players cannot see it. They get the default skin unless they use a skin mod such as CustomSkinLoader that has your skin file, or a skin server.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Skin: no skin is selected for this offline account, so the game will show the default skin. Pick one in Accounts &gt; Manage Skins.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+41"/>
         <source>The wrapper command &quot;%1&quot; couldn&apos;t be found.</source>
         <translation>Perintah pembungkus &quot;%1&quot; tidak dapat ditemukan.</translation>
     </message>
@@ -7824,7 +7837,7 @@ Memberi %1 akses kepadanya melalui Flatseal adalah disyorkan.</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-130"/>
+        <location line="-145"/>
         <source>Legacy launcher library could not be found. Please check your installation.</source>
         <translation>Pustaka pelancar legasi tidak dapat ditemui. Sila semak pemasangan anda.</translation>
     </message>
@@ -16514,7 +16527,7 @@ Are you sure?</source>
         <translation>Namakan &amp;Semula Kekulit</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+399"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+403"/>
         <source>Invalid url</source>
         <translation>Pautan tidak sah</translation>
     </message>
@@ -16528,7 +16541,7 @@ Are you sure?</source>
         <translation type="vanished">Batal</translation>
     </message>
     <message>
-        <location line="-484"/>
+        <location line="-488"/>
         <source>Select Skin Texture</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16660,12 +16673,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
-        <source>Skin saved for singleplayer. Note: other players in multiplayer will not see your skin unless the server has CustomSkinLoader installed.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+10"/>
+        <location line="+15"/>
         <source>Could not refresh the account login.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16761,7 +16769,7 @@ Are you sure?</source>
         <translation>Padam Kekulit</translation>
     </message>
     <message>
-        <location line="-331"/>
+        <location line="-335"/>
         <source>No Cape</source>
         <translation>Tiada Mantel</translation>
     </message>
@@ -16769,7 +16777,7 @@ Are you sure?</source>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="-247"/>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+235"/>
         <location line="+6"/>
-        <location line="+45"/>
+        <location line="+49"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation>Muat Naik Kekulit</translation>
@@ -16813,7 +16821,7 @@ Are you sure?</source>
     </message>
     <message>
         <location line="+6"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-328"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-332"/>
         <source>No cape</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16908,7 +16916,7 @@ Are you sure?</source>
         <translation>Klasik</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+280"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+284"/>
         <source>Context menu</source>
         <translation>Menu konteks</translation>
     </message>
@@ -16933,13 +16941,20 @@ Are you sure?</source>
         <translation type="vanished">Tetap Semula Kekulit</translation>
     </message>
     <message>
-        <location line="-587"/>
-        <location line="+504"/>
+        <location line="-591"/>
+        <location line="+508"/>
         <source>Reset skin</source>
         <translation>Tetap Semula Kekulit</translation>
     </message>
     <message>
-        <location line="-37"/>
+        <location line="-55"/>
+        <source>Skin saved. It will show on your own client, in singleplayer and on servers running in offline mode, including localhost and LAN servers.
+
+Other players cannot see it: they get the default skin unless they use a skin mod such as CustomSkinLoader that has your skin file, or a skin server. If your skin is not showing for you, check that it is selected here for this account and launch the game again.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+18"/>
         <source>Change skin</source>
         <translation>Ubah kekulit</translation>
     </message>
