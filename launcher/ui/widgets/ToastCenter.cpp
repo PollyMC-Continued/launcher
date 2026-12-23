@@ -105,6 +105,12 @@ QWidget* ToastCenter::pickTarget() const
     return nullptr;
 }
 
+bool ToastCenter::canShowAtHome() const
+{
+    QWidget* active = QApplication::activeWindow();
+    return usable(m_home) && (!active || active == m_home);
+}
+
 QPoint ToastCenter::positionIn(const QWidget* host) const
 {
     int statusBarHeight = 0;
@@ -140,8 +146,16 @@ void ToastCenter::pump()
         return;
     }
 
-    QWidget* target = pickTarget();
-    if (!target) {
+    // Take the first request that can be shown now, so a waiting main-window-only toast does not block the rest.
+    QWidget* anyTarget = pickTarget();
+    int next = -1;
+    QWidget* target = nullptr;
+    for (int i = 0; i < m_queue.size() && next < 0; ++i) {
+        target = m_queue.at(i).homeOnly ? (canShowAtHome() ? m_home.data() : nullptr) : anyTarget;
+        if (target)
+            next = i;
+    }
+    if (next < 0) {
         if (++m_noTargetTicks > kNoTargetGiveUpTicks) {
             m_noTargetTicks = 0;
             m_queue.clear();
@@ -152,7 +166,7 @@ void ToastCenter::pump()
     }
     m_noTargetTicks = 0;
 
-    m_current = m_queue.takeFirst();
+    m_current = m_queue.takeAt(next);
     attachTo(target);
     m_toast->setIconGlyph(m_current.icon);
     m_toast->prepareToast(m_current.title, m_current.body, m_current.actionText, m_current.action);
@@ -166,7 +180,7 @@ void ToastCenter::pump()
 
 void ToastCenter::follow()
 {
-    if (!m_toast || !m_toast->isToastVisible())
+    if (!m_toast || !m_toast->isToastVisible() || m_current.homeOnly)
         return;
     QWidget* active = QApplication::activeWindow();
     if (!usable(active) || active == m_host)
@@ -177,7 +191,7 @@ void ToastCenter::follow()
 
 void ToastCenter::rehome()
 {
-    if (!m_toast)
+    if (!m_toast || m_current.homeOnly)
         return;
     QWidget* target = pickTarget();
     if (!target || target == m_host)

@@ -6,10 +6,14 @@
 #include <QDialogButtonBox>
 #include <QFile>
 #include <QFormLayout>
+#include <QFrame>
+#include <QHBoxLayout>
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QLabel>
 #include <QLineEdit>
+#include <QPainter>
+#include <QPixmap>
 #include <QPushButton>
 #include <QRegularExpression>
 #include <QStyleFactory>
@@ -46,6 +50,18 @@ QString slugify(const QString& name)
         slug.chop(1);
     return slug.isEmpty() ? QStringLiteral("my-theme") : slug;
 }
+
+QString contrastText(const QColor& background)
+{
+    const double luma = (0.299 * background.red() + 0.587 * background.green() + 0.114 * background.blue()) / 255.0;
+    return luma > 0.6 ? QStringLiteral("#000000") : QStringLiteral("#ffffff");
+}
+
+QColor mix(const QColor& a, const QColor& b, double amount)
+{
+    return QColor::fromRgbF(a.redF() * amount + b.redF() * (1 - amount), a.greenF() * amount + b.greenF() * (1 - amount),
+                            a.blueF() * amount + b.blueF() * (1 - amount));
+}
 }  // namespace
 
 CreateThemeDialog::CreateThemeDialog(QWidget* parent) : QDialog(parent)
@@ -54,7 +70,12 @@ CreateThemeDialog::CreateThemeDialog(QWidget* parent) : QDialog(parent)
     setModal(true);
 
     auto* layout = new QVBoxLayout(this);
+    layout->setSpacing(12);
+    auto* columns = new QHBoxLayout();
+    columns->setSpacing(16);
     auto* form = new QFormLayout();
+    form->setVerticalSpacing(8);
+    form->setFieldGrowthPolicy(QFormLayout::AllNonFixedFieldsGrow);
 
     m_name = new QLineEdit(this);
     m_name->setPlaceholderText(tr("My Theme"));
@@ -67,7 +88,8 @@ CreateThemeDialog::CreateThemeDialog(QWidget* parent) : QDialog(parent)
 
     for (const auto& row : kColorRows) {
         auto* button = new QPushButton(this);
-        button->setMinimumWidth(140);
+        button->setMinimumWidth(150);
+        button->setToolTip(tr("Click to pick a colour"));
         m_buttons[row.key] = button;
         form->addRow(tr(row.label), button);
         connect(button, &QPushButton::clicked, this, [this, key = QString(row.key)] {
@@ -87,12 +109,9 @@ CreateThemeDialog::CreateThemeDialog(QWidget* parent) : QDialog(parent)
             m_widgets->addItem(key, key);
     }
     form->addRow(tr("Widget style:"), m_widgets);
-    layout->addLayout(form);
-
-    m_preview = new QLabel(tr("Sample text — how the launcher will look."), this);
-    m_preview->setAlignment(Qt::AlignCenter);
-    m_preview->setMinimumHeight(48);
-    layout->addWidget(m_preview);
+    columns->addLayout(form);
+    columns->addWidget(createPreview(), 1);
+    layout->addLayout(columns);
 
     m_status = new QLabel(this);
     layout->addWidget(m_status);
@@ -135,22 +154,80 @@ void CreateThemeDialog::resetColors(const QString& mode)
     updatePreview();
 }
 
+QWidget* CreateThemeDialog::createPreview()
+{
+    m_preview = new QFrame(this);
+    m_preview->setObjectName("themePreview");
+    m_preview->setMinimumWidth(240);
+
+    auto* box = new QVBoxLayout(m_preview);
+    box->setContentsMargins(12, 12, 12, 12);
+    box->setSpacing(8);
+
+    box->addWidget(new QLabel(tr("Preview"), m_preview));
+
+    auto* list = new QFrame(m_preview);
+    list->setObjectName("previewList");
+    auto* rows = new QVBoxLayout(list);
+    rows->setContentsMargins(1, 1, 1, 1);
+    rows->setSpacing(0);
+    const QString names[] = { tr("Vanilla 1.21"), tr("Fabric survival"), tr("Modded pack") };
+    const char* ids[] = { "previewRow", "previewSelected", "previewAlt" };
+    for (int i = 0; i < 3; ++i) {
+        auto* item = new QLabel(names[i], list);
+        item->setObjectName(ids[i]);
+        item->setContentsMargins(8, 6, 8, 6);
+        rows->addWidget(item);
+    }
+    box->addWidget(list);
+
+    m_previewLink = new QLabel(m_preview);
+    box->addWidget(m_previewLink);
+    box->addStretch();
+
+    auto* launch = new QLabel(tr("Launch"), m_preview);
+    launch->setObjectName("previewButton");
+    launch->setAlignment(Qt::AlignCenter);
+    launch->setMinimumHeight(30);
+    box->addWidget(launch);
+    return m_preview;
+}
+
 void CreateThemeDialog::updateColorButton(const QString& key)
 {
     auto* button = m_buttons[key];
     const QColor color = m_colors[key];
-    button->setText(color.name());
-    button->setStyleSheet(QStringLiteral("background-color: %1;").arg(color.name()));
+
+    // A swatch next to the hex code: the text keeps the dialog's own colours, so it is always readable.
+    QPixmap swatch(16, 16);
+    swatch.fill(color);
+    QPainter painter(&swatch);
+    painter.setPen(palette().color(QPalette::Mid));
+    painter.drawRect(0, 0, 15, 15);
+    painter.end();
+
+    button->setIcon(QIcon(swatch));
+    button->setText(color.name().toUpper());
 }
 
 void CreateThemeDialog::updatePreview()
 {
-    const QColor bg = m_colors["background"];
-    const QColor fg = m_colors["text"];
     const QColor accent = m_colors["accent"];
+    const QString highlightedText = contrastText(accent);
+    const QString border = mix(m_colors["text"], m_colors["background"], 0.2).name();
+
     m_preview->setStyleSheet(
-        QStringLiteral("background-color: %1; color: %2; border: 1px solid %3; border-radius: 4px;")
-            .arg(bg.name(), fg.name(), accent.name()));
+        QStringLiteral("#themePreview { background: %1; border: 1px solid %2; border-radius: 6px; }"
+                       "QLabel { color: %3; }"
+                       "#previewList { background: %4; border: 1px solid %2; }"
+                       "#previewAlt { background: %5; }"
+                       "#previewSelected { background: %6; color: %7; }"
+                       "#previewButton { background: %8; border: 1px solid %2; border-radius: 4px; }")
+            .arg(m_colors["background"].name(), border, m_colors["text"].name(), m_colors["panel"].name(),
+                 m_colors["altPanel"].name(), accent.name(), highlightedText, m_colors["button"].name()));
+
+    m_previewLink->setText(QStringLiteral("<a href=\"#\" style=\"color:%1\">%2</a>")
+                               .arg(m_colors["link"].name(), tr("View changelog").toHtmlEscaped()));
 }
 
 bool CreateThemeDialog::save()
@@ -175,7 +252,6 @@ bool CreateThemeDialog::save()
     const QColor& button = m_colors["button"];
     const QColor& accent = m_colors["accent"];
     const QColor& link = m_colors["link"];
-    const double luma = (0.299 * accent.red() + 0.587 * accent.green() + 0.114 * accent.blue()) / 255.0;
 
     QJsonObject colors;
     colors["Window"] = background.name();
@@ -190,8 +266,8 @@ bool CreateThemeDialog::save()
     colors["BrightText"] = m_basePalette.color(QPalette::Active, QPalette::BrightText).name();
     colors["Link"] = link.name();
     colors["Highlight"] = accent.name();
-    colors["HighlightedText"] = luma > 0.6 ? QStringLiteral("#000000") : QStringLiteral("#ffffff");
-    colors["PlaceholderText"] = text.name();
+    colors["HighlightedText"] = contrastText(accent);
+    colors["PlaceholderText"] = mix(text, background, 0.65).name();
     colors["fadeColor"] = background.name();
     colors["fadeAmount"] = 0.5;
 

@@ -57,12 +57,25 @@ AppearanceWidget::AppearanceWidget(bool themesOnly, QWidget* parent)
     styleSettingDescriptions(this);
     styleSettingRows(this);
 
+    // No frame around the sections: it sat right against the text. The titles alone separate them.
+    for (auto* box : { m_ui->themingBox, m_ui->settingsBox, m_ui->previewBox })
+        box->setStyleSheet("QGroupBox { border: none; margin-top: 1.6em; padding: 0; } QGroupBox::title { subcontrol-origin: margin; left: 0; padding: 0; }");
+
+    // Line the three drop-downs up: same width, and the row without a folder button leaves room for one.
+    for (auto* combo : { m_ui->appearanceModeComboBox, m_ui->widgetStyleComboBox, m_ui->iconsComboBox })
+        combo->setMinimumWidth(200);
+    auto* modeRow = m_ui->appearanceModeRow->layout();
+    QMargins margins = modeRow->contentsMargins();
+    margins.setRight(m_ui->widgetStyleFolder->sizeHint().width() + modeRow->spacing());
+    modeRow->setContentsMargins(margins);
+
     m_defaultFormat = QTextCharFormat(m_ui->consolePreview->currentCharFormat());
 
     if (themesOnly) {
         m_ui->settingsBox->hide();
-        m_ui->consolePreview->hide();
+        loadSettings();
         loadThemeSettings();
+        updateConsolePreview();
     } else {
         loadSettings();
         loadThemeSettings();
@@ -131,6 +144,7 @@ void AppearanceWidget::loadSettings()
 void AppearanceWidget::retranslateUi()
 {
     m_ui->retranslateUi(this);
+    updateAppearanceModeState();
 }
 
 void AppearanceWidget::applyIconTheme(int index)
@@ -174,10 +188,8 @@ void AppearanceWidget::updateAppearanceModeState()
     // non-native theme.
     const bool native = SystemTheme::isNativeStyle(m_ui->widgetStyleComboBox->currentData().toString());
     m_ui->appearanceModeComboBox->setEnabled(!native);
-    m_ui->appearanceModeComboBox->setToolTip(
-        native
-            ? tr("Windows-native themes follow your Windows appearance setting. To change light/dark, use Settings > Personalization > Colors in Windows.")
-            : QString());
+    m_ui->appearanceModeDescription->setText(native ? tr("Set by your system for this theme.")
+                                                    : tr("Light, dark, or whatever the operating system uses."));
 }
 
 void AppearanceWidget::loadThemeSettings()

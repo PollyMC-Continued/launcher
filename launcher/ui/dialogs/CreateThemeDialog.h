@@ -6,6 +6,7 @@
 #include <QPalette>
 
 class QComboBox;
+class QFrame;
 class QLabel;
 class QLineEdit;
 class QPushButton;
@@ -26,6 +27,7 @@ class CreateThemeDialog : public QDialog {
     QString themeId() const { return m_themeId; }
 
    private:
+    QWidget* createPreview();
     void resetColors(const QString& mode);
     void updateColorButton(const QString& key);
     void updatePreview();
@@ -34,7 +36,8 @@ class CreateThemeDialog : public QDialog {
     QLineEdit* m_name = nullptr;
     QComboBox* m_base = nullptr;
     QComboBox* m_widgets = nullptr;
-    QLabel* m_preview = nullptr;
+    QFrame* m_preview = nullptr;
+    QLabel* m_previewLink = nullptr;
     QLabel* m_status = nullptr;
     QMap<QString, QPushButton*> m_buttons;
     QMap<QString, QColor> m_colors;

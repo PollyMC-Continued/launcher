@@ -748,6 +748,7 @@ void MainWindow::postStarToast(bool preview)
 {
     ToastCenter::Request request;
     request.key = QStringLiteral("star-reminder");
+    request.homeOnly = true;
     request.title = tr("Enjoying PollyMC-Continued?");
     request.body = tr("Give the project a star on GitHub!");
     request.actionText = tr("Star on GitHub");

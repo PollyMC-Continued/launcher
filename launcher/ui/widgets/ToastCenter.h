@@ -42,6 +42,7 @@ class ToastCenter : public QObject {
         QString title;
         QString body;
         QString actionText;
+        bool homeOnly = false;  // only ever shown in the home (main) window; does not follow the user
         QString icon = QStringLiteral("★");
         std::function<void()> action;       // action button clicked (runs after the card closed)
         std::function<void()> onShown;      // the card has actually appeared
@@ -73,6 +74,7 @@ class ToastCenter : public QObject {
     void rehome();
     bool usable(const QWidget* w) const;
     QWidget* pickTarget() const;
+    bool canShowAtHome() const;
     QPoint positionIn(const QWidget* host) const;
     bool ensureToast();
 

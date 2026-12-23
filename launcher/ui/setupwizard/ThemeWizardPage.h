@@ -29,8 +29,7 @@ class ThemeWizardPage : public BaseWizardPage {
     ThemeWizardPage(QWidget* parent = nullptr) : BaseWizardPage(parent)
     {
         auto layout = new QVBoxLayout(this);
-        layout->addWidget(&widget);
-        layout->addSpacerItem(new QSpacerItem(0, 0, QSizePolicy::Minimum, QSizePolicy::Expanding));
+        layout->addWidget(&widget, 1);
         layout->setContentsMargins(0, 0, 0, 0);
         setLayout(layout);
 

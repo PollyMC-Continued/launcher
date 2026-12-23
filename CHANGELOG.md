@@ -11,6 +11,14 @@
 - **Themes in the More menu** — The **More** dropdown in the toolbar now has a **Themes** submenu listing every available theme with the current one ticked, plus **Create Theme…** at the bottom. The same list is still in the View menu.
 - **Skin browser now uses SkinMC** — **Browse skins** in the skin manager now loads its catalog from skinmc.net instead of crafty.gg, and searching a player name looks up that player's current skin from Mojang directly. If the SkinMC catalog cannot be reached, the browser falls back to a list of well-known players so it still opens. The cape browser is unchanged: it still looks capes up on crafty.gg, now using the SkinMC catalog's players as its starting point.
 
+**Fixed:**
+
+- **Star reminder toast stays on the main window** — The "Star on GitHub" reminder now only appears on the main launcher window instead of following you into other windows and dialogs. It also no longer blocks other notifications: while it is waiting for the main window to become active, later toasts can appear first.
+
+**Changed:**
+
+- **No borders around the Appearance sections** — Settings → Appearance no longer draws a frame around the Look, Fonts and Preview sections, where the border sat right against the text; the section headings alone separate them now. The Appearance, Theme and Icons dropdowns are also lined up at the same width.
+
 ## v10.2.2
 
 **Fixes your chosen skin not showing on localhost and other offline-mode servers, explains what other players can and cannot see, and hides your system user name in log files too.**
