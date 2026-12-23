@@ -9,6 +9,7 @@ html/
 *.patch
 
 # Project Files
+
 *.pro.user
 CMakeLists.txt.user
 CMakeLists.txt.user.*
