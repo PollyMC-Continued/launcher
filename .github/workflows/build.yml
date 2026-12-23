@@ -320,7 +320,15 @@ jobs:
           echo "Installed Qt packages after pinning:"
           pacman -Q | grep -E '^mingw-w64-ucrt-x86_64-qt6-' || true
 
-          GOT=$(/ucrt64/bin/qmake6 -query QT_VERSION | tr -d '\r')
+          if [ -x /ucrt64/bin/qmake6 ]; then
+            QMAKE=/ucrt64/bin/qmake6
+          elif command -v qmake6 >/dev/null 2>&1; then
+            QMAKE="$(command -v qmake6)"
+          else
+            echo "::error::qmake6 is missing after Qt pinning."
+            exit 1
+          fi
+          GOT=$("$QMAKE" -query QT_VERSION | tr -d '\r')
           if [ "$GOT" != "$QT_PIN" ]; then
             echo "::error::Qt pin failed: expected ${QT_PIN}, qmake6 reports ${GOT}."
             exit 1
