@@ -43,6 +43,8 @@
 #include "Application.h"
 #include "logs/AnonymizeLog.h"
 
+#include <QSettings>
+
 #include "BuildConfig.h"
 #include "CrashMarker.h"
 
@@ -472,8 +474,20 @@ Application::Application(int& argc, char** argv) : QApplication(argc, argv)
         dataPath = foo.absolutePath();
         adjustedBy = "Persistent data path";
 
+        // A custom root saved in Settings, or chosen in the installer (datadir.txt beside the binary),
+        // wins over the portable markers below; --dir and the environment variable already won above.
+        QString customPath = customDataRoot();
+        if (customPath.isEmpty()) {
+            QFile pointerFile(FS::PathCombine(m_rootPath, "datadir.txt"));
+            if (pointerFile.open(QIODevice::ReadOnly | QIODevice::Text))
+                customPath = QString::fromUtf8(pointerFile.readAll()).trimmed();
+        }
+        if (!customPath.isEmpty()) {
+            dataPath = customPath;
+            adjustedBy = "Custom data path";
+        }
 #ifndef Q_OS_MACOS
-        if (auto portableUserData = FS::PathCombine(m_rootPath, "UserData"); QDir(portableUserData).exists()) {
+        else if (auto portableUserData = FS::PathCombine(m_rootPath, "UserData"); QDir(portableUserData).exists()) {
             dataPath = portableUserData;
             adjustedBy = "Portable user data path";
             m_portable = true;
@@ -2525,6 +2539,43 @@ bool Application::handlePortableMigration(const QString& currentData) const
     QMessageBox::critical(nullptr, BuildConfig.LAUNCHER_DISPLAYNAME, tr("Migration failed! Reason: %1").arg(task.failReason()));
     qApp->setQuitOnLastWindowClosed(quitOnClose);
     QMetaObject::invokeMethod(qApp, []() { exit(1); }, Qt::QueuedConnection);
+    return false;
+}
+
+// The custom data root lives in QSettings (registry/XDG config), outside the data dir itself:
+// the launcher has to know where to look before it can open its own settings file.
+QString Application::customDataRoot() const
+{
+    QSettings settings(BuildConfig.LAUNCHER_NAME, BuildConfig.LAUNCHER_NAME);
+    return settings.value(QStringLiteral("DataRoot")).toString().trimmed();
+}
+
+void Application::setCustomDataRoot(const QString& path)
+{
+    QSettings settings(BuildConfig.LAUNCHER_NAME, BuildConfig.LAUNCHER_NAME);
+    if (path.trimmed().isEmpty())
+        settings.remove(QStringLiteral("DataRoot"));
+    else
+        settings.setValue(QStringLiteral("DataRoot"), path.trimmed());
+    settings.sync();
+}
+
+// Copies everything to the new root (the open log file stays behind: it is locked while we run and
+// regenerated on the next start) and remembers the new root for the next launch. The old folder is
+// kept untouched, as a backup until the user deletes it.
+bool Application::moveDataRootTo(const QString& targetPath, QWidget* parent)
+{
+    const QString target = QDir(targetPath).absolutePath();
+    auto copyEverythingButLogs = [](const QString& src) { return !src.startsWith(QStringLiteral("logs/")); };
+
+    ProgressDialog diag(parent);
+    DataMigrationTask task(m_dataPath, target, copyEverythingButLogs);
+    if (diag.execWithTask(&task)) {
+        setCustomDataRoot(target);
+        qInfo() << "<> Data root moved to" << target;
+        return true;
+    }
+    qWarning() << "<> Moving data root to" << target << "failed:" << task.failReason();
     return false;
 }
 

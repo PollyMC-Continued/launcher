@@ -10,6 +10,7 @@
 - **Create your own theme** — Settings → Appearance (and the Themes menu) gained a **Create Theme…** button that lets you make a custom theme by picking colours — background, panel, text, button, accent and link — with a live preview, instead of writing theme files or CSS by hand. The new theme is saved like any other custom theme, appears in the Theme list right away, and becomes your active theme so you can see it immediately.
 - **Themes in the More menu** — The **More** dropdown in the toolbar now has a **Themes** submenu listing every available theme with the current one ticked, plus **Create Theme…** at the bottom. The same list is still in the View menu.
 - **Skin browser now uses SkinMC** — **Browse skins** in the skin manager now loads its catalog from skinmc.net instead of crafty.gg, and searching a player name looks up that player's current skin from Mojang directly. If the SkinMC catalog cannot be reached, the browser falls back to a list of well-known players so it still opens. The cape browser is unchanged: it still looks capes up on crafty.gg, now using the SkinMC catalog's players as its starting point.
+- **Move the data folder** — Settings → Folders now shows the root folder where the launcher stores its instances, accounts, assets and settings, with a **Move…** button that copies everything to another folder (for example a drive with more free space) with a progress window; the launcher then restarts into the new folder, and the original folder is kept as a backup. The Windows installer also asks where to put the data folder during setup. The `--dir` command-line option, the data-dir environment variable and portable installs work as before and take precedence.
 
 **Fixed:**
 
@@ -18,6 +19,7 @@
 **Changed:**
 
 - **No borders around the Appearance sections** — Settings → Appearance no longer draws a frame around the Look, Fonts and Preview sections, where the border sat right against the text; the section headings alone separate them now. The Appearance, Theme and Icons dropdowns are also lined up at the same width.
+- **Report form: contact details are required** — The name field was removed from the bug report form, and a Discord username or email is now required to send a report — the send button stays disabled without one. An info button next to the field explains why: without a contact the team cannot reply or ask follow-up questions about the report. The contact is only used to reply about that report.
 
 ## v10.2.2
 

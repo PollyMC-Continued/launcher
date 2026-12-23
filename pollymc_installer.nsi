@@ -1,4 +1,5 @@
 !include "MUI2.nsh"
+!include "nsDialogs.nsh"
 
 ; BUILD_DIR can be passed on the command line: makensis /DBUILD_DIR=C:\build pollymc_installer.nsi
 !ifndef BUILD_DIR
@@ -18,6 +19,9 @@ RequestExecutionLevel admin
 AllowSkipFiles off
 
 Var IsUpgrade
+Var DataDir
+Var DataDirEdit
+Var DataDirBrowseBtn
 
 Function .onInit
     StrCpy $IsUpgrade 0
@@ -35,6 +39,37 @@ Function .onInit
         StrCmp $0 "" done
         StrCpy $INSTDIR $0
     done:
+
+    ; Default data folder (where the launcher looks by default); keep a previously chosen one on upgrade
+    StrCpy $DataDir "$LOCALAPPDATA\PollyMC"
+    ReadRegStr $0 HKCU "Software\PollyMC\PollyMC" "DataRoot"
+    StrCmp $0 "" +2
+    StrCpy $DataDir $0
+FunctionEnd
+
+Function DataDirBrowseClick
+    ${NSD_GetText} $DataDirEdit $R0
+    nsDialogs::SelectFolderDialog "Choose a data folder" $R0
+    Pop $R1
+    StrCmp $R1 "" done
+    ${NSD_SetText} $DataDirEdit $R1
+    done:
+FunctionEnd
+
+Function DataDirPage
+    nsDialogs::Create 1018
+    Pop $0
+    ${NSD_CreateLabel} 0 0 100% 36u "Choose where PollyMC-Continued stores its data - instances, accounts, downloaded assets and settings.$\r$\n$\r$\nYou can change this later in Settings > Folders. Leave the default location if you are not sure."
+    ${NSD_CreateDirRequest} 0 42u 82% 13u $DataDir
+    Pop $DataDirEdit
+    ${NSD_CreateBrowseButton} 84% 42u 16% 13u "Browse..."
+    Pop $DataDirBrowseBtn
+    ${NSD_OnClick} $DataDirBrowseBtn DataDirBrowseClick
+    nsDialogs::Show
+FunctionEnd
+
+Function DataDirPageLeave
+    ${NSD_GetText} $DataDirEdit $DataDir
 FunctionEnd
 
 ; Runs from the install section (not .onInit), so cancelling the installer never deletes anything.
@@ -72,6 +107,7 @@ FunctionEnd
 !define MUI_UNICON "program_info\pollymc.ico"
 
 !insertmacro MUI_PAGE_DIRECTORY
+Page custom DataDirPage DataDirPageLeave
 !insertmacro MUI_PAGE_INSTFILES
 !define MUI_FINISHPAGE_RUN "$INSTDIR\pollymc.exe"
 !define MUI_FINISHPAGE_RUN_TEXT "Launch PollyMC-Continued"
@@ -85,6 +121,14 @@ Section "Install"
         Call CleanOldInstall
     SetOutPath "$INSTDIR"
     File /r "${BUILD_DIR}\*.*"
+
+    ; Remember the chosen data folder where the launcher looks for it on startup:
+    ; datadir.txt beside the binary (also works elevated), plus the per-user registry value.
+    CreateDirectory "$DataDir"
+    FileOpen $0 "$INSTDIR\datadir.txt" w
+    FileWrite $0 "$DataDir$\r$\n"
+    FileClose $0
+    WriteRegStr HKCU "Software\PollyMC\PollyMC" "DataRoot" "$DataDir"
 
     CreateDirectory "$SMPROGRAMS\PollyMC-Continued"
     CreateShortcut "$SMPROGRAMS\PollyMC-Continued\PollyMC-Continued.lnk" "$INSTDIR\pollymc.exe"
@@ -110,4 +154,5 @@ Section "Uninstall"
     Delete "$DESKTOP\PollyMC-Continued.lnk"
     RMDir /r "$SMPROGRAMS\PollyMC-Continued"
     DeleteRegKey HKLM "Software\Microsoft\Windows\CurrentVersion\Uninstall\PollyMC-Continued"
+    DeleteRegValue HKCU "Software\PollyMC\PollyMC" "DataRoot"
 SectionEnd

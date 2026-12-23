@@ -35,7 +35,7 @@ class QScrollArea;
 class QToolButton;
 class QWidget;
 
-/// "Report a Bug" dialog: report type, optional name and contact, description, optional screenshots, optional log.
+/// "Report a Bug" dialog: report type, required contact, description, optional screenshots, optional log.
 /// OS / launcher version are added automatically and shown to the user before sending.
 ///
 /// Sized like the settings window: it never opens larger than the screen, remembers its size, can be resized, and the
@@ -99,7 +99,6 @@ class BugReportDialog : public QDialog {
     QLabel* m_intro = nullptr;
     QWidget* m_friendlyBanner = nullptr;  // shown when the report looks like a non-launcher problem
     QComboBox* m_type = nullptr;
-    QLineEdit* m_name = nullptr;
     QLineEdit* m_contact = nullptr;
     QLabel* m_descriptionLabel = nullptr;
     QPlainTextEdit* m_description = nullptr;

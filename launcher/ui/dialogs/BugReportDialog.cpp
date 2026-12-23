@@ -80,7 +80,6 @@ constexpr int MaxScreenshotEdge = 1280;
 constexpr int MaxScreenshotBytes = 800 * 1024;  // the relay (Vercel) rejects request bodies above ~4.5 MB
 constexpr int MinDescriptionChars = 10;
 constexpr int MaxDescriptionChars = 4000;
-constexpr int MaxNameChars = 40;
 constexpr int MaxContactChars = 80;
 constexpr int MaxPayloadBytes = 4300000;  // stay below the relay's request size limit
 constexpr int MaxLogChars = 200000;  // keep the tail of the log: crashes are at the end
@@ -232,21 +231,29 @@ BugReportDialog::BugReportDialog(QWidget* parent) : QDialog(parent)
     m_type->addItem(tr("Something else"), QStringLiteral("other"));
     layout->addWidget(m_type);
 
-    // name and contact side by side: saves a lot of height
-    auto whoGrid = new QGridLayout();
-    whoGrid->setContentsMargins(0, 0, 0, 0);
-    m_name = new QLineEdit(m_form);
-    m_name->setMaxLength(MaxNameChars);
-    m_name->setPlaceholderText(tr("Anonymous"));
+    // contact only: there is no name field anymore, and a way to reply is required to send
+    layout->addWidget(new QLabel(tr("Contact (Discord username or email)"), m_form));
+    auto contactRow = new QHBoxLayout();
+    contactRow->setContentsMargins(0, 0, 0, 0);
     m_contact = new QLineEdit(m_form);
     m_contact->setMaxLength(MaxContactChars);
     m_contact->setPlaceholderText(tr("Discord username or email"));
-    m_contact->setToolTip(tr("Only fill this in if you want a reply."));
-    whoGrid->addWidget(new QLabel(tr("Your name (optional)"), m_form), 0, 0);
-    whoGrid->addWidget(new QLabel(tr("Contact (optional)"), m_form), 0, 1);
-    whoGrid->addWidget(m_name, 1, 0);
-    whoGrid->addWidget(m_contact, 1, 1);
-    layout->addLayout(whoGrid);
+    contactRow->addWidget(m_contact, 1);
+    auto contactInfo = new QToolButton(m_form);
+    contactInfo->setText(QStringLiteral("?"));
+    contactInfo->setAutoRaise(true);
+    contactInfo->setToolTip(tr("Why is a contact required?"));
+    contactInfo->setFocusPolicy(Qt::NoFocus);
+    contactRow->addWidget(contactInfo);
+    layout->addLayout(contactRow);
+    connect(contactInfo, &QToolButton::clicked, this, [this] {
+        QMessageBox::information(
+            this, tr("Report a Bug"),
+            tr("We need a way to reach you about your report.\n\n"
+               "Without a Discord username or email we cannot reply, ask follow-up questions, or tell you when your "
+               "bug is fixed or your suggestion is added. That is why the contact field is required to send a report.\n\n"
+               "Your contact is only used to reply about this report."));
+    });
 
     m_descriptionLabel = new QLabel(m_form);
     layout->addWidget(m_descriptionLabel);
@@ -330,6 +337,7 @@ BugReportDialog::BugReportDialog(QWidget* parent) : QDialog(parent)
     connect(m_buttons, &QDialogButtonBox::accepted, this, &BugReportDialog::send);
     connect(m_buttons, &QDialogButtonBox::rejected, this, &QDialog::reject);
     connect(m_description, &QPlainTextEdit::textChanged, this, &BugReportDialog::updateState);
+    connect(m_contact, &QLineEdit::textChanged, this, &BugReportDialog::updateState);
     connect(m_type, &QComboBox::currentIndexChanged, this, &BugReportDialog::updateTypeHints);
     connect(m_addShot, &QPushButton::clicked, this, &BugReportDialog::addScreenshotFromFile);
     connect(m_pasteShot, &QPushButton::clicked, this, &BugReportDialog::addScreenshotFromClipboard);
@@ -396,7 +404,6 @@ void BugReportDialog::saveDraft() const
 {
     QJsonObject obj;
     obj["type"] = m_type->currentData().toString();
-    obj["name"] = m_name->text();
     obj["contact"] = m_contact->text();
     obj["description"] = m_description->toPlainText();
     obj["includeLog"] = m_includeLog->isChecked();
@@ -438,7 +445,6 @@ void BugReportDialog::restoreDraft()
     const int typeIndex = m_type->findData(obj.value("type").toString());
     if (typeIndex >= 0)
         m_type->setCurrentIndex(typeIndex);
-    m_name->setText(obj.value("name").toString());
     m_contact->setText(obj.value("contact").toString());
     m_description->setPlainText(description);
     m_includeLog->setChecked(obj.value("includeLog").toBool());
@@ -584,7 +590,7 @@ void BugReportDialog::updateState()
                            ? tr("Write at least %1 characters to send (%2 / %3)").arg(MinDescriptionChars).arg(text.size()).arg(MaxDescriptionChars)
                            : QStringLiteral("%1 / %2").arg(text.size()).arg(MaxDescriptionChars));
 
-    m_sendButton->setEnabled(text.trimmed().size() >= MinDescriptionChars);
+    m_sendButton->setEnabled(text.trimmed().size() >= MinDescriptionChars && !m_contact->text().trimmed().isEmpty());
     const bool full = m_shotData.size() >= MaxScreenshots;
     m_addShot->setEnabled(!full);
     m_pasteShot->setEnabled(!full);
@@ -647,7 +653,6 @@ QByteArray BugReportDialog::buildPayload(qint64 powTime, quint64 powNonce) const
 {
     QJsonObject obj;
     obj["type"] = m_type->currentData().toString();
-    obj["name"] = m_name->text().trimmed();
     obj["contact"] = m_contact->text().trimmed();
     obj["description"] = m_description->toPlainText().trimmed();
     obj["launcherVersion"] = BuildConfig.printableVersionString();

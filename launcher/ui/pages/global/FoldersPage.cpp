@@ -42,6 +42,7 @@
 #include <QDir>
 #include <QFileDialog>
 #include <QMessageBox>
+#include <QProcess>
 
 #include <FileSystem.h>
 #include "Application.h"
@@ -68,6 +69,67 @@ bool FoldersPage::apply()
 {
     applySettings();
     return true;
+}
+
+void FoldersPage::on_dataDirMoveBtn_clicked()
+{
+    const QString current = QDir(APPLICATION->dataRoot()).absolutePath();
+    auto raw_dir = QFileDialog::getExistingDirectory(this, tr("Move data folder to"), QFileInfo(current).absolutePath());
+    if (raw_dir.isEmpty())
+        return;
+    const QString target = QDir(FS::NormalizePath(raw_dir)).absolutePath();
+
+    auto isInside = [](const QString& child, const QString& parent) {
+        return child.startsWith(parent.endsWith('/') ? parent : parent + '/');
+    };
+    if (target == current || isInside(target, current) || isInside(current, target)) {
+        QMessageBox::warning(this, tr("Data folder"),
+                             tr("Please choose a folder that is outside the current data folder:\n%1").arg(current));
+        return;
+    }
+    if (QDir(target).exists() && !QDir(target).entryList(QDir::NoDotAndDotDot).isEmpty()) {
+        QMessageBox::warning(this, tr("Data folder"), tr("The folder %1 is not empty. Please choose an empty folder.").arg(target));
+        return;
+    }
+    if (FS::checkProblemticPathJava(QDir(target))) {
+        QMessageBox warning;
+        warning.setText(tr("You're trying to specify a data folder which's path "
+                           "contains at least one '!'. "
+                           "Java is known to cause problems if that is the case, your "
+                           "instances (probably) won't start!"));
+        warning.setInformativeText(tr("Do you really want to use this path?"));
+        warning.setStandardButtons(QMessageBox::Ok | QMessageBox::Cancel);
+        if (warning.exec() != QMessageBox::Ok)
+            return;
+    }
+
+    auto answer = QMessageBox::question(
+        this, tr("Move data folder"),
+        tr("Move all launcher data (instances, accounts, assets and settings) from\n%1\nto\n%2?\n\n"
+           "Everything is copied to the new folder; the original is kept as a backup and is not deleted. "
+           "The launcher must restart to use the new folder.")
+            .arg(current, target),
+        QMessageBox::Yes | QMessageBox::No, QMessageBox::No);
+    if (answer != QMessageBox::Yes)
+        return;
+
+    if (!APPLICATION->moveDataRootTo(target, this)) {
+        QMessageBox::critical(this, tr("Move data folder"),
+                              tr("Moving the data folder failed. Nothing was changed; the launcher still uses %1.").arg(current));
+        return;
+    }
+
+    ui->dataDirTextBox->setText(target);
+
+    const auto restart = QMessageBox::question(this, tr("Data folder moved"),
+                                               tr("The data folder was moved to:\n%1\n\nRestart the launcher now to use it?").arg(target),
+                                               QMessageBox::Yes | QMessageBox::No, QMessageBox::Yes);
+    if (restart == QMessageBox::Yes) {
+        auto args = QCoreApplication::arguments();
+        args.removeFirst();
+        QProcess::startDetached(QCoreApplication::applicationFilePath(), args);
+        qApp->quit();
+    }
 }
 
 void FoldersPage::on_instDirBrowseBtn_clicked()
@@ -185,6 +247,11 @@ void FoldersPage::loadSettings()
 {
     auto s = APPLICATION->settings();
 
+    ui->dataDirTextBox->setText(APPLICATION->dataRoot());
+    if (APPLICATION->isPortable()) {
+        ui->dataDirMoveBtn->setEnabled(false);
+        ui->dataDirMoveBtn->setToolTip(tr("Portable install: move the whole portable folder instead of just the data folder."));
+    }
     ui->instDirTextBox->setText(s->get("InstanceDir").toString());
     ui->modsDirTextBox->setText(s->get("CentralModsDir").toString());
     ui->iconsDirTextBox->setText(s->get("IconsDir").toString());

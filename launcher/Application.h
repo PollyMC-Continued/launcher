@@ -77,6 +77,7 @@ class MCEditTool;
 class ThemeManager;
 class IconTheme;
 class BaseInstance;
+class QWidget;
 
 class LogModel;
 
@@ -185,6 +186,15 @@ class Application : public QApplication {
 
     /// the data path the application is using
     const QString& dataRoot() { return m_dataPath; }
+
+    /// Custom data root saved by Settings or the installer (kept outside the data dir itself), empty when unset.
+    /// Takes effect on the next launch; a command line --dir or the data-dir environment variable still wins.
+    QString customDataRoot() const;
+    void setCustomDataRoot(const QString& path);
+
+    /// Copies the current data root to targetPath with a progress dialog and remembers it as the custom
+    /// data root (the original folder is kept). Takes effect on the next launch.
+    bool moveDataRootTo(const QString& targetPath, QWidget* parent = nullptr);
 
     /// the java installed path the application is using
     const QString javaPath();
