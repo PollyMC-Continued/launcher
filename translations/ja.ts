@@ -988,7 +988,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">アップデート成功</translation>
     </message>
     <message>
-        <location filename="../launcher/Application.cpp" line="+1382"/>
+        <location filename="../launcher/Application.cpp" line="+1396"/>
         <source>Incompatible system configuration</source>
         <translation>システム構成に互換性がありません</translation>
     </message>
@@ -2096,11 +2096,12 @@ To delete this lock and proceed select &quot;Ignore&quot; below.</source>
 <context>
     <name>BugReportDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/BugReportDialog.cpp" line="+160"/>
-        <location line="+393"/>
+        <location filename="../launcher/ui/dialogs/BugReportDialog.cpp" line="+159"/>
+        <location line="+92"/>
+        <location line="+308"/>
         <location line="+63"/>
         <location line="+11"/>
-        <location line="+56"/>
+        <location line="+55"/>
         <location line="+5"/>
         <location line="+8"/>
         <location line="+9"/>
@@ -2108,7 +2109,7 @@ To delete this lock and proceed select &quot;Ignore&quot; below.</source>
         <translation>バグを報告</translation>
     </message>
     <message>
-        <location line="-527"/>
+        <location line="-533"/>
         <source>Tell us what went wrong or what you would like to see. Your report goes &lt;b&gt;privately&lt;/b&gt; to the PollyMC team on Discord. Please don&apos;t include passwords or other personal information.</source>
         <translation>不具合の内容やご要望をお知らせください。レポートはDiscord上のPollyMCチームに&lt;b&gt;非公開で&lt;/b&gt;送信されます。パスワードやその他の個人情報は含めないでください。</translation>
     </message>
@@ -2153,32 +2154,47 @@ To delete this lock and proceed select &quot;Ignore&quot; below.</source>
         <translation>その他</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Anonymous</source>
-        <translation>匿名</translation>
+        <translation type="vanished">匿名</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+9"/>
         <source>Discord username or email</source>
         <translation>Discordユーザー名またはメールアドレス</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Only fill this in if you want a reply.</source>
-        <translation>返信を希望する場合のみ入力してください。</translation>
+        <translation type="vanished">返信を希望する場合のみ入力してください。</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Your name (optional)</source>
-        <translation>お名前（任意）</translation>
+        <translation type="vanished">お名前（任意）</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Contact (optional)</source>
-        <translation>連絡先（任意）</translation>
+        <translation type="vanished">連絡先（任意）</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="-5"/>
+        <source>Contact (Discord username or email)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Why is a contact required?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>We need a way to reach you about your report.
+
+Without a Discord username or email we cannot reply, ask follow-up questions, or tell you when your bug is fixed or your suggestion is added. That is why the contact field is required to send a report.
+
+Your contact is only used to reply about this report.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
         <source>Screenshots (optional, up to %1). You can also drag images into this window.</source>
         <translation>スクリーンショット（任意、最大 %1 枚）。このウィンドウに画像をドラッグすることもできます。</translation>
     </message>
@@ -2214,12 +2230,12 @@ To delete this lock and proceed select &quot;Ignore&quot; below.</source>
     </message>
     <message>
         <location line="+6"/>
-        <location line="+171"/>
+        <location line="+170"/>
         <source>Send Report</source>
         <translation>レポートを送信</translation>
     </message>
     <message>
-        <location line="-135"/>
+        <location line="-133"/>
         <source>What were you doing when it crashed?</source>
         <translation>クラッシュしたとき何をしていましたか？</translation>
     </message>
@@ -2259,7 +2275,7 @@ To delete this lock and proceed select &quot;Ignore&quot; below.</source>
         <translation>バグの内容と、可能であれば再現手順を説明してください。</translation>
     </message>
     <message>
-        <location line="+76"/>
+        <location line="+74"/>
         <source>&lt;i&gt;An unsent report you started earlier was restored - it is ready to finish and send whenever you are.&lt;/i&gt;</source>
         <translation>&lt;i&gt;以前作成して未送信だったレポートが復元されました。準備ができたら編集を完了して送信できます。&lt;/i&gt;</translation>
     </message>
@@ -2344,7 +2360,7 @@ Qt: %5</translation>
         <translation>クリップボードに画像がありません。</translation>
     </message>
     <message>
-        <location line="+61"/>
+        <location line="+60"/>
         <source>You just sent a report. Please wait a minute before sending another one.</source>
         <translation>レポートを送信したばかりです。次のレポートを送信するまで1分ほどお待ちください。</translation>
     </message>
@@ -5647,6 +5663,21 @@ Do you want to continue anyway?</source>
     </message>
     <message>
         <location line="+59"/>
+        <source>Data &amp;folder (root):</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where this launcher stores instances, accounts, assets and settings. Move… copies everything to another folder; the change takes effect after a restart.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+25"/>
+        <source>Move…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+48"/>
         <source>I&amp;nstances:</source>
         <translation type="unfinished">起動構成(&amp;N):</translation>
     </message>
@@ -5756,7 +5787,73 @@ Do you want to continue anyway?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/FoldersPage.cpp" line="+75"/>
+        <location filename="../launcher/ui/pages/global/FoldersPage.cpp" line="+77"/>
+        <source>Move data folder to</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <location line="+5"/>
+        <source>Data folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-4"/>
+        <source>Please choose a folder that is outside the current data folder:
+%1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>The folder %1 is not empty. Please choose an empty folder.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>You&apos;re trying to specify a data folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Do you really want to use this path?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <location line="+10"/>
+        <source>Move data folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-9"/>
+        <source>Move all launcher data (instances, accounts, assets and settings) from
+%1
+to
+%2?
+
+Everything is copied to the new folder; the original is kept as a backup and is not deleted. The launcher must restart to use the new folder.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Moving the data folder failed. Nothing was changed; the launcher still uses %1.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Data folder moved</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>The data folder was moved to:
+%1
+
+Restart the launcher now to use it?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+12"/>
         <source>Instance Folder</source>
         <translation type="unfinished">起動構成のフォルダ</translation>
     </message>
@@ -5810,6 +5907,11 @@ Flatsealを使用して%1へのアクセスを取得することを推奨しま�
         <location line="+10"/>
         <source>Skins Folder</source>
         <translation type="unfinished">スキンのフォルダ</translation>
+    </message>
+    <message>
+        <location line="+31"/>
+        <source>Portable install: move the whole portable folder instead of just the data folder.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/global/FoldersPage.h" line="+53"/>

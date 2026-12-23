@@ -988,7 +988,7 @@ L&apos;UUID du compte reste le même, votre progression en solo et votre skin s�
         <translation type="vanished">Mise à jour réussie</translation>
     </message>
     <message>
-        <location filename="../launcher/Application.cpp" line="+1382"/>
+        <location filename="../launcher/Application.cpp" line="+1396"/>
         <source>Incompatible system configuration</source>
         <translation>Configuration de système incompatible</translation>
     </message>
@@ -2101,11 +2101,12 @@ Pour lever ce verrouillage et continuer, sélectionnez &quot;Ignorer&quot; ci-de
 <context>
     <name>BugReportDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/BugReportDialog.cpp" line="+160"/>
-        <location line="+393"/>
+        <location filename="../launcher/ui/dialogs/BugReportDialog.cpp" line="+159"/>
+        <location line="+92"/>
+        <location line="+308"/>
         <location line="+63"/>
         <location line="+11"/>
-        <location line="+56"/>
+        <location line="+55"/>
         <location line="+5"/>
         <location line="+8"/>
         <location line="+9"/>
@@ -2113,7 +2114,7 @@ Pour lever ce verrouillage et continuer, sélectionnez &quot;Ignorer&quot; ci-de
         <translation>Signaler un bug</translation>
     </message>
     <message>
-        <location line="-527"/>
+        <location line="-533"/>
         <source>Tell us what went wrong or what you would like to see. Your report goes &lt;b&gt;privately&lt;/b&gt; to the PollyMC team on Discord. Please don&apos;t include passwords or other personal information.</source>
         <translation>Dites-nous ce qui s&apos;est mal passé ou ce que vous aimeriez voir. Votre signalement est envoyé &amp;lt;b&amp;gt;en privé&amp;lt;/b&amp;gt; à l&apos;équipe PollyMC sur Discord. Veuillez ne pas inclure de mots de passe ni d&apos;autres informations personnelles.</translation>
     </message>
@@ -2158,32 +2159,47 @@ Pour lever ce verrouillage et continuer, sélectionnez &quot;Ignorer&quot; ci-de
         <translation>Autre chose</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Anonymous</source>
-        <translation>Anonyme</translation>
+        <translation type="vanished">Anonyme</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+9"/>
         <source>Discord username or email</source>
         <translation>Nom d&apos;utilisateur Discord ou e-mail</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Only fill this in if you want a reply.</source>
-        <translation>Remplissez ce champ uniquement si vous souhaitez une réponse.</translation>
+        <translation type="vanished">Remplissez ce champ uniquement si vous souhaitez une réponse.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Your name (optional)</source>
-        <translation>Votre nom (facultatif)</translation>
+        <translation type="vanished">Votre nom (facultatif)</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Contact (optional)</source>
-        <translation>Contact (facultatif)</translation>
+        <translation type="vanished">Contact (facultatif)</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="-5"/>
+        <source>Contact (Discord username or email)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Why is a contact required?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>We need a way to reach you about your report.
+
+Without a Discord username or email we cannot reply, ask follow-up questions, or tell you when your bug is fixed or your suggestion is added. That is why the contact field is required to send a report.
+
+Your contact is only used to reply about this report.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
         <source>Screenshots (optional, up to %1). You can also drag images into this window.</source>
         <translation>Captures d&apos;écran (facultatif, jusqu&apos;à %1). Vous pouvez aussi glisser des images dans cette fenêtre.</translation>
     </message>
@@ -2219,12 +2235,12 @@ Pour lever ce verrouillage et continuer, sélectionnez &quot;Ignorer&quot; ci-de
     </message>
     <message>
         <location line="+6"/>
-        <location line="+171"/>
+        <location line="+170"/>
         <source>Send Report</source>
         <translation>Envoyer le signalement</translation>
     </message>
     <message>
-        <location line="-135"/>
+        <location line="-133"/>
         <source>What were you doing when it crashed?</source>
         <translation>Que faisiez-vous lorsque le plantage s&apos;est produit ?</translation>
     </message>
@@ -2264,7 +2280,7 @@ Pour lever ce verrouillage et continuer, sélectionnez &quot;Ignorer&quot; ci-de
         <translation>Décrivez le bug et, si possible, les étapes pour le reproduire.</translation>
     </message>
     <message>
-        <location line="+76"/>
+        <location line="+74"/>
         <source>&lt;i&gt;An unsent report you started earlier was restored - it is ready to finish and send whenever you are.&lt;/i&gt;</source>
         <translation>&amp;lt;i&amp;gt;Un signalement non envoyé que vous aviez commencé plus tôt a été restauré — il est prêt à être complété et envoyé quand vous le souhaitez.&amp;lt;/i&amp;gt;</translation>
     </message>
@@ -2349,7 +2365,7 @@ Qt : %5</translation>
         <translation>Il n&apos;y a aucune image dans le presse-papiers.</translation>
     </message>
     <message>
-        <location line="+61"/>
+        <location line="+60"/>
         <source>You just sent a report. Please wait a minute before sending another one.</source>
         <translation>Vous venez d&apos;envoyer un signalement. Veuillez patienter une minute avant d&apos;en envoyer un autre.</translation>
     </message>
@@ -5626,6 +5642,21 @@ Voulez-vous continuer quand même ?</translation>
     </message>
     <message>
         <location line="+59"/>
+        <source>Data &amp;folder (root):</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where this launcher stores instances, accounts, assets and settings. Move… copies everything to another folder; the change takes effect after a restart.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+25"/>
+        <source>Move…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+48"/>
         <source>I&amp;nstances:</source>
         <translation type="unfinished">I&amp;nstances&#xa0;:</translation>
     </message>
@@ -5735,7 +5766,73 @@ Voulez-vous continuer quand même ?</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/FoldersPage.cpp" line="+75"/>
+        <location filename="../launcher/ui/pages/global/FoldersPage.cpp" line="+77"/>
+        <source>Move data folder to</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <location line="+5"/>
+        <source>Data folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-4"/>
+        <source>Please choose a folder that is outside the current data folder:
+%1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>The folder %1 is not empty. Please choose an empty folder.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>You&apos;re trying to specify a data folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Do you really want to use this path?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <location line="+10"/>
+        <source>Move data folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-9"/>
+        <source>Move all launcher data (instances, accounts, assets and settings) from
+%1
+to
+%2?
+
+Everything is copied to the new folder; the original is kept as a backup and is not deleted. The launcher must restart to use the new folder.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Moving the data folder failed. Nothing was changed; the launcher still uses %1.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Data folder moved</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>The data folder was moved to:
+%1
+
+Restart the launcher now to use it?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+12"/>
         <source>Instance Folder</source>
         <translation type="unfinished">Dossier de l&apos;instance</translation>
     </message>
@@ -5789,6 +5886,11 @@ Il est recommandé d&apos;accorder à %1 un accès à ce répertoire via Flatsea
         <location line="+10"/>
         <source>Skins Folder</source>
         <translation type="unfinished">Dossier des skins</translation>
+    </message>
+    <message>
+        <location line="+31"/>
+        <source>Portable install: move the whole portable folder instead of just the data folder.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/global/FoldersPage.h" line="+53"/>

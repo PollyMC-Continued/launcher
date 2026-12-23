@@ -890,7 +890,7 @@ De UUID fan it akkaunt bliuwt itselde, dus wat jo yn singleplayer berikt hawwe e
 <context>
     <name>Application</name>
     <message>
-        <location filename="../launcher/Application.cpp" line="+794"/>
+        <location filename="../launcher/Application.cpp" line="+808"/>
         <source>Cannot display this log since the log length surpassed %1 lines.</source>
         <translation>Kin dit lochboek net werjaan omdat de lingte fan it lochboek %1 rigels oerstiget.</translation>
     </message>
@@ -1887,11 +1887,12 @@ Wolle jo se nei dizze portable map kopiearje? Dit ferpleatst jo akkaunts, ynstel
 <context>
     <name>BugReportDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/BugReportDialog.cpp" line="+160"/>
-        <location line="+393"/>
+        <location filename="../launcher/ui/dialogs/BugReportDialog.cpp" line="+159"/>
+        <location line="+92"/>
+        <location line="+308"/>
         <location line="+63"/>
         <location line="+11"/>
-        <location line="+56"/>
+        <location line="+55"/>
         <location line="+5"/>
         <location line="+8"/>
         <location line="+9"/>
@@ -1899,7 +1900,7 @@ Wolle jo se nei dizze portable map kopiearje? Dit ferpleatst jo akkaunts, ynstel
         <translation>In bug melde</translation>
     </message>
     <message>
-        <location line="-527"/>
+        <location line="-533"/>
         <source>Tell us what went wrong or what you would like to see. Your report goes &lt;b&gt;privately&lt;/b&gt; to the PollyMC team on Discord. Please don&apos;t include passwords or other personal information.</source>
         <translation>Fertel ús wat der mis gien is of wat jo graach sjen wolle. Jo rapportaazje giet &lt;b&gt;privee&lt;/b&gt; nei it PollyMC-team op Discord. Foegje gjin wachtwurden of oare persoanlike ynformaasje ta.</translation>
     </message>
@@ -1944,32 +1945,47 @@ Wolle jo se nei dizze portable map kopiearje? Dit ferpleatst jo akkaunts, ynstel
         <translation>Wat oars</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Anonymous</source>
-        <translation>Anonym</translation>
+        <translation type="vanished">Anonym</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+9"/>
         <source>Discord username or email</source>
         <translation>Discord-brûkersnamme of e-mail</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Only fill this in if you want a reply.</source>
-        <translation>Folje dit allinnich yn as jo in antwurd wolle.</translation>
+        <translation type="vanished">Folje dit allinnich yn as jo in antwurd wolle.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Your name (optional)</source>
-        <translation>Jo namme (opsjoneel)</translation>
+        <translation type="vanished">Jo namme (opsjoneel)</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Contact (optional)</source>
-        <translation>Kontakt (opsjoneel)</translation>
+        <translation type="vanished">Kontakt (opsjoneel)</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="-5"/>
+        <source>Contact (Discord username or email)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Why is a contact required?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>We need a way to reach you about your report.
+
+Without a Discord username or email we cannot reply, ask follow-up questions, or tell you when your bug is fixed or your suggestion is added. That is why the contact field is required to send a report.
+
+Your contact is only used to reply about this report.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
         <source>Screenshots (optional, up to %1). You can also drag images into this window.</source>
         <translation>Skermôfbyldings (opsjoneel, oant %1). Jo kinne ek ôfbyldings yn dit finster slepe.</translation>
     </message>
@@ -2005,12 +2021,12 @@ Wolle jo se nei dizze portable map kopiearje? Dit ferpleatst jo akkaunts, ynstel
     </message>
     <message>
         <location line="+6"/>
-        <location line="+171"/>
+        <location line="+170"/>
         <source>Send Report</source>
         <translation>Rapportaazje stjoere</translation>
     </message>
     <message>
-        <location line="-135"/>
+        <location line="-133"/>
         <source>What were you doing when it crashed?</source>
         <translation>Wat diene jo doe&apos;t it crashde?</translation>
     </message>
@@ -2050,7 +2066,7 @@ Wolle jo se nei dizze portable map kopiearje? Dit ferpleatst jo akkaunts, ynstel
         <translation>Beskriuw de bug en, as jo kinne, de stappen om it wer barre te litten.</translation>
     </message>
     <message>
-        <location line="+76"/>
+        <location line="+74"/>
         <source>&lt;i&gt;An unsent report you started earlier was restored - it is ready to finish and send whenever you are.&lt;/i&gt;</source>
         <translation>&lt;i&gt;In net stjoerde rapportaazje dy&apos;t jo earder begûn wiene, is weromset - it is klear om ôf te meitsjen en te stjoeren wannear&apos;t jo wolle.&lt;/i&gt;</translation>
     </message>
@@ -2135,7 +2151,7 @@ Qt: %5</translation>
         <translation>Der stiet gjin ôfbylding op it klamboerd.</translation>
     </message>
     <message>
-        <location line="+61"/>
+        <location line="+60"/>
         <source>You just sent a report. Please wait a minute before sending another one.</source>
         <translation>Jo hawwe krekt in rapportaazje stjoerd. Wachtsje asjobleaft in minút foardat jo in oar stjoere.</translation>
     </message>
@@ -5332,6 +5348,21 @@ Wolle jo dochs trochgonge?</translation>
     </message>
     <message>
         <location line="+59"/>
+        <source>Data &amp;folder (root):</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where this launcher stores instances, accounts, assets and settings. Move… copies everything to another folder; the change takes effect after a restart.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+25"/>
+        <source>Move…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+48"/>
         <source>I&amp;nstances:</source>
         <translation type="unfinished">Y&amp;nstânsjes:</translation>
     </message>
@@ -5441,7 +5472,73 @@ Wolle jo dochs trochgonge?</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/FoldersPage.cpp" line="+75"/>
+        <location filename="../launcher/ui/pages/global/FoldersPage.cpp" line="+77"/>
+        <source>Move data folder to</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <location line="+5"/>
+        <source>Data folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-4"/>
+        <source>Please choose a folder that is outside the current data folder:
+%1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>The folder %1 is not empty. Please choose an empty folder.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>You&apos;re trying to specify a data folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Do you really want to use this path?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <location line="+10"/>
+        <source>Move data folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-9"/>
+        <source>Move all launcher data (instances, accounts, assets and settings) from
+%1
+to
+%2?
+
+Everything is copied to the new folder; the original is kept as a backup and is not deleted. The launcher must restart to use the new folder.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Moving the data folder failed. Nothing was changed; the launcher still uses %1.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Data folder moved</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>The data folder was moved to:
+%1
+
+Restart the launcher now to use it?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+12"/>
         <source>Instance Folder</source>
         <translation type="unfinished">Ynstânsjemap</translation>
     </message>
@@ -5495,6 +5592,11 @@ It wurdt oanrekommandearre om %1 tagong derta te jaan fia Flatseal.</translation
         <location line="+10"/>
         <source>Skins Folder</source>
         <translation type="unfinished">Skinmap</translation>
+    </message>
+    <message>
+        <location line="+31"/>
+        <source>Portable install: move the whole portable folder instead of just the data folder.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/global/FoldersPage.h" line="+53"/>

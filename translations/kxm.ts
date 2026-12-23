@@ -926,7 +926,7 @@ UUID របស់គណនីនៅដដែល ដូច្នេះវឌ្�
 <context>
     <name>Application</name>
     <message>
-        <location filename="../launcher/Application.cpp" line="+490"/>
+        <location filename="../launcher/Application.cpp" line="+504"/>
         <source>Could not create data folder</source>
         <translation>មិនអាចបង្កើតថតទិន្នន័យបានទេ</translation>
     </message>
@@ -1923,11 +1923,12 @@ Copy them into this portable folder? This will move your accounts, settings, and
 <context>
     <name>BugReportDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/BugReportDialog.cpp" line="+160"/>
-        <location line="+393"/>
+        <location filename="../launcher/ui/dialogs/BugReportDialog.cpp" line="+159"/>
+        <location line="+92"/>
+        <location line="+308"/>
         <location line="+63"/>
         <location line="+11"/>
-        <location line="+56"/>
+        <location line="+55"/>
         <location line="+5"/>
         <location line="+8"/>
         <location line="+9"/>
@@ -1935,7 +1936,7 @@ Copy them into this portable folder? This will move your accounts, settings, and
         <translation>រាយការណ៍បញ្ហា (Bug)</translation>
     </message>
     <message>
-        <location line="-527"/>
+        <location line="-533"/>
         <source>Tell us what went wrong or what you would like to see. Your report goes &lt;b&gt;privately&lt;/b&gt; to the PollyMC team on Discord. Please don&apos;t include passwords or other personal information.</source>
         <translation>ប្រាប់យើងពីអ្វីដែលខុស ឬអ្វីដែលអ្នកចង់ឃើញ។ របាយការណ៍របស់អ្នកផ្ញើទៅ&lt;b&gt;ជាឯកជន&lt;/b&gt;ទៅកាន់ក្រុម PollyMC នៅលើ Discord។ សូមកុំបញ្ចូលពាក្យសម្ងាត់ ឬព័ត៌មានផ្ទាល់ខ្លួនផ្សេងទៀត។</translation>
     </message>
@@ -1980,32 +1981,47 @@ Copy them into this portable folder? This will move your accounts, settings, and
         <translation>អ្វីផ្សេងទៀត</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Anonymous</source>
-        <translation>អនាមិក</translation>
+        <translation type="vanished">អនាមិក</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+9"/>
         <source>Discord username or email</source>
         <translation>ឈ្មោះអ្នកប្រើប្រាស់ Discord ឬអ៊ីមែល</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Only fill this in if you want a reply.</source>
-        <translation>បំពេញវាតែប៉ុណ្ណោះប្រសិនបើអ្នកចង់បានការឆ្លើយតប។</translation>
+        <translation type="vanished">បំពេញវាតែប៉ុណ្ណោះប្រសិនបើអ្នកចង់បានការឆ្លើយតប។</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Your name (optional)</source>
-        <translation>ឈ្មោះរបស់អ្នក (ជាជម្រើស)</translation>
+        <translation type="vanished">ឈ្មោះរបស់អ្នក (ជាជម្រើស)</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Contact (optional)</source>
-        <translation>ទំនាក់ទំនង (ជាជម្រើស)</translation>
+        <translation type="vanished">ទំនាក់ទំនង (ជាជម្រើស)</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="-5"/>
+        <source>Contact (Discord username or email)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Why is a contact required?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>We need a way to reach you about your report.
+
+Without a Discord username or email we cannot reply, ask follow-up questions, or tell you when your bug is fixed or your suggestion is added. That is why the contact field is required to send a report.
+
+Your contact is only used to reply about this report.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
         <source>Screenshots (optional, up to %1). You can also drag images into this window.</source>
         <translation>រូបថតអេក្រង់ (ជាជម្រើស, រហូតដល់ %1)។ អ្នកក៏អាចអូសរូបភាពចូលទៅក្នុងបង្អួចនេះផងដែរ។</translation>
     </message>
@@ -2041,12 +2057,12 @@ Copy them into this portable folder? This will move your accounts, settings, and
     </message>
     <message>
         <location line="+6"/>
-        <location line="+171"/>
+        <location line="+170"/>
         <source>Send Report</source>
         <translation>ផ្ញើរបាយការណ៍</translation>
     </message>
     <message>
-        <location line="-135"/>
+        <location line="-133"/>
         <source>What were you doing when it crashed?</source>
         <translation>តើអ្នកកំពុងធ្វើអ្វីនៅពេលវាគាំង?</translation>
     </message>
@@ -2086,7 +2102,7 @@ Copy them into this portable folder? This will move your accounts, settings, and
         <translation>ពិពណ៌នាអំពីបញ្ហា (bug) ហើយប្រសិនបើអ្នកអាច ជំហានដើម្បីធ្វើឱ្យវាកើតឡើងម្តងទៀត។</translation>
     </message>
     <message>
-        <location line="+76"/>
+        <location line="+74"/>
         <source>&lt;i&gt;An unsent report you started earlier was restored - it is ready to finish and send whenever you are.&lt;/i&gt;</source>
         <translation>&lt;i&gt;របាយការណ៍មិនទាន់ផ្ញើដែលអ្នកបានចាប់ផ្តើមពីមុនត្រូវបានស្តារឡើងវិញ - វារួចរាល់ដើម្បីបញ្ចប់ និងផ្ញើនៅពេលណាអ្នករួចរាល់។&lt;/i&gt;</translation>
     </message>
@@ -2171,7 +2187,7 @@ Qt: %5</translation>
         <translation>គ្មានរូបភាពនៅលើក្តារតម្បៀតខ្ទាស់ទេ។</translation>
     </message>
     <message>
-        <location line="+61"/>
+        <location line="+60"/>
         <source>You just sent a report. Please wait a minute before sending another one.</source>
         <translation>អ្នកទើបតែបានផ្ញើរបាយការណ៍។ សូមរង់ចាំមួយនាទីមុនពេលផ្ញើមួយទៀត។</translation>
     </message>
@@ -5368,6 +5384,21 @@ Do you want to continue anyway?</source>
     </message>
     <message>
         <location line="+59"/>
+        <source>Data &amp;folder (root):</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where this launcher stores instances, accounts, assets and settings. Move… copies everything to another folder; the change takes effect after a restart.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+25"/>
+        <source>Move…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+48"/>
         <source>I&amp;nstances:</source>
         <translation type="unfinished">I&amp;nstances៖</translation>
     </message>
@@ -5477,7 +5508,73 @@ Do you want to continue anyway?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/FoldersPage.cpp" line="+75"/>
+        <location filename="../launcher/ui/pages/global/FoldersPage.cpp" line="+77"/>
+        <source>Move data folder to</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <location line="+5"/>
+        <source>Data folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-4"/>
+        <source>Please choose a folder that is outside the current data folder:
+%1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>The folder %1 is not empty. Please choose an empty folder.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>You&apos;re trying to specify a data folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Do you really want to use this path?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <location line="+10"/>
+        <source>Move data folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-9"/>
+        <source>Move all launcher data (instances, accounts, assets and settings) from
+%1
+to
+%2?
+
+Everything is copied to the new folder; the original is kept as a backup and is not deleted. The launcher must restart to use the new folder.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Moving the data folder failed. Nothing was changed; the launcher still uses %1.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Data folder moved</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>The data folder was moved to:
+%1
+
+Restart the launcher now to use it?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+12"/>
         <source>Instance Folder</source>
         <translation type="unfinished">ថត Instance</translation>
     </message>
@@ -5531,6 +5628,11 @@ Granting %1 access to it via Flatseal is recommended.</source>
         <location line="+10"/>
         <source>Skins Folder</source>
         <translation type="unfinished">ថត Skins</translation>
+    </message>
+    <message>
+        <location line="+31"/>
+        <source>Portable install: move the whole portable folder instead of just the data folder.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/global/FoldersPage.h" line="+53"/>
