@@ -384,7 +384,13 @@
         <translation>Ⲥⲁⲃⲟⲗ ⲙ̀ⲡⲓⲭⲁⲣⲧⲏⲥ</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
+        <source>Ely.by</source>
+        <comment>Account type</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
         <source>Authlib-Injector</source>
         <comment>Account type</comment>
         <translation>Authlib-Injector</translation>
@@ -429,7 +435,7 @@
 <context>
     <name>AccountListPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+177"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+185"/>
         <source>&amp;Set Default</source>
         <translation>&amp;Ⲑⲱϣ ⲙ̀ⲫⲁⲓ ⲛ̀ϣⲟⲣⲡ</translation>
     </message>
@@ -462,6 +468,16 @@
         <location line="+5"/>
         <source>Add &amp;Authlib-injector</source>
         <translation>Ⲟⲩⲱϩ ⲛ̀&amp;Authlib-injector</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Add &amp;Ely.by</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Log in with an Ely.by account</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+5"/>
@@ -499,11 +515,16 @@
         <translation>Ⲕⲓⲙ ⲉ̀&amp;ⲡⲉⲥⲏⲧ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+76"/>
         <source>Welcome!
 You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get started.</source>
-        <translation>Ⲟⲩⲟϫ!
+        <translation type="vanished">Ⲟⲩⲟϫ!
 Ⲕ̀ϣ̀ϫⲟⲙ ⲉ̀ⲟⲩⲱϩ ⲛ̀ⲟⲩⲗⲟⲅⲟⲥ ⲛ̀ⲧⲉ Microsoft, ⲥⲁⲃⲟⲗ ⲙ̀ⲡⲓⲭⲁⲣⲧⲏⲥ, ⲓⲉ Yggdrasil (authlib-injector) ϩⲓⲛⲁ ⲛ̀ⲧⲉⲕⲉⲣϩⲏⲧⲥ.</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+77"/>
+        <source>Welcome!
+You can add a Microsoft, offline, Ely.by, or Yggdrasil (authlib-injector) account to get started.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+32"/>
@@ -521,7 +542,7 @@ You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get
         <translation>Ⲁⲣⲓϩ̀ⲙⲟⲧ ⲥϧⲁⲓ ⲙ̀ⲡⲉⲕⲣⲁⲛ ⲛ̀ⲣⲉϥⲉⲣⲭⲣⲏⲥⲑⲉ ⲉⲧⲉⲕⲟⲩⲱϣ ⲙ̀ⲙⲟϥ ϩⲓⲛⲁ ⲛ̀ⲧⲉⲕⲟⲩⲱϩ ⲙ̀ⲡⲉⲕⲗⲟⲅⲟⲥ ⲉⲧⲥⲁⲃⲟⲗ ⲙ̀ⲡⲓⲭⲁⲣⲧⲏⲥ.</translation>
     </message>
     <message>
-        <location line="+27"/>
+        <location line="+38"/>
         <source>Remove account?</source>
         <translation>Ⲱⲗⲓ ⲙ̀ⲡⲓⲗⲟⲅⲟⲥ?</translation>
     </message>
@@ -712,6 +733,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
     </message>
     <message>
         <location line="+10"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+192"/>
         <source>Light, dark, or whatever the operating system uses.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -748,6 +770,16 @@ The account UUID stays the same, so your singleplayer progress and your selected
     </message>
     <message>
         <location line="+53"/>
+        <source>Make your own theme by picking a few colours — no code needed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Create Theme…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
         <source>Reload All</source>
         <translation>Ⲉⲣⲫⲟⲣⲧⲱⲛⲓⲛ ⲛ̀ⲕⲉⲥⲟⲡ ⲧⲏⲣⲟⲩ</translation>
     </message>
@@ -787,7 +819,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Ⲑⲉⲙⲁ:</translation>
     </message>
     <message>
-        <location line="-321"/>
+        <location line="-337"/>
         <source>&amp;Icons:</source>
         <translation>&amp;Ⲛⲓϩⲓⲕⲱⲛ:</translation>
     </message>
@@ -800,14 +832,18 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Ⲫⲣⲁⲛ ⲛ̀ⲥϧⲁⲓ ⲛ̀ⲧⲉ ⲡⲓⲕⲟⲛⲥⲟⲗ:</translation>
     </message>
     <message>
-        <location line="+408"/>
+        <location line="+424"/>
         <source>Preview</source>
         <translation>Ⲛⲁⲩ ⲛ̀ϣⲟⲣⲡ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+174"/>
         <source>Windows-native themes follow your Windows appearance setting. To change light/dark, use Settings &gt; Personalization &gt; Colors in Windows.</source>
-        <translation>Ⲛⲓⲑⲉⲙⲁ ⲛ̀ⲧⲉ Windows ⲥⲉⲙⲟϣⲓ ⲛ̀ⲥⲁ ⲡⲓⲑⲱϣ ⲛ̀ⲟⲩⲱⲛϩ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ Windows. Ⲉ̀ϣⲓⲃϯ ⲙ̀ⲡⲓⲟⲩⲱⲓⲛⲓ/ⲭⲁⲕⲓ, ⲁⲣⲓⲭⲣⲏⲥⲑⲉ ⲛ̀ Settings &gt; Personalization &gt; Colors ϧⲉⲛ Windows.</translation>
+        <translation type="vanished">Ⲛⲓⲑⲉⲙⲁ ⲛ̀ⲧⲉ Windows ⲥⲉⲙⲟϣⲓ ⲛ̀ⲥⲁ ⲡⲓⲑⲱϣ ⲛ̀ⲟⲩⲱⲛϩ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ Windows. Ⲉ̀ϣⲓⲃϯ ⲙ̀ⲡⲓⲟⲩⲱⲓⲛⲓ/ⲭⲁⲕⲓ, ⲁⲣⲓⲭⲣⲏⲥⲑⲉ ⲛ̀ Settings &gt; Personalization &gt; Colors ϧⲉⲛ Windows.</translation>
+    </message>
+    <message>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="-1"/>
+        <source>Set by your system for this theme.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+46"/>
@@ -858,7 +894,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
 <context>
     <name>Application</name>
     <message>
-        <location filename="../launcher/Application.cpp" line="+490"/>
+        <location filename="../launcher/Application.cpp" line="+504"/>
         <source>Could not create data folder</source>
         <translation>Ⲙ̀ⲡⲉϥϣ̀ϫⲟⲙ ⲉ̀ⲑⲁⲙⲓⲟ ⲙ̀ⲡⲓⲫⲁⲕⲉⲗⲟⲥ ⲛ̀ⲧⲉ ⲛⲓⲇⲁⲧⲁ</translation>
     </message>
@@ -1321,12 +1357,27 @@ Copy them into this portable folder? This will move your accounts, settings, and
         <translation>Ⲡⲓϣⲁϫⲓ ⲉⲧϩⲏⲡ</translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+26"/>
         <source>Log in</source>
         <translation>Ϣⲉ ⲉ̀ϧⲟⲩⲛ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/AuthlibInjectorLoginDialog.cpp" line="+18"/>
+        <location filename="../launcher/ui/dialogs/AuthlibInjectorLoginDialog.cpp" line="+20"/>
+        <source>Add Ely.by Account</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Log in with your Ely.by account</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>If two-factor authentication is on, append :code to your password (for example myPassword:123456).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Logging in...</source>
         <translation>Ⲛ̀ϥ̀ϣⲉ ⲉ̀ϧⲟⲩⲛ...</translation>
     </message>
@@ -1840,11 +1891,12 @@ Copy them into this portable folder? This will move your accounts, settings, and
 <context>
     <name>BugReportDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/BugReportDialog.cpp" line="+160"/>
-        <location line="+393"/>
+        <location filename="../launcher/ui/dialogs/BugReportDialog.cpp" line="+159"/>
+        <location line="+92"/>
+        <location line="+308"/>
         <location line="+63"/>
         <location line="+11"/>
-        <location line="+56"/>
+        <location line="+55"/>
         <location line="+5"/>
         <location line="+8"/>
         <location line="+9"/>
@@ -1852,7 +1904,7 @@ Copy them into this portable folder? This will move your accounts, settings, and
         <translation>Ⲥⲉⲙⲙⲓ ⲛ̀Ⲟⲩⲃⲁⲅ</translation>
     </message>
     <message>
-        <location line="-527"/>
+        <location line="-533"/>
         <source>Tell us what went wrong or what you would like to see. Your report goes &lt;b&gt;privately&lt;/b&gt; to the PollyMC team on Discord. Please don&apos;t include passwords or other personal information.</source>
         <translation>Ⲁϫⲟⲥ ⲛⲁⲛ ϫⲉ ⲟⲩ ⲡⲉ ⲉⲧⲁϥϣⲉ ⲛ̀ⲥⲁ ⲟⲩⲥⲫⲁⲗⲙⲁ ⲓⲉ ⲟⲩ ⲡⲉ ⲉⲧⲉⲕⲟⲩⲱϣ ⲉ̀ⲛⲁⲩ ⲉ̀ⲣⲟϥ. Ⲧⲉⲕⲥⲉⲙⲙⲓ ⲥ̀ϣⲉ &lt;b&gt;ϧⲉⲛ ⲟⲩⲙⲉⲧⲙ̀ⲙⲁⲩⲁⲧϥ&lt;/b&gt; ϣⲁ ⲡⲓϣ̀ⲫⲏⲣ ⲛ̀ⲧⲉ PollyMC ϩⲓ Discord. Ⲁⲣⲓϩ̀ⲙⲟⲧ ⲙ̀ⲡⲉⲣⲟⲩⲱϩ ⲛ̀ϩⲁⲛϣⲁϫⲓ ⲉⲩϩⲏⲡ ⲓⲉ ϩⲁⲛⲕⲉⲙⲉⲧⲣⲉϥⲧⲁⲙⲟ ⲛ̀ⲧⲉ ⲡⲉⲕϩⲱⲃ ⲙ̀ⲙⲓⲛ ⲙ̀ⲙⲟⲕ.</translation>
     </message>
@@ -1897,32 +1949,47 @@ Copy them into this portable folder? This will move your accounts, settings, and
         <translation>Ⲟⲩⲕⲉϩⲱⲃ</translation>
     </message>
     <message>
-        <location line="+8"/>
         <source>Anonymous</source>
-        <translation>Ⲁⲧⲣⲁⲛ</translation>
+        <translation type="vanished">Ⲁⲧⲣⲁⲛ</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+9"/>
         <source>Discord username or email</source>
         <translation>Ⲫⲣⲁⲛ ⲛ̀ⲣⲉϥⲉⲣⲭⲣⲏⲥⲑⲉ ⲛ̀Discord ⲓⲉ ⲉ̀ⲙⲉⲓⲗ</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Only fill this in if you want a reply.</source>
-        <translation>Ⲙⲁϩ ⲫⲁⲓ ⲙ̀ⲙⲁⲩⲁⲧϥ ⲓⲥϫⲉ ⲭ̀ⲟⲩⲱϣ ⲛ̀ⲟⲩⲉⲣⲟⲩⲱ.</translation>
+        <translation type="vanished">Ⲙⲁϩ ⲫⲁⲓ ⲙ̀ⲙⲁⲩⲁⲧϥ ⲓⲥϫⲉ ⲭ̀ⲟⲩⲱϣ ⲛ̀ⲟⲩⲉⲣⲟⲩⲱ.</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Your name (optional)</source>
-        <translation>Ⲡⲉⲕⲣⲁⲛ (ⲕⲁⲧⲁ ⲡⲓⲟⲩⲱϣ)</translation>
+        <translation type="vanished">Ⲡⲉⲕⲣⲁⲛ (ⲕⲁⲧⲁ ⲡⲓⲟⲩⲱϣ)</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Contact (optional)</source>
-        <translation>Ⲡϫⲓⲛϫⲱϩ (ⲕⲁⲧⲁ ⲡⲓⲟⲩⲱϣ)</translation>
+        <translation type="vanished">Ⲡϫⲓⲛϫⲱϩ (ⲕⲁⲧⲁ ⲡⲓⲟⲩⲱϣ)</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="-5"/>
+        <source>Contact (Discord username or email)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Why is a contact required?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>We need a way to reach you about your report.
+
+Without a Discord username or email we cannot reply, ask follow-up questions, or tell you when your bug is fixed or your suggestion is added. That is why the contact field is required to send a report.
+
+Your contact is only used to reply about this report.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
         <source>Screenshots (optional, up to %1). You can also drag images into this window.</source>
         <translation>Ⲛⲓⲙⲁⲛ̀ⲛⲁⲩ ⲛ̀ϩⲟ (ⲕⲁⲧⲁ ⲡⲓⲟⲩⲱϣ, ϣⲁ %1). Ⲕ̀ϣ̀ϫⲟⲙ ⲟⲛ ⲉ̀ⲥⲱⲕ ⲛ̀ϩⲁⲛϩⲓⲕⲱⲛ ⲉ̀ϧⲟⲩⲛ ⲉ̀ⲡⲁⲓϣⲟⲩϣⲧ.</translation>
     </message>
@@ -1958,12 +2025,12 @@ Copy them into this portable folder? This will move your accounts, settings, and
     </message>
     <message>
         <location line="+6"/>
-        <location line="+171"/>
+        <location line="+170"/>
         <source>Send Report</source>
         <translation>Ⲟⲩⲱⲣⲡ ⲛ̀Ⲧⲥⲉⲙⲙⲓ</translation>
     </message>
     <message>
-        <location line="-135"/>
+        <location line="-133"/>
         <source>What were you doing when it crashed?</source>
         <translation>Ⲛⲁⲕⲓⲣⲓ ⲛ̀ⲟⲩ ϩⲟⲧⲉ ⲉⲧⲁϥⲕⲟⲩⲣ?</translation>
     </message>
@@ -2003,7 +2070,7 @@ Copy them into this portable folder? This will move your accounts, settings, and
         <translation>Ⲥⲁϫⲓ ⲉⲑⲃⲉ ⲡⲓⲃⲁⲅ ⲟⲩⲟϩ, ⲓⲥϫⲉ ⲕ̀ϣ̀ϫⲟⲙ, ⲛⲓⲧⲁⲧⲥⲓ ⲉ̀ⲑⲣⲉϥϣⲱⲡⲓ ⲛ̀ⲕⲉⲥⲟⲡ.</translation>
     </message>
     <message>
-        <location line="+76"/>
+        <location line="+74"/>
         <source>&lt;i&gt;An unsent report you started earlier was restored - it is ready to finish and send whenever you are.&lt;/i&gt;</source>
         <translation>&lt;i&gt;Ⲁⲩⲧⲁⲥⲑⲟ ⲛ̀ⲟⲩⲥⲉⲙⲙⲓ ⲉⲧⲉ ⲙ̀ⲡⲟⲩⲟⲩⲟⲣⲡⲥ ⲉⲧⲁⲕⲉⲣϩⲏⲧⲥ ⲙ̀ⲙⲟⲥ ⲛ̀ϣⲟⲣⲡ - ⲥ̀ⲥⲉⲃⲧⲱⲧ ⲉ̀ϫⲱⲕ ⲉ̀ⲃⲟⲗ ⲟⲩⲟϩ ⲉ̀ⲟⲩⲱⲣⲡ ϩⲟⲧⲁⲛ ⲁⲕϣⲁⲛⲥⲉⲃⲧⲱⲧ.&lt;/i&gt;</translation>
     </message>
@@ -2088,7 +2155,7 @@ Qt: %5</translation>
         <translation>Ⲙ̀ⲙⲟⲛ ϩⲓⲕⲱⲛ ϩⲓϫⲉⲛ ⲡⲓⲭⲗⲓⲡⲃⲟⲣⲇ.</translation>
     </message>
     <message>
-        <location line="+61"/>
+        <location line="+60"/>
         <source>You just sent a report. Please wait a minute before sending another one.</source>
         <translation>Ⲁⲕⲟⲩⲱⲣⲡ ⲛ̀ⲟⲩⲥⲉⲙⲙⲓ ϯⲛⲟⲩ. Ⲁⲣⲓϩ̀ⲙⲟⲧ ϫⲟⲩϣⲧ ⲛ̀ⲟⲩⲥⲟⲩⲥⲟⲩ ϧⲁϫⲉⲛ ⲉ̀ⲟⲩⲱⲣⲡ ⲛ̀ⲕⲉⲟⲩⲓ.</translation>
     </message>
@@ -2372,7 +2439,7 @@ Instances skipped: %5</source>
 <context>
     <name>CapeBrowserDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/CapeBrowserDialog.cpp" line="+118"/>
+        <location filename="../launcher/ui/dialogs/skins/CapeBrowserDialog.cpp" line="+119"/>
         <source>Browse capes</source>
         <translation>Ⲥⲉⲣⲭⲓⲙⲁ ⲛ̀ⲛⲓⲭ̀ⲗⲁⲙⲓⲥ</translation>
     </message>
@@ -2403,23 +2470,23 @@ Instances skipped: %5</source>
     </message>
     <message>
         <location line="+35"/>
-        <location line="+301"/>
+        <location line="+302"/>
         <source>Select a cape</source>
         <translation>Ⲥⲱⲧⲡ ⲛ̀ⲟⲩⲭ̀ⲗⲁⲙⲓⲥ</translation>
     </message>
     <message>
-        <location line="-295"/>
+        <location line="-296"/>
         <source>Preview Elytra</source>
         <translation>Ⲛⲁⲩ ⲛ̀ϣⲟⲣⲡ ⲉ̀Elytra</translation>
     </message>
     <message>
         <location line="+5"/>
-        <location line="+346"/>
+        <location line="+348"/>
         <source>Finding capes...</source>
         <translation>Ⲛ̀ϥ̀ϫⲓⲙⲓ ⲛ̀ⲛⲓⲭ̀ⲗⲁⲙⲓⲥ...</translation>
     </message>
     <message>
-        <location line="-329"/>
+        <location line="-331"/>
         <source>Close</source>
         <translation>Ⲙⲁϣⲑⲁⲙ</translation>
     </message>
@@ -2430,12 +2497,12 @@ Instances skipped: %5</source>
     </message>
     <message>
         <location line="+2"/>
-        <location line="+488"/>
+        <location line="+490"/>
         <source>Page %1</source>
         <translation>Ⲥⲉⲗⲓⲥ %1</translation>
     </message>
     <message>
-        <location line="-484"/>
+        <location line="-486"/>
         <source>Next page</source>
         <translation>Ⲧⲥⲉⲗⲓⲥ ⲉⲑⲛⲏⲟⲩ</translation>
     </message>
@@ -2450,7 +2517,7 @@ Instances skipped: %5</source>
         <translation>Ⲧⲟⲙⲓ ⲛ̀ⲧⲁⲓⲭ̀ⲗⲁⲙⲓⲥ ⲉ̀ⲡⲓⲗⲟⲅⲟⲥ ⲉⲧⲥⲱⲧⲡ</translation>
     </message>
     <message>
-        <location line="+49"/>
+        <location line="+50"/>
         <source>Looking for capes</source>
         <translation>Ⲛ̀ϥ̀ⲕⲱϯ ⲛ̀ⲥⲁ ϩⲁⲛⲭ̀ⲗⲁⲙⲓⲥ</translation>
     </message>
@@ -2461,12 +2528,12 @@ Instances skipped: %5</source>
     </message>
     <message>
         <location line="+61"/>
-        <location line="+178"/>
+        <location line="+179"/>
         <source>Searching capes for %1...</source>
         <translation>Ⲛ̀ϥ̀ⲕⲱϯ ⲛ̀ϩⲁⲛⲭ̀ⲗⲁⲙⲓⲥ ⲉⲑⲃⲉ %1...</translation>
     </message>
     <message>
-        <location line="-157"/>
+        <location line="-158"/>
         <source>Import cape from URL</source>
         <translation>Ⲉⲛ ⲉ̀ϧⲟⲩⲛ ⲛ̀ⲭ̀ⲗⲁⲙⲓⲥ ⲉ̀ⲃⲟⲗ ϧⲉⲛ URL</translation>
     </message>
@@ -2524,7 +2591,7 @@ Instances skipped: %5</source>
         <translation>Ⲛⲁⲩ ⲉ̀%1 ϩⲓ crafty.gg</translation>
     </message>
     <message>
-        <location line="+92"/>
+        <location line="+93"/>
         <source>Looking for capes... (%1 of %2 players)</source>
         <translation>Ⲛ̀ϥ̀ⲕⲱϯ ⲛ̀ⲥⲁ ϩⲁⲛⲭ̀ⲗⲁⲙⲓⲥ... (%1 ⲉ̀ⲃⲟⲗ ϧⲉⲛ %2 ⲛ̀ⲣⲉϥⲥⲱⲃⲓ)</translation>
     </message>
@@ -3051,27 +3118,23 @@ Instances skipped: %5</source>
 <context>
     <name>Crafty::API</name>
     <message>
-        <location filename="../launcher/minecraft/skins/CraftySkinAPI.cpp" line="+249"/>
         <source>Browse skins</source>
-        <translation>Ⲥⲉⲣⲭⲓⲙⲁ ⲛ̀ⲛⲓϣⲁⲣ</translation>
+        <translation type="vanished">Ⲥⲉⲣⲭⲓⲙⲁ ⲛ̀ⲛⲓϣⲁⲣ</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>Download player skins</source>
-        <translation>Ϭⲓ ⲛ̀ⲛⲓϣⲁⲣ ⲛ̀ⲛⲓⲣⲉϥⲥⲱⲃⲓ</translation>
+        <translation type="vanished">Ϭⲓ ⲛ̀ⲛⲓϣⲁⲣ ⲛ̀ⲛⲓⲣⲉϥⲥⲱⲃⲓ</translation>
     </message>
     <message>
-        <location line="+115"/>
         <source>Find player</source>
-        <translation>Ϫⲓⲙⲓ ⲙ̀ⲡⲓⲣⲉϥⲥⲱⲃⲓ</translation>
+        <translation type="vanished">Ϫⲓⲙⲓ ⲙ̀ⲡⲓⲣⲉϥⲥⲱⲃⲓ</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source>Download skin textures</source>
-        <translation>Ϭⲓ ⲛ̀ⲛⲓⲧⲉⲝⲧⲟⲩⲣⲁ ⲛ̀ϣⲁⲣ</translation>
+        <translation type="vanished">Ϭⲓ ⲛ̀ⲛⲓⲧⲉⲝⲧⲟⲩⲣⲁ ⲛ̀ϣⲁⲣ</translation>
     </message>
     <message>
-        <location line="+196"/>
+        <location filename="../launcher/minecraft/skins/CraftySkinAPI.cpp" line="+293"/>
         <source>Find player capes</source>
         <translation>Ϫⲓⲙⲓ ⲛ̀ⲛⲓⲭ̀ⲗⲁⲙⲓⲥ ⲛ̀ⲛⲓⲣⲉϥⲥⲱⲃⲓ</translation>
     </message>
@@ -3211,6 +3274,105 @@ Instances skipped: %5</source>
         <location line="+3"/>
         <source>server</source>
         <translation>ⲥⲉⲣⲃⲉⲣ</translation>
+    </message>
+</context>
+<context>
+    <name>CreateThemeDialog</name>
+    <message>
+        <location filename="../launcher/ui/dialogs/CreateThemeDialog.cpp" line="+69"/>
+        <location line="+51"/>
+        <source>Create Theme</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-39"/>
+        <source>My Theme</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Theme name:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Light</source>
+        <translation type="unfinished">Ⲟⲩⲱⲓⲛⲓ</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Dark</source>
+        <translation type="unfinished">Ⲭⲁⲕⲓ</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Start from:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Click to pick a colour</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Pick a colour</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Fusion (default)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Widget style:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+56"/>
+        <source>Preview</source>
+        <translation type="unfinished">Ⲛⲁⲩ ⲛ̀ϣⲟⲣⲡ</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Vanilla 1.21</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Fabric survival</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Modded pack</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Launch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>View changelog</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Please give your theme a name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
+        <source>Could not create the theme folder.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Could not write the theme file.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -5190,6 +5352,21 @@ Do you want to continue anyway?</source>
     </message>
     <message>
         <location line="+59"/>
+        <source>Data &amp;folder (root):</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where this launcher stores instances, accounts, assets and settings. Move… copies everything to another folder; the change takes effect after a restart.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+25"/>
+        <source>Move…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+48"/>
         <source>I&amp;nstances:</source>
         <translation type="unfinished">Ⲛⲓ&amp;ϩⲩⲡⲟⲥⲧⲁⲥⲓⲥ:</translation>
     </message>
@@ -5299,7 +5476,73 @@ Do you want to continue anyway?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/FoldersPage.cpp" line="+75"/>
+        <location filename="../launcher/ui/pages/global/FoldersPage.cpp" line="+77"/>
+        <source>Move data folder to</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <location line="+5"/>
+        <source>Data folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-4"/>
+        <source>Please choose a folder that is outside the current data folder:
+%1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>The folder %1 is not empty. Please choose an empty folder.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>You&apos;re trying to specify a data folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Do you really want to use this path?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <location line="+10"/>
+        <source>Move data folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-9"/>
+        <source>Move all launcher data (instances, accounts, assets and settings) from
+%1
+to
+%2?
+
+Everything is copied to the new folder; the original is kept as a backup and is not deleted. The launcher must restart to use the new folder.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Moving the data folder failed. Nothing was changed; the launcher still uses %1.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Data folder moved</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>The data folder was moved to:
+%1
+
+Restart the launcher now to use it?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+12"/>
         <source>Instance Folder</source>
         <translation type="unfinished">Ⲫⲁⲕⲉⲗⲟⲥ ⲛ̀Ⲏⲩⲡⲟⲥⲧⲁⲥⲓⲥ</translation>
     </message>
@@ -5353,6 +5596,11 @@ Granting %1 access to it via Flatseal is recommended.</source>
         <location line="+10"/>
         <source>Skins Folder</source>
         <translation type="unfinished">Ⲫⲁⲕⲉⲗⲟⲥ ⲛ̀Ϣⲁⲣ</translation>
+    </message>
+    <message>
+        <location line="+31"/>
+        <source>Portable install: move the whole portable folder instead of just the data folder.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/global/FoldersPage.h" line="+53"/>
@@ -8832,7 +9080,7 @@ Reason:
     </message>
     <message>
         <location line="+8"/>
-        <location filename="../launcher/ui/MainWindow.cpp" line="+492"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="+495"/>
         <location line="+136"/>
         <source>My Reports</source>
         <translation>Ⲛⲁⲥⲉⲙⲙⲓ</translation>
@@ -8934,7 +9182,7 @@ Reason:
     </message>
     <message>
         <location line="+8"/>
-        <location filename="../launcher/ui/MainWindow.cpp" line="+402"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="+410"/>
         <source>Accounts</source>
         <translation>Ⲛⲓⲗⲟⲅⲟⲥ</translation>
     </message>
@@ -8984,7 +9232,7 @@ Reason:
         <translation>Ⲁⲟⲩⲱⲛ ⲙ̀ⲡⲓⲙⲁⲛ̀ϫⲱⲕ ⲛ̀ⲃⲟⲧ ϩⲓⲛⲁ ⲛ̀ⲧⲉⲕⲉⲣϩⲉⲙⲓ ⲛ̀ⲛⲓⲃⲟⲧⲥ ⲛ̀Minecraft.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/MainWindow.cpp" line="-847"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="-857"/>
         <source>Show PollyMC</source>
         <translation>Ⲟⲩⲱⲛϩ ⲛ̀PollyMC</translation>
     </message>
@@ -8994,19 +9242,19 @@ Reason:
         <translation>Ϣⲉ ⲉ̀ⲃⲟⲗ</translation>
     </message>
     <message>
-        <location line="+121"/>
+        <location line="+123"/>
         <source>Backspace</source>
         <translation>Backspace</translation>
     </message>
     <message>
         <location line="+96"/>
         <location line="+125"/>
-        <location line="+1616"/>
+        <location line="+1624"/>
         <source>No instance selected</source>
         <translation>Ⲙ̀ⲙⲟⲛ ϩⲩⲡⲟⲥⲧⲁⲥⲓⲥ ⲥ̀ⲥⲱⲧⲡ</translation>
     </message>
     <message>
-        <location line="-1740"/>
+        <location line="-1748"/>
         <source>Total playtime: 0s</source>
         <translation>Ⲡⲓⲥⲏⲟⲩ ⲧⲏⲣϥ ⲛ̀ⲥⲱⲃⲓ: 0ⲇ</translation>
     </message>
@@ -9037,7 +9285,7 @@ Reason:
         <translation>&quot;Ⲥⲉⲙⲙⲓ ⲛ̀ⲥ̀ⲙⲟⲧ&quot;: Ⲁⲩⲛⲁⲩ ⲉ̀ⲣⲟⲥ - ⲡⲓϣ̀ⲫⲏⲣ ϥ̀ϫⲟⲩϣⲧ ⲉ̀ⲣⲟⲥ</translation>
     </message>
     <message>
-        <location line="+121"/>
+        <location line="+122"/>
         <source>Enjoying PollyMC-Continued?</source>
         <translation>Ⲕ̀ⲟⲩⲛⲟϥ ⲙ̀PollyMC-Continued?</translation>
     </message>
@@ -9067,7 +9315,12 @@ Reason:
         <translation>&amp;Ϣⲓⲃϯ ⲙ̀ⲫⲣⲁⲛ ⲛ̀ϩⲱⲗⲕ</translation>
     </message>
     <message>
-        <location line="+118"/>
+        <location line="+64"/>
+        <source>Create Theme…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+61"/>
         <source>Ctrl+%1</source>
         <translation>Ctrl+%1</translation>
     </message>
@@ -9599,7 +9852,7 @@ Make sure you also trust the URL.
 <context>
     <name>MinecraftAccount</name>
     <message>
-        <location filename="../launcher/minecraft/auth/MinecraftAccount.cpp" line="+171"/>
+        <location filename="../launcher/minecraft/auth/MinecraftAccount.cpp" line="+174"/>
         <location line="+15"/>
         <source>Aborted</source>
         <translation>Ⲁϥⲧⲁϩⲛⲟ</translation>
@@ -13529,7 +13782,7 @@ This message will be displayed until you remove this from the JVM arguments.</so
         <translation>Ⲙ̀ⲙⲟⲛ ⲡⲣⲟⲫⲓⲗ ⲛ̀Minecraft</translation>
     </message>
     <message>
-        <location filename="../launcher/minecraft/auth/AccountList.cpp" line="-108"/>
+        <location filename="../launcher/minecraft/auth/AccountList.cpp" line="-110"/>
         <source>Unchecked</source>
         <comment>Account status</comment>
         <translation>Ⲙ̀ⲡⲟⲩϫⲉⲙⲡϣⲓⲛⲓ ⲙ̀ⲙⲟϥ</translation>
@@ -14282,7 +14535,7 @@ Proceed with truncation?</source>
         <translation>Ⲁⲧϩⲱⲗⲕ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/MainWindow.cpp" line="-2048"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="-2058"/>
         <source>%1 (in use)</source>
         <translation>%1 (ⲥⲉⲉⲣⲭⲣⲏⲥⲑⲉ ⲙ̀ⲙⲟϥ)</translation>
     </message>
@@ -15974,7 +16227,7 @@ Are you sure?</source>
     </message>
     <message>
         <location line="+73"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinBrowserDialog.cpp" line="+291"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinBrowserDialog.cpp" line="+296"/>
         <source>Select a skin</source>
         <translation>Ⲥⲱⲧⲡ ⲛ̀ⲟⲩϣⲁⲣ</translation>
     </message>
@@ -16024,7 +16277,7 @@ Are you sure?</source>
         <translation>Ⲧⲟⲙⲓ ⲙ̀ⲡⲁⲓϣⲁⲣ ⲉ̀ⲡⲓⲗⲟⲅⲟⲥ ⲉⲧⲥⲱⲧⲡ</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinBrowserDialog.cpp" line="-204"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinBrowserDialog.cpp" line="-209"/>
         <source>Looking for skins</source>
         <translation>Ⲛ̀ϥ̀ⲕⲱϯ ⲛ̀ⲥⲁ ϩⲁⲛϣⲁⲣ</translation>
     </message>
@@ -16065,12 +16318,17 @@ Are you sure?</source>
         <translation>Ϣⲁⲣ ⲛ̀ⲁⲧⲣⲁⲛ</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
         <source>%1 · used by %2 players</source>
         <translation>%1 · ⲥⲉⲉⲣⲭⲣⲏⲥⲑⲉ ⲙ̀ⲙⲟϥ ϩⲓⲧⲉⲛ %2 ⲛ̀ⲣⲉϥⲥⲱⲃⲓ</translation>
     </message>
     <message>
-        <location line="+58"/>
+        <location line="+2"/>
+        <source>%1 · %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+60"/>
         <source>Unknown player</source>
         <translation>Ⲣⲉϥⲥⲱⲃⲓ ⲛ̀ⲁⲧⲥⲱⲟⲩⲛ</translation>
     </message>
@@ -16140,7 +16398,7 @@ Are you sure?</source>
     <name>SkinManageDialog</name>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="+14"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+562"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+563"/>
         <location line="+6"/>
         <location line="+49"/>
         <location line="+15"/>
@@ -17013,7 +17271,7 @@ Are you sure?</source>
 <context>
     <name>ThemeWizardPage</name>
     <message>
-        <location filename="../launcher/ui/setupwizard/ThemeWizardPage.h" line="+37"/>
+        <location filename="../launcher/ui/setupwizard/ThemeWizardPage.h" line="+36"/>
         <source>Appearance</source>
         <translation>Ⲡⲓⲟⲩⲱⲛϩ ⲉ̀ⲃⲟⲗ</translation>
     </message>

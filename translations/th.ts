@@ -407,7 +407,13 @@
         <translation type="unfinished">ออฟไลน์</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
+        <source>Ely.by</source>
+        <comment>Account type</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
         <source>Authlib-Injector</source>
         <comment>Account type</comment>
         <translation type="unfinished"></translation>
@@ -468,7 +474,7 @@
         <translation type="vanished">ข้อผิดพลาด</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+203"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+211"/>
         <source>Add &amp;Offline</source>
         <translation>เพิ่มบัญชี &amp;ออฟไลน์</translation>
     </message>
@@ -478,7 +484,17 @@
         <translation>จัดการสกิน</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+20"/>
+        <source>Add &amp;Ely.by</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Log in with an Ely.by account</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+8"/>
         <source>Refresh the account tokens</source>
         <translation>รีเฟรชโทเค็นของบัญชี</translation>
     </message>
@@ -503,7 +519,7 @@
         <translation>&amp;ย้ายขึ้นด้านล่าง</translation>
     </message>
     <message>
-        <location line="-62"/>
+        <location line="-70"/>
         <source>&amp;Set Default</source>
         <translation>&amp;ตั้งเป็นค่าเริ่มต้น</translation>
     </message>
@@ -513,7 +529,7 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+13"/>
         <source>&amp;Refresh</source>
         <translation>&amp;รีเฟรช</translation>
     </message>
@@ -539,12 +555,12 @@ If you&apos;re new here, you can select the &quot;Add Microsoft&quot; button to 
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="-44"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="-52"/>
         <source>&amp;No Default</source>
         <translation>&amp;ไม่มีค่าเริ่มต้น</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+128"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+129"/>
         <source>Context menu</source>
         <translation>เมนูเนื้อหา</translation>
     </message>
@@ -559,19 +575,19 @@ If you&apos;re new here, you can select the &quot;Add Microsoft&quot; button to 
         <translation>&amp;เพิ่มบัญชี Microsoft</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+58"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+69"/>
         <source>Do you really want to delete this account?</source>
         <translation>คุณต้องการลบบัญชีนี้จริงหรือ?</translation>
     </message>
     <message>
-        <location line="-27"/>
+        <location line="-38"/>
         <source>Please enter your desired username to add your offline account.</source>
         <translation>โปรดป้อนชื่อผู้ใช้ที่ต้องการเพื่อเพิ่มบัญชีออฟไลน์ของคุณ</translation>
     </message>
     <message>
         <location line="-83"/>
         <source>Welcome!
-You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get started.</source>
+You can add a Microsoft, offline, Ely.by, or Yggdrasil (authlib-injector) account to get started.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -580,7 +596,7 @@ You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get
         <translation>ไม่ได้ตั้งค่า Client ID สำหรับการยืนยันตัวตนด้วย Microsoft</translation>
     </message>
     <message>
-        <location line="+78"/>
+        <location line="+89"/>
         <source>Remove account?</source>
         <translation>ลบบัญชี?</translation>
     </message>
@@ -765,7 +781,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">ทึบแสง</translation>
     </message>
     <message>
-        <location line="+50"/>
+        <location line="+66"/>
         <source>Reload All</source>
         <translation>โหลดใหม่ทั้งหมด</translation>
     </message>
@@ -782,7 +798,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">&amp;แพ็คแมว:</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+269"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+286"/>
         <source>[INFO] A harmless message...</source>
         <translation>[ข้อมูล] ข้อความที่ไม่เป็นอันตราย...</translation>
     </message>
@@ -797,7 +813,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation>[ข้อผิดพลาด] ข้อผิดพลาดที่น่ากลัว!</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-670"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-686"/>
         <source>Look</source>
         <translation type="unfinished"></translation>
     </message>
@@ -808,6 +824,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
     </message>
     <message>
         <location line="+10"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="-92"/>
         <source>Light, dark, or whatever the operating system uses.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -837,7 +854,17 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation>ดูโฟลเดอร์ธีมไอคอน</translation>
     </message>
     <message>
-        <location line="+66"/>
+        <location line="+53"/>
+        <source>Make your own theme by picking a few colours — no code needed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Create Theme…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+26"/>
         <source>Fonts</source>
         <translation type="unfinished"></translation>
     </message>
@@ -872,7 +899,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">การปรับขนาดแมว</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+5"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+97"/>
         <source>[FATAL] A terrifying fatal error!</source>
         <translation>[ร้ายแรง] ข้อผิดพลาดร้ายแรงที่น่าสะพรึงกลัว!</translation>
     </message>
@@ -885,7 +912,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">ยืด</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-321"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-337"/>
         <source>&amp;Icons:</source>
         <translation>&amp;ไอคอน:</translation>
     </message>
@@ -900,7 +927,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
     </message>
     <message>
         <location line="-97"/>
-        <source>Windows-native themes follow your Windows appearance setting. To change light/dark, use Settings &gt; Personalization &gt; Colors in Windows.</source>
+        <source>Set by your system for this theme.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -936,7 +963,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">อัปเดตสำเร็จแล้ว</translation>
     </message>
     <message>
-        <location filename="../launcher/Application.cpp" line="+1382"/>
+        <location filename="../launcher/Application.cpp" line="+1396"/>
         <source>Incompatible system configuration</source>
         <translation>การกำหนดค่าระบบที่เข้ากันไม่ได้</translation>
     </message>
@@ -1441,12 +1468,27 @@ To delete this lock and proceed select &quot;Ignore&quot; below.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+26"/>
         <source>Log in</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/AuthlibInjectorLoginDialog.cpp" line="+18"/>
+        <location filename="../launcher/ui/dialogs/AuthlibInjectorLoginDialog.cpp" line="+20"/>
+        <source>Add Ely.by Account</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Log in with your Ely.by account</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>If two-factor authentication is on, append :code to your password (for example myPassword:123456).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Logging in...</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1960,11 +2002,12 @@ To delete this lock and proceed select &quot;Ignore&quot; below.</source>
 <context>
     <name>BugReportDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/BugReportDialog.cpp" line="+160"/>
-        <location line="+393"/>
+        <location filename="../launcher/ui/dialogs/BugReportDialog.cpp" line="+159"/>
+        <location line="+92"/>
+        <location line="+308"/>
         <location line="+63"/>
         <location line="+11"/>
-        <location line="+56"/>
+        <location line="+55"/>
         <location line="+5"/>
         <location line="+8"/>
         <location line="+9"/>
@@ -1972,7 +2015,7 @@ To delete this lock and proceed select &quot;Ignore&quot; below.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-527"/>
+        <location line="-533"/>
         <source>Tell us what went wrong or what you would like to see. Your report goes &lt;b&gt;privately&lt;/b&gt; to the PollyMC team on Discord. Please don&apos;t include passwords or other personal information.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2017,32 +2060,31 @@ To delete this lock and proceed select &quot;Ignore&quot; below.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+8"/>
-        <source>Anonymous</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+3"/>
+        <location line="+9"/>
         <source>Discord username or email</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
-        <source>Only fill this in if you want a reply.</source>
+        <location line="-5"/>
+        <source>Contact (Discord username or email)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
-        <source>Your name (optional)</source>
+        <location line="+10"/>
+        <source>Why is a contact required?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
-        <source>Contact (optional)</source>
+        <location line="+7"/>
+        <source>We need a way to reach you about your report.
+
+Without a Discord username or email we cannot reply, ask follow-up questions, or tell you when your bug is fixed or your suggestion is added. That is why the contact field is required to send a report.
+
+Your contact is only used to reply about this report.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="+16"/>
         <source>Screenshots (optional, up to %1). You can also drag images into this window.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2078,12 +2120,12 @@ To delete this lock and proceed select &quot;Ignore&quot; below.</source>
     </message>
     <message>
         <location line="+6"/>
-        <location line="+171"/>
+        <location line="+170"/>
         <source>Send Report</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-135"/>
+        <location line="-133"/>
         <source>What were you doing when it crashed?</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2123,7 +2165,7 @@ To delete this lock and proceed select &quot;Ignore&quot; below.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+76"/>
+        <location line="+74"/>
         <source>&lt;i&gt;An unsent report you started earlier was restored - it is ready to finish and send whenever you are.&lt;/i&gt;</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2201,7 +2243,7 @@ Qt: %5</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+61"/>
+        <location line="+60"/>
         <source>You just sent a report. Please wait a minute before sending another one.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2463,7 +2505,7 @@ Instances skipped: %5</source>
 <context>
     <name>CapeBrowserDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/CapeBrowserDialog.cpp" line="+118"/>
+        <location filename="../launcher/ui/dialogs/skins/CapeBrowserDialog.cpp" line="+119"/>
         <source>Browse capes</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2494,23 +2536,23 @@ Instances skipped: %5</source>
     </message>
     <message>
         <location line="+35"/>
-        <location line="+301"/>
+        <location line="+302"/>
         <source>Select a cape</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-295"/>
+        <location line="-296"/>
         <source>Preview Elytra</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+5"/>
-        <location line="+346"/>
+        <location line="+348"/>
         <source>Finding capes...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-329"/>
+        <location line="-331"/>
         <source>Close</source>
         <translation type="unfinished">ปิด</translation>
     </message>
@@ -2521,12 +2563,12 @@ Instances skipped: %5</source>
     </message>
     <message>
         <location line="+2"/>
-        <location line="+488"/>
+        <location line="+490"/>
         <source>Page %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-484"/>
+        <location line="-486"/>
         <source>Next page</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2541,7 +2583,7 @@ Instances skipped: %5</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+49"/>
+        <location line="+50"/>
         <source>Looking for capes</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2552,12 +2594,12 @@ Instances skipped: %5</source>
     </message>
     <message>
         <location line="+61"/>
-        <location line="+178"/>
+        <location line="+179"/>
         <source>Searching capes for %1...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-157"/>
+        <location line="-158"/>
         <source>Import cape from URL</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2614,7 +2656,7 @@ Instances skipped: %5</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+92"/>
+        <location line="+93"/>
         <source>Looking for capes... (%1 of %2 players)</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3169,27 +3211,7 @@ Instances skipped: %5</source>
 <context>
     <name>Crafty::API</name>
     <message>
-        <location filename="../launcher/minecraft/skins/CraftySkinAPI.cpp" line="+249"/>
-        <source>Browse skins</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+24"/>
-        <source>Download player skins</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+115"/>
-        <source>Find player</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+34"/>
-        <source>Download skin textures</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+196"/>
+        <location filename="../launcher/minecraft/skins/CraftySkinAPI.cpp" line="+293"/>
         <source>Find player capes</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3329,6 +3351,105 @@ Instances skipped: %5</source>
         <location line="+35"/>
         <source>Specify a world or server to automatically join on launch.</source>
         <translation>ระบุโลกหรือเซิร์ฟเวอร์ที่จะเข้าร่วมโดยอัตโนมัติเมื่อเปิดตัวเกม</translation>
+    </message>
+</context>
+<context>
+    <name>CreateThemeDialog</name>
+    <message>
+        <location filename="../launcher/ui/dialogs/CreateThemeDialog.cpp" line="+69"/>
+        <location line="+51"/>
+        <source>Create Theme</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-39"/>
+        <source>My Theme</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Theme name:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Light</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Dark</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Start from:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Click to pick a colour</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Pick a colour</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Fusion (default)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Widget style:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+56"/>
+        <source>Preview</source>
+        <translation type="unfinished">ดูตัวอย่าง</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Vanilla 1.21</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Fabric survival</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Modded pack</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Launch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>View changelog</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Please give your theme a name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
+        <source>Could not create the theme folder.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Could not write the theme file.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -5361,6 +5482,21 @@ Do you want to continue anyway?</source>
     </message>
     <message>
         <location line="+59"/>
+        <source>Data &amp;folder (root):</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Where this launcher stores instances, accounts, assets and settings. Move… copies everything to another folder; the change takes effect after a restart.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+25"/>
+        <source>Move…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+48"/>
         <source>I&amp;nstances:</source>
         <translation type="unfinished"></translation>
     </message>
@@ -5470,7 +5606,73 @@ Do you want to continue anyway?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/FoldersPage.cpp" line="+75"/>
+        <location filename="../launcher/ui/pages/global/FoldersPage.cpp" line="+77"/>
+        <source>Move data folder to</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <location line="+5"/>
+        <source>Data folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-4"/>
+        <source>Please choose a folder that is outside the current data folder:
+%1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>The folder %1 is not empty. Please choose an empty folder.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>You&apos;re trying to specify a data folder which&apos;s path contains at least one &apos;!&apos;. Java is known to cause problems if that is the case, your instances (probably) won&apos;t start!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Do you really want to use this path?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <location line="+10"/>
+        <source>Move data folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-9"/>
+        <source>Move all launcher data (instances, accounts, assets and settings) from
+%1
+to
+%2?
+
+Everything is copied to the new folder; the original is kept as a backup and is not deleted. The launcher must restart to use the new folder.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Moving the data folder failed. Nothing was changed; the launcher still uses %1.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Data folder moved</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>The data folder was moved to:
+%1
+
+Restart the launcher now to use it?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+12"/>
         <source>Instance Folder</source>
         <translation type="unfinished">โฟลเดอร์ของอินสแทนซ์</translation>
     </message>
@@ -5521,6 +5723,11 @@ Granting %1 access to it via Flatseal is recommended.</source>
         <location line="+10"/>
         <source>Skins Folder</source>
         <translation type="unfinished">โฟลเดอร์สกิน</translation>
+    </message>
+    <message>
+        <location line="+31"/>
+        <source>Portable install: move the whole portable folder instead of just the data folder.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../launcher/ui/pages/global/FoldersPage.h" line="+53"/>
@@ -8460,7 +8667,7 @@ Reason:
         <translation>&amp;ดู</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/MainWindow.cpp" line="+1111"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="+1122"/>
         <location line="+168"/>
         <location line="+106"/>
         <source>Abort</source>
@@ -8478,7 +8685,7 @@ Reason:
         <translation>ข้อผิดพลาด</translation>
     </message>
     <message>
-        <location line="-1625"/>
+        <location line="-1635"/>
         <source>Show PollyMC</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8488,24 +8695,24 @@ Reason:
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+121"/>
+        <location line="+123"/>
         <source>Backspace</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+96"/>
         <location line="+125"/>
-        <location line="+1616"/>
+        <location line="+1624"/>
         <source>No instance selected</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-1740"/>
+        <location line="-1748"/>
         <source>Total playtime: 0s</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+345"/>
+        <location line="+346"/>
         <source>Enjoying PollyMC-Continued?</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8535,7 +8742,12 @@ Reason:
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+118"/>
+        <location line="+64"/>
+        <source>Create Theme…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+61"/>
         <source>Ctrl+%1</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8714,7 +8926,7 @@ Are you sure?</source>
         <translation>งานถูกยกเลิก</translation>
     </message>
     <message>
-        <location line="-631"/>
+        <location line="-639"/>
         <location line="+150"/>
         <source>Update on your bug report</source>
         <translation type="unfinished"></translation>
@@ -8740,7 +8952,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+787"/>
+        <location line="+795"/>
         <source>No instance!</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9016,7 +9228,7 @@ To clear the metadata cache manually, press Folders -&gt; View Launcher Root Fol
     </message>
     <message>
         <location line="+8"/>
-        <location filename="../launcher/ui/MainWindow.cpp" line="-1340"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="-1348"/>
         <location line="+136"/>
         <source>My Reports</source>
         <translation type="unfinished"></translation>
@@ -9067,7 +9279,7 @@ To clear the metadata cache manually, press Folders -&gt; View Launcher Root Fol
         <translation>ดูข้อมูลเกี่ยวกับ %1</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/MainWindow.cpp" line="+913"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="+921"/>
         <source>Group name</source>
         <translation>ชื่อกลุ่ม</translation>
     </message>
@@ -9668,7 +9880,7 @@ Make sure you also trust the URL.
 <context>
     <name>MinecraftAccount</name>
     <message>
-        <location filename="../launcher/minecraft/auth/MinecraftAccount.cpp" line="+171"/>
+        <location filename="../launcher/minecraft/auth/MinecraftAccount.cpp" line="+174"/>
         <location line="+15"/>
         <source>Aborted</source>
         <translation>ยกเลิกแล้ว</translation>
@@ -13205,7 +13417,7 @@ Choose your name carefully:</source>
         <translation type="vanished">ไม่รู้จัก</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/MainWindow.cpp" line="-1676"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="-1686"/>
         <source>%1 (in use)</source>
         <translation>%1 (ใช้งานอยู่)</translation>
     </message>
@@ -13668,7 +13880,7 @@ Do you wish to proceed?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/minecraft/auth/AccountList.cpp" line="-92"/>
+        <location filename="../launcher/minecraft/auth/AccountList.cpp" line="-94"/>
         <source>Unchecked</source>
         <comment>Account status</comment>
         <translation type="unfinished">ยังไม่ได้ตรวจสอบ</translation>
@@ -16031,7 +16243,7 @@ Are you sure?</source>
     </message>
     <message>
         <location line="+73"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinBrowserDialog.cpp" line="+291"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinBrowserDialog.cpp" line="+296"/>
         <source>Select a skin</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16081,7 +16293,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinBrowserDialog.cpp" line="-204"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinBrowserDialog.cpp" line="-209"/>
         <source>Looking for skins</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16122,12 +16334,17 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
         <source>%1 · used by %2 players</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+58"/>
+        <location line="+2"/>
+        <source>%1 · %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+60"/>
         <source>Unknown player</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16196,7 +16413,7 @@ Are you sure?</source>
 <context>
     <name>SkinManageDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+154"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+155"/>
         <source>OK</source>
         <translation>เสร็จสิ้น</translation>
     </message>
@@ -17081,7 +17298,7 @@ Are you sure?</source>
 <context>
     <name>ThemeWizardPage</name>
     <message>
-        <location filename="../launcher/ui/setupwizard/ThemeWizardPage.h" line="+37"/>
+        <location filename="../launcher/ui/setupwizard/ThemeWizardPage.h" line="+36"/>
         <source>Appearance</source>
         <translation>ลักษณะปรากฎ</translation>
     </message>
