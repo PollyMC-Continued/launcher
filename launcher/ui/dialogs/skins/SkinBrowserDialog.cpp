@@ -38,7 +38,7 @@
 static const QLatin1String geometryKey("SkinBrowserGeometry");
 
 SkinBrowserDialog::SkinBrowserDialog(QWidget* parent)
-    : QDialog(parent), m_ui(new Ui::SkinBrowserDialog), m_api(new Crafty::API(this))
+    : QDialog(parent), m_ui(new Ui::SkinBrowserDialog), m_api(new SkinMc::API(this))
 {
     m_ui->setupUi(this);
     setWindowModality(Qt::WindowModal);
@@ -143,7 +143,7 @@ void SkinBrowserDialog::on_useSkinBtn_clicked()
 {
     if (!m_current || m_current->texture.isNull())
         return;
-    if (!QFileInfo::exists(m_current->texturePath) && !Crafty::API::cacheTexture(m_current)) {
+    if (!QFileInfo::exists(m_current->texturePath) && !SkinMc::API::cacheTexture(m_current)) {
         showError(tr("The skin image could not be stored on disk."));
         return;
     }
@@ -162,7 +162,7 @@ void SkinBrowserDialog::loadPage(int page)
     m_ui->nextBtn->setEnabled(false);
     m_ui->useSkinBtn->setEnabled(false);
 
-    m_api->fetchSkins(page, m_query, [this, request, page](const Crafty::SkinPage& result, const QString& error) {
+    m_api->fetchSkins(page, m_query, [this, request, page](const SkinMc::SkinPage& result, const QString& error) {
         if (request != m_request)
             return;
         if (m_firstLoad) {
@@ -195,7 +195,7 @@ void SkinBrowserDialog::loadPage(int page)
 
         m_api->fetchTextures(
             m_skins,
-            [this, request](const Crafty::SkinPtr& skin) {
+            [this, request](const SkinMc::SkinPtr& skin) {
                 if (request != m_request)
                     return;
                 auto row = m_skins.indexOf(skin);
@@ -214,7 +214,7 @@ void SkinBrowserDialog::loadPage(int page)
     });
 }
 
-QPixmap SkinBrowserDialog::iconPixmap(const Crafty::SkinPtr& skin) const
+QPixmap SkinBrowserDialog::iconPixmap(const SkinMc::SkinPtr& skin) const
 {
     if (!skin->preview.isNull())
         return QPixmap::fromImage(skin->preview).scaled(72, 72, Qt::KeepAspectRatio, Qt::FastTransformation);
@@ -235,12 +235,17 @@ QPixmap SkinBrowserDialog::iconPixmap(const Crafty::SkinPtr& skin) const
     return placeholder;
 }
 
-void SkinBrowserDialog::decorateItem(QListWidgetItem* item, const Crafty::SkinPtr& skin) const
+void SkinBrowserDialog::decorateItem(QListWidgetItem* item, const SkinMc::SkinPtr& skin) const
 {
     const auto name = skin->username.isEmpty() ? tr("Unnamed skin") : skin->username;
     item->setIcon(QIcon(iconPixmap(skin)));
     item->setText(name);
-    item->setToolTip(skin->username.isEmpty() ? name : tr("%1 · used by %2 players").arg(skin->username).arg(skin->playersCount));
+    if (skin->playersCount > 0)
+        item->setToolTip(tr("%1 · used by %2 players").arg(skin->username).arg(skin->playersCount));
+    else if (!skin->createdAt.isEmpty())
+        item->setToolTip(tr("%1 · %2").arg(skin->username, skin->createdAt));
+    else
+        item->setToolTip(name);
 }
 
 void SkinBrowserDialog::fillList()
@@ -271,7 +276,7 @@ void SkinBrowserDialog::on_skinList_currentRowChanged(int row)
         const int request = m_request;
         m_api->fetchTextures(
             { m_current },
-            [this, request](const Crafty::SkinPtr& skin) {
+            [this, request](const SkinMc::SkinPtr& skin) {
                 if (request == m_request && skin == m_current)
                     updateDetails();
             },
@@ -310,12 +315,14 @@ void SkinBrowserDialog::updateDetails()
     auto added = QDateTime::fromString(m_current->createdAt, Qt::ISODateWithMs);
     if (added.isValid())
         stats << tr("added %1").arg(added.toLocalTime().toString(QStringLiteral("yyyy-MM-dd")));
+    else if (!m_current->createdAt.isEmpty())
+        stats << m_current->createdAt;  // SkinMC catalog caption, e.g. "30 seconds ago"
     m_ui->statsLabel->setText(stats.join(QStringLiteral(" · ")));
 
     if (!hasSkin)
         return;
     if (m_current->texturePath.isEmpty())
-        Crafty::API::cacheTexture(m_current);
+        SkinMc::API::cacheTexture(m_current);
     if (m_current->texturePath.isEmpty())
         return;
 

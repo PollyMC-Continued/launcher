@@ -112,7 +112,8 @@ QImage normalizedCape(const QImage& cape)
     return canvas;
 }
 
-CapeBrowserDialog::CapeBrowserDialog(const SkinModel* currentSkin, QWidget* parent) : QDialog(parent), m_api(new Crafty::API(this))
+CapeBrowserDialog::CapeBrowserDialog(const SkinModel* currentSkin, QWidget* parent)
+    : QDialog(parent), m_api(new Crafty::API(this)), m_skinApi(new SkinMc::API(this))
 {
     setWindowModality(Qt::WindowModal);
     setWindowTitle(tr("Browse capes"));
@@ -261,6 +262,7 @@ CapeBrowserDialog::~CapeBrowserDialog()
     // invalidates every callback that is still in flight
     m_request++;
     m_api->abortAll();
+    m_skinApi->abortAll();
 }
 
 QHash<QString, QImage> CapeBrowserDialog::capes()
@@ -520,10 +522,11 @@ void CapeBrowserDialog::setupFallbackSkin()
     }
 }
 
-// crafty.gg has no cape catalog, so browsing means taking the players of the skin catalog and asking
-// for the capes each one has. At most a dozen players per catalog page keeps this well inside the request
-// budget Crafty::API shares between all of its calls. The pager moves between batches; a batch that
-// turns up no capes at all is skipped on its own so a page is never left empty while more players exist.
+// crafty.gg has no cape catalog, so browsing means taking the players of the skin catalog (now
+// SkinMC's) and asking crafty.gg for the capes each one has. At most a dozen players per catalog
+// page keeps this well inside the request budget Crafty::API shares between all of its calls. The
+// pager moves between batches; a batch that turns up no capes at all is skipped on its own so a
+// page is never left empty while more players exist.
 void CapeBrowserDialog::discover(int apiPage)
 {
     const int request = ++m_request;
@@ -538,7 +541,7 @@ void CapeBrowserDialog::discover(int apiPage)
     updatePager();
     m_statusLabel->setText(m_filter.isEmpty() ? tr("Finding capes...") : tr("Searching capes for %1...").arg(m_filter));
 
-    m_api->fetchSkins(apiPage, QString(), [this, request, apiPage](const Crafty::SkinPage& result, const QString& error) {
+    m_skinApi->fetchSkins(apiPage, QString(), [this, request, apiPage](const SkinMc::SkinPage& result, const QString& error) {
         if (request != m_request)
             return;
         if ((!error.isEmpty() || result.skins.isEmpty()) && apiPage == m_startPage && apiPage > 1 && m_pages.isEmpty() && m_filter.isEmpty()) {

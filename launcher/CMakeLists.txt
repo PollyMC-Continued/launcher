@@ -401,6 +401,8 @@ set(MINECRAFT_SOURCES
     minecraft/skins/SkinList.h
     minecraft/skins/CraftySkinAPI.cpp
     minecraft/skins/CraftySkinAPI.h
+    minecraft/skins/SkinMcSkinAPI.cpp
+    minecraft/skins/SkinMcSkinAPI.h
 
     minecraft/Agent.h)
 

@@ -26,7 +26,7 @@
 #include <QList>
 #include <QPixmap>
 
-#include "minecraft/skins/CraftySkinAPI.h"
+#include "minecraft/skins/SkinMcSkinAPI.h"
 #include "minecraft/skins/SkinModel.h"
 #include "ui/dialogs/skins/draw/SkinOpenGLWindow.h"
 
@@ -37,7 +37,8 @@ namespace Ui {
 class SkinBrowserDialog;
 }
 
-// browses the crafty.gg catalog and hands the picked skin back to the skin manager
+// browses the skinmc.net catalog (with Mojang player lookups for name searches)
+// and hands the picked skin back to the skin manager
 class SkinBrowserDialog : public QDialog, public SkinProvider {
     Q_OBJECT
 
@@ -78,15 +79,15 @@ class SkinBrowserDialog : public QDialog, public SkinProvider {
     void fillList();
     void updateDetails();
     void showError(const QString& reason);
-    QPixmap iconPixmap(const Crafty::SkinPtr& skin) const;
+    QPixmap iconPixmap(const SkinMc::SkinPtr& skin) const;
     // name and icon for one row, re-run when the texture (and with it the player name) arrives
-    void decorateItem(QListWidgetItem* item, const Crafty::SkinPtr& skin) const;
+    void decorateItem(QListWidgetItem* item, const SkinMc::SkinPtr& skin) const;
 
    private:
     Ui::SkinBrowserDialog* m_ui;
-    Crafty::API* m_api;
-    QList<Crafty::SkinPtr> m_skins;
-    Crafty::SkinPtr m_current;
+    SkinMc::API* m_api;
+    QList<SkinMc::SkinPtr> m_skins;
+    SkinMc::SkinPtr m_current;
     std::unique_ptr<SkinModel> m_previewModel;
     SkinOpenGLWindow* m_skinPreview = nullptr;
     QLabel* m_skinPreviewLabel = nullptr;

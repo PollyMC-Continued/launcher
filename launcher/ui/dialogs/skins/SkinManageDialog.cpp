@@ -50,6 +50,7 @@
 #include "minecraft/auth/Parsers.h"
 #include "minecraft/skins/CapeChange.h"
 #include "minecraft/skins/CraftySkinAPI.h"
+#include "minecraft/skins/SkinMcSkinAPI.h"
 #include "minecraft/skins/SkinDelete.h"
 #include "minecraft/skins/SkinList.h"
 #include "minecraft/skins/SkinModel.h"
@@ -240,7 +241,7 @@ void SkinManageDialog::on_viewOnlineBtn_clicked()
     if (choice.texturePath.isEmpty())
         return;
 
-    auto name = choice.playerName.isEmpty() ? QStringLiteral("crafty-") + choice.hash.left(8) : choice.playerName;
+    auto name = choice.playerName.isEmpty() ? QStringLiteral("skinmc-") + choice.hash.left(8) : choice.playerName;
     auto path = FS::PathCombine(m_list.getDir(), name + ".png");
     if (QFileInfo::exists(path))
         path = FS::PathCombine(m_list.getDir(), name + "-" + choice.hash.left(6) + ".png");
@@ -258,7 +259,7 @@ void SkinManageDialog::on_viewOnlineBtn_clicked()
         return;
     }
     skin.setModel(choice.model);
-    skin.setURL(Crafty::API::pageUrl(choice.hash));
+    skin.setURL(SkinMc::API::pageUrl(choice.hash));
     m_list.updateSkin(&skin);
     m_selectedSkinKey = skin.name();
     // uploads the skin, or stores it locally for offline accounts

@@ -28,6 +28,7 @@
 #include <QStringList>
 
 #include "minecraft/skins/CraftySkinAPI.h"
+#include "minecraft/skins/SkinMcSkinAPI.h"
 #include "minecraft/skins/SkinModel.h"
 #include "ui/dialogs/skins/draw/SkinOpenGLWindow.h"
 
@@ -106,6 +107,7 @@ class CapeBrowserDialog : public QDialog, public SkinProvider {
 
    private:
     Crafty::API* m_api;
+    SkinMc::API* m_skinApi;  // skin catalog feed whose players' capes are looked up below
     QList<Crafty::CapePtr> m_capes;
     Crafty::CapePtr m_current;
     QString m_player;

@@ -1,14 +1,15 @@
 # Changelog
 
-## Unreleased
+## v10.3.0
 
-**Ely.by accounts, themes you can make yourself, and a Themes menu in More.**
+**Ely.by accounts, themes you can make yourself, a Themes menu in More, and a new skin browser source.**
 
 **Added:**
 
 - **Ely.by accounts** — Accounts now has an **Add Ely.by** button next to **Add Authlib-injector**. It opens the usual Yggdrasil login with the Ely.by server already filled in, so you only enter your Ely.by username or email and password — no server URL to copy. If two-factor authentication is on, the login window reminds you to append the code to your password (for example `myPassword:123456`), which is how Ely.by accepts it. Ely.by accounts show as "Ely.by" in the account list, and their skins are still managed on the Ely.by website rather than in the launcher.
 - **Create your own theme** — Settings → Appearance (and the Themes menu) gained a **Create Theme…** button that lets you make a custom theme by picking colours — background, panel, text, button, accent and link — with a live preview, instead of writing theme files or CSS by hand. The new theme is saved like any other custom theme, appears in the Theme list right away, and becomes your active theme so you can see it immediately.
 - **Themes in the More menu** — The **More** dropdown in the toolbar now has a **Themes** submenu listing every available theme with the current one ticked, plus **Create Theme…** at the bottom. The same list is still in the View menu.
+- **Skin browser now uses SkinMC** — **Browse skins** in the skin manager now loads its catalog from skinmc.net instead of crafty.gg, and searching a player name looks up that player's current skin from Mojang directly. If the SkinMC catalog cannot be reached, the browser falls back to a list of well-known players so it still opens. The cape browser is unchanged: it still looks capes up on crafty.gg, now using the SkinMC catalog's players as its starting point.
 
 ## v10.2.1
 
