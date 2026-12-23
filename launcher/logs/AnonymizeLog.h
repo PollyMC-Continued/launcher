@@ -35,6 +35,15 @@
  */
 #pragma once
 
+#include <QDateTime>
 #include <QString>
 
+/// Redacts the system user name, session tokens and similar private details in a piece of log text.
 void anonymizeLog(QString& log);
+
+/// Rewrites a log file in place with its private details redacted. Returns true when the file was changed.
+bool anonymizeLogFile(const QString& path);
+
+/// Redacts the files the game writes itself (logs/*.log, crash-reports/*.txt, hs_err_pid*.log) that were
+/// modified at or after \a since. Meant to run once the game process has exited.
+void anonymizeInstanceLogs(const QString& gameRoot, const QDateTime& since);

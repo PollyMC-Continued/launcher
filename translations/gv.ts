@@ -858,7 +858,7 @@ Ta UUID yn choontys tannaghtyn cheddin, myr shen ta dty ghleashaght un-chloieder
 <context>
     <name>Application</name>
     <message>
-        <location filename="../launcher/Application.cpp" line="+791"/>
+        <location filename="../launcher/Application.cpp" line="+794"/>
         <source>Cannot display this log since the log length surpassed %1 lines.</source>
         <translation>Cha noddym taishbyney yn recortys shoh er-yn-oyr dy vel lhiurid y recortys er roshtyn ny smoo na %1 linney.</translation>
     </message>
@@ -6479,7 +6479,7 @@ Foddee ad obbraghey foast, agh my brishys yn cluic, noaghey ny cur ersooyl ad ho
 <context>
     <name>Java::ManifestDownloadTask</name>
     <message>
-        <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+40"/>
+        <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+43"/>
         <source>Downloading Java</source>
         <translation>Laadey neose Java</translation>
     </message>
@@ -7271,7 +7271,7 @@ Ta fem ec cummaghyn Minecraft noa er immaneyder OpenGL obbree. Gyn fer, ta&apos;
 <context>
     <name>LaunchTask</name>
     <message>
-        <location filename="../launcher/launch/LaunchTask.cpp" line="+210"/>
+        <location filename="../launcher/launch/LaunchTask.cpp" line="+213"/>
         <source>Stopped watching the game log because the log length surpassed %1 lines.
 You may have to fix your mods because the game is still logging to files and likely wasting harddrive space at an alarming rate!</source>
         <translation>Scurrit jeh arrey er recortys y chluic er-yn-oyr dy row lhiurid y recortys er roshtyn ny smoo na %1 linney.
@@ -7691,7 +7691,7 @@ Ta cur roshtyn da %1 trooid Flatseal moltit.</translation>
 <context>
     <name>LauncherPartLaunch</name>
     <message>
-        <location filename="../launcher/minecraft/launch/LauncherPartLaunch.cpp" line="+83"/>
+        <location filename="../launcher/minecraft/launch/LauncherPartLaunch.cpp" line="+89"/>
         <source>Launcher library could not be found. Please check your installation.</source>
         <translation>Cha row lioarlann tosheeyder feddynit. Jeeagh er dty hoieaghey my saillt.</translation>
     </message>
@@ -7711,7 +7711,20 @@ Ta cur roshtyn da %1 trooid Flatseal moltit.</translation>
         <translation>Cha row eh abyl glanney reih GPU Windows son yn soieaghey Java shoh; toshiaghey er-aght erbee.</translation>
     </message>
     <message>
-        <location line="+76"/>
+        <location line="+44"/>
+        <source>Skin: the skin you picked in Manage Skins is used on this client, in singleplayer and on servers that run in offline mode (including localhost and LAN servers).
+Other players cannot see it. They get the default skin unless they use a skin mod such as CustomSkinLoader that has your skin file, or a skin server.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Skin: no skin is selected for this offline account, so the game will show the default skin. Pick one in Accounts &gt; Manage Skins.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+41"/>
         <source>The wrapper command &quot;%1&quot; couldn&apos;t be found.</source>
         <translation>Cha row yn oardagh fillteyder &quot;%1&quot; feddynit.</translation>
     </message>
@@ -7723,7 +7736,7 @@ Ta cur roshtyn da %1 trooid Flatseal moltit.</translation>
     </message>
     <message>
         <location line="+9"/>
-        <location line="+13"/>
+        <location line="+20"/>
         <source>Game crashed.</source>
         <translation>Vrish yn cluic.</translation>
     </message>
@@ -16157,7 +16170,7 @@ Vel oo shickyr?</translation>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="+14"/>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+562"/>
         <location line="+6"/>
-        <location line="+45"/>
+        <location line="+49"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation>Laad Seose Crackan</translation>
@@ -16179,7 +16192,7 @@ Vel oo shickyr?</translation>
     </message>
     <message>
         <location line="+10"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-232"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-236"/>
         <source>Cape</source>
         <translation>Broogh</translation>
     </message>
@@ -16368,12 +16381,11 @@ Vel oo shickyr?</translation>
         <translation>Crackan Sauailit</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Skin saved for singleplayer. Note: other players in multiplayer will not see your skin unless the server has CustomSkinLoader installed.</source>
-        <translation>Crackan sauailit son un-chloieder. Notey: cha vaik cloideryn elley ayns yl-chloieder dty chrackan managh vel CustomSkinLoader soieit ec yn shirveishagh.</translation>
+        <translation type="vanished">Crackan sauailit son un-chloieder. Notey: cha vaik cloideryn elley ayns yl-chloieder dty chrackan managh vel CustomSkinLoader soieit ec yn shirveishagh.</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+15"/>
         <source>Could not refresh the account login.</source>
         <translation>Cha row eh abyl aanoaghey loggal stiagh yn choontys.</translation>
     </message>
@@ -16388,13 +16400,13 @@ Vel oo shickyr?</translation>
         <translation>Cha ren eh rah laadey seose crackan!</translation>
     </message>
     <message>
-        <location line="-478"/>
-        <location line="+504"/>
+        <location line="-482"/>
+        <location line="+508"/>
         <source>Reset skin</source>
         <translation>Aahoiaghey crackan</translation>
     </message>
     <message>
-        <location line="-505"/>
+        <location line="-509"/>
         <source>Open skins folder</source>
         <translation>Foshley filltag ny cracknyn</translation>
     </message>
@@ -16473,7 +16485,14 @@ Vel oo shickyr?</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+89"/>
+        <location line="+34"/>
+        <source>Skin saved. It will show on your own client, in singleplayer and on servers running in offline mode, including localhost and LAN servers.
+
+Other players cannot see it: they get the default skin unless they use a skin mod such as CustomSkinLoader that has your skin file, or a skin server. If your skin is not showing for you, check that it is selected here for this account and launch the game again.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
         <source>Skin Delete</source>
         <translation>Scryssey Crackan</translation>
     </message>

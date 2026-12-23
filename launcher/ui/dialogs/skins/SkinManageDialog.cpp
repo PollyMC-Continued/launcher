@@ -599,9 +599,13 @@ bool SkinManageDialog::applySkin()
         // the account's face follows the selected skin: let the account views know it changed
         emit m_acct->changed();
 
-        // Note: offline skins only work in singleplayer, not multiplayer
+        // The skin is applied on this client only; say so, and say what other players need.
         CustomMessageBox::selectable(this, tr("Skin Saved"),
-            tr("Skin saved for singleplayer. Note: other players in multiplayer will not see your skin unless the server has CustomSkinLoader installed."),
+            tr("Skin saved. It will show on your own client, in singleplayer and on servers running in offline mode, "
+               "including localhost and LAN servers.\n\n"
+               "Other players cannot see it: they get the default skin unless they use a skin mod such as CustomSkinLoader "
+               "that has your skin file, or a skin server. If your skin is not showing for you, check that it is "
+               "selected here for this account and launch the game again."),
             QMessageBox::Information)->exec();
 
         return true;

@@ -11,6 +11,19 @@
 - **Themes in the More menu** — The **More** dropdown in the toolbar now has a **Themes** submenu listing every available theme with the current one ticked, plus **Create Theme…** at the bottom. The same list is still in the View menu.
 - **Skin browser now uses SkinMC** — **Browse skins** in the skin manager now loads its catalog from skinmc.net instead of crafty.gg, and searching a player name looks up that player's current skin from Mojang directly. If the SkinMC catalog cannot be reached, the browser falls back to a list of well-known players so it still opens. The cape browser is unchanged: it still looks capes up on crafty.gg, now using the SkinMC catalog's players as its starting point.
 
+## v10.2.2
+
+**Fixes your chosen skin not showing on localhost and other offline-mode servers, explains what other players can and cannot see, and hides your system user name in log files too.**
+
+**Fixed:**
+
+- **Chosen skin ignored on localhost and LAN servers** — On a server running in offline mode, the game identifies you by a UUID worked out from your player name, which is not the UUID your skin is filed under in the launcher (and never matches it for an account that was renamed). The skin lookup found nothing and Minecraft showed the default skin instead of the one picked in **Manage Skins**. The launcher now tells the skin agent both identities, so your chosen skin is served for either one.
+- **System user name in log files** — The user name of your computer was only hidden when a log was copied or uploaded. It is now also hidden in the launcher's own log files, in the in-app console, and, once the game closes, inside the game's own `latest.log` and other `.log` files, crash reports and `hs_err` files from that run. Paths on any drive letter, paths with escaped backslashes, and the bare user name are covered. The game keeps its log file open while it runs, so those files are cleaned when the game exits.
+
+**Added:**
+
+- **Skin fallback messages** — The launch log now says whether your chosen skin is used or the game will fall back to the default skin because none is selected. The skin agent also notes in the game log when it has no skin for you, and the **Skin Saved** window explains that the skin is visible on your own client only: other players, including friends on your localhost server, see the default skin unless they use a skin mod such as CustomSkinLoader that has your skin file, or a skin server.
+
 ## v10.2.1
 
 **Fixes the Java download failing with "Access denied" on Windows, and makes file errors easier to understand in every language.**
@@ -342,7 +355,7 @@
 - **Faster first-run translations** — The window now appears right away and switches to your language as soon as it finishes downloading, instead of holding back the UI.
 - **Quieter update checks** — A failed update check no longer disturbs startup: it just leaves a short note in the status bar, and a failed check can never take the launcher down with it.
 - **Remembered window sizes** — More windows (About, version pickers, export and copy dialogs, the network error window and others) now reopen at the size you left them.
-- **Windows Qt pinned to 6.11.2** — Qt 6.12.0 is unstable and breaks on some devices, so the Windows build now stays on 6.11.2 instead of the newest version MSYS2 ships. The build fails if the pin does not take effect.
+- **Windows Qt pinned to 6.12.1** — The Windows build stays on Qt 6.12.1 instead of allowing MSYS2's newest Qt package set to change between runs. The build fails if the pin does not take effect.
 
 
 **Fixed:**

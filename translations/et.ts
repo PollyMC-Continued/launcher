@@ -937,7 +937,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Uuendus õnnestus</translation>
     </message>
     <message>
-        <location filename="../launcher/Application.cpp" line="+1379"/>
+        <location filename="../launcher/Application.cpp" line="+1382"/>
         <source>Incompatible system configuration</source>
         <translation>Ühildumatu süsteemiseadistus</translation>
     </message>
@@ -6590,7 +6590,7 @@ They may still work, but if the game crashes, update or remove them first.</sour
 <context>
     <name>Java::ManifestDownloadTask</name>
     <message>
-        <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+40"/>
+        <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+43"/>
         <source>Downloading Java</source>
         <translation>Java allalaadimine</translation>
     </message>
@@ -7361,7 +7361,7 @@ Recent Minecraft versions need a working OpenGL driver. Without one, the game us
 <context>
     <name>LaunchTask</name>
     <message>
-        <location filename="../launcher/launch/LaunchTask.cpp" line="+210"/>
+        <location filename="../launcher/launch/LaunchTask.cpp" line="+213"/>
         <source>Stopped watching the game log because the log length surpassed %1 lines.
 You may have to fix your mods because the game is still logging to files and likely wasting harddrive space at an alarming rate!</source>
         <translation type="unfinished"></translation>
@@ -7658,13 +7658,13 @@ You may have to fix your mods because the game is still logging to files and lik
 <context>
     <name>LauncherPartLaunch</name>
     <message>
-        <location filename="../launcher/minecraft/launch/LauncherPartLaunch.cpp" line="+234"/>
-        <location line="+13"/>
+        <location filename="../launcher/minecraft/launch/LauncherPartLaunch.cpp" line="+255"/>
+        <location line="+20"/>
         <source>Game crashed.</source>
         <translation>Mäng jooksis kokku.</translation>
     </message>
     <message>
-        <location line="-164"/>
+        <location line="-186"/>
         <source>Launcher library could not be found. Please check your installation.</source>
         <translation>Käivitaja teeki ei leitud. Palun kontrolli oma paigaldust.</translation>
     </message>
@@ -7679,7 +7679,20 @@ You may have to fix your mods because the game is still logging to files and lik
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+76"/>
+        <location line="+44"/>
+        <source>Skin: the skin you picked in Manage Skins is used on this client, in singleplayer and on servers that run in offline mode (including localhost and LAN servers).
+Other players cannot see it. They get the default skin unless they use a skin mod such as CustomSkinLoader that has your skin file, or a skin server.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Skin: no skin is selected for this offline account, so the game will show the default skin. Pick one in Accounts &gt; Manage Skins.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+41"/>
         <source>The wrapper command &quot;%1&quot; couldn&apos;t be found.</source>
         <translation>Ümbriskäsklust &quot;%1&quot; ei leitud.</translation>
     </message>
@@ -7690,7 +7703,7 @@ You may have to fix your mods because the game is still logging to files and lik
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-130"/>
+        <location line="-145"/>
         <source>Legacy launcher library could not be found. Please check your installation.</source>
         <translation>Pärandkäivitaja teeki ei leitud. Palun kontrolli oma paigaldust.</translation>
     </message>
@@ -16475,7 +16488,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+329"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+333"/>
         <source>You are about to delete &quot;%1&quot;.
 Are you sure?</source>
         <translation>Oled kustutamas &quot;%1&quot;.
@@ -16487,7 +16500,7 @@ Kas oled kindel?</translation>
         <translation>Mudel</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-382"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-386"/>
         <source>Download capes</source>
         <translation>Laadi keepe alla</translation>
     </message>
@@ -16502,7 +16515,7 @@ Kas oled kindel?</translation>
         <translation>&amp;Nimeta välimus ümber</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+373"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+377"/>
         <source>Can not delete skin that is in use.</source>
         <translation>Kasutatavat välimust ei saa kustutada.</translation>
     </message>
@@ -16517,7 +16530,7 @@ Kas oled kindel?</translation>
         <translation>Välimuse üleslaadimine ebaõnnestus!</translation>
     </message>
     <message>
-        <location line="-380"/>
+        <location line="-384"/>
         <location line="+8"/>
         <source>Skin Import</source>
         <translation type="unfinished"></translation>
@@ -16634,12 +16647,7 @@ Kas oled kindel?</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+1"/>
-        <source>Skin saved for singleplayer. Note: other players in multiplayer will not see your skin unless the server has CustomSkinLoader installed.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+10"/>
+        <location line="+15"/>
         <source>Could not refresh the account login.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16719,7 +16727,7 @@ Kas oled kindel?</translation>
         <translation>Välimuse kustutamine</translation>
     </message>
     <message>
-        <location line="-331"/>
+        <location line="-335"/>
         <source>No Cape</source>
         <translation>Keep puudub</translation>
     </message>
@@ -16727,7 +16735,7 @@ Kas oled kindel?</translation>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="-247"/>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+235"/>
         <location line="+6"/>
-        <location line="+45"/>
+        <location line="+49"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation>Välimuse üleslaadimine</translation>
@@ -16742,12 +16750,12 @@ Kas oled kindel?</translation>
         <translation type="vanished">Impordi URL</translation>
     </message>
     <message>
-        <location line="-435"/>
+        <location line="-439"/>
         <source>Select Skin Texture</source>
         <translation>Vali välimuse tekstuur</translation>
     </message>
     <message>
-        <location line="+492"/>
+        <location line="+496"/>
         <source>Confirm Deletion</source>
         <translation>Kinnita kustutamist</translation>
     </message>
@@ -16804,18 +16812,25 @@ Kas oled kindel?</translation>
         <translation type="vanished">Lähtesta välimus</translation>
     </message>
     <message>
-        <location line="-587"/>
-        <location line="+504"/>
+        <location line="-591"/>
+        <location line="+508"/>
         <source>Reset skin</source>
         <translation>Lähtesta välimus</translation>
     </message>
     <message>
-        <location line="-92"/>
+        <location line="-96"/>
         <source>Skin file does not exist!</source>
         <translation>Välimuse fail puudub!</translation>
     </message>
     <message>
-        <location line="+55"/>
+        <location line="+41"/>
+        <source>Skin saved. It will show on your own client, in singleplayer and on servers running in offline mode, including localhost and LAN servers.
+
+Other players cannot see it: they get the default skin unless they use a skin mod such as CustomSkinLoader that has your skin file, or a skin server. If your skin is not showing for you, check that it is selected here for this account and launch the game again.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+18"/>
         <source>Change skin</source>
         <translation>Muuda välimust</translation>
     </message>
@@ -16825,12 +16840,12 @@ Kas oled kindel?</translation>
         <translation>Nimeta valitud välimus ümber</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-388"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-392"/>
         <source>Selected file is not a valid skin</source>
         <translation>Valitud fail ei ole kehtiv välimus</translation>
     </message>
     <message>
-        <location line="+519"/>
+        <location line="+523"/>
         <source>Unable to download the skin: &apos;%1&apos;.</source>
         <translation type="unfinished"></translation>
     </message>

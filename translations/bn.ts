@@ -944,7 +944,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">আপডেট সফল হয়েছে</translation>
     </message>
     <message>
-        <location filename="../launcher/Application.cpp" line="+1379"/>
+        <location filename="../launcher/Application.cpp" line="+1382"/>
         <source>Incompatible system configuration</source>
         <translation>সিস্টেম কনফিগারেশনের সাথে ইনকম্প্যাটিবল</translation>
     </message>
@@ -6654,7 +6654,7 @@ They may still work, but if the game crashes, update or remove them first.</sour
 <context>
     <name>Java::ManifestDownloadTask</name>
     <message>
-        <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+40"/>
+        <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+43"/>
         <source>Downloading Java</source>
         <translation>Java ডাউনলোড করা হচ্ছে</translation>
     </message>
@@ -7446,7 +7446,7 @@ Recent Minecraft versions need a working OpenGL driver. Without one, the game us
 <context>
     <name>LaunchTask</name>
     <message>
-        <location filename="../launcher/launch/LaunchTask.cpp" line="+210"/>
+        <location filename="../launcher/launch/LaunchTask.cpp" line="+213"/>
         <source>Stopped watching the game log because the log length surpassed %1 lines.
 You may have to fix your mods because the game is still logging to files and likely wasting harddrive space at an alarming rate!</source>
         <translation>লগের দৈর্ঘ্য %1 লাইন অতিক্রম করায় গেমের লগ পর্যবেক্ষণ বন্ধ করা হয়েছে।
@@ -7862,7 +7862,7 @@ Flatseal এর মাধ্যমে %1 কে এতে প্রবেশে�
 <context>
     <name>LauncherPartLaunch</name>
     <message>
-        <location filename="../launcher/minecraft/launch/LauncherPartLaunch.cpp" line="+83"/>
+        <location filename="../launcher/minecraft/launch/LauncherPartLaunch.cpp" line="+89"/>
         <source>Launcher library could not be found. Please check your installation.</source>
         <translation>লঞ্চার লাইব্রেরি খুঁজে পাওয়া যায়নি। অনুগ্রহ করে আপনার ইনস্টলেশন পরীক্ষা করুন।</translation>
     </message>
@@ -7882,7 +7882,20 @@ Flatseal এর মাধ্যমে %1 কে এতে প্রবেশে�
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+76"/>
+        <location line="+44"/>
+        <source>Skin: the skin you picked in Manage Skins is used on this client, in singleplayer and on servers that run in offline mode (including localhost and LAN servers).
+Other players cannot see it. They get the default skin unless they use a skin mod such as CustomSkinLoader that has your skin file, or a skin server.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Skin: no skin is selected for this offline account, so the game will show the default skin. Pick one in Accounts &gt; Manage Skins.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+41"/>
         <source>The wrapper command &quot;%1&quot; couldn&apos;t be found.</source>
         <translation>র‍্যাপার কমান্ড &quot;%1&quot; খুঁজে পাওয়া যায়নি।</translation>
     </message>
@@ -7899,7 +7912,7 @@ Flatseal এর মাধ্যমে %1 কে এতে প্রবেশে�
     </message>
     <message>
         <location line="+9"/>
-        <location line="+13"/>
+        <location line="+20"/>
         <source>Game crashed.</source>
         <translation>গেম ক্র্যাশ করেছে।</translation>
     </message>
@@ -16953,12 +16966,11 @@ Are you sure?</source>
         <translation>স্কিন সংরক্ষিত হয়েছে</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Skin saved for singleplayer. Note: other players in multiplayer will not see your skin unless the server has CustomSkinLoader installed.</source>
-        <translation>সিঙ্গেলপ্লেয়ারের জন্য স্কিন সংরক্ষিত হয়েছে। মনে রাখবেন: সার্ভারে CustomSkinLoader ইনস্টল না থাকলে মাল্টিপ্লেয়ারে অন্য খেলোয়াড়রা আপনার স্কিন দেখতে পাবেন না।</translation>
+        <translation type="vanished">সিঙ্গেলপ্লেয়ারের জন্য স্কিন সংরক্ষিত হয়েছে। মনে রাখবেন: সার্ভারে CustomSkinLoader ইনস্টল না থাকলে মাল্টিপ্লেয়ারে অন্য খেলোয়াড়রা আপনার স্কিন দেখতে পাবেন না।</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+15"/>
         <source>Could not refresh the account login.</source>
         <translation>অ্যাকাউন্টের লগ ইন রিফ্রেশ করা যায়নি।</translation>
     </message>
@@ -16973,13 +16985,13 @@ Are you sure?</source>
         <translation>স্কিন আপলোড করা যায়নি!</translation>
     </message>
     <message>
-        <location line="-478"/>
-        <location line="+504"/>
+        <location line="-482"/>
+        <location line="+508"/>
         <source>Reset skin</source>
         <translation>স্কিন রিসেট করুন</translation>
     </message>
     <message>
-        <location line="-505"/>
+        <location line="-509"/>
         <source>Open skins folder</source>
         <translation type="unfinished"></translation>
     </message>
@@ -17058,7 +17070,14 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+89"/>
+        <location line="+34"/>
+        <source>Skin saved. It will show on your own client, in singleplayer and on servers running in offline mode, including localhost and LAN servers.
+
+Other players cannot see it: they get the default skin unless they use a skin mod such as CustomSkinLoader that has your skin file, or a skin server. If your skin is not showing for you, check that it is selected here for this account and launch the game again.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
         <source>Skin Delete</source>
         <translation>স্কিন মুছে ফেলা</translation>
     </message>
@@ -17178,9 +17197,9 @@ Are you sure?</source>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="+14"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-322"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-326"/>
         <location line="+6"/>
-        <location line="+45"/>
+        <location line="+49"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation>স্কিন আপলোড</translation>
@@ -17202,7 +17221,7 @@ Are you sure?</source>
     </message>
     <message>
         <location line="+10"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-232"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-236"/>
         <source>Cape</source>
         <translation>কেপ</translation>
     </message>
@@ -17351,7 +17370,7 @@ Are you sure?</source>
         <translation>F2</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+328"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+332"/>
         <source>Confirm Deletion</source>
         <translation>মুছিয়া ফেলা নিশ্চিত করুন</translation>
     </message>

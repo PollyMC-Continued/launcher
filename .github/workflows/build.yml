@@ -27,7 +27,7 @@ concurrency:
 
 env:
   ORT_VERSION: "1.22.0"
-  WINDOWS_QT_VERSION: "6.11.2"
+  WINDOWS_QT_VERSION: "6.12.1"
 
 jobs:
   skip-check:
@@ -272,7 +272,7 @@ jobs:
           FILES=()
           MISSING=()
           for pkg in "${PKGS[@]}"; do
-            # Newest packaging revision of the pinned version, e.g. <pkg>-6.11.2-1-any.pkg.tar.zst
+            # Newest packaging revision of the pinned version, e.g. <pkg>-6.12.1-1-any.pkg.tar.zst
             file=$(grep -oE "href=\"${pkg}-${QT_PIN}-[0-9]+-any\.pkg\.tar\.zst\"" /tmp/ucrt64-index.html \
                    | sed -E 's/^href="//; s/"$//' | sort -V | tail -n1 || true)
             if [ -z "$file" ]; then

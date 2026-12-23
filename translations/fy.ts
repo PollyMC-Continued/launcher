@@ -854,7 +854,7 @@ De UUID fan it akkaunt bliuwt itselde, dus wat jo yn singleplayer berikt hawwe e
 <context>
     <name>Application</name>
     <message>
-        <location filename="../launcher/Application.cpp" line="+791"/>
+        <location filename="../launcher/Application.cpp" line="+794"/>
         <source>Cannot display this log since the log length surpassed %1 lines.</source>
         <translation>Kin dit lochboek net werjaan omdat de lingte fan it lochboek %1 rigels oerstiget.</translation>
     </message>
@@ -6468,7 +6468,7 @@ Se kinne noch altyd wurkje, mar as it spul crashet, wurkje se dan earst by of sm
 <context>
     <name>Java::ManifestDownloadTask</name>
     <message>
-        <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+40"/>
+        <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+43"/>
         <source>Downloading Java</source>
         <translation>Java downloade</translation>
     </message>
@@ -7260,7 +7260,7 @@ Resinte Minecraft-ferzjes hawwe in wurkjende OpenGL-stjoerprogramma nedich. Sûn
 <context>
     <name>LaunchTask</name>
     <message>
-        <location filename="../launcher/launch/LaunchTask.cpp" line="+210"/>
+        <location filename="../launcher/launch/LaunchTask.cpp" line="+213"/>
         <source>Stopped watching the game log because the log length surpassed %1 lines.
 You may have to fix your mods because the game is still logging to files and likely wasting harddrive space at an alarming rate!</source>
         <translation>It folgjen fan de spulloch is stoppe omdat de lochlengte oer %1 rigels gie.
@@ -7680,7 +7680,7 @@ It wurdt oanrekommandearre om %1 tagong derta te jaan fia Flatseal.</translation
 <context>
     <name>LauncherPartLaunch</name>
     <message>
-        <location filename="../launcher/minecraft/launch/LauncherPartLaunch.cpp" line="+83"/>
+        <location filename="../launcher/minecraft/launch/LauncherPartLaunch.cpp" line="+89"/>
         <source>Launcher library could not be found. Please check your installation.</source>
         <translation>Launcher-bibleteek koe net fûn wurde. Kontrolearje jo ynstallaasje.</translation>
     </message>
@@ -7700,7 +7700,20 @@ It wurdt oanrekommandearre om %1 tagong derta te jaan fia Flatseal.</translation
         <translation>Koe de Windows GPU-foarkar foar dizze Java-ynstallaasje net wiskje; wurdt dochs start.</translation>
     </message>
     <message>
-        <location line="+76"/>
+        <location line="+44"/>
+        <source>Skin: the skin you picked in Manage Skins is used on this client, in singleplayer and on servers that run in offline mode (including localhost and LAN servers).
+Other players cannot see it. They get the default skin unless they use a skin mod such as CustomSkinLoader that has your skin file, or a skin server.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Skin: no skin is selected for this offline account, so the game will show the default skin. Pick one in Accounts &gt; Manage Skins.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+41"/>
         <source>The wrapper command &quot;%1&quot; couldn&apos;t be found.</source>
         <translation>It wrapperkommando &quot;%1&quot; koe net fûn wurde.</translation>
     </message>
@@ -7712,7 +7725,7 @@ It wurdt oanrekommandearre om %1 tagong derta te jaan fia Flatseal.</translation
     </message>
     <message>
         <location line="+9"/>
-        <location line="+13"/>
+        <location line="+20"/>
         <source>Game crashed.</source>
         <translation>It spul is crasht.</translation>
     </message>
@@ -16125,7 +16138,7 @@ Binne jo wis?</translation>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="+14"/>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+562"/>
         <location line="+6"/>
-        <location line="+45"/>
+        <location line="+49"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation>Skin-upload</translation>
@@ -16147,7 +16160,7 @@ Binne jo wis?</translation>
     </message>
     <message>
         <location line="+10"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-232"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-236"/>
         <source>Cape</source>
         <translation>Kaap</translation>
     </message>
@@ -16336,12 +16349,11 @@ Binne jo wis?</translation>
         <translation>Skin bewarre</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Skin saved for singleplayer. Note: other players in multiplayer will not see your skin unless the server has CustomSkinLoader installed.</source>
-        <translation>Skin bewarre foar singleplayer. Tink derom: oare spilers yn multiplayer sille jo skin net sjen, of de server moat CustomSkinLoader ynstallearre hawwe.</translation>
+        <translation type="vanished">Skin bewarre foar singleplayer. Tink derom: oare spilers yn multiplayer sille jo skin net sjen, of de server moat CustomSkinLoader ynstallearre hawwe.</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+15"/>
         <source>Could not refresh the account login.</source>
         <translation>Koe it ynloggen fan it akkaunt net fernije.</translation>
     </message>
@@ -16356,13 +16368,13 @@ Binne jo wis?</translation>
         <translation>It uploaden fan de skin is mislearre!</translation>
     </message>
     <message>
-        <location line="-478"/>
-        <location line="+504"/>
+        <location line="-482"/>
+        <location line="+508"/>
         <source>Reset skin</source>
         <translation>Skin weromsette</translation>
     </message>
     <message>
-        <location line="-505"/>
+        <location line="-509"/>
         <source>Open skins folder</source>
         <translation>Skins-map iepenje</translation>
     </message>
@@ -16441,7 +16453,14 @@ Binne jo wis?</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+89"/>
+        <location line="+34"/>
+        <source>Skin saved. It will show on your own client, in singleplayer and on servers running in offline mode, including localhost and LAN servers.
+
+Other players cannot see it: they get the default skin unless they use a skin mod such as CustomSkinLoader that has your skin file, or a skin server. If your skin is not showing for you, check that it is selected here for this account and launch the game again.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+59"/>
         <source>Skin Delete</source>
         <translation>Skin fuortsmiten</translation>
     </message>

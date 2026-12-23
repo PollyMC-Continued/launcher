@@ -41,6 +41,7 @@
  */
 
 #include "Application.h"
+#include "logs/AnonymizeLog.h"
 
 #include "BuildConfig.h"
 #include "CrashMarker.h"
@@ -285,6 +286,7 @@ void appDebugOutput(QtMsgType type, const QMessageLogContext& context, const QSt
     }
 
     QString out = qFormatLogMessage(type, context, msg);
+    anonymizeLog(out);  // the system user name never reaches the log file, only the redacted text does
     if (APPLICATION->logModel) {
         APPLICATION->logModel->append(MessageLevel::fromQtMsgType(type), out);
     }
@@ -297,6 +299,7 @@ void appDebugOutput(QtMsgType type, const QMessageLogContext& context, const QSt
         // format ansi for console;
         qSetMessagePattern(ansiLogFormat);
         out = qFormatLogMessage(type, context, msg);
+        anonymizeLog(out);
         out += QChar::LineFeed;
     }
 

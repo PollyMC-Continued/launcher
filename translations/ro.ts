@@ -946,7 +946,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Actualizarea a Reușit</translation>
     </message>
     <message>
-        <location filename="../launcher/Application.cpp" line="+1379"/>
+        <location filename="../launcher/Application.cpp" line="+1382"/>
         <source>Incompatible system configuration</source>
         <translation>Configurație sistem incompatibilă</translation>
     </message>
@@ -6759,7 +6759,7 @@ They may still work, but if the game crashes, update or remove them first.</sour
 <context>
     <name>Java::ManifestDownloadTask</name>
     <message>
-        <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+40"/>
+        <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+43"/>
         <source>Downloading Java</source>
         <translation>Se descarcă Java</translation>
     </message>
@@ -7563,7 +7563,7 @@ Dorești să joci versiunea demo?</translation>
 <context>
     <name>LaunchTask</name>
     <message>
-        <location filename="../launcher/launch/LaunchTask.cpp" line="+210"/>
+        <location filename="../launcher/launch/LaunchTask.cpp" line="+213"/>
         <source>Stopped watching the game log because the log length surpassed %1 lines.
 You may have to fix your mods because the game is still logging to files and likely wasting harddrive space at an alarming rate!</source>
         <translation>S-a oprit citirea jurnalului de joc deoarece lungimea lui a depășit %1 linii.
@@ -8003,13 +8003,13 @@ Garantarea accesului la %1 pentru el via Flatseal este recomandat.</translation>
 <context>
     <name>LauncherPartLaunch</name>
     <message>
-        <location filename="../launcher/minecraft/launch/LauncherPartLaunch.cpp" line="+234"/>
-        <location line="+13"/>
+        <location filename="../launcher/minecraft/launch/LauncherPartLaunch.cpp" line="+255"/>
+        <location line="+20"/>
         <source>Game crashed.</source>
         <translation>Jocul a dat &quot;crash&quot;.</translation>
     </message>
     <message>
-        <location line="-164"/>
+        <location line="-186"/>
         <source>Launcher library could not be found. Please check your installation.</source>
         <translation>Arhiva launcherului nu a putut fi găsită. Te rugăm verifică-ți instalarea.</translation>
     </message>
@@ -8024,7 +8024,20 @@ Garantarea accesului la %1 pentru el via Flatseal este recomandat.</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+76"/>
+        <location line="+44"/>
+        <source>Skin: the skin you picked in Manage Skins is used on this client, in singleplayer and on servers that run in offline mode (including localhost and LAN servers).
+Other players cannot see it. They get the default skin unless they use a skin mod such as CustomSkinLoader that has your skin file, or a skin server.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Skin: no skin is selected for this offline account, so the game will show the default skin. Pick one in Accounts &gt; Manage Skins.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+41"/>
         <source>The wrapper command &quot;%1&quot; couldn&apos;t be found.</source>
         <translation>Comanda wrapper &quot;%1&quot; nu a putut fi găsită.</translation>
     </message>
@@ -8034,12 +8047,12 @@ Garantarea accesului la %1 pentru el via Flatseal este recomandat.</translation>
         <translation type="vanished">Nu s-a putut porni Minecraft!</translation>
     </message>
     <message>
-        <location line="-103"/>
+        <location line="-118"/>
         <source>Legacy launcher library could not be found. Please check your installation.</source>
         <translation>Biblioteca de lansare veche nu a putut fi găsită. Vă rugăm să verificați instalația.</translation>
     </message>
     <message>
-        <location line="+130"/>
+        <location line="+145"/>
         <source>Could not launch Minecraft: %1</source>
         <extracomment>Error message displayed if instace can&apos;t start</extracomment>
         <translation>Nu s-a putut porni Minecraft: %1</translation>
@@ -17391,7 +17404,7 @@ Sunteți sigur(ă)?</translation>
         <translation>Răsfoiește și folosește skin-uri publicate online</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+329"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+333"/>
         <source>You are about to delete &quot;%1&quot;.
 Are you sure?</source>
         <translation>Sunteți pe punctul de a șterge „%1”.
@@ -17403,7 +17416,7 @@ Sunteți sigur(ă)?</translation>
         <translation>Model</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-382"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-386"/>
         <source>Download capes</source>
         <translation>Descarcă pelerină</translation>
     </message>
@@ -17413,7 +17426,7 @@ Sunteți sigur(ă)?</translation>
         <translation>Stergeți skin-ul selectat</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+516"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+520"/>
         <source>user id is empty</source>
         <translation>id-ul utilizatorului este gol</translation>
     </message>
@@ -17443,7 +17456,7 @@ Sunteți sigur(ă)?</translation>
         <translation>Încărcarea skin-ului a eșuat!</translation>
     </message>
     <message>
-        <location line="-380"/>
+        <location line="-384"/>
         <location line="+8"/>
         <source>Skin Import</source>
         <translation>Importă Skin</translation>
@@ -17560,12 +17573,11 @@ Sunteți sigur(ă)?</translation>
         <translation>Skin Salvat</translation>
     </message>
     <message>
-        <location line="+1"/>
         <source>Skin saved for singleplayer. Note: other players in multiplayer will not see your skin unless the server has CustomSkinLoader installed.</source>
-        <translation>Skin salvat pentru singleplayer. Notă: ceilalți jucători în multiplayer nu vor vedea skin-ul dumneavoastră decât dacă serverul are instalat CustomSkinLoader.</translation>
+        <translation type="vanished">Skin salvat pentru singleplayer. Notă: ceilalți jucători în multiplayer nu vor vedea skin-ul dumneavoastră decât dacă serverul are instalat CustomSkinLoader.</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+15"/>
         <source>Could not refresh the account login.</source>
         <translation>Autentificarea contului nu a putut fi reîmprospătată.</translation>
     </message>
@@ -17613,20 +17625,20 @@ Sunteți sigur(ă)?</translation>
         <translation>nu s-a reușit descărcarea skinului</translation>
     </message>
     <message>
-        <location line="-504"/>
+        <location line="-508"/>
         <source>No Cape</source>
         <translation>Fără pelerină</translation>
     </message>
     <message>
-        <location line="+556"/>
+        <location line="+560"/>
         <source>Username not found</source>
         <translation>Numele de utilizator nu a fost găsit</translation>
     </message>
     <message>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="-247"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-321"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-325"/>
         <location line="+6"/>
-        <location line="+45"/>
+        <location line="+49"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation>Încarcă skin</translation>
@@ -17648,12 +17660,12 @@ Sunteți sigur(ă)?</translation>
         <translation type="vanished">Importă URL</translation>
     </message>
     <message>
-        <location line="-661"/>
+        <location line="-665"/>
         <source>Select Skin Texture</source>
         <translation>Selectează o Textură de Skin</translation>
     </message>
     <message>
-        <location line="+492"/>
+        <location line="+496"/>
         <source>Confirm Deletion</source>
         <translation>Confirmă Ștergerea</translation>
     </message>
@@ -17697,7 +17709,14 @@ Sunteți sigur(ă)?</translation>
         <translation>nu s-a putut analiza răspunsul la solicitarea de obținere a UUID-ului utilizatorului</translation>
     </message>
     <message>
-        <location line="-188"/>
+        <location line="-256"/>
+        <source>Skin saved. It will show on your own client, in singleplayer and on servers running in offline mode, including localhost and LAN servers.
+
+Other players cannot see it: they get the default skin unless they use a skin mod such as CustomSkinLoader that has your skin file, or a skin server. If your skin is not showing for you, check that it is selected here for this account and launch the game again.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+68"/>
         <source>Context menu</source>
         <translation>Meniu contextual</translation>
     </message>
@@ -17711,8 +17730,8 @@ Sunteți sigur(ă)?</translation>
         <translation type="vanished">Resetare skin</translation>
     </message>
     <message>
-        <location line="-587"/>
-        <location line="+504"/>
+        <location line="-591"/>
+        <location line="+508"/>
         <source>Reset skin</source>
         <translation>Resetare skin</translation>
     </message>
@@ -17722,12 +17741,12 @@ Sunteți sigur(ă)?</translation>
         <translation>Previzualizare Elytra</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-92"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-96"/>
         <source>Skin file does not exist!</source>
         <translation>Fișierul skin-ului nu există!</translation>
     </message>
     <message>
-        <location line="+55"/>
+        <location line="+59"/>
         <source>Change skin</source>
         <translation>Schimbă skin-ul</translation>
     </message>
@@ -17737,12 +17756,12 @@ Sunteți sigur(ă)?</translation>
         <translation>Redenumire skin-ul selectat</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-388"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-392"/>
         <source>Selected file is not a valid skin</source>
         <translation>Fișierul selectat nu este un skin valid</translation>
     </message>
     <message>
-        <location line="+576"/>
+        <location line="+580"/>
         <source>Download user skin</source>
         <translation>Descarcă skin-ul utilizator</translation>
     </message>

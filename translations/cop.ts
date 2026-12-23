@@ -858,7 +858,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
 <context>
     <name>Application</name>
     <message>
-        <location filename="../launcher/Application.cpp" line="+487"/>
+        <location filename="../launcher/Application.cpp" line="+490"/>
         <source>Could not create data folder</source>
         <translation>Ⲙ̀ⲡⲉϥϣ̀ϫⲟⲙ ⲉ̀ⲑⲁⲙⲓⲟ ⲙ̀ⲡⲓⲫⲁⲕⲉⲗⲟⲥ ⲛ̀ⲧⲉ ⲛⲓⲇⲁⲧⲁ</translation>
     </message>
@@ -6472,7 +6472,7 @@ They may still work, but if the game crashes, update or remove them first.</sour
 <context>
     <name>Java::ManifestDownloadTask</name>
     <message>
-        <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+40"/>
+        <location filename="../launcher/java/download/ManifestDownloadTask.cpp" line="+43"/>
         <source>Downloading Java</source>
         <translation>Ⲛ̀ϥ̀ϭⲓ ⲛ̀Java</translation>
     </message>
@@ -7264,7 +7264,7 @@ Recent Minecraft versions need a working OpenGL driver. Without one, the game us
 <context>
     <name>LaunchTask</name>
     <message>
-        <location filename="../launcher/launch/LaunchTask.cpp" line="+210"/>
+        <location filename="../launcher/launch/LaunchTask.cpp" line="+213"/>
         <source>Stopped watching the game log because the log length surpassed %1 lines.
 You may have to fix your mods because the game is still logging to files and likely wasting harddrive space at an alarming rate!</source>
         <translation>Ⲁϥⲟϩⲓ ⲉ̀ⲛⲁⲩ ⲉ̀ⲡⲓⲗⲟⲅ ⲛ̀ⲥⲱⲃⲓ ⲉ̀ⲃⲟⲗ ϫⲉ ⲡϣⲓⲏ ⲙ̀ⲡⲓⲗⲟⲅ ⲁϥⲉⲣϩⲟⲩⲟ ⲉ̀%1 ⲛ̀ⲥⲧⲓⲭⲟⲥ.
@@ -7684,7 +7684,7 @@ Granting %1 access to it via Flatseal is recommended.</source>
 <context>
     <name>LauncherPartLaunch</name>
     <message>
-        <location filename="../launcher/minecraft/launch/LauncherPartLaunch.cpp" line="+83"/>
+        <location filename="../launcher/minecraft/launch/LauncherPartLaunch.cpp" line="+89"/>
         <source>Launcher library could not be found. Please check your installation.</source>
         <translation>Ⲙ̀ⲡⲟⲩϣ̀ϫⲓⲙⲓ ⲛ̀ϯⲃⲓⲃⲗⲓⲟⲑⲏⲕⲏ ⲛ̀ⲣⲉϥϩⲓⲟⲩⲓ. Ⲁⲣⲓϩ̀ⲙⲟⲧ ϫⲉⲙⲡϣⲓⲛⲓ ⲙ̀ⲡⲉⲕⲧⲁϩⲟ ⲉ̀ⲣⲁⲧϥ.</translation>
     </message>
@@ -7704,7 +7704,20 @@ Granting %1 access to it via Flatseal is recommended.</source>
         <translation>Ⲙ̀ⲡⲉϥϣ̀ϫⲟⲙ ⲉ̀ⲧⲟⲩⲃⲟ ⲙ̀ⲡⲓⲥⲱⲧⲡ ⲛ̀GPU ⲛ̀ⲧⲉ Windows ⲉⲑⲃⲉ ⲡⲁⲓⲧⲁϩⲟ ⲉ̀ⲣⲁⲧϥ ⲛ̀Java; ϥ̀ϩⲓⲟⲩⲓ ⲡⲁⲛⲧⲱⲥ.</translation>
     </message>
     <message>
-        <location line="+76"/>
+        <location line="+44"/>
+        <source>Skin: the skin you picked in Manage Skins is used on this client, in singleplayer and on servers that run in offline mode (including localhost and LAN servers).
+Other players cannot see it. They get the default skin unless they use a skin mod such as CustomSkinLoader that has your skin file, or a skin server.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Skin: no skin is selected for this offline account, so the game will show the default skin. Pick one in Accounts &gt; Manage Skins.
+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+41"/>
         <source>The wrapper command &quot;%1&quot; couldn&apos;t be found.</source>
         <translation>Ⲡⲓⲟⲩⲁϩⲥⲁϩⲛⲓ ⲛ̀ⲣⲉϥⲕⲱⲗ &quot;%1&quot; ⲙ̀ⲡⲟⲩϣ̀ϫⲉⲙϥ.</translation>
     </message>
@@ -7716,7 +7729,7 @@ Granting %1 access to it via Flatseal is recommended.</source>
     </message>
     <message>
         <location line="+9"/>
-        <location line="+13"/>
+        <location line="+20"/>
         <source>Game crashed.</source>
         <translation>Ⲁϥⲕⲟⲩⲣ ⲡⲓⲥⲱⲃⲓ.</translation>
     </message>
@@ -16129,7 +16142,7 @@ Are you sure?</source>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.ui" line="+14"/>
         <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+562"/>
         <location line="+6"/>
-        <location line="+45"/>
+        <location line="+49"/>
         <location line="+15"/>
         <source>Skin Upload</source>
         <translation>Ⲧⲁⲗⲟ ⲛ̀Ϣⲁⲣ</translation>
@@ -16151,7 +16164,7 @@ Are you sure?</source>
     </message>
     <message>
         <location line="+10"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-232"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="-236"/>
         <source>Cape</source>
         <translation>Ⲭ̀ⲗⲁⲙⲓⲥ</translation>
     </message>
@@ -16278,12 +16291,12 @@ Are you sure?</source>
     </message>
     <message>
         <location line="+1"/>
-        <location line="+504"/>
+        <location line="+508"/>
         <source>Reset skin</source>
         <translation>Ⲧⲁⲥⲑⲟ ⲙ̀ⲡⲓϣⲁⲣ</translation>
     </message>
     <message>
-        <location line="-501"/>
+        <location line="-505"/>
         <source>Close</source>
         <translation>Ⲙⲁϣⲑⲁⲙ</translation>
     </message>
@@ -16426,11 +16439,17 @@ Are you sure?</source>
     </message>
     <message>
         <location line="+1"/>
-        <source>Skin saved for singleplayer. Note: other players in multiplayer will not see your skin unless the server has CustomSkinLoader installed.</source>
-        <translation>Ⲁⲩⲧⲟⲩϫⲟ ⲙ̀ⲡⲓϣⲁⲣ ⲉⲑⲃⲉ ⲟⲩⲣⲉϥⲥⲱⲃⲓ ⲙ̀ⲙⲁⲩⲁⲧϥ. Ⲙⲁⲓⲁϯ: ϩⲁⲛⲕⲉⲣⲉϥⲥⲱⲃⲓ ϧⲉⲛ ⲟⲩⲙⲏϣ ⲛ̀ⲣⲉϥⲥⲱⲃⲓ ⲛ̀ⲥⲉⲛⲁⲛⲁⲩ ⲁⲛ ⲉ̀ⲡⲉⲕϣⲁⲣ ⲓⲥϫⲉ ⲙ̀ⲡⲉ ⲡⲓⲥⲉⲣⲃⲉⲣ ⲧⲁϩⲟ ⲉ̀ⲣⲁⲧϥ ⲛ̀CustomSkinLoader.</translation>
+        <source>Skin saved. It will show on your own client, in singleplayer and on servers running in offline mode, including localhost and LAN servers.
+
+Other players cannot see it: they get the default skin unless they use a skin mod such as CustomSkinLoader that has your skin file, or a skin server. If your skin is not showing for you, check that it is selected here for this account and launch the game again.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+10"/>
+        <source>Skin saved for singleplayer. Note: other players in multiplayer will not see your skin unless the server has CustomSkinLoader installed.</source>
+        <translation type="vanished">Ⲁⲩⲧⲟⲩϫⲟ ⲙ̀ⲡⲓϣⲁⲣ ⲉⲑⲃⲉ ⲟⲩⲣⲉϥⲥⲱⲃⲓ ⲙ̀ⲙⲁⲩⲁⲧϥ. Ⲙⲁⲓⲁϯ: ϩⲁⲛⲕⲉⲣⲉϥⲥⲱⲃⲓ ϧⲉⲛ ⲟⲩⲙⲏϣ ⲛ̀ⲣⲉϥⲥⲱⲃⲓ ⲛ̀ⲥⲉⲛⲁⲛⲁⲩ ⲁⲛ ⲉ̀ⲡⲉⲕϣⲁⲣ ⲓⲥϫⲉ ⲙ̀ⲡⲉ ⲡⲓⲥⲉⲣⲃⲉⲣ ⲧⲁϩⲟ ⲉ̀ⲣⲁⲧϥ ⲛ̀CustomSkinLoader.</translation>
+    </message>
+    <message>
+        <location line="+14"/>
         <source>Could not refresh the account login.</source>
         <translation>Ⲙ̀ⲡⲉϥϣ̀ϫⲟⲙ ⲉ̀ⲉⲣⲃⲉⲣⲓ ⲙ̀ⲡⲓϣⲉ ⲉ̀ϧⲟⲩⲛ ⲛ̀ⲧⲉ ⲡⲓⲗⲟⲅⲟⲥ.</translation>
     </message>
