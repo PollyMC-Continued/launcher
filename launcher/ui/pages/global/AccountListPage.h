@@ -73,6 +73,7 @@ class AccountListPage : public QWidget, public BasePage {
     void on_actionAddMicrosoft_triggered();
     void on_actionAddOffline_triggered();
     void on_actionAddAuthlibInjector_triggered();
+    void on_actionAddElyBy_triggered();
     void on_actionRemove_triggered();
     void on_actionRefresh_triggered();
     void on_actionEditUsername_triggered();

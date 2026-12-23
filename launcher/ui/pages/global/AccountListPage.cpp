@@ -64,7 +64,8 @@ AccountListPage::AccountListPage(QWidget* parent) : QWidget(parent), ui(new Ui::
         QAction* action;
     } const buttons[] = {
         { ui->addMicrosoftButton, ui->actionAddMicrosoft },         { ui->addOfflineButton, ui->actionAddOffline },
-        { ui->addAuthlibInjectorButton, ui->actionAddAuthlibInjector }, { ui->refreshButton, ui->actionRefresh },
+        { ui->addAuthlibInjectorButton, ui->actionAddAuthlibInjector }, { ui->addElyButton, ui->actionAddElyBy },
+        { ui->refreshButton, ui->actionRefresh },
         { ui->editUsernameButton, ui->actionEditUsername },         { ui->removeButton, ui->actionRemove },
         { ui->setDefaultButton, ui->actionSetDefault },             { ui->moveUpButton, ui->actionMoveUp },
         { ui->moveDownButton, ui->actionMoveDown },                 { ui->manageSkinsButton, ui->actionManageSkins },
@@ -74,7 +75,7 @@ AccountListPage::AccountListPage(QWidget* parent) : QWidget(parent), ui(new Ui::
 
     ui->listView->setEmptyString(
         tr("Welcome!\n"
-           "You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get started."));
+           "You can add a Microsoft, offline, Ely.by, or Yggdrasil (authlib-injector) account to get started."));
     ui->listView->setEmptyMode(VersionListView::String);
     ui->listView->setContextMenuPolicy(Qt::CustomContextMenu);
 
@@ -173,6 +174,17 @@ void AccountListPage::on_actionAddOffline_triggered()
 void AccountListPage::on_actionAddAuthlibInjector_triggered()
 {
     auto account = AuthlibInjectorLoginDialog::newAccount(this);
+    if (account) {
+        m_accounts->addAccount(account);
+        if (m_accounts->count() == 1) {
+            m_accounts->setDefaultAccount(account);
+        }
+    }
+}
+
+void AccountListPage::on_actionAddElyBy_triggered()
+{
+    auto account = AuthlibInjectorLoginDialog::newElyAccount(this);
     if (account) {
         m_accounts->addAccount(account);
         if (m_accounts->count() == 1) {

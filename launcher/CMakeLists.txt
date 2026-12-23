@@ -1124,6 +1124,8 @@ SET(LAUNCHER_SOURCES
     ui/dialogs/MSALoginDialog.h
     ui/dialogs/AuthlibInjectorLoginDialog.cpp
     ui/dialogs/AuthlibInjectorLoginDialog.h
+    ui/dialogs/CreateThemeDialog.cpp
+    ui/dialogs/CreateThemeDialog.h
     ui/dialogs/BugReportDialog.cpp
     ui/dialogs/BugReportDialog.h
     ui/dialogs/MyReportsDialog.cpp

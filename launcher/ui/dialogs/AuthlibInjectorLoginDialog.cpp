@@ -6,10 +6,24 @@
 #include <QPushButton>
 #include <QUrl>
 
-AuthlibInjectorLoginDialog::AuthlibInjectorLoginDialog(QWidget* parent)
+namespace {
+// Ely.by's authlib-injector endpoint (verified against account.ely.by).
+const char* kElyByAuthServerUrl = "https://account.ely.by/api/authlib-injector";
+}  // namespace
+
+AuthlibInjectorLoginDialog::AuthlibInjectorLoginDialog(QWidget* parent, const QString& presetServerUrl)
     : QDialog(parent), ui(new Ui::AuthlibInjectorLoginDialog)
 {
     ui->setupUi(this);
+
+    if (!presetServerUrl.isEmpty()) {
+        setWindowTitle(tr("Add Ely.by Account"));
+        ui->labelTitle->setText(tr("Log in with your Ely.by account"));
+        ui->serverUrlEdit->setText(presetServerUrl);
+        ui->serverUrlEdit->hide();
+        ui->hintLabel->setText(
+            tr("If two-factor authentication is on, append :code to your password (for example myPassword:123456)."));
+    }
 
     connect(ui->buttonBox, &QDialogButtonBox::rejected, this, &QDialog::reject);
 
@@ -66,6 +80,14 @@ AuthlibInjectorLoginDialog::~AuthlibInjectorLoginDialog()
 MinecraftAccountPtr AuthlibInjectorLoginDialog::newAccount(QWidget* parent)
 {
     AuthlibInjectorLoginDialog dlg(parent);
+    if (dlg.exec() == QDialog::Accepted)
+        return dlg.m_account;
+    return nullptr;
+}
+
+MinecraftAccountPtr AuthlibInjectorLoginDialog::newElyAccount(QWidget* parent)
+{
+    AuthlibInjectorLoginDialog dlg(parent, QString::fromLatin1(kElyByAuthServerUrl));
     if (dlg.exec() == QDialog::Accepted)
         return dlg.m_account;
     return nullptr;

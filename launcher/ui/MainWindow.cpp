@@ -111,6 +111,7 @@
 #include "ui/dialogs/NewInstanceFromTemplateDialog.h"
 #include "ui/dialogs/SaveTemplateDialog.h"
 #include "ui/dialogs/CreateShortcutDialog.h"
+#include "ui/dialogs/CreateThemeDialog.h"
 #include "ui/dialogs/CustomMessageBox.h"
 #include "ui/dialogs/ExportInstanceDialog.h"
 #include "ui/dialogs/ExportPackDialog.h"
@@ -244,6 +245,8 @@ MainWindow::MainWindow(QWidget* parent) : QMainWindow(parent), ui(new Ui::MainWi
             if (action != ui->actionWhatsNew)
                 ui->actionHelpButton->menu()->addAction(action);
         }
+        ui->actionHelpButton->menu()->addSeparator();
+        ui->actionHelpButton->menu()->addAction(ui->actionChangeTheme);
         helpMenuButton->setPopupMode(QToolButton::InstantPopup);
 
         auto accountMenuButton = dynamic_cast<QToolButton*>(ui->mainToolBar->widgetForAction(ui->actionAccountsButton));
@@ -896,6 +899,13 @@ void MainWindow::updateThemeMenu()
             APPLICATION->settings()->set("ApplicationTheme", theme->id());
         });
     }
+
+    themeMenu->addSeparator();
+    auto* createThemeAction = themeMenu->addAction(tr("Create Theme…"));
+    connect(createThemeAction, &QAction::triggered, this, [this] {
+        if (!CreateThemeDialog::createAndApply(this).isEmpty())
+            updateThemeMenu();
+    });
 
     ui->actionChangeTheme->setMenu(themeMenu);
 }

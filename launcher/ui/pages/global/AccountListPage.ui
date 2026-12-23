@@ -44,6 +44,13 @@
       </widget>
      </item>
      <item>
+      <widget class="QToolButton" name="addElyButton">
+       <property name="toolButtonStyle">
+        <enum>Qt::ToolButtonStyle::ToolButtonTextOnly</enum>
+       </property>
+      </widget>
+     </item>
+     <item>
       <spacer name="actionBarSpacer">
        <property name="orientation">
         <enum>Qt::Orientation::Horizontal</enum>
@@ -162,6 +169,7 @@
    <addaction name="actionAddMicrosoft"/>
    <addaction name="actionAddOffline"/>
    <addaction name="actionAddAuthlibInjector"/>
+   <addaction name="actionAddElyBy"/>
    <addaction name="actionRefresh"/>
    <addaction name="actionEditUsername"/>
    <addaction name="actionRemove"/>
@@ -206,6 +214,14 @@
   <action name="actionAddAuthlibInjector">
    <property name="text">
     <string>Add &amp;Authlib-injector</string>
+   </property>
+  </action>
+  <action name="actionAddElyBy">
+   <property name="text">
+    <string>Add &amp;Ely.by</string>
+   </property>
+   <property name="toolTip">
+    <string>Log in with an Ely.by account</string>
    </property>
   </action>
   <action name="actionRefresh">

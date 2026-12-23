@@ -219,6 +219,7 @@ bool CustomTheme::read(const QString& path, bool& hasCustomLogColors)
                 readAndSetPaletteColor(QPalette::Link, "Link");
                 readAndSetPaletteColor(QPalette::Highlight, "Highlight");
                 readAndSetPaletteColor(QPalette::HighlightedText, "HighlightedText");
+                readAndSetPaletteColor(QPalette::PlaceholderText, "PlaceholderText");
 
                 // fade
                 m_fadeColor = readColor(colorsRoot, "fadeColor");

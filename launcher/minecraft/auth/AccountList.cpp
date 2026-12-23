@@ -357,6 +357,8 @@ QVariant AccountList::data(const QModelIndex& index, int role) const
                             return tr("Offline", "Account type");
                         }
                         case AccountType::AuthlibInjector: {
+                            if (account->accountData()->authServerUrl.contains(QStringLiteral("ely.by")))
+                                return tr("Ely.by", "Account type");
                             return tr("Authlib-Injector", "Account type");
                         }
                     }

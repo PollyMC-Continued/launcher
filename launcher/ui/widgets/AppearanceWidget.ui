@@ -381,6 +381,22 @@
           </spacer>
          </item>
          <item>
+          <widget class="QPushButton" name="createThemeButton">
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Maximum" vsizetype="Fixed">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
+           </property>
+           <property name="toolTip">
+            <string>Make your own theme by picking a few colours — no code needed.</string>
+           </property>
+           <property name="text">
+            <string>Create Theme…</string>
+           </property>
+          </widget>
+         </item>
+         <item>
           <widget class="QPushButton" name="reloadThemesButton">
            <property name="sizePolicy">
             <sizepolicy hsizetype="Maximum" vsizetype="Fixed">

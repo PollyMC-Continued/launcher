@@ -49,6 +49,13 @@
     </widget>
    </item>
    <item>
+    <widget class="QLabel" name="hintLabel">
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+   <item>
     <widget class="QLabel" name="statusLabel">
      <property name="text">
       <string/>

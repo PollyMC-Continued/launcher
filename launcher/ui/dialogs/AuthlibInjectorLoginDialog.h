@@ -15,10 +15,13 @@ class AuthlibInjectorLoginDialog : public QDialog {
    public:
     ~AuthlibInjectorLoginDialog();
     static MinecraftAccountPtr newAccount(QWidget* parent);
+    // Same dialog with the auth server fixed to Ely.by, so the user only
+    // enters their Ely.by username/email and password.
+    static MinecraftAccountPtr newElyAccount(QWidget* parent);
     int exec() override;
 
    private:
-    explicit AuthlibInjectorLoginDialog(QWidget* parent = 0);
+    explicit AuthlibInjectorLoginDialog(QWidget* parent = 0, const QString& presetServerUrl = {});
 
    protected slots:
     void onTaskFailed(QString reason);

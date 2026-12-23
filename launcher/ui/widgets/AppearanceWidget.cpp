@@ -39,6 +39,7 @@
 
 #include <DesktopServices.h>
 #include "BuildConfig.h"
+#include "ui/dialogs/CreateThemeDialog.h"
 #include "ui/pages/global/SettingDescription.h"
 #include "ui/pages/global/SettingRows.h"
 #include "ui/themes/ITheme.h"
@@ -81,6 +82,10 @@ AppearanceWidget::AppearanceWidget(bool themesOnly, QWidget* parent)
     connect(m_ui->widgetStyleFolder, &QPushButton::clicked, this,
             [] { DesktopServices::openPath(APPLICATION->themeManager()->getApplicationThemesFolder().path()); });
     connect(m_ui->reloadThemesButton, &QPushButton::pressed, this, &AppearanceWidget::loadThemeSettings);
+    connect(m_ui->createThemeButton, &QPushButton::clicked, this, [this] {
+        if (!CreateThemeDialog::createAndApply(this).isEmpty())
+            loadThemeSettings();
+    });
 }
 
 AppearanceWidget::~AppearanceWidget()

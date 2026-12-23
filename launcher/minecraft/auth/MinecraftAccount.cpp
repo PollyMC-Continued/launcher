@@ -103,7 +103,10 @@ MinecraftAccountPtr MinecraftAccount::createAuthlibInjector(const QString& usern
 {
     auto account = makeShared<MinecraftAccount>();
     account->data.type = AccountType::AuthlibInjector;
-    account->data.authServerUrl = authServerUrl;
+    QString url = authServerUrl.trimmed();
+    while (url.endsWith('/'))
+        url.chop(1);
+    account->data.authServerUrl = url;
     account->data.yggdrasilToken.extra["userName"] = username;
     account->data.yggdrasilToken.extra["clientToken"] = QUuid::createUuid().toString(QUuid::Id128);
     return account;
