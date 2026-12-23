@@ -18,6 +18,7 @@
 
 #include "SkinMcSkinAPI.h"
 
+#include <algorithm>
 #include <memory>
 
 #include <QFile>
@@ -62,9 +63,9 @@ static NetJob::Ptr fetchBytes(QObject* context, const QUrl& url, std::function<v
     job->setAskRetry(false);
     auto [action, response] = Net::Download::makeByteArray(url);
     job->addNetAction(action);
-    connect(job.get(), &NetJob::succeeded, context, [response, callback] { callback(response, {}); });
-    connect(job.get(), &NetJob::failed, context, [callback](const QString& reason) { callback(nullptr, reason); });
-    connect(job.get(), &NetJob::aborted, context, [] {});
+    QObject::connect(job.get(), &NetJob::succeeded, context, [response, callback] { callback(response, {}); });
+    QObject::connect(job.get(), &NetJob::failed, context, [callback](const QString& reason) { callback(nullptr, reason); });
+    QObject::connect(job.get(), &NetJob::aborted, context, [] {});
     job->start();
     return job;
 }
@@ -213,7 +214,7 @@ static QList<SkinPtr> parseSkinMcCards(const QString& html, int& totalFound)
     const QRegularExpression timeRe(QStringLiteral("(\\d+\\s+(?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)\\s+ago)"));
 
     struct Hit {
-        int start;
+        qsizetype start;
         QString uuid;
     };
     QList<Hit> hits;
@@ -230,8 +231,8 @@ static QList<SkinPtr> parseSkinMcCards(const QString& html, int& totalFound)
 
     QList<SkinPtr> result;
     for (int i = 0; i < hits.size() && result.size() < 18; ++i) {
-        const int next = (i + 1 < hits.size()) ? hits.at(i + 1).start : html.size();
-        const int length = qMin(next - hits.at(i).start, 3500);
+        const qsizetype next = (i + 1 < hits.size()) ? hits.at(i + 1).start : html.size();
+        const qsizetype length = qMin(next - hits.at(i).start, qsizetype(3500));
         const auto segment = html.mid(hits.at(i).start, length);
         auto skin = QSharedPointer<Skin>::create();
         skin->hash = hits.at(i).uuid;
@@ -254,8 +255,10 @@ static QList<SkinPtr> trendingPage(int page)
                                            "Etho",    "Xisuma",         "Keralis",        "Docm77",         "Zedaph",
                                            "Tango",   "impulseSV",      "PearlescentMoon" };
     auto names = kTrending;
-    if (page > 1 && !names.isEmpty())
-        names.rotate((page - 1) * 6 % names.size());
+    if (page > 1 && !names.isEmpty()) {
+        const auto shift = (page - 1) * 6 % names.size();
+        std::rotate(names.begin(), names.begin() + shift, names.end());
+    }
 
     QList<SkinPtr> result;
     for (const auto& name : names) {
