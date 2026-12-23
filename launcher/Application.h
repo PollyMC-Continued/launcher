@@ -188,7 +188,7 @@ class Application : public QApplication {
     const QString& dataRoot() { return m_dataPath; }
 
     /// Custom data root saved by Settings or the installer (kept outside the data dir itself), empty when unset.
-    /// Takes effect on the next launch; a command line --dir or the data-dir environment variable still wins.
+    /// Takes effect on the next launch; --dir, the data-dir environment variable and portable installs still win.
     QString customDataRoot() const;
     void setCustomDataRoot(const QString& path);
 

@@ -474,20 +474,10 @@ Application::Application(int& argc, char** argv) : QApplication(argc, argv)
         dataPath = foo.absolutePath();
         adjustedBy = "Persistent data path";
 
-        // A custom root saved in Settings, or chosen in the installer (datadir.txt beside the binary),
-        // wins over the portable markers below; --dir and the environment variable already won above.
-        QString customPath = customDataRoot();
-        if (customPath.isEmpty()) {
-            QFile pointerFile(FS::PathCombine(m_rootPath, "datadir.txt"));
-            if (pointerFile.open(QIODevice::ReadOnly | QIODevice::Text))
-                customPath = QString::fromUtf8(pointerFile.readAll()).trimmed();
-        }
-        if (!customPath.isEmpty()) {
-            dataPath = customPath;
-            adjustedBy = "Custom data path";
-        }
 #ifndef Q_OS_MACOS
-        else if (auto portableUserData = FS::PathCombine(m_rootPath, "UserData"); QDir(portableUserData).exists()) {
+        // Portable markers win over a saved custom root: a portable install must stay self-contained
+        // even on a machine where a settings/installer custom root exists.
+        if (auto portableUserData = FS::PathCombine(m_rootPath, "UserData"); QDir(portableUserData).exists()) {
             dataPath = portableUserData;
             adjustedBy = "Portable user data path";
             m_portable = true;
@@ -497,6 +487,19 @@ Application::Application(int& argc, char** argv) : QApplication(argc, argv)
             m_portable = true;
         }
 #endif
+        if (!m_portable) {
+            // A custom root saved in Settings, or chosen in the installer (datadir.txt beside the binary).
+            QString customPath = customDataRoot();
+            if (customPath.isEmpty()) {
+                QFile pointerFile(FS::PathCombine(m_rootPath, "datadir.txt"));
+                if (pointerFile.open(QIODevice::ReadOnly | QIODevice::Text))
+                    customPath = QString::fromUtf8(pointerFile.readAll()).trimmed();
+            }
+            if (!customPath.isEmpty()) {
+                dataPath = customPath;
+                adjustedBy = "Custom data path";
+            }
+        }
     }
 
     if (!FS::ensureFolderPathExists(dataPath)) {
