@@ -408,7 +408,13 @@
         <translation type="unfinished">ხაზგარეშე</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
+        <source>Ely.by</source>
+        <comment>Account type</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
         <source>Authlib-Injector</source>
         <comment>Account type</comment>
         <translation type="unfinished"></translation>
@@ -469,7 +475,7 @@
         <translation type="vanished">შეცდომა</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+203"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+211"/>
         <source>Add &amp;Offline</source>
         <translation>დამატება &amp;Offline-ის</translation>
     </message>
@@ -479,7 +485,17 @@
         <translation>სკინების მართვა</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+20"/>
+        <source>Add &amp;Ely.by</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Log in with an Ely.by account</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+8"/>
         <source>Refresh the account tokens</source>
         <translation>ანგარიშის ჟეტონის განახლება</translation>
     </message>
@@ -504,7 +520,7 @@
         <translation>მოძრაობა &amp;დაბლა</translation>
     </message>
     <message>
-        <location line="-62"/>
+        <location line="-70"/>
         <source>&amp;Set Default</source>
         <translation>&amp;ნაგულისხმების დაყენება</translation>
     </message>
@@ -514,7 +530,7 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+13"/>
         <source>&amp;Refresh</source>
         <translation>&amp;განახლება</translation>
     </message>
@@ -540,12 +556,12 @@ If you&apos;re new here, you can select the &quot;Add Microsoft&quot; button to 
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="-44"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="-52"/>
         <source>&amp;No Default</source>
         <translation>&amp;ნაგულისხმევის გარეშე</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+128"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+129"/>
         <source>Context menu</source>
         <translation>კონტექსტური მენიუ</translation>
     </message>
@@ -560,19 +576,19 @@ If you&apos;re new here, you can select the &quot;Add Microsoft&quot; button to 
         <translation>&amp;Microsoft-ის დამატება</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+58"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+69"/>
         <source>Do you really want to delete this account?</source>
         <translation>მართლა გნებავთ ამ ანგარიშის წაშლა?</translation>
     </message>
     <message>
-        <location line="-27"/>
+        <location line="-38"/>
         <source>Please enter your desired username to add your offline account.</source>
         <translation>გთხოვ შეიყვანე შენი სასურველი სახელი რომ დაამატო შენი ოფლაინ ანგარიში.</translation>
     </message>
     <message>
         <location line="-83"/>
         <source>Welcome!
-You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get started.</source>
+You can add a Microsoft, offline, Ely.by, or Yggdrasil (authlib-injector) account to get started.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -581,7 +597,7 @@ You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get
         <translation>Microsoft Authentication-ის კლიენტის ID არ არის მოცემული.</translation>
     </message>
     <message>
-        <location line="+78"/>
+        <location line="+89"/>
         <source>Remove account?</source>
         <translation>წავშალო ანგარიში?</translation>
     </message>
@@ -766,7 +782,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">გაუმჭირვალე</translation>
     </message>
     <message>
-        <location line="+50"/>
+        <location line="+66"/>
         <source>Reload All</source>
         <translation>ყველაფრის გადატვირთვა</translation>
     </message>
@@ -783,7 +799,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">&amp;კატის პაკი:</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+269"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+286"/>
         <source>[INFO] A harmless message...</source>
         <translation>[ინფორმაცია] უბრალო მესიჯი....</translation>
     </message>
@@ -798,7 +814,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation>[შეცდომა] საშიში შეცდომა!</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-670"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-686"/>
         <source>Look</source>
         <translation type="unfinished"></translation>
     </message>
@@ -809,6 +825,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
     </message>
     <message>
         <location line="+10"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="-92"/>
         <source>Light, dark, or whatever the operating system uses.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -838,7 +855,17 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation>იკონების შეხედულების ფოლდერის ნახვა.</translation>
     </message>
     <message>
-        <location line="+66"/>
+        <location line="+53"/>
+        <source>Make your own theme by picking a few colours — no code needed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Create Theme…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+26"/>
         <source>Fonts</source>
         <translation type="unfinished"></translation>
     </message>
@@ -873,7 +900,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">კატის სიდიდე</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+5"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+97"/>
         <source>[FATAL] A terrifying fatal error!</source>
         <translation>[საგანგაშო] საშინელი პროგრამული შეცდომა!</translation>
     </message>
@@ -886,7 +913,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">გაწელვა</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-321"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-337"/>
         <source>&amp;Icons:</source>
         <translation>&amp;ილუსტრაციები:</translation>
     </message>
@@ -901,7 +928,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
     </message>
     <message>
         <location line="-97"/>
-        <source>Windows-native themes follow your Windows appearance setting. To change light/dark, use Settings &gt; Personalization &gt; Colors in Windows.</source>
+        <source>Set by your system for this theme.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -1443,12 +1470,27 @@ To delete this lock and proceed select &quot;Ignore&quot; below.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+26"/>
         <source>Log in</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/AuthlibInjectorLoginDialog.cpp" line="+18"/>
+        <location filename="../launcher/ui/dialogs/AuthlibInjectorLoginDialog.cpp" line="+20"/>
+        <source>Add Ely.by Account</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Log in with your Ely.by account</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>If two-factor authentication is on, append :code to your password (for example myPassword:123456).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Logging in...</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2465,7 +2507,7 @@ Instances skipped: %5</source>
 <context>
     <name>CapeBrowserDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/CapeBrowserDialog.cpp" line="+118"/>
+        <location filename="../launcher/ui/dialogs/skins/CapeBrowserDialog.cpp" line="+119"/>
         <source>Browse capes</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2496,23 +2538,23 @@ Instances skipped: %5</source>
     </message>
     <message>
         <location line="+35"/>
-        <location line="+301"/>
+        <location line="+302"/>
         <source>Select a cape</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-295"/>
+        <location line="-296"/>
         <source>Preview Elytra</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+5"/>
-        <location line="+346"/>
+        <location line="+348"/>
         <source>Finding capes...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-329"/>
+        <location line="-331"/>
         <source>Close</source>
         <translation type="unfinished">დახურვა</translation>
     </message>
@@ -2523,12 +2565,12 @@ Instances skipped: %5</source>
     </message>
     <message>
         <location line="+2"/>
-        <location line="+488"/>
+        <location line="+490"/>
         <source>Page %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-484"/>
+        <location line="-486"/>
         <source>Next page</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2543,7 +2585,7 @@ Instances skipped: %5</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+49"/>
+        <location line="+50"/>
         <source>Looking for capes</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2554,12 +2596,12 @@ Instances skipped: %5</source>
     </message>
     <message>
         <location line="+61"/>
-        <location line="+178"/>
+        <location line="+179"/>
         <source>Searching capes for %1...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-157"/>
+        <location line="-158"/>
         <source>Import cape from URL</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2616,7 +2658,7 @@ Instances skipped: %5</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+92"/>
+        <location line="+93"/>
         <source>Looking for capes... (%1 of %2 players)</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3160,27 +3202,7 @@ Instances skipped: %5</source>
 <context>
     <name>Crafty::API</name>
     <message>
-        <location filename="../launcher/minecraft/skins/CraftySkinAPI.cpp" line="+249"/>
-        <source>Browse skins</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+24"/>
-        <source>Download player skins</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+115"/>
-        <source>Find player</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+34"/>
-        <source>Download skin textures</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+196"/>
+        <location filename="../launcher/minecraft/skins/CraftySkinAPI.cpp" line="+293"/>
         <source>Find player capes</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3320,6 +3342,105 @@ Instances skipped: %5</source>
         <location line="+35"/>
         <source>Specify a world or server to automatically join on launch.</source>
         <translation>მიუთითეთ სამყარო ან სერვერი, რომელსაც ავტომატურად შეუერთდებით გაშვებისას.</translation>
+    </message>
+</context>
+<context>
+    <name>CreateThemeDialog</name>
+    <message>
+        <location filename="../launcher/ui/dialogs/CreateThemeDialog.cpp" line="+69"/>
+        <location line="+51"/>
+        <source>Create Theme</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-39"/>
+        <source>My Theme</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Theme name:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Light</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Dark</source>
+        <translation type="unfinished">მუქი</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Start from:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Click to pick a colour</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Pick a colour</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Fusion (default)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Widget style:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+56"/>
+        <source>Preview</source>
+        <translation type="unfinished">გადახედვა</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Vanilla 1.21</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Fabric survival</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Modded pack</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Launch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>View changelog</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Please give your theme a name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
+        <source>Could not create the theme folder.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Could not write the theme file.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -8287,7 +8408,7 @@ Reason:
         <translation>&amp;ხედი</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/MainWindow.cpp" line="+1111"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="+1122"/>
         <location line="+168"/>
         <location line="+106"/>
         <source>Abort</source>
@@ -8315,7 +8436,7 @@ Reason:
         <translation>&amp;ფანრჯის დახურვა</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/MainWindow.cpp" line="-1625"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="-1635"/>
         <source>Show PollyMC</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8325,14 +8446,14 @@ Reason:
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+217"/>
+        <location line="+219"/>
         <location line="+125"/>
-        <location line="+1616"/>
+        <location line="+1624"/>
         <source>No instance selected</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-1740"/>
+        <location line="-1748"/>
         <source>Total playtime: 0s</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8363,7 +8484,7 @@ Reason:
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+121"/>
+        <location line="+122"/>
         <source>Enjoying PollyMC-Continued?</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8393,7 +8514,12 @@ Reason:
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+118"/>
+        <location line="+64"/>
+        <source>Create Theme…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+61"/>
         <source>Ctrl+%1</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9106,7 +9232,7 @@ Are you sure?</source>
         <translation>ანგარიშები</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/MainWindow.cpp" line="-724"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="-732"/>
         <source>Backspace</source>
         <translation>Backspace</translation>
     </message>
@@ -9126,7 +9252,7 @@ Are you sure?</source>
         <translation>გა&amp;შვება</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/MainWindow.cpp" line="+1235"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="+1243"/>
         <source>Group name</source>
         <translation>ჯგუფის სახელი</translation>
     </message>
@@ -9152,7 +9278,7 @@ Are you sure?</source>
     </message>
     <message>
         <location line="+8"/>
-        <location filename="../launcher/ui/MainWindow.cpp" line="-1049"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="-1057"/>
         <location line="+136"/>
         <source>My Reports</source>
         <translation type="unfinished"></translation>
@@ -9405,7 +9531,7 @@ Make sure you also trust the URL.
 <context>
     <name>MinecraftAccount</name>
     <message>
-        <location filename="../launcher/minecraft/auth/MinecraftAccount.cpp" line="+171"/>
+        <location filename="../launcher/minecraft/auth/MinecraftAccount.cpp" line="+174"/>
         <location line="+15"/>
         <source>Aborted</source>
         <translation>გაუქმებულია</translation>
@@ -13044,7 +13170,7 @@ Choose your name carefully:</source>
         <translation type="vanished">უცნობი</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/MainWindow.cpp" line="-468"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="-470"/>
         <source>%1 (in use)</source>
         <translation>%1 (ახლა გამოიყენება)</translation>
     </message>
@@ -13276,7 +13402,7 @@ Would you like to remove those existing saves as part of this update?</source>
         <translation>უცნობი</translation>
     </message>
     <message>
-        <location filename="../launcher/minecraft/auth/AccountList.cpp" line="-92"/>
+        <location filename="../launcher/minecraft/auth/AccountList.cpp" line="-94"/>
         <source>Unchecked</source>
         <comment>Account status</comment>
         <translation type="unfinished">გადაუმოწმებელი</translation>
@@ -15789,7 +15915,7 @@ Are you sure?</source>
     </message>
     <message>
         <location line="+73"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinBrowserDialog.cpp" line="+291"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinBrowserDialog.cpp" line="+296"/>
         <source>Select a skin</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15839,7 +15965,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinBrowserDialog.cpp" line="-204"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinBrowserDialog.cpp" line="-209"/>
         <source>Looking for skins</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15880,12 +16006,17 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
         <source>%1 · used by %2 players</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+58"/>
+        <location line="+2"/>
+        <source>%1 · %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+60"/>
         <source>Unknown player</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15954,7 +16085,7 @@ Are you sure?</source>
 <context>
     <name>SkinManageDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+154"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+155"/>
         <source>OK</source>
         <translation>დიახ</translation>
     </message>
@@ -16822,7 +16953,7 @@ Are you sure?</source>
 <context>
     <name>ThemeWizardPage</name>
     <message>
-        <location filename="../launcher/ui/setupwizard/ThemeWizardPage.h" line="+37"/>
+        <location filename="../launcher/ui/setupwizard/ThemeWizardPage.h" line="+36"/>
         <source>Appearance</source>
         <translation>შეხედულება</translation>
     </message>

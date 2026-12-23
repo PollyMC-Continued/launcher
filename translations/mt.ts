@@ -389,7 +389,13 @@ Hemm il-bżonn li tniżżilhom b&apos;idejk u żżidhom fl-instance.</translatio
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
+        <source>Ely.by</source>
+        <comment>Account type</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
         <source>Authlib-Injector</source>
         <comment>Account type</comment>
         <translation type="unfinished"></translation>
@@ -434,9 +440,9 @@ Hemm il-bżonn li tniżżilhom b&apos;idejk u żżidhom fl-instance.</translatio
 <context>
     <name>AccountListPage</name>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+76"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+77"/>
         <source>Welcome!
-You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get started.</source>
+You can add a Microsoft, offline, Ely.by, or Yggdrasil (authlib-injector) account to get started.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -455,7 +461,7 @@ You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+27"/>
+        <location line="+38"/>
         <source>Remove account?</source>
         <translation type="unfinished"></translation>
     </message>
@@ -497,7 +503,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+177"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+185"/>
         <source>&amp;Set Default</source>
         <translation type="unfinished"></translation>
     </message>
@@ -529,6 +535,16 @@ The account UUID stays the same, so your singleplayer progress and your selected
     <message>
         <location line="+5"/>
         <source>Add &amp;Authlib-injector</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Add &amp;Ely.by</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Log in with an Ely.by account</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -710,6 +726,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
     </message>
     <message>
         <location line="+10"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+192"/>
         <source>Light, dark, or whatever the operating system uses.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -746,6 +763,16 @@ The account UUID stays the same, so your singleplayer progress and your selected
     </message>
     <message>
         <location line="+53"/>
+        <source>Make your own theme by picking a few colours — no code needed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Create Theme…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+13"/>
         <source>Reload All</source>
         <translation type="unfinished"></translation>
     </message>
@@ -781,18 +808,18 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-321"/>
+        <location line="-337"/>
         <source>&amp;Icons:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+408"/>
+        <location line="+424"/>
         <source>Preview</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+174"/>
-        <source>Windows-native themes follow your Windows appearance setting. To change light/dark, use Settings &gt; Personalization &gt; Colors in Windows.</source>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="-1"/>
+        <source>Set by your system for this theme.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -1284,12 +1311,27 @@ Copy them into this portable folder? This will move your accounts, settings, and
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+26"/>
         <source>Log in</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/AuthlibInjectorLoginDialog.cpp" line="+18"/>
+        <location filename="../launcher/ui/dialogs/AuthlibInjectorLoginDialog.cpp" line="+20"/>
+        <source>Add Ely.by Account</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Log in with your Ely.by account</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>If two-factor authentication is on, append :code to your password (for example myPassword:123456).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Logging in...</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2306,7 +2348,7 @@ Instances skipped: %5</source>
 <context>
     <name>CapeBrowserDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/CapeBrowserDialog.cpp" line="+118"/>
+        <location filename="../launcher/ui/dialogs/skins/CapeBrowserDialog.cpp" line="+119"/>
         <source>Browse capes</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2337,23 +2379,23 @@ Instances skipped: %5</source>
     </message>
     <message>
         <location line="+35"/>
-        <location line="+301"/>
+        <location line="+302"/>
         <source>Select a cape</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-295"/>
+        <location line="-296"/>
         <source>Preview Elytra</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+5"/>
-        <location line="+346"/>
+        <location line="+348"/>
         <source>Finding capes...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-329"/>
+        <location line="-331"/>
         <source>Close</source>
         <translation type="unfinished">Agħlaq</translation>
     </message>
@@ -2364,12 +2406,12 @@ Instances skipped: %5</source>
     </message>
     <message>
         <location line="+2"/>
-        <location line="+488"/>
+        <location line="+490"/>
         <source>Page %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-484"/>
+        <location line="-486"/>
         <source>Next page</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2384,7 +2426,7 @@ Instances skipped: %5</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+49"/>
+        <location line="+50"/>
         <source>Looking for capes</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2395,12 +2437,12 @@ Instances skipped: %5</source>
     </message>
     <message>
         <location line="+61"/>
-        <location line="+178"/>
+        <location line="+179"/>
         <source>Searching capes for %1...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-157"/>
+        <location line="-158"/>
         <source>Import cape from URL</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2457,7 +2499,7 @@ Instances skipped: %5</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+92"/>
+        <location line="+93"/>
         <source>Looking for capes... (%1 of %2 players)</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2982,27 +3024,7 @@ Instances skipped: %5</source>
 <context>
     <name>Crafty::API</name>
     <message>
-        <location filename="../launcher/minecraft/skins/CraftySkinAPI.cpp" line="+249"/>
-        <source>Browse skins</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+24"/>
-        <source>Download player skins</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+115"/>
-        <source>Find player</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+34"/>
-        <source>Download skin textures</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+196"/>
+        <location filename="../launcher/minecraft/skins/CraftySkinAPI.cpp" line="+293"/>
         <source>Find player capes</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3141,6 +3163,105 @@ Instances skipped: %5</source>
     <message>
         <location line="+3"/>
         <source>server</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>CreateThemeDialog</name>
+    <message>
+        <location filename="../launcher/ui/dialogs/CreateThemeDialog.cpp" line="+69"/>
+        <location line="+51"/>
+        <source>Create Theme</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-39"/>
+        <source>My Theme</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Theme name:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Light</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Dark</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Start from:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Click to pick a colour</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Pick a colour</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Fusion (default)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Widget style:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+56"/>
+        <source>Preview</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Vanilla 1.21</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Fabric survival</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Modded pack</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Launch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>View changelog</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Please give your theme a name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
+        <source>Could not create the theme folder.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Could not write the theme file.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -8435,7 +8556,7 @@ Reason:
     </message>
     <message>
         <location line="+8"/>
-        <location filename="../launcher/ui/MainWindow.cpp" line="+492"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="+495"/>
         <location line="+136"/>
         <source>My Reports</source>
         <translation type="unfinished"></translation>
@@ -8541,7 +8662,7 @@ Reason:
     </message>
     <message>
         <location line="+8"/>
-        <location filename="../launcher/ui/MainWindow.cpp" line="+402"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="+410"/>
         <source>Accounts</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8596,7 +8717,7 @@ Reason:
         <translation>Biddel l-isem</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/MainWindow.cpp" line="-847"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="-857"/>
         <source>Show PollyMC</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8606,19 +8727,19 @@ Reason:
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+121"/>
+        <location line="+123"/>
         <source>Backspace</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+96"/>
         <location line="+125"/>
-        <location line="+1616"/>
+        <location line="+1624"/>
         <source>No instance selected</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-1740"/>
+        <location line="-1748"/>
         <source>Total playtime: 0s</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8649,7 +8770,7 @@ Reason:
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+121"/>
+        <location line="+122"/>
         <source>Enjoying PollyMC-Continued?</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8679,7 +8800,12 @@ Reason:
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+118"/>
+        <location line="+64"/>
+        <source>Create Theme…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+61"/>
         <source>Ctrl+%1</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9198,7 +9324,7 @@ Make sure you also trust the URL.
 <context>
     <name>MinecraftAccount</name>
     <message>
-        <location filename="../launcher/minecraft/auth/MinecraftAccount.cpp" line="+171"/>
+        <location filename="../launcher/minecraft/auth/MinecraftAccount.cpp" line="+174"/>
         <location line="+15"/>
         <source>Aborted</source>
         <translation type="unfinished"></translation>
@@ -12906,7 +13032,7 @@ This message will be displayed until you remove this from the JVM arguments.</so
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/minecraft/auth/AccountList.cpp" line="-108"/>
+        <location filename="../launcher/minecraft/auth/AccountList.cpp" line="-110"/>
         <source>Unchecked</source>
         <comment>Account status</comment>
         <translation type="unfinished">Mhux iċċekkjat</translation>
@@ -13484,7 +13610,7 @@ Proceed with truncation?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/MainWindow.cpp" line="-2048"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="-2058"/>
         <source>%1 (in use)</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15465,7 +15591,7 @@ Are you sure?</source>
     </message>
     <message>
         <location line="+73"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinBrowserDialog.cpp" line="+291"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinBrowserDialog.cpp" line="+296"/>
         <source>Select a skin</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15515,7 +15641,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinBrowserDialog.cpp" line="-204"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinBrowserDialog.cpp" line="-209"/>
         <source>Looking for skins</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15556,12 +15682,17 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
         <source>%1 · used by %2 players</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+58"/>
+        <location line="+2"/>
+        <source>%1 · %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+60"/>
         <source>Unknown player</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15630,7 +15761,7 @@ Are you sure?</source>
 <context>
     <name>SkinManageDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+154"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+155"/>
         <source>OK</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16490,7 +16621,7 @@ Are you sure?</source>
 <context>
     <name>ThemeWizardPage</name>
     <message>
-        <location filename="../launcher/ui/setupwizard/ThemeWizardPage.h" line="+37"/>
+        <location filename="../launcher/ui/setupwizard/ThemeWizardPage.h" line="+36"/>
         <source>Appearance</source>
         <translation type="unfinished"></translation>
     </message>

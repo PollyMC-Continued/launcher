@@ -408,7 +408,13 @@
         <translation>Offline</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
+        <source>Ely.by</source>
+        <comment>Account type</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
         <source>Authlib-Injector</source>
         <comment>Account type</comment>
         <translation>Authlib-Injector</translation>
@@ -469,7 +475,7 @@
         <translation type="vanished">Chyba</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+203"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+211"/>
         <source>Add &amp;Offline</source>
         <translation>Přidat &amp;offline účet</translation>
     </message>
@@ -483,7 +489,7 @@
         <translation type="vanished">Add &amp;Yggdrasil</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+31"/>
         <source>Refresh the account tokens</source>
         <translation>Obnovit tokeny účtu</translation>
     </message>
@@ -498,7 +504,7 @@
         <translation>Přesunout &amp;dolů</translation>
     </message>
     <message>
-        <location line="-62"/>
+        <location line="-70"/>
         <source>&amp;Set Default</source>
         <translation>Na&amp;stavit jako výchozí</translation>
     </message>
@@ -506,6 +512,16 @@
         <location line="+31"/>
         <source>Add &amp;Authlib-injector</source>
         <translation>Přidat &amp;Authlib-injector</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Add &amp;Ely.by</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Log in with an Ely.by account</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+5"/>
@@ -544,12 +560,12 @@ Svůj účet Microsoft můžete přidat tlačítkem „Přidat Microsoft“.</tr
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="-44"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="-52"/>
         <source>&amp;No Default</source>
         <translation>Odstra&amp;nit výchozí</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+128"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+129"/>
         <source>Context menu</source>
         <translation>Kontextové menu</translation>
     </message>
@@ -564,21 +580,26 @@ Svůj účet Microsoft můžete přidat tlačítkem „Přidat Microsoft“.</tr
         <translation>Přid&amp;at Microsoft účet</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+58"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+69"/>
         <source>Do you really want to delete this account?</source>
         <translation>Opravdu chcete odebrat tento účet?</translation>
     </message>
     <message>
-        <location line="-27"/>
+        <location line="-38"/>
         <source>Please enter your desired username to add your offline account.</source>
         <translation>Zadejte uživatelské jméno offline účtu.</translation>
     </message>
     <message>
-        <location line="-83"/>
         <source>Welcome!
 You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get started.</source>
-        <translation>Vítejte!
+        <translation type="vanished">Vítejte!
 Pro začátek můžete přidat účet Microsoft, offline nebo Yggdrasil (authlib-injector).</translation>
+    </message>
+    <message>
+        <location line="-83"/>
+        <source>Welcome!
+You can add a Microsoft, offline, Ely.by, or Yggdrasil (authlib-injector) account to get started.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+32"/>
@@ -586,7 +607,7 @@ Pro začátek můžete přidat účet Microsoft, offline nebo Yggdrasil (authlib
         <translation>Nebylo nastaveno žádné klientské ID pro ověření účtem Microsoft.</translation>
     </message>
     <message>
-        <location line="+78"/>
+        <location line="+89"/>
         <source>Remove account?</source>
         <translation>Odebrat účet?</translation>
     </message>
@@ -771,7 +792,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Neprůhledný</translation>
     </message>
     <message>
-        <location line="+50"/>
+        <location line="+66"/>
         <source>Reload All</source>
         <translation>Znovu načíst vše</translation>
     </message>
@@ -792,7 +813,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">&amp;Balíček kočiček:</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+269"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+286"/>
         <source>[INFO] A harmless message...</source>
         <translation>[INFO] Neškodná zpráva...</translation>
     </message>
@@ -807,7 +828,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation>[CHYBA] Děsivá chyba!</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-670"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-686"/>
         <source>Look</source>
         <translation type="unfinished"></translation>
     </message>
@@ -818,6 +839,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
     </message>
     <message>
         <location line="+10"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="-92"/>
         <source>Light, dark, or whatever the operating system uses.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -847,7 +869,17 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation>Zobrazit složku témat ikon.</translation>
     </message>
     <message>
-        <location line="+66"/>
+        <location line="+53"/>
+        <source>Make your own theme by picking a few colours — no code needed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Create Theme…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+26"/>
         <source>Fonts</source>
         <translation type="unfinished"></translation>
     </message>
@@ -882,7 +914,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Velikost kočky</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+5"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+97"/>
         <source>[FATAL] A terrifying fatal error!</source>
         <translation>[FATÁLNÍ] Děsuplná fatální chyba!</translation>
     </message>
@@ -895,7 +927,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Roztáhnout</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-321"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-337"/>
         <source>&amp;Icons:</source>
         <translation>&amp;Ikony:</translation>
     </message>
@@ -910,7 +942,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
     </message>
     <message>
         <location line="-97"/>
-        <source>Windows-native themes follow your Windows appearance setting. To change light/dark, use Settings &gt; Personalization &gt; Colors in Windows.</source>
+        <source>Set by your system for this theme.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -1509,12 +1541,27 @@ Pro odstranění tohoto uzamčení a pokračování klikněte na „Ignorovat“
         <translation>Password</translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+26"/>
         <source>Log in</source>
         <translation>Log in</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/AuthlibInjectorLoginDialog.cpp" line="+18"/>
+        <location filename="../launcher/ui/dialogs/AuthlibInjectorLoginDialog.cpp" line="+20"/>
+        <source>Add Ely.by Account</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Log in with your Ely.by account</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>If two-factor authentication is on, append :code to your password (for example myPassword:123456).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Logging in...</source>
         <translation>Logging in...</translation>
     </message>
@@ -2531,7 +2578,7 @@ Instances skipped: %5</source>
 <context>
     <name>CapeBrowserDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/CapeBrowserDialog.cpp" line="+118"/>
+        <location filename="../launcher/ui/dialogs/skins/CapeBrowserDialog.cpp" line="+119"/>
         <source>Browse capes</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2562,23 +2609,23 @@ Instances skipped: %5</source>
     </message>
     <message>
         <location line="+35"/>
-        <location line="+301"/>
+        <location line="+302"/>
         <source>Select a cape</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-295"/>
+        <location line="-296"/>
         <source>Preview Elytra</source>
         <translation type="unfinished">Náhled krovek</translation>
     </message>
     <message>
         <location line="+5"/>
-        <location line="+346"/>
+        <location line="+348"/>
         <source>Finding capes...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-329"/>
+        <location line="-331"/>
         <source>Close</source>
         <translation type="unfinished">Zavřít</translation>
     </message>
@@ -2589,12 +2636,12 @@ Instances skipped: %5</source>
     </message>
     <message>
         <location line="+2"/>
-        <location line="+488"/>
+        <location line="+490"/>
         <source>Page %1</source>
         <translation type="unfinished">Stránka %1</translation>
     </message>
     <message>
-        <location line="-484"/>
+        <location line="-486"/>
         <source>Next page</source>
         <translation type="unfinished">Další stránka</translation>
     </message>
@@ -2609,7 +2656,7 @@ Instances skipped: %5</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+49"/>
+        <location line="+50"/>
         <source>Looking for capes</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2620,12 +2667,12 @@ Instances skipped: %5</source>
     </message>
     <message>
         <location line="+61"/>
-        <location line="+178"/>
+        <location line="+179"/>
         <source>Searching capes for %1...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-157"/>
+        <location line="-158"/>
         <source>Import cape from URL</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2682,7 +2729,7 @@ Instances skipped: %5</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+92"/>
+        <location line="+93"/>
         <source>Looking for capes... (%1 of %2 players)</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3237,27 +3284,23 @@ Instances skipped: %5</source>
 <context>
     <name>Crafty::API</name>
     <message>
-        <location filename="../launcher/minecraft/skins/CraftySkinAPI.cpp" line="+249"/>
         <source>Browse skins</source>
-        <translation>Procházet skiny</translation>
+        <translation type="vanished">Procházet skiny</translation>
     </message>
     <message>
-        <location line="+24"/>
         <source>Download player skins</source>
-        <translation>Stáhnout skiny hráčů</translation>
+        <translation type="vanished">Stáhnout skiny hráčů</translation>
     </message>
     <message>
-        <location line="+115"/>
         <source>Find player</source>
-        <translation>Najít hráče</translation>
+        <translation type="vanished">Najít hráče</translation>
     </message>
     <message>
-        <location line="+34"/>
         <source>Download skin textures</source>
-        <translation>Stáhnout textury skinů</translation>
+        <translation type="vanished">Stáhnout textury skinů</translation>
     </message>
     <message>
-        <location line="+196"/>
+        <location filename="../launcher/minecraft/skins/CraftySkinAPI.cpp" line="+293"/>
         <source>Find player capes</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3397,6 +3440,105 @@ Instances skipped: %5</source>
         <location line="+35"/>
         <source>Specify a world or server to automatically join on launch.</source>
         <translation>Určete svět nebo server, ke kterému se automaticky připojit po spuštění.</translation>
+    </message>
+</context>
+<context>
+    <name>CreateThemeDialog</name>
+    <message>
+        <location filename="../launcher/ui/dialogs/CreateThemeDialog.cpp" line="+69"/>
+        <location line="+51"/>
+        <source>Create Theme</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-39"/>
+        <source>My Theme</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Theme name:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Light</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Dark</source>
+        <translation type="unfinished">Tmavé</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Start from:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Click to pick a colour</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Pick a colour</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Fusion (default)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Widget style:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+56"/>
+        <source>Preview</source>
+        <translation type="unfinished">Náhled</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Vanilla 1.21</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Fabric survival</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Modded pack</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Launch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>View changelog</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Please give your theme a name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
+        <source>Could not create the theme folder.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Could not write the theme file.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -8972,7 +9114,7 @@ Tento problém budete muset opravit ručně.</translation>
         <translation>&amp;Zobrazit</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/MainWindow.cpp" line="+1891"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="+1902"/>
         <source>You are about to delete &quot;%1&quot;%2.
 This may be permanent and will completely delete the instance.
 
@@ -9474,7 +9616,7 @@ Před opětovným pokusem o instalaci této modifikace prosím vytvořte novou i
         <translation>Varování</translation>
     </message>
     <message>
-        <location line="-920"/>
+        <location line="-930"/>
         <source>Show PollyMC</source>
         <translation>Zobrazit PollyMC</translation>
     </message>
@@ -9484,7 +9626,7 @@ Před opětovným pokusem o instalaci této modifikace prosím vytvořte novou i
         <translation>Ukončit</translation>
     </message>
     <message>
-        <location line="+563"/>
+        <location line="+566"/>
         <source>Enjoying PollyMC-Continued?</source>
         <translation>Líbí se ti PollyMC-Continued?</translation>
     </message>
@@ -9499,7 +9641,12 @@ Před opětovným pokusem o instalaci této modifikace prosím vytvořte novou i
         <translation>Hvězdička na GitHubu</translation>
     </message>
     <message>
-        <location line="+343"/>
+        <location line="+151"/>
+        <source>Create Theme…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+199"/>
         <source>This looks like a %1 problem, not a launcher bug. Here is how to fix it:</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9514,7 +9661,7 @@ Před opětovným pokusem o instalaci této modifikace prosím vytvořte novou i
         <translation>Nepodařilo se obnovit instanci z koše</translation>
     </message>
     <message>
-        <location line="-1107"/>
+        <location line="-1115"/>
         <location line="+150"/>
         <source>Update on your bug report</source>
         <translation type="unfinished"></translation>
@@ -9540,7 +9687,7 @@ Před opětovným pokusem o instalaci této modifikace prosím vytvořte novou i
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+945"/>
+        <location line="+953"/>
         <source>Cannot rename group</source>
         <translation>Nepodařilo se přejmenovat skupinu</translation>
     </message>
@@ -9585,7 +9732,7 @@ Před opětovným pokusem o instalaci této modifikace prosím vytvořte novou i
         <translation type="vanished">Otevřít vývojový blog a přečíst si další novinky o %1.</translation>
     </message>
     <message>
-        <location line="-1571"/>
+        <location line="-1579"/>
         <source>Backspace</source>
         <translation>Backspace</translation>
     </message>
@@ -9599,7 +9746,7 @@ Před opětovným pokusem o instalaci této modifikace prosím vytvořte novou i
         <translation>&amp;Instance</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/MainWindow.cpp" line="+649"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="+657"/>
         <source>Ctrl+%1</source>
         <translation>Ctrl+%1</translation>
     </message>
@@ -9690,7 +9837,7 @@ Před opětovným pokusem o instalaci této modifikace prosím vytvořte novou i
     </message>
     <message>
         <location line="+30"/>
-        <location filename="../launcher/ui/MainWindow.cpp" line="-860"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="-868"/>
         <location line="+136"/>
         <source>My Reports</source>
         <translation type="unfinished"></translation>
@@ -9711,7 +9858,7 @@ Před opětovným pokusem o instalaci této modifikace prosím vytvořte novou i
         <translation>Otevřít složku s motivy widgetů v prohlížeči souborů.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/MainWindow.cpp" line="+913"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="+921"/>
         <source>Group name</source>
         <translation>Název skupiny</translation>
     </message>
@@ -9731,7 +9878,7 @@ Před opětovným pokusem o instalaci této modifikace prosím vytvořte novou i
         <translation>Neplatný odkaz k importu: chybějící parametr „url“.</translation>
     </message>
     <message>
-        <location line="-492"/>
+        <location line="-499"/>
         <source>&amp;Rename group</source>
         <translation>&amp;Přejmenovat skupinu</translation>
     </message>
@@ -9741,9 +9888,9 @@ Před opětovným pokusem o instalaci této modifikace prosím vytvořte novou i
         <translation>&amp;Kořenová složka launcheru</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/MainWindow.cpp" line="-435"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="-436"/>
         <location line="+125"/>
-        <location line="+1616"/>
+        <location line="+1624"/>
         <source>No instance selected</source>
         <translation>Nebyla vybrána žádná instance</translation>
     </message>
@@ -9802,12 +9949,12 @@ Pro ruční vymazání mezipaměti klikněte na Složky -&gt; Otevřít kořenov
         <translation>Odstranit vybranou instanci.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/MainWindow.cpp" line="-1343"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="-1350"/>
         <source>&amp;Delete group</source>
         <translation>&amp;Odstranit skupinu</translation>
     </message>
     <message>
-        <location line="+751"/>
+        <location line="+758"/>
         <source>Some instances and shortcuts could not be restored.
 Please check your trashbin to manually restore them.</source>
         <translation>Nepodařilo se obnovit některé instance a zástupce.
@@ -9823,7 +9970,7 @@ Podívejte se prosím do koše a ručně je obnovte.</translation>
         <translation type="vanished">Chlupatá kočička :3</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/MainWindow.cpp" line="-765"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="-772"/>
         <source>&amp;Create instance</source>
         <translation>&amp;Vytvořit instanci</translation>
     </message>
@@ -9853,12 +10000,12 @@ Podívejte se prosím do koše a ručně je obnovte.</translation>
         <translation>Vymazat mezipaměť metadat</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/MainWindow.cpp" line="-416"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="-417"/>
         <source>Total playtime: 0s</source>
         <translation>Celková doba hraní: 0s</translation>
     </message>
     <message>
-        <location line="+1805"/>
+        <location line="+1813"/>
         <source>Total playtime: %1</source>
         <translation>Celková doba hraní: %1</translation>
     </message>
@@ -10092,7 +10239,7 @@ Ujistěte se také, že důvěřujete adrese URL.
 <context>
     <name>MinecraftAccount</name>
     <message>
-        <location filename="../launcher/minecraft/auth/MinecraftAccount.cpp" line="+171"/>
+        <location filename="../launcher/minecraft/auth/MinecraftAccount.cpp" line="+174"/>
         <location line="+15"/>
         <source>Aborted</source>
         <translation>Přerušeno</translation>
@@ -14326,7 +14473,7 @@ Pokračovat se zkrácením?</translation>
         <translation type="vanished">Nerozpoznaný</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/MainWindow.cpp" line="-1254"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="-1264"/>
         <source>%1 (in use)</source>
         <translation>%1 (používáno)</translation>
     </message>
@@ -15005,7 +15152,7 @@ Tato zpráva se bude zobrazovat, dokud ji z argumentů JVM neodstraníte.</trans
         <translation>Žádný Minecraft profil</translation>
     </message>
     <message>
-        <location filename="../launcher/minecraft/auth/AccountList.cpp" line="-92"/>
+        <location filename="../launcher/minecraft/auth/AccountList.cpp" line="-94"/>
         <source>Unchecked</source>
         <comment>Account status</comment>
         <translation>Nezkontrolován</translation>
@@ -17229,7 +17376,7 @@ Jste si jisti?</translation>
     </message>
     <message>
         <location line="+73"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinBrowserDialog.cpp" line="+291"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinBrowserDialog.cpp" line="+296"/>
         <source>Select a skin</source>
         <translation>Vybrat skin</translation>
     </message>
@@ -17279,7 +17426,7 @@ Jste si jisti?</translation>
         <translation>Použít tento skin na vybraný účet</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinBrowserDialog.cpp" line="-204"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinBrowserDialog.cpp" line="-209"/>
         <source>Looking for skins</source>
         <translation>Hledání skinů</translation>
     </message>
@@ -17320,12 +17467,17 @@ Jste si jisti?</translation>
         <translation>Nepojmenovaný skin</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
         <source>%1 · used by %2 players</source>
         <translation>%1 · používá %2 hráčů</translation>
     </message>
     <message>
-        <location line="+58"/>
+        <location line="+2"/>
+        <source>%1 · %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+60"/>
         <source>Unknown player</source>
         <translation>Neznámý hráč</translation>
     </message>
@@ -17399,7 +17551,7 @@ Jste si jisti?</translation>
         <translation>F2</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+154"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+155"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
@@ -18312,7 +18464,7 @@ Jste si jisti, že to chcete udělat?</translation>
 <context>
     <name>ThemeWizardPage</name>
     <message>
-        <location filename="../launcher/ui/setupwizard/ThemeWizardPage.h" line="+38"/>
+        <location filename="../launcher/ui/setupwizard/ThemeWizardPage.h" line="+37"/>
         <source>Select theme and icons to use</source>
         <translation>Vyberte motiv a ikony</translation>
     </message>

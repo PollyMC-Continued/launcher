@@ -407,7 +407,13 @@
         <translation type="unfinished">Афлайн</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
+        <source>Ely.by</source>
+        <comment>Account type</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
         <source>Authlib-Injector</source>
         <comment>Account type</comment>
         <translation type="unfinished"></translation>
@@ -468,7 +474,7 @@
         <translation type="vanished">Памылка</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+203"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="+211"/>
         <source>Add &amp;Offline</source>
         <translation>Дадаць &amp;па-за сеткай</translation>
     </message>
@@ -478,7 +484,17 @@
         <translation>Кiраванне скiнамi</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+20"/>
+        <source>Add &amp;Ely.by</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Log in with an Ely.by account</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+8"/>
         <source>Refresh the account tokens</source>
         <translation>Абнавіць токены ўліковага запісу</translation>
     </message>
@@ -503,7 +519,7 @@
         <translation>Перамясціць &amp;Уніз</translation>
     </message>
     <message>
-        <location line="-62"/>
+        <location line="-70"/>
         <source>&amp;Set Default</source>
         <translation>&amp;Выкарыстоўваць па змаўчанні</translation>
     </message>
@@ -513,7 +529,7 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+13"/>
         <source>&amp;Refresh</source>
         <translation>&amp;Абнавіць</translation>
     </message>
@@ -539,12 +555,12 @@ If you&apos;re new here, you can select the &quot;Add Microsoft&quot; button to 
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="-44"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.ui" line="-52"/>
         <source>&amp;No Default</source>
         <translation>&amp;Няма значэння па змаўчанні</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+128"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+129"/>
         <source>Context menu</source>
         <translation>Кантэкстнае меню</translation>
     </message>
@@ -559,19 +575,19 @@ If you&apos;re new here, you can select the &quot;Add Microsoft&quot; button to 
         <translation>&amp;Увайсці праз Microsoft</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+58"/>
+        <location filename="../launcher/ui/pages/global/AccountListPage.cpp" line="+69"/>
         <source>Do you really want to delete this account?</source>
         <translation>Вы сапраўды хаціце выдаліць гэты ўліковы запіс?</translation>
     </message>
     <message>
-        <location line="-27"/>
+        <location line="-38"/>
         <source>Please enter your desired username to add your offline account.</source>
         <translation>Калі ласка, напішыце імя карыстальніка, каб дадаць уліковы запіс па-за сеткай.</translation>
     </message>
     <message>
         <location line="-83"/>
         <source>Welcome!
-You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get started.</source>
+You can add a Microsoft, offline, Ely.by, or Yggdrasil (authlib-injector) account to get started.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -580,7 +596,7 @@ You can add a Microsoft, offline, or Yggdrasil (authlib-injector) account to get
         <translation>Client ID аўтэнтыфікацыі Microsoft не ўсталяваны.</translation>
     </message>
     <message>
-        <location line="+78"/>
+        <location line="+89"/>
         <source>Remove account?</source>
         <translation>Выдаліць уліковы запіс?</translation>
     </message>
@@ -765,7 +781,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Непразрысты</translation>
     </message>
     <message>
-        <location line="+50"/>
+        <location line="+66"/>
         <source>Reload All</source>
         <translation>Перазагрузіць усё</translation>
     </message>
@@ -782,7 +798,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">&amp;Пакет коцікаў:</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+269"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+286"/>
         <source>[INFO] A harmless message...</source>
         <translation>[INFO] Бяскрыўднае паведамленне…</translation>
     </message>
@@ -797,7 +813,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation>[ERROR] Злавесная памылка!</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-670"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-686"/>
         <source>Look</source>
         <translation type="unfinished"></translation>
     </message>
@@ -808,6 +824,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
     </message>
     <message>
         <location line="+10"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="-92"/>
         <source>Light, dark, or whatever the operating system uses.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -837,7 +854,17 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation>Праглядзець тэчку тэмаў значкаў.</translation>
     </message>
     <message>
-        <location line="+66"/>
+        <location line="+53"/>
+        <source>Make your own theme by picking a few colours — no code needed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Create Theme…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+26"/>
         <source>Fonts</source>
         <translation type="unfinished"></translation>
     </message>
@@ -872,7 +899,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Маштабаванне коціка</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+5"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.cpp" line="+97"/>
         <source>[FATAL] A terrifying fatal error!</source>
         <translation>[ФАТАЛЬНА] Жахлівая фатальная памылка!</translation>
     </message>
@@ -885,7 +912,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
         <translation type="vanished">Расцягнуць</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-321"/>
+        <location filename="../launcher/ui/widgets/AppearanceWidget.ui" line="-337"/>
         <source>&amp;Icons:</source>
         <translation>&amp;Іконкі:</translation>
     </message>
@@ -900,7 +927,7 @@ The account UUID stays the same, so your singleplayer progress and your selected
     </message>
     <message>
         <location line="-97"/>
-        <source>Windows-native themes follow your Windows appearance setting. To change light/dark, use Settings &gt; Personalization &gt; Colors in Windows.</source>
+        <source>Set by your system for this theme.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -1443,12 +1470,27 @@ To delete this lock and proceed select &quot;Ignore&quot; below.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+26"/>
         <source>Log in</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/AuthlibInjectorLoginDialog.cpp" line="+18"/>
+        <location filename="../launcher/ui/dialogs/AuthlibInjectorLoginDialog.cpp" line="+20"/>
+        <source>Add Ely.by Account</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Log in with your Ely.by account</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>If two-factor authentication is on, append :code to your password (for example myPassword:123456).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Logging in...</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2465,7 +2507,7 @@ Instances skipped: %5</source>
 <context>
     <name>CapeBrowserDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/CapeBrowserDialog.cpp" line="+118"/>
+        <location filename="../launcher/ui/dialogs/skins/CapeBrowserDialog.cpp" line="+119"/>
         <source>Browse capes</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2496,23 +2538,23 @@ Instances skipped: %5</source>
     </message>
     <message>
         <location line="+35"/>
-        <location line="+301"/>
+        <location line="+302"/>
         <source>Select a cape</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-295"/>
+        <location line="-296"/>
         <source>Preview Elytra</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location line="+5"/>
-        <location line="+346"/>
+        <location line="+348"/>
         <source>Finding capes...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-329"/>
+        <location line="-331"/>
         <source>Close</source>
         <translation type="unfinished">Закрыць</translation>
     </message>
@@ -2523,12 +2565,12 @@ Instances skipped: %5</source>
     </message>
     <message>
         <location line="+2"/>
-        <location line="+488"/>
+        <location line="+490"/>
         <source>Page %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-484"/>
+        <location line="-486"/>
         <source>Next page</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2543,7 +2585,7 @@ Instances skipped: %5</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+49"/>
+        <location line="+50"/>
         <source>Looking for capes</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2554,12 +2596,12 @@ Instances skipped: %5</source>
     </message>
     <message>
         <location line="+61"/>
-        <location line="+178"/>
+        <location line="+179"/>
         <source>Searching capes for %1...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="-157"/>
+        <location line="-158"/>
         <source>Import cape from URL</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2616,7 +2658,7 @@ Instances skipped: %5</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+92"/>
+        <location line="+93"/>
         <source>Looking for capes... (%1 of %2 players)</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3160,27 +3202,7 @@ Instances skipped: %5</source>
 <context>
     <name>Crafty::API</name>
     <message>
-        <location filename="../launcher/minecraft/skins/CraftySkinAPI.cpp" line="+249"/>
-        <source>Browse skins</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+24"/>
-        <source>Download player skins</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+115"/>
-        <source>Find player</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+34"/>
-        <source>Download skin textures</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+196"/>
+        <location filename="../launcher/minecraft/skins/CraftySkinAPI.cpp" line="+293"/>
         <source>Find player capes</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3320,6 +3342,105 @@ Instances skipped: %5</source>
         <location line="+35"/>
         <source>Specify a world or server to automatically join on launch.</source>
         <translation>Пазначце свет або сервер, да якога вы будзеце аўтаматычна далучацца пры запуску.</translation>
+    </message>
+</context>
+<context>
+    <name>CreateThemeDialog</name>
+    <message>
+        <location filename="../launcher/ui/dialogs/CreateThemeDialog.cpp" line="+69"/>
+        <location line="+51"/>
+        <source>Create Theme</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="-39"/>
+        <source>My Theme</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Theme name:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Light</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Dark</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Start from:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Click to pick a colour</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Pick a colour</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Fusion (default)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Widget style:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+56"/>
+        <source>Preview</source>
+        <translation type="unfinished">Папярэдні прагляд</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Vanilla 1.21</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Fabric survival</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Modded pack</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Launch</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>View changelog</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Please give your theme a name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+44"/>
+        <source>Could not create the theme folder.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Could not write the theme file.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -8795,7 +8916,7 @@ You&apos;ll have to correct this problem manually.</source>
         <translation>&amp;Выгляд</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/MainWindow.cpp" line="+1891"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="+1902"/>
         <source>You are about to delete &quot;%1&quot;%2.
 This may be permanent and will completely delete the instance.
 
@@ -9297,7 +9418,7 @@ Please create a new instance before attempting to install this resource again.</
         <translation>Папярэджанні</translation>
     </message>
     <message>
-        <location line="-920"/>
+        <location line="-930"/>
         <source>Show PollyMC</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9307,7 +9428,7 @@ Please create a new instance before attempting to install this resource again.</
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+563"/>
+        <location line="+566"/>
         <source>Enjoying PollyMC-Continued?</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9322,7 +9443,12 @@ Please create a new instance before attempting to install this resource again.</
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+343"/>
+        <location line="+151"/>
+        <source>Create Theme…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+199"/>
         <source>This looks like a %1 problem, not a launcher bug. Here is how to fix it:</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9337,7 +9463,7 @@ Please create a new instance before attempting to install this resource again.</
         <translation>Не ўдалося адмяніць выдаленне асобніка</translation>
     </message>
     <message>
-        <location line="-1107"/>
+        <location line="-1115"/>
         <location line="+150"/>
         <source>Update on your bug report</source>
         <translation type="unfinished"></translation>
@@ -9363,7 +9489,7 @@ Please create a new instance before attempting to install this resource again.</
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+945"/>
+        <location line="+953"/>
         <source>Cannot rename group</source>
         <translation>Не ўдаецца перайменаваць групу</translation>
     </message>
@@ -9408,7 +9534,7 @@ Please create a new instance before attempting to install this resource again.</
         <translation type="vanished">Адкрыць блог распрацоўкі, каб атрымаць больш навін пра %1.</translation>
     </message>
     <message>
-        <location line="-1571"/>
+        <location line="-1579"/>
         <source>Backspace</source>
         <translation>Backspace</translation>
     </message>
@@ -9422,7 +9548,7 @@ Please create a new instance before attempting to install this resource again.</
         <translation>&amp;Зборкі</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/MainWindow.cpp" line="+649"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="+657"/>
         <source>Ctrl+%1</source>
         <translation>Ctrl+%1</translation>
     </message>
@@ -9513,7 +9639,7 @@ Please create a new instance before attempting to install this resource again.</
     </message>
     <message>
         <location line="+30"/>
-        <location filename="../launcher/ui/MainWindow.cpp" line="-860"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="-868"/>
         <location line="+136"/>
         <source>My Reports</source>
         <translation type="unfinished"></translation>
@@ -9534,7 +9660,7 @@ Please create a new instance before attempting to install this resource again.</
         <translation>Адкрыць папку тэм віджэтаў у файлавым менеджары.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/MainWindow.cpp" line="+913"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="+921"/>
         <source>Group name</source>
         <translation>Назва групы</translation>
     </message>
@@ -9554,7 +9680,7 @@ Please create a new instance before attempting to install this resource again.</
         <translation>Недапушчальная спасылка для імпарту: адсутнічае параметр&quot;url&quot;.</translation>
     </message>
     <message>
-        <location line="-492"/>
+        <location line="-499"/>
         <source>&amp;Rename group</source>
         <translation>&amp;Перайменаваць групу</translation>
     </message>
@@ -9564,9 +9690,9 @@ Please create a new instance before attempting to install this resource again.</
         <translation>Папка &amp;лаўнчара</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/MainWindow.cpp" line="-435"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="-436"/>
         <location line="+125"/>
-        <location line="+1616"/>
+        <location line="+1624"/>
         <source>No instance selected</source>
         <translation>Асобнік не абраны</translation>
     </message>
@@ -9625,12 +9751,12 @@ To clear the metadata cache manually, press Folders -&gt; View Launcher Root Fol
         <translation>Выдаліць абраную зборку.</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/MainWindow.cpp" line="-1343"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="-1350"/>
         <source>&amp;Delete group</source>
         <translation>&amp;выдаліць групу</translation>
     </message>
     <message>
-        <location line="+751"/>
+        <location line="+758"/>
         <source>Some instances and shortcuts could not be restored.
 Please check your trashbin to manually restore them.</source>
         <translation>Некаторыя асобнікі і цэтлікі аднавіць не ўдалося.
@@ -9646,7 +9772,7 @@ Please check your trashbin to manually restore them.</source>
         <translation type="vanished">Гэта пушысты котка :3</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/MainWindow.cpp" line="-765"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="-772"/>
         <source>&amp;Create instance</source>
         <translation>&amp;Стварыць зборку</translation>
     </message>
@@ -9676,12 +9802,12 @@ Please check your trashbin to manually restore them.</source>
         <translation>Ачысціць кэшыраваныя метаданыя</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/MainWindow.cpp" line="-416"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="-417"/>
         <source>Total playtime: 0s</source>
         <translation>Агульны час гульні: 0с</translation>
     </message>
     <message>
-        <location line="+1805"/>
+        <location line="+1813"/>
         <source>Total playtime: %1</source>
         <translation>Агульны час прайгравання: %1</translation>
     </message>
@@ -9915,7 +10041,7 @@ Make sure you also trust the URL.
 <context>
     <name>MinecraftAccount</name>
     <message>
-        <location filename="../launcher/minecraft/auth/MinecraftAccount.cpp" line="+171"/>
+        <location filename="../launcher/minecraft/auth/MinecraftAccount.cpp" line="+174"/>
         <location line="+15"/>
         <source>Aborted</source>
         <translation>Спынена</translation>
@@ -13523,7 +13649,7 @@ Choose your name carefully:</source>
         <translation type="vanished">Нераспазнанае</translation>
     </message>
     <message>
-        <location filename="../launcher/ui/MainWindow.cpp" line="-1254"/>
+        <location filename="../launcher/ui/MainWindow.cpp" line="-1264"/>
         <source>%1 (in use)</source>
         <translation>%1</translation>
     </message>
@@ -13730,7 +13856,7 @@ This message will be displayed until you remove this from the JVM arguments.</so
         <translation type="vanished">Невядомы</translation>
     </message>
     <message>
-        <location filename="../launcher/minecraft/auth/AccountList.cpp" line="-92"/>
+        <location filename="../launcher/minecraft/auth/AccountList.cpp" line="-94"/>
         <source>Unchecked</source>
         <comment>Account status</comment>
         <translation type="unfinished">Неправерана</translation>
@@ -16305,7 +16431,7 @@ Are you sure?</source>
     </message>
     <message>
         <location line="+73"/>
-        <location filename="../launcher/ui/dialogs/skins/SkinBrowserDialog.cpp" line="+291"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinBrowserDialog.cpp" line="+296"/>
         <source>Select a skin</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16355,7 +16481,7 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinBrowserDialog.cpp" line="-204"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinBrowserDialog.cpp" line="-209"/>
         <source>Looking for skins</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16396,12 +16522,17 @@ Are you sure?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+4"/>
         <source>%1 · used by %2 players</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+58"/>
+        <location line="+2"/>
+        <source>%1 · %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+60"/>
         <source>Unknown player</source>
         <translation type="unfinished"></translation>
     </message>
@@ -16470,7 +16601,7 @@ Are you sure?</source>
 <context>
     <name>SkinManageDialog</name>
     <message>
-        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+154"/>
+        <location filename="../launcher/ui/dialogs/skins/SkinManageDialog.cpp" line="+155"/>
         <source>OK</source>
         <translation>ОК</translation>
     </message>
@@ -17347,7 +17478,7 @@ Are you sure?</source>
 <context>
     <name>ThemeWizardPage</name>
     <message>
-        <location filename="../launcher/ui/setupwizard/ThemeWizardPage.h" line="+37"/>
+        <location filename="../launcher/ui/setupwizard/ThemeWizardPage.h" line="+36"/>
         <source>Appearance</source>
         <translation>Выгляд</translation>
     </message>
