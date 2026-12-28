@@ -18,7 +18,7 @@ PollyMC lives on. This revival is built on top of [Prism Launcher](https://githu
 
 [![GitHub Repo stars](https://img.shields.io/github/stars/PollyMC-Continued/launcher?label=Stars&style=for-the-badge&color=%23f5c2e7)](https://github.com/PollyMC-Continued/launcher/stargazers)
 [![GitHub release](https://img.shields.io/github/v/release/PollyMC-Continued/launcher?style=for-the-badge&color=%23f5c2e7)](https://github.com/PollyMC-Continued/launcher/releases)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/FsM3JNTN9z)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/GscUVMdpmB)
 
 </div>
 
